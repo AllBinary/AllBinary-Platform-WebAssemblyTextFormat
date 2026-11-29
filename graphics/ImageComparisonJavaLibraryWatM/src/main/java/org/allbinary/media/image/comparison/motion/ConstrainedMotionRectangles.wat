@@ -1,0 +1,248 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.media.image.comparison.motion
+;; jclass ConstrainedMotionRectangles extends MotionRectangles
+;; jfield ConstrainedMotionRectangles logUtil motionRectangleConstraintsInterface
+(global $ConstrainedMotionRectangles__sinit (mut i64) (i64.const 0))
+(global $ConstrainedMotionRectangles__sv_NAME (mut i64) (i64.const 0))
+(func $ConstrainedMotionRectangles__sget_NAME (result i64)
+  (drop (call $ConstrainedMotionRectangles__clinit))
+  (return (global.get $ConstrainedMotionRectangles__sv_NAME))
+  (i64.const 0)
+)
+(func $ConstrainedMotionRectangles__sset_NAME (param $v i64) (result i64)
+  (drop (call $ConstrainedMotionRectangles__clinit))
+  (global.set $ConstrainedMotionRectangles__sv_NAME (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $ConstrainedMotionRectangles__clinit (result i64)
+  (if (i64.ne (global.get $ConstrainedMotionRectangles__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ConstrainedMotionRectangles__sinit (i64.const 1))
+  (drop (call $MotionRectangles__clinit))
+  (global.set $ConstrainedMotionRectangles__sv_NAME (call $jr_str (jlit "constrainedMotionRectangles_")))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstrainedMotionRectangles__initFields (param $this i64) (result i64)
+  (drop (call $ConstrainedMotionRectangles__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstrainedMotionRectangles__init_2 (param $this i64) (param $p_motionRectangleConstraintsInterface i64) (param $p_motionRectangles i64) (result i64)
+  (local $l_motionRectangleConstraintsInterface i64)
+  (local $l_motionRectangles i64)
+  (local.set $l_motionRectangleConstraintsInterface (local.get $p_motionRectangleConstraintsInterface))
+  (local.set $l_motionRectangles (local.get $p_motionRectangles))
+  (drop (call $MotionRectangles__init_2 (local.get $this) (call $ConstrainedMotionRectangles__uget_NAME (local.get $this)) (call $jm_getImageComparisonResult_0 (local.get $l_motionRectangles))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ConstrainedMotionRectangles__initFields (local.get $this)))
+  (drop (call $jm_setMotionRectangleConstraintsInterface_1__hO (local.get $this) (local.get $l_motionRectangleConstraintsInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstrainedMotionRectangles__new_2 (param $p_motionRectangleConstraintsInterface i64) (param $p_motionRectangles i64) (result i64)
+  (local $this i64)
+  (drop (call $ConstrainedMotionRectangles__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ConstrainedMotionRectangles) (global.get $jsize_ConstrainedMotionRectangles)))
+  (drop (call $ConstrainedMotionRectangles__init_2 (local.get $this) (local.get $p_motionRectangleConstraintsInterface) (local.get $p_motionRectangles)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO (param $this i64) (param $p_motionRectangles i64) (result i64)
+  (local $l_motionRectangles i64)
+  (local $l_bufferedImageArray i64)
+  (local $l_bufferedImage i64)
+  (local $l_vector i64)
+  (local $l_vector2 i64)
+  (local $l_size i64)
+  (local $l_index i64)
+  (local $jfirst_N69578 i32)
+  (local $l_motionRectangle i64)
+  (local $l_rectangle i64)
+  (local $l_isTooSmall i64)
+  (local $l_isAreaTooSmall i64)
+  (local $l_isTooBig i64)
+  (local $l_isValid i64)
+  (local.set $l_motionRectangles (local.get $p_motionRectangles))
+  (drop (call $jm_putF_3__hSOS (call $ConstrainedMotionRectangles__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Start - Size Before: ")) (call $jr_strOfLong (call $jm_size_0 (call $jm_getVector_0 (local.get $l_motionRectangles))))) (local.get $this) (call $jr_str (jlit "applyMotionRectangleConstraints"))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_bufferedImageArray (call $jm_getBufferedImages_0 (call $jm_getImageComparisonResult_0 (local.get $l_motionRectangles))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_bufferedImage (call $jr_aget (local.get $l_bufferedImageArray) (i64.const 1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_vector (call $BasicArrayListD__new_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_vector2 (call $jm_getVector_0 (local.get $l_motionRectangles)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_size (call $jm_size_0 (local.get $l_vector2)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N69578 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69578))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69578 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_motionRectangle (call $jm_get_1__hI (local.get $l_vector2) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_rectangle (call $jm_getRectangle_0 (local.get $l_motionRectangle)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_isTooSmall (call $jm_isTooSmall_1__hO (call $jm_getMotionRectangleConstraintsInterface_0 (local.get $this)) (local.get $l_rectangle)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (local.get $l_isTooSmall))
+        (then
+          (br $c1)
+        )
+      )
+      (local.set $l_isAreaTooSmall (call $jm_isAreaTooSmall_1__hO (call $jm_getMotionRectangleConstraintsInterface_0 (local.get $this)) (local.get $l_rectangle)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (local.get $l_isAreaTooSmall))
+        (then
+          (br $c1)
+        )
+      )
+      (local.set $l_isTooBig (call $jm_isTooBig_1__hO (call $jm_getMotionRectangleConstraintsInterface_0 (local.get $this)) (local.get $l_rectangle)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (local.get $l_isTooBig))
+        (then
+          (br $c1)
+        )
+      )
+      (local.set $l_isValid (call $jm_isValid_3__hUOU (call $jm_getMotionRectangleConstraintsInterface_0 (local.get $this)) (call $jm_getFrameTwo_0 (call $jm_getImageComparisonResult_0 (local.get $this))) (local.get $l_bufferedImage) (call $jm_getRectangle_0 (local.get $l_motionRectangle))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jnot (local.get $l_isValid)))
+        (then
+          (br $c1)
+        )
+      )
+      (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jnot (local.get $l_isTooSmall))) (then (call $jt (call $jnot (local.get $l_isAreaTooSmall)))) (else (i32.const 0))))) (then (call $jt (call $jnot (local.get $l_isTooBig)))) (else (i32.const 0))))) (then (call $jt (local.get $l_isValid))) (else (i32.const 0)))))
+        (then
+          (drop (call $jm_add_1__hO (local.get $l_vector) (local.get $l_motionRectangle)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_setVector_1__hO (local.get $this) (local.get $l_vector)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0 (param $this i64) (result i64)
+  (return (call $ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO (param $this i64) (param $p_motionRectangleConstraintsInterface i64) (result i64)
+  (local $l_motionRectangleConstraintsInterface i64)
+  (local.set $l_motionRectangleConstraintsInterface (local.get $p_motionRectangleConstraintsInterface))
+  (drop (call $ConstrainedMotionRectangles__uset_motionRectangleConstraintsInterface (local.get $this) (local.get $l_motionRectangleConstraintsInterface)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,119 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage tags.workflow.processing.basic
+;; jclass BasicWorkFlowTag extends StoreWorkFlowTag
+;; jfield BasicWorkFlowTag logUtil
+(global $BasicWorkFlowTag__sinit (mut i64) (i64.const 0))
+(func $BasicWorkFlowTag__clinit (result i64)
+  (if (i64.ne (global.get $BasicWorkFlowTag__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $BasicWorkFlowTag__sinit (i64.const 1))
+  (drop (call $StoreWorkFlowTag__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicWorkFlowTag__initFields (param $this i64) (result i64)
+  (drop (call $BasicWorkFlowTag__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicWorkFlowTag__init_0 (param $this i64) (result i64)
+  (drop (call $StoreWorkFlowTag__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicWorkFlowTag__initFields (local.get $this)))
+  (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_JSPTAG (call $LogConfigTypeFactory__s_getInstance_0))))
+    (then
+      (drop (call $jm_putF_3__hSOS (call $BasicWorkFlowTag__uget_logUtil (local.get $this)) (call $jgetf_START (call $BasicWorkFlowTag__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $BasicWorkFlowTag__uget_commonStrings (local.get $this)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicWorkFlowTag__new_0 (result i64)
+  (local $this i64)
+  (drop (call $BasicWorkFlowTag__clinit))
+  (local.set $this (call $jnew (global.get $jcid_BasicWorkFlowTag) (global.get $jsize_BasicWorkFlowTag)))
+  (drop (call $BasicWorkFlowTag__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $BasicWorkFlowTag__m_doStartTag_0 (param $this i64) (result i64)
+  (local $l_e i64)
+  (block $b0
+    (loop $c1
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_JSPTAG (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_putF_3__hSOS (call $BasicWorkFlowTag__uget_logUtil (local.get $this)) (call $jgetf_START (call $BasicWorkFlowTag__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_DO_START_TAG (call $BasicWorkFlowTag__uget_tagStrings (local.get $this)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (drop (call $jm_put_2__hSS (call $jm_getPropertiesHashMap_0 (local.get $this)) (call $DynamicObjectData__sget_NAME) (call $jr_str (jlit "workflows.template.data.BasicStoreWorkFlow"))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (return (call $StoreWorkFlowTag__m_doStartTag_0 (local.get $this)))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (drop (call $AbResponseHandler__s_sendJspTagRedirect_2__hUU (call $BasicWorkFlowTag__uget_pageContext (local.get $this)) (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (return (call $BasicWorkFlowTag__uget_SKIP_BODY (local.get $this)))
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

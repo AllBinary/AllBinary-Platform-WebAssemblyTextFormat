@@ -1,0 +1,266 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.graphics.draw
+;; jclass DrawStringUtil extends Object
+;; jfield DrawStringUtil EMPTY_STRING anchor
+(global $DrawStringUtil__sinit (mut i64) (i64.const 0))
+(global $DrawStringUtil__sv_instance (mut i64) (i64.const 0))
+(func $DrawStringUtil__sget_instance (result i64)
+  (drop (call $DrawStringUtil__clinit))
+  (return (global.get $DrawStringUtil__sv_instance))
+  (i64.const 0)
+)
+(func $DrawStringUtil__sset_instance (param $v i64) (result i64)
+  (drop (call $DrawStringUtil__clinit))
+  (global.set $DrawStringUtil__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $DrawStringUtil__clinit (result i64)
+  (if (i64.ne (global.get $DrawStringUtil__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $DrawStringUtil__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $DrawStringUtil__sv_instance (call $DrawStringUtil__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DrawStringUtil__initFields (param $this i64) (result i64)
+  (drop (call $DrawStringUtil__uset_EMPTY_STRING (local.get $this) (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $DrawStringUtil__uset_anchor (local.get $this) (call $Anchor__sget_TOP_LEFT)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DrawStringUtil__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $DrawStringUtil__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $DrawStringUtil__new_0 (result i64)
+  (local $this i64)
+  (drop (call $DrawStringUtil__clinit))
+  (local.set $this (call $jnew (global.get $jcid_DrawStringUtil) (global.get $jsize_DrawStringUtil)))
+  (drop (call $DrawStringUtil__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $DrawStringUtil__s_getInstance_0 (result i64)
+  (drop (call $DrawStringUtil__clinit))
+  (return (call $DrawStringUtil__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DrawStringUtil__m_drawCenterString_6__pOSIIII (param $this i64) (param $p_graphics i64) (param $p_string i64) (param $p_offset i64) (param $p_length i64) (param $p_x i64) (param $p_y i64) (result i64)
+  (local $l_graphics i64)
+  (local $l_string i64)
+  (local $l_offset i64)
+  (local $l_length i64)
+  (local $l_x i64)
+  (local $l_y i64)
+  (local $l_width i64)
+  (local $l_e i64)
+  (local.set $l_graphics (local.get $p_graphics))
+  (local.set $l_string (local.get $p_string))
+  (local.set $l_offset (local.get $p_offset))
+  (local.set $l_length (local.get $p_length))
+  (local.set $l_x (local.get $p_x))
+  (local.set $l_y (local.get $p_y))
+  (local.set $l_width (call $jishr (call $jm_substringWidth_3__hSII (call $jm_getFont_0 (local.get $l_graphics)) (local.get $l_string) (local.get $l_offset) (local.get $l_length)) (i64.const 1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (block $b0
+    (loop $c1
+      (drop (call $jm_drawSubstring_6__hSIIIII (local.get $l_graphics) (local.get $l_string) (local.get $l_offset) (local.get $l_length) (call $ji (i64.sub (local.get $l_x) (local.get $l_width))) (local.get $l_y) (call $DrawStringUtil__uget_anchor (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Exception: stringLength: "))) (call $jm_length_0 (local.get $l_string))) (call $jr_str (jlit " offset: "))) (local.get $l_offset)) (call $jr_str (jlit " currentLength: "))) (local.get $l_length))) (local.get $this) (call $jr_str (jlit "drawCenterString"))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DrawStringUtil__m_drawCenterStrings_6__pOAIIII (param $this i64) (param $p_graphics i64) (param $p_stringArray i64) (param $p_maxWidth i64) (param $p_charHeight i64) (param $p_x i64) (param $p_y i64) (result i64)
+  (local $l_graphics i64)
+  (local $l_stringArray i64)
+  (local $l_maxWidth i64)
+  (local $l_charHeight i64)
+  (local $l_x i64)
+  (local $l_y i64)
+  (local $l_extraLines i64)
+  (local $l_index i64)
+  (local $jfirst_N69122 i32)
+  (local $l_string i64)
+  (local $l_width i64)
+  (local $l_minTotalLines i64)
+  (local $l_linePortion i64)
+  (local $l_offset i64)
+  (local $l_currentLength i64)
+  (local $l_size i64)
+  (local.set $l_graphics (local.get $p_graphics))
+  (local.set $l_stringArray (local.get $p_stringArray))
+  (local.set $l_maxWidth (local.get $p_maxWidth))
+  (local.set $l_charHeight (local.get $p_charHeight))
+  (local.set $l_x (local.get $p_x))
+  (local.set $l_y (local.get $p_y))
+  (local.set $l_extraLines (i64.const 0))
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N69122 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69122))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69122 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_stringArray))))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_string (call $jr_aget (local.get $l_stringArray) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.ne (local.get $l_string) (call $DrawStringUtil__uget_EMPTY_STRING (local.get $this)))))
+        (then
+          (local.set $l_width (call $jm_stringWidth_1__hS (call $jm_getFont_0 (local.get $l_graphics)) (local.get $l_string)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (local.set $l_minTotalLines (i64.const 1))
+          (if (call $jt (call $jb (i64.gt_s (local.get $l_width) (local.get $l_maxWidth))))
+            (then
+              (local.set $l_minTotalLines (call $ji (i64.add (call $jidiv (local.get $l_width) (local.get $l_maxWidth)) (i64.const 1))))
+            )
+          )
+          (local.set $l_linePortion (call $jidiv (call $jm_length_0 (local.get $l_string)) (local.get $l_minTotalLines)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (local.set $l_offset (i64.const 0))
+          (local.set $l_currentLength (local.get $l_linePortion))
+          (local.set $l_size (call $jm_length_0 (local.get $l_string)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (block $b2
+            (loop $c3
+              (br_if $b2 (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_offset) (local.get $l_size))))))
+              (if (call $jt (call $jb (i64.gt_s (call $ji (i64.add (local.get $l_offset) (local.get $l_currentLength))) (local.get $l_size))))
+                (then
+                  (local.set $l_currentLength (call $ji (i64.sub (local.get $l_size) (local.get $l_offset))))
+                )
+              )
+              (if (call $jt (call $jb (i64.ne (call $ji (i64.add (local.get $l_offset) (local.get $l_currentLength))) (local.get $l_size))))
+                (then
+                  (block $b4
+                    (loop $c5
+                      (br_if $b4 (i32.eqz (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.gt_s (local.get $l_currentLength) (i64.const 0)))) (then (call $jt (call $jb (i64.ne (call $jm_charAt_1__hI (call $jr_aget (local.get $l_stringArray) (local.get $l_index)) (call $ji (i64.add (local.get $l_offset) (local.get $l_currentLength)))) (i64.const 32))))) (else (i32.const 0)))))))
+                      (local.set $l_currentLength (call $ji (i64.sub (local.get $l_currentLength) (i64.const 1))))
+                      (br $c5)))
+                  (if (i64.ne (global.get $jexc) (i64.const 0))
+                    (then
+                      (br $b2)
+                    )
+                  )
+                  (if (call $jt (call $jb (i64.le_s (local.get $l_currentLength) (i64.const 4))))
+                    (then
+                      (local.set $l_currentLength (local.get $l_linePortion))
+                    )
+                  )
+                )
+              )
+              (drop (call $jm_drawCenterString_6__hOSIIII (local.get $this) (local.get $l_graphics) (local.get $l_string) (local.get $l_offset) (local.get $l_currentLength) (local.get $l_x) (call $ji (i64.add (local.get $l_y) (call $ji (i64.mul (call $ji (i64.add (local.get $l_index) (block (result i64) (local.get $l_extraLines) (local.set $l_extraLines (i64.extend32_s (i64.add (local.get $l_extraLines) (i64.const 1))))))) (local.get $l_charHeight)))))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+              (local.set $l_offset (call $ji (i64.add (local.get $l_offset) (local.get $l_currentLength))))
+              (local.set $l_currentLength (local.get $l_linePortion))
+              (br $c3)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (local.set $l_extraLines (call $ji (i64.sub (local.get $l_extraLines) (i64.const 1))))
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

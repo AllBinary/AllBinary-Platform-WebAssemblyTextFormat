@@ -1,0 +1,221 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage bundle.input.automation
+;; jclass InputAutomationBundleActivator extends Object implements BundleActivator InputAutomationBundleActivatorListenerInterface
+;; jfield InputAutomationBundleActivator logUtil commonStrings
+(global $InputAutomationBundleActivator__sinit (mut i64) (i64.const 0))
+(global $InputAutomationBundleActivator__sv_moduleManagementThread (mut i64) (i64.const 0))
+(func $InputAutomationBundleActivator__sget_moduleManagementThread (result i64)
+  (drop (call $InputAutomationBundleActivator__clinit))
+  (return (global.get $InputAutomationBundleActivator__sv_moduleManagementThread))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__sset_moduleManagementThread (param $v i64) (result i64)
+  (drop (call $InputAutomationBundleActivator__clinit))
+  (global.set $InputAutomationBundleActivator__sv_moduleManagementThread (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(global $InputAutomationBundleActivator__sv_bundleContext (mut i64) (i64.const 0))
+(func $InputAutomationBundleActivator__sget_bundleContext (result i64)
+  (drop (call $InputAutomationBundleActivator__clinit))
+  (return (global.get $InputAutomationBundleActivator__sv_bundleContext))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__sset_bundleContext (param $v i64) (result i64)
+  (drop (call $InputAutomationBundleActivator__clinit))
+  (global.set $InputAutomationBundleActivator__sv_bundleContext (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__clinit (result i64)
+  (if (i64.ne (global.get $InputAutomationBundleActivator__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $InputAutomationBundleActivator__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__initFields (param $this i64) (result i64)
+  (drop (call $InputAutomationBundleActivator__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $InputAutomationBundleActivator__uset_commonStrings (local.get $this) (call $CommonStrings__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $InputAutomationBundleActivator__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__new_0 (result i64)
+  (local $this i64)
+  (drop (call $InputAutomationBundleActivator__clinit))
+  (local.set $this (call $jnew (global.get $jcid_InputAutomationBundleActivator) (global.get $jsize_InputAutomationBundleActivator)))
+  (drop (call $InputAutomationBundleActivator__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__s_getBundleContext_0 (result i64)
+  (drop (call $InputAutomationBundleActivator__clinit))
+  (return (call $InputAutomationBundleActivator__sget_bundleContext))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__m_start_1__pO (param $this i64) (param $p_bundleContext i64) (result i64)
+  (local $l_bundleContext i64)
+  (local $l_e i64)
+  (local.set $l_bundleContext (local.get $p_bundleContext))
+  (block $b0
+    (loop $c1
+      (drop (call $jm_putF_3__hSOS (call $InputAutomationBundleActivator__uget_logUtil (local.get $this)) (call $jgetf_START (call $InputAutomationBundleActivator__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_START (call $InputAutomationBundleActivator__uget_commonStrings (local.get $this)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $InputAutomationBundleActivator__uset_bundleContext (local.get $this) (local.get $l_bundleContext)))
+      (drop (call $InputAutomationBundleActivator__sset_moduleManagementThread (call $Thread__new_1 (call $InputAutomationNewBundleRunnable__new_1 (local.get $this)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_start_0 (call $InputAutomationBundleActivator__sget_moduleManagementThread)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $InputAutomationJFrame__s_create_1__hO (local.get $this)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (drop (call $jm_put_4__hSOSU (call $InputAutomationBundleActivator__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $InputAutomationBundleActivator__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_START (call $InputAutomationBundleActivator__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jthrow (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__m_registerAsService_0 (param $this i64) (result i64)
+  (drop (call $OSGIActivatorUtil__s_registerAsService_3__hOUS (call $jm_getBundleContext_0 (local.get $this)) (call $InputAutomationServiceFactory__s_getInstance_0) (call $jm_getName_0 (call $jr_str (jlit "InputAutomationConfigurationModuleChangeListener")))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $OSGIActivatorUtil__s_registerAsService_3__hOUS (call $jm_getBundleContext_0 (local.get $this)) (call $InputAutomationServiceFactory__s_getInstance_0) (call $jm_getName_0 (call $jr_str (jlit "InputAutomationRobotChangeListener")))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__m_useServices_0 (param $this i64) (result i64)
+  (drop (call $jm_process_0 (call $InputAutomationRobotServiceConsumer__new_1 (call $jm_getBundleContext_0 (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_process_0 (call $InputAutomationModuleServiceConsumer__new_1 (call $jm_getBundleContext_0 (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $InputAutomationBundleActivator__m_stop_1__pO (param $this i64) (param $p_context i64) (result i64)
+  (local $l_context i64)
+  (local.set $l_context (local.get $p_context))
+  (drop (call $jm_putF_3__hSOS (call $InputAutomationBundleActivator__uget_logUtil (local.get $this)) (call $jgetf_START (call $InputAutomationBundleActivator__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "stop"))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.ne (call $InputAutomationJFrame__s_getInstance_0) (i64.const 0))))
+    (then
+      (drop (call $InputAutomationJFrame__s_destroy_0))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+    (else
+      (drop (call $jm_putF_3__hSOS (call $InputAutomationBundleActivator__uget_logUtil (local.get $this)) (call $jr_str (jlit "Nothing to stop")) (local.get $this) (call $jr_str (jlit "stop"))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

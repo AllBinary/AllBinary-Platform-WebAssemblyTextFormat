@@ -1,0 +1,198 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.communication.ftp.configuration
+;; jclass FtpConfigurationView extends Object implements DomNodeInterface
+;; jfield FtpConfigurationView ftpConfigurationInterface
+(global $FtpConfigurationView__sinit (mut i64) (i64.const 0))
+(func $FtpConfigurationView__clinit (result i64)
+  (if (i64.ne (global.get $FtpConfigurationView__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $FtpConfigurationView__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FtpConfigurationView__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FtpConfigurationView__init_1 (param $this i64) (param $p_node i64) (result i64)
+  (local $l_node i64)
+  (local $l_chileNodeList i64)
+  (local $l_server i64)
+  (local $l_userName i64)
+  (local $l_password i64)
+  (local $l_path i64)
+  (local.set $l_node (local.get $p_node))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $FtpConfigurationView__initFields (local.get $this)))
+  (drop (call $jm_setFtpConfigurationInterface_1__hO (local.get $this) (call $FtpConfiguration__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_chileNodeList (call $jm_getChildNodes_0 (local.get $l_node)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_server (call $DomNodeHelper__s_getTextNodeValue_2__hSO (call $FtpConfigurationData__sget_SERVER) (local.get $l_chileNodeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_setServer_1__hS (call $jm_getFtpConfigurationInterface_0 (local.get $this)) (local.get $l_server)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_userName (call $DomNodeHelper__s_getTextNodeValue_2__hSO (call $FtpConfigurationData__sget_USERNAME) (local.get $l_chileNodeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_setUserName_1__hS (call $jm_getFtpConfigurationInterface_0 (local.get $this)) (local.get $l_userName)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_password (call $DomNodeHelper__s_getTextNodeValue_2__hSO (call $FtpConfigurationData__sget_PASSWORD) (local.get $l_chileNodeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_setPassword_1__hS (call $jm_getFtpConfigurationInterface_0 (local.get $this)) (local.get $l_password)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_path (call $DomNodeHelper__s_getTextNodeValue_2__hSO (call $FtpConfigurationData__sget_PATH) (local.get $l_chileNodeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_setPath_1__hS (call $jm_getFtpConfigurationInterface_0 (local.get $this)) (local.get $l_path)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FtpConfigurationView__new_1 (param $p_node i64) (result i64)
+  (local $this i64)
+  (drop (call $FtpConfigurationView__clinit))
+  (local.set $this (call $jnew (global.get $jcid_FtpConfigurationView) (global.get $jsize_FtpConfigurationView)))
+  (drop (call $FtpConfigurationView__init_1 (local.get $this) (local.get $p_node)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $FtpConfigurationView__init_b_1 (param $this i64) (param $p_ftpConfigurationInterface i64) (result i64)
+  (local $l_ftpConfigurationInterface i64)
+  (local.set $l_ftpConfigurationInterface (local.get $p_ftpConfigurationInterface))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $FtpConfigurationView__initFields (local.get $this)))
+  (drop (call $jm_setFtpConfigurationInterface_1__hO (local.get $this) (local.get $l_ftpConfigurationInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FtpConfigurationView__new_b_1 (param $p_ftpConfigurationInterface i64) (result i64)
+  (local $this i64)
+  (drop (call $FtpConfigurationView__clinit))
+  (local.set $this (call $jnew (global.get $jcid_FtpConfigurationView) (global.get $jsize_FtpConfigurationView)))
+  (drop (call $FtpConfigurationView__init_b_1 (local.get $this) (local.get $p_ftpConfigurationInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $FtpConfigurationView__m_toXmlNode_1__pO (param $this i64) (param $p_document i64) (result i64)
+  (local $l_document i64)
+  (local $l_ftpConfigurationMapping i64)
+  (local $l_hashMap i64)
+  (local $l_node i64)
+  (local.set $l_document (local.get $p_document))
+  (local.set $l_ftpConfigurationMapping (call $FtpConfigurationMapping__new_1 (call $jm_getFtpConfigurationInterface_0 (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_hashMap (call $jm_toHashMap_0 (local.get $l_ftpConfigurationMapping)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_node (call $ModDomHelper__s_createNameValueNodes_3__hOSO (local.get $l_document) (call $FtpConfigurationData__sget_NAME) (local.get $l_hashMap)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_node))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FtpConfigurationView__m_getFtpConfigurationInterface_0 (param $this i64) (result i64)
+  (return (call $FtpConfigurationView__uget_ftpConfigurationInterface (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FtpConfigurationView__m_setFtpConfigurationInterface_1__pO (param $this i64) (param $p_ftpConfigurationInterface i64) (result i64)
+  (local $l_ftpConfigurationInterface i64)
+  (local.set $l_ftpConfigurationInterface (local.get $p_ftpConfigurationInterface))
+  (drop (call $FtpConfigurationView__uset_ftpConfigurationInterface (local.get $this) (local.get $l_ftpConfigurationInterface)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

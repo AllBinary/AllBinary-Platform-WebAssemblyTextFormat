@@ -1,0 +1,210 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.ag.layer.hud.basic.life
+;; jclass LivesHudWidget extends BasicHud implements PaintableInterface
+;; jfield LivesHudWidget lifeInterface xArray animationInterface
+(global $LivesHudWidget__sinit (mut i64) (i64.const 0))
+(func $LivesHudWidget__clinit (result i64)
+  (if (i64.ne (global.get $LivesHudWidget__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $LivesHudWidget__sinit (i64.const 1))
+  (drop (call $BasicHud__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LivesHudWidget__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LivesHudWidget__init_4 (param $this i64) (param $p_animationInterface i64) (param $p_lifeInterface i64) (param $p_location i64) (param $p_direction i64) (result i64)
+  (local $l_animationInterface i64)
+  (local $l_lifeInterface i64)
+  (local $l_location i64)
+  (local $l_direction i64)
+  (local $l_size i64)
+  (local.set $l_animationInterface (local.get $p_animationInterface))
+  (local.set $l_lifeInterface (local.get $p_lifeInterface))
+  (local.set $l_location (local.get $p_location))
+  (local.set $l_direction (local.get $p_direction))
+  (drop (call $BasicHud__init_4 (local.get $this) (local.get $l_location) (local.get $l_direction) (i64.const 2) (call $jgetf_WHITE (call $BasicColorFactory__s_getInstance_0))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $LivesHudWidget__initFields (local.get $this)))
+  (drop (call $LivesHudWidget__uset_lifeInterface (local.get $this) (local.get $l_lifeInterface)))
+  (local.set $l_size (call $jm_getMaxlives_0 (call $jm_getLifeInterface_0 (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $LivesHudWidget__uset_xArray (local.get $this) (call $jr_newArray (local.get $l_size))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $LivesHudWidget__uset_animationInterface (local.get $this) (local.get $l_animationInterface)))
+  (drop (call $LivesHudWidget__uset_updateMaxWidth (local.get $this) (call $ji (i64.mul (call $jm_getMaxlives_0 (call $LivesHudWidget__uget_lifeInterface (local.get $this))) (i64.const 16)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $LivesHudWidget__uset_updateMaxHeight (local.get $this) (i64.const 16)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LivesHudWidget__new_4 (param $p_animationInterface i64) (param $p_lifeInterface i64) (param $p_location i64) (param $p_direction i64) (result i64)
+  (local $this i64)
+  (drop (call $LivesHudWidget__clinit))
+  (local.set $this (call $jnew (global.get $jcid_LivesHudWidget) (global.get $jsize_LivesHudWidget)))
+  (drop (call $LivesHudWidget__init_4 (local.get $this) (local.get $p_animationInterface) (local.get $p_lifeInterface) (local.get $p_location) (local.get $p_direction)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $LivesHudWidget__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+  (local $l_graphics i64)
+  (local $l_maxLives i64)
+  (local $l_index i64)
+  (local $jfirst_N69809 i32)
+  (local.set $l_graphics (local.get $p_graphics))
+  (drop (call $BasicHud__m_updateMeasurement_1__hO (local.get $this) (local.get $l_graphics)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_maxLives (call $jm_getMaxlives_0 (call $jm_getLifeInterface_0 (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N69809 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69809))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69809 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_maxLives)))))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jr_aset (call $LivesHudWidget__uget_xArray (local.get $this)) (local.get $l_index) (call $ji (i64.add (call $jm_getX_0 (local.get $this)) (call $ji (i64.mul (local.get $l_index) (i64.const 16)))))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LivesHudWidget__m_onDisplayChangeEvent_1__pO (param $this i64) (param $p_displayChangeEvent i64) (result i64)
+  (local $l_displayChangeEvent i64)
+  (local.set $l_displayChangeEvent (local.get $p_displayChangeEvent))
+  (drop (call $BasicHud__m_onDisplayChangeEvent_1__hO (local.get $this) (local.get $l_displayChangeEvent)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $LivesHudWidget__uset_myFontProcessor (local.get $this) (call $LivesHudWidget__uget_updateMyFontProcessor (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LivesHudWidget__m_setX_1__pI (param $this i64) (param $p_x i64) (result i64)
+  (local $l_x i64)
+  (local.set $l_x (local.get $p_x))
+  (drop (call $BasicHud__m_setX_1__hI (local.get $this) (local.get $l_x)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $LivesHudWidget__uset_myFontProcessor (local.get $this) (call $LivesHudWidget__uget_updateMyFontProcessor (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LivesHudWidget__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+  (local $l_graphics i64)
+  (local $l_index i64)
+  (local $jfirst_N70275 i32)
+  (local.set $l_graphics (local.get $p_graphics))
+  (drop (call $jm_process_1__hO (call $LivesHudWidget__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index (call $jm_get_0 (call $jm_getLifeInterface_0 (local.get $this))))
+  (local.set $jfirst_N70275 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (local.set $jfirst_N70275 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_paintXY_3__hOII (call $LivesHudWidget__uget_animationInterface (local.get $this)) (local.get $l_graphics) (call $jr_aget (call $LivesHudWidget__uget_xArray (local.get $this)) (local.get $l_index)) (call $jm_getY_0 (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LivesHudWidget__m_paintThreed_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+  (local $l_graphics i64)
+  (local.set $l_graphics (local.get $p_graphics))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LivesHudWidget__m_getLifeInterface_0 (param $this i64) (result i64)
+  (return (call $LivesHudWidget__uget_lifeInterface (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,270 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.media.image.comparison
+;; jclass ImageComparator extends Object
+;; jfield ImageComparator imageComparatorConstraintsInterface
+(global $ImageComparator__sinit (mut i64) (i64.const 0))
+(func $ImageComparator__clinit (result i64)
+  (if (i64.ne (global.get $ImageComparator__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ImageComparator__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageComparator__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageComparator__init_1 (param $this i64) (param $p_imageComparatorConstraintsInterface i64) (result i64)
+  (local $l_imageComparatorConstraintsInterface i64)
+  (local.set $l_imageComparatorConstraintsInterface (local.get $p_imageComparatorConstraintsInterface))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ImageComparator__initFields (local.get $this)))
+  (drop (call $ImageComparator__uset_imageComparatorConstraintsInterface (local.get $this) (local.get $l_imageComparatorConstraintsInterface)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageComparator__new_1 (param $p_imageComparatorConstraintsInterface i64) (result i64)
+  (local $this i64)
+  (drop (call $ImageComparator__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ImageComparator) (global.get $jsize_ImageComparator)))
+  (drop (call $ImageComparator__init_1 (local.get $this) (local.get $p_imageComparatorConstraintsInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ImageComparator__m_process_2__pOO (param $this i64) (param $p_imageComparisonInfo i64) (param $p_point i64) (result i64)
+  (local $l_imageComparisonInfo i64)
+  (local $l_point i64)
+  (local $l_isCollsionWithAvoidRectangles i64)
+  (local $l_rgb1 i64)
+  (local $l_rgb2 i64)
+  (local $l_automaticCacheInterface i64)
+  (local $l_colorInteger i64)
+  (local $l_colorCacheable i64)
+  (local $l_color i64)
+  (local $l_colorInteger2 i64)
+  (local $l_colorCacheable2 i64)
+  (local $l_color2 i64)
+  (local.set $l_imageComparisonInfo (local.get $p_imageComparisonInfo))
+  (local.set $l_point (local.get $p_point))
+  (local.set $l_isCollsionWithAvoidRectangles (call $jm_isCollisionWithAvoidRectangles_1__hO (call $ImageComparator__uget_imageComparatorConstraintsInterface (local.get $this)) (local.get $l_point)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jnot (local.get $l_isCollsionWithAvoidRectangles)))
+    (then
+      (local.set $l_rgb1 (call $jm_getRGB_2__hII (call $jr_aget (call $jm_getBufferedImages_0 (local.get $l_imageComparisonInfo)) (i64.const 0)) (call $jm_getX_0 (local.get $l_point)) (call $jm_getY_0 (local.get $l_point))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_rgb2 (call $jm_getRGB_2__hII (call $jr_aget (call $jm_getBufferedImages_0 (local.get $l_imageComparisonInfo)) (i64.const 1)) (call $jm_getX_0 (local.get $l_point)) (call $jm_getY_0 (local.get $l_point))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_automaticCacheInterface (call $ColorCacheFactory__s_getInstance_0))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_colorInteger (call $Integer__s_valueOf_1__hI (local.get $l_rgb1)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_colorCacheable (call $jm_get_1__hO (local.get $l_automaticCacheInterface) (local.get $l_colorInteger)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_color (call $jm_getColor_0 (local.get $l_colorCacheable)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_colorInteger2 (call $Integer__s_valueOf_1__hI (local.get $l_rgb2)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_colorCacheable2 (call $jm_get_1__hO (local.get $l_automaticCacheInterface) (local.get $l_colorInteger)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_color2 (call $jm_getColor_0 (local.get $l_colorCacheable)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (if (call $jt (call $jb (if (result i32) (call $jt (call $jm_isColorAllowed_3__hIOO (call $ImageComparator__uget_imageComparatorConstraintsInterface (local.get $this)) (i64.const 0) (local.get $l_point) (local.get $l_color))) (then (i32.const 1)) (else (call $jt (call $jm_isColorAllowed_3__hIOO (call $ImageComparator__uget_imageComparatorConstraintsInterface (local.get $this)) (i64.const 1) (local.get $l_point) (local.get $l_color2)))))))
+        (then
+          (if (call $jt (call $jb (i64.le_s (call $jr_iabs (call $ji (i64.sub (local.get $l_rgb1) (local.get $l_rgb2)))) (call $jm_getTolerance_0 (local.get $l_imageComparisonInfo)))))
+            (then
+              (drop (call $jsetf_pixelsThatMatch (local.get $l_imageComparisonInfo) (call $ji (i64.add (call $jgetf_pixelsThatMatch (local.get $l_imageComparisonInfo)) (i64.const 1)))))
+            )
+            (else
+              (drop (call $jm_add_1__hU (local.get $l_imageComparisonInfo) (call $PixelDeltaFactory__s_getInstance_4__hIIII (call $jm_getX_0 (local.get $l_point)) (call $jm_getY_0 (local.get $l_point)) (local.get $l_rgb1) (local.get $l_rgb2))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (return (i64.const 0))
+                )
+              )
+            )
+          )
+        )
+      )
+    )
+    (else
+      (drop (call $jsetf_pixelsIgnored (local.get $l_imageComparisonInfo) (call $ji (i64.add (call $jgetf_pixelsIgnored (local.get $l_imageComparisonInfo)) (i64.const 1)))))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageComparator__m_compare_5__pOOOOI (param $this i64) (param $p_bufferedImage1 i64) (param $p_bufferedImage2 i64) (param $p_frameOne i64) (param $p_frameTwo i64) (param $p_tolerance i64) (result i64)
+  (local $l_bufferedImage1 i64)
+  (local $l_bufferedImage2 i64)
+  (local $l_frameOne i64)
+  (local $l_frameTwo i64)
+  (local $l_tolerance i64)
+  (local.set $l_bufferedImage1 (local.get $p_bufferedImage1))
+  (local.set $l_bufferedImage2 (local.get $p_bufferedImage2))
+  (local.set $l_frameOne (local.get $p_frameOne))
+  (local.set $l_frameTwo (local.get $p_frameTwo))
+  (local.set $l_tolerance (local.get $p_tolerance))
+  (return (call $jm_compare_6__hOOOOIS (local.get $this) (local.get $l_bufferedImage1) (local.get $l_bufferedImage2) (local.get $l_frameOne) (local.get $l_frameTwo) (local.get $l_tolerance) (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageComparator__m_compare_6__pOOOOIS (param $this i64) (param $p_bufferedImage1 i64) (param $p_bufferedImage2 i64) (param $p_frameOne i64) (param $p_frameTwo i64) (param $p_tolerance i64) (param $p_name i64) (result i64)
+  (local $l_bufferedImage1 i64)
+  (local $l_bufferedImage2 i64)
+  (local $l_frameOne i64)
+  (local $l_frameTwo i64)
+  (local $l_tolerance i64)
+  (local $l_name i64)
+  (local $l_imageComparisonInfo i64)
+  (local $l_indexY i64)
+  (local $jfirst_N70214 i32)
+  (local $l_indexX i64)
+  (local $jfirst_N70222 i32)
+  (local.set $l_bufferedImage1 (local.get $p_bufferedImage1))
+  (local.set $l_bufferedImage2 (local.get $p_bufferedImage2))
+  (local.set $l_frameOne (local.get $p_frameOne))
+  (local.set $l_frameTwo (local.get $p_frameTwo))
+  (local.set $l_tolerance (local.get $p_tolerance))
+  (local.set $l_name (local.get $p_name))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (local.get $l_bufferedImage1) (i64.const 0)))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_bufferedImage2) (i64.const 0))))))))
+    (then
+      (drop (call $jthrow (call $Exception__new_1 (call $jr_str (jlit "Input images must not be null.")))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (local.set $l_imageComparisonInfo (call $ImageComparisonResult__new_6 (local.get $l_name) (local.get $l_bufferedImage1) (local.get $l_bufferedImage2) (local.get $l_frameOne) (local.get $l_frameTwo) (local.get $l_tolerance)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_indexY (i64.const 0))
+  (local.set $jfirst_N70214 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N70214))
+        (then
+          (local.set $l_indexY (call $ji (i64.add (local.get $l_indexY) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N70214 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_indexY) (call $jgetf_imageHeight (local.get $l_imageComparisonInfo))))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_indexX (i64.const 0))
+      (local.set $jfirst_N70222 (i32.const 1))
+      (block $b2
+        (loop $c3
+          (if (i32.eqz (local.get $jfirst_N70222))
+            (then
+              (local.set $l_indexX (call $ji (i64.add (local.get $l_indexX) (i64.const 1))))
+            )
+          )
+          (local.set $jfirst_N70222 (i32.const 0))
+          (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_indexX) (call $jgetf_imageWidth (local.get $l_imageComparisonInfo))))))
+            (then
+              (br $b2)
+            )
+          )
+          (drop (call $jm_process_2__hOU (local.get $this) (local.get $l_imageComparisonInfo) (call $jm_createXY_2__hII (call $PointFactory__s_getInstance_0) (local.get $l_indexX) (local.get $l_indexY))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (if (call $jt (call $jb (i64.gt_s (call $jm_size_0 (call $jm_getNonMatchingPixelVector_0 (local.get $l_imageComparisonInfo))) (call $jm_getMaxNonMatchingPixelDeltas_0 (call $ImageComparator__uget_imageComparatorConstraintsInterface (local.get $this))))))
+            (then
+              (br $b2)
+            )
+          )
+          (br $c3)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_imageComparisonInfo))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

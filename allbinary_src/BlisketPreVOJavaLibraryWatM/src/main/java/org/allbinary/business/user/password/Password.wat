@@ -1,0 +1,253 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.business.user.password
+;; jclass Password extends Object
+;; jfield Password logUtil password
+(global $Password__sinit (mut i64) (i64.const 0))
+(func $Password__clinit (result i64)
+  (if (i64.ne (global.get $Password__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $Password__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Password__initFields (param $this i64) (result i64)
+  (drop (call $Password__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Password__init_1 (param $this i64) (param $p_password i64) (result i64)
+  (local $l_password i64)
+  (local.set $l_password (local.get $p_password))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Password__initFields (local.get $this)))
+  (drop (call $Password__uset_password (local.get $this) (local.get $l_password)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Password__new_1 (param $p_password i64) (result i64)
+  (local $this i64)
+  (drop (call $Password__clinit))
+  (local.set $this (call $jnew (global.get $jcid_Password) (global.get $jsize_Password)))
+  (drop (call $Password__init_1 (local.get $this) (local.get $p_password)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $Password__m_set_1__pS (param $this i64) (param $p_value i64) (result i64)
+  (local $l_value i64)
+  (local.set $l_value (local.get $p_value))
+  (drop (call $Password__uset_password (local.get $this) (local.get $l_value)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Password__m_get_0 (param $this i64) (result i64)
+  (return (call $Password__uget_password (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Password__m_isValid_0 (param $this i64) (result i64)
+  (local $l_commonStrings i64)
+  (local $l_valid i64)
+  (local $l_e i64)
+  (local.set $l_commonStrings (call $CommonStrings__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (block $b0
+    (loop $c1
+      (local.set $l_valid (i64.const 1))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_VALIDATION (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_putF_3__hSOS (call $Password__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Password: ")) (call $Password__uget_password (local.get $this))) (local.get $this) (call $jgetf_IS_VALID (local.get $l_commonStrings))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (if (call $jt (call $jnot (call $jm_isValidRequired_3__hSII (call $StringValidationUtil__s_getInstance_0) (call $Password__uget_password (local.get $this)) (i64.const 6) (call $UserData__sget_MAXLEN))))
+        (then
+          (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_VALIDATION (call $LogConfigTypeFactory__s_getInstance_0))))
+            (then
+              (drop (call $jm_putF_3__hSOS (call $Password__uget_logUtil (local.get $this)) (call $jr_str (jlit "Password is invalid")) (local.get $this) (call $jgetf_IS_VALID (local.get $l_commonStrings))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+            )
+          )
+          (local.set $l_valid (i64.const 0))
+        )
+      )
+      (return (local.get $l_valid))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_VALIDATIONERROR (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_put_4__hSSSU (call $Password__uget_logUtil (local.get $this)) (call $jr_str (jlit "Failed to validate form")) (call $jr_str (jlit "Password")) (call $jgetf_IS_VALID (local.get $l_commonStrings)) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+      (return (i64.const 0))
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Password__m_getValidationInfo_0 (param $this i64) (result i64)
+  (local $l_stringUtil i64)
+  (if (call $jt (call $jnot (call $jm_isValidRequired_3__hSII (call $StringValidationUtil__s_getInstance_0) (call $Password__uget_password (local.get $this)) (i64.const 6) (call $UserData__sget_MAXLEN))))
+    (then
+      (return (call $jr_str (jlit "Please enter a Password with more than 6 characters.<br />")))
+    )
+  )
+  (local.set $l_stringUtil (call $StringUtil__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $jgetf_EMPTY_STRING (local.get $l_stringUtil)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Password__m_toVector_1__pS (param $this i64) (param $p_secret i64) (result i64)
+  (local $l_secret i64)
+  (local $l_random i64)
+  (local $l_vector i64)
+  (local.set $l_secret (local.get $p_secret))
+  (drop (call $Password__uset_password (local.get $this) (call $jm_getNonNull_1__hS (call $StringUtil__s_getInstance_0) (call $Password__uget_password (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_random (call $jm_nextInt_1__hI (call $Random__new_0) (call $SuperCrypt__sget_KEYMAX)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_vector (call $BasicArrayListD__new_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_1__hS (local.get $l_vector) (call $jm_toString_0 (call $Integer__new_1 (local.get $l_random)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_1__hS (local.get $l_vector) (local.get $l_secret)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_1__hU (local.get $l_vector) (call $jm_encrypt_1__hS (call $SuperCrypt__new_1 (local.get $l_random)) (call $Password__uget_password (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_vector))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Password__m_toHashMap_1__pS (param $this i64) (param $p_secret i64) (result i64)
+  (local $l_secret i64)
+  (local $l_values i64)
+  (local $l_random i64)
+  (local.set $l_secret (local.get $p_secret))
+  (drop (call $Password__uset_password (local.get $this) (call $jm_getNonNull_1__hS (call $StringUtil__s_getInstance_0) (call $Password__uget_password (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_values (call $jm_createHashMap_0 (call $StdUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_random (call $jm_nextInt_1__hI (call $Random__new_0) (call $SuperCrypt__sget_KEYMAX)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_put_2__hSS (local.get $l_values) (call $jgetf_ENCRYPTION (call $EntryData__s_getInstance_0)) (call $jm_toString_0 (call $Integer__new_1 (local.get $l_random)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_put_2__hSS (local.get $l_values) (call $UserData__sget_SECRET) (local.get $l_secret)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_put_2__hSU (local.get $l_values) (call $UserData__sget_PASSWORD) (call $jm_encrypt_1__hS (call $SuperCrypt__new_1 (local.get $l_random)) (call $Password__uget_password (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_values))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

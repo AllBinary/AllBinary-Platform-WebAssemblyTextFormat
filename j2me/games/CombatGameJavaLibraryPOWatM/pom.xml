@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMWat</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMWat</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryWatM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryWatM</module>
+
+        <module>../../../physics/MovementJavaLibraryWatM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryWatM</module>
+        <module>../../games/PickupGameJavaLibraryWatM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryWatM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryWatM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryWatM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryWatM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryWatM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryWatM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryWatM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryWatM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryWatM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryWatM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryWatM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryWatM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryWatM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryWatM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryWatM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryWatM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryWatM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryWatM</module>
+        <module>../../games/CollisionLibraryWatM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryWatM</module>
+
+        <module>../../games/PickupLayerJavaLibraryWatM</module>
+
+        <module>../../games/DamageGameJavaLibraryWatM</module>
+        <module>../../games/DropJavaLibraryWatM</module>
+        <module>../../games/WeaponLayerJavaLibraryWatM</module>
+
+        <module>../../games/CombatGameJavaLibraryWatM</module>
+        <module>../../games/LifeJavaLibraryWatM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryWatM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryWatM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryWatM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryWatM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryWatM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryWatM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryWatM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryWatM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackWatP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workwat/j2me/games/strategy/rts/RTSGameJavaLibraryWatP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryWatP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryWatM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryWatM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryWatM</module>
+
+        <module>../../input/TrackingEventJavaLibraryWatM</module>
+        <module>../../../game/behavior/BehaviorLibraryWatP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryWatP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryWatM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryWatM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryWatM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryWatM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

@@ -1,0 +1,190 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.data.tree.dom
+;; jclass DirectoryDataModel extends Object implements DomNodeInterface TransformInterface
+;; jfield DirectoryDataModel fileBasicArrayList transformDocumentInterface NO_TYPE
+(global $DirectoryDataModel__sinit (mut i64) (i64.const 0))
+(func $DirectoryDataModel__clinit (result i64)
+  (if (i64.ne (global.get $DirectoryDataModel__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $DirectoryDataModel__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__initFields (param $this i64) (result i64)
+  (drop (call $DirectoryDataModel__uset_NO_TYPE (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__init_1 (param $this i64) (param $p_file i64) (result i64)
+  (local $l_file i64)
+  (local.set $l_file (local.get $p_file))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $DirectoryDataModel__initFields (local.get $this)))
+  (drop (call $DirectoryDataModel__uset_fileBasicArrayList (local.get $this) (call $jm_search_1__hO (call $Directory__s_getInstance_0) (local.get $l_file))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $DirectoryDataModel__uset_transformDocumentInterface (local.get $this) (call $TransformDocumentFactory__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__new_1 (param $p_file i64) (result i64)
+  (local $this i64)
+  (drop (call $DirectoryDataModel__clinit))
+  (local.set $this (call $jnew (global.get $jcid_DirectoryDataModel) (global.get $jsize_DirectoryDataModel)))
+  (drop (call $DirectoryDataModel__init_1 (local.get $this) (local.get $p_file)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__m_getTypeId_0 (param $this i64) (result i64)
+  (return (call $DirectoryDataModel__uget_NO_TYPE (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__m_getTransformInfoInterface_0 (param $this i64) (result i64)
+  (return (i64.const 0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__m_setTransformDocumentInterface_1__pO (param $this i64) (param $p_transformDocumentInterface i64) (result i64)
+  (local $l_transformDocumentInterface i64)
+  (local.set $l_transformDocumentInterface (local.get $p_transformDocumentInterface))
+  (drop (call $DirectoryDataModel__uset_transformDocumentInterface (local.get $this) (local.get $l_transformDocumentInterface)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__m_getTransformDocumentInterface_0 (param $this i64) (result i64)
+  (return (call $DirectoryDataModel__uget_transformDocumentInterface (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__m_toXmlNode_1__pO (param $this i64) (param $p_document i64) (result i64)
+  (local $l_document i64)
+  (local $l_dirNode i64)
+  (local $l_size i64)
+  (local $l_nextFile i64)
+  (local $l_fileNode i64)
+  (local $l_index i64)
+  (local $jfirst_N69687 i32)
+  (local.set $l_document (local.get $p_document))
+  (local.set $l_dirNode (call $jm_createElement_1__hS (local.get $l_document) (call $jr_str (jlit "dir"))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_size (call $jm_size_0 (call $DirectoryDataModel__uget_fileBasicArrayList (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_nextFile (i64.const 0))
+  (local.set $l_fileNode (i64.const 0))
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N69687 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69687))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69687 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_nextFile (call $jm_get_1__hI (call $DirectoryDataModel__uget_fileBasicArrayList (local.get $this)) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_fileNode (call $jm_toXmlNode_1__hO (call $FileDomDataModel__new_1 (local.get $l_nextFile)) (local.get $l_document)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_appendChild_1__hO (local.get $l_dirNode) (local.get $l_fileNode)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_dirNode))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__m_toXmlDoc_0 (param $this i64) (result i64)
+  (return (call $jm_getDoc_0 (call $jm_getTransformDocumentInterface_0 (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DirectoryDataModel__m_view_0 (param $this i64) (result i64)
+  (local $l_node i64)
+  (local.set $l_node (call $jm_toXmlNode_1__hU (local.get $this) (call $jm_getDoc_0 (call $jm_getTransformDocumentInterface_0 (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_appendChild_1__hO (call $jm_getBaseNode_0 (call $jm_getTransformDocumentInterface_0 (local.get $this))) (local.get $l_node)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $XmlDocumentHelper__s_toString_1__hU (call $jm_getDoc_0 (call $jm_getTransformDocumentInterface_0 (local.get $this)))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

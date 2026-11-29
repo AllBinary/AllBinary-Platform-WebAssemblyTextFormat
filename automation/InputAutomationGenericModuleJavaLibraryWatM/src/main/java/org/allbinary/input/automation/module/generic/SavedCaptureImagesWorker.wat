@@ -1,0 +1,285 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.input.automation.module.generic
+;; jclass SavedCaptureImagesWorker extends BasicEventHandler implements CaptureWorkerInterface
+;; jfield SavedCaptureImagesWorker logUtil commonStrings running screenScavangerRobot savedCaptureGenericProfileDataWorkerType
+(global $SavedCaptureImagesWorker__sinit (mut i64) (i64.const 0))
+(global $SavedCaptureImagesWorker__sv_index (mut i64) (i64.const 0))
+(func $SavedCaptureImagesWorker__sget_index (result i64)
+  (drop (call $SavedCaptureImagesWorker__clinit))
+  (return (global.get $SavedCaptureImagesWorker__sv_index))
+  (i64.const 0)
+)
+(func $SavedCaptureImagesWorker__sset_index (param $v i64) (result i64)
+  (drop (call $SavedCaptureImagesWorker__clinit))
+  (global.set $SavedCaptureImagesWorker__sv_index (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $SavedCaptureImagesWorker__clinit (result i64)
+  (if (i64.ne (global.get $SavedCaptureImagesWorker__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $SavedCaptureImagesWorker__sinit (i64.const 1))
+  (drop (call $BasicEventHandler__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SavedCaptureImagesWorker__initFields (param $this i64) (result i64)
+  (drop (call $SavedCaptureImagesWorker__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SavedCaptureImagesWorker__uset_commonStrings (local.get $this) (call $CommonStrings__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SavedCaptureImagesWorker__init_1 (param $this i64) (param $p_savedCaptureGenericProfileDataWorkerType i64) (result i64)
+  (local $l_savedCaptureGenericProfileDataWorkerType i64)
+  (local.set $l_savedCaptureGenericProfileDataWorkerType (local.get $p_savedCaptureGenericProfileDataWorkerType))
+  (drop (call $BasicEventHandler__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SavedCaptureImagesWorker__initFields (local.get $this)))
+  (drop (call $SavedCaptureImagesWorker__uset_savedCaptureGenericProfileDataWorkerType (local.get $this) (local.get $l_savedCaptureGenericProfileDataWorkerType)))
+  (drop (call $SavedCaptureImagesWorker__uset_screenScavangerRobot (local.get $this) (call $ScreenScavangerRobot__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SavedCaptureImagesWorker__sset_index (call $ProcessingFrameIndexFactory__s_next_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SavedCaptureImagesWorker__new_1 (param $p_savedCaptureGenericProfileDataWorkerType i64) (result i64)
+  (local $this i64)
+  (drop (call $SavedCaptureImagesWorker__clinit))
+  (local.set $this (call $jnew (global.get $jcid_SavedCaptureImagesWorker) (global.get $jsize_SavedCaptureImagesWorker)))
+  (drop (call $SavedCaptureImagesWorker__init_1 (local.get $this) (local.get $p_savedCaptureGenericProfileDataWorkerType)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $SavedCaptureImagesWorker__m_setThread_1__pO (param $this i64) (param $p_thread i64) (result i64)
+  (local $l_thread i64)
+  (local.set $l_thread (local.get $p_thread))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SavedCaptureImagesWorker__m_isRunning_0 (param $this i64) (result i64)
+  (return (call $SavedCaptureImagesWorker__uget_running (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SavedCaptureImagesWorker__m_setRunning_1__pZ (param $this i64) (param $p_running i64) (result i64)
+  (local $l_running i64)
+  (local.set $l_running (local.get $p_running))
+  (drop (call $SavedCaptureImagesWorker__uset_running (local.get $this) (local.get $l_running)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SavedCaptureImagesWorker__m_run_0 (param $this i64) (result i64)
+  (local $l_timeHelper i64)
+  (local $l_frame i64)
+  (local $l_filePathStringBuffer i64)
+  (local $l_filePath i64)
+  (local $l_file i64)
+  (local $l_bufferedImage i64)
+  (local $l_capturedImageEvent i64)
+  (local $l_e i64)
+  (block $b0
+    (loop $c1
+      (drop (call $jm_putF_3__hSOS (call $SavedCaptureImagesWorker__uget_logUtil (local.get $this)) (call $jgetf_START (call $SavedCaptureImagesWorker__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $SavedCaptureImagesWorker__uget_commonStrings (local.get $this)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_setRunning_1__hZ (local.get $this) (i64.const 1)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_timeHelper (call $TimeDelayHelper__new_1 (i64.const 1000)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (block $b2
+        (loop $c3
+          (br_if $b2 (i32.eqz (call $jt (call $jm_isRunning_0 (local.get $this)))))
+          (drop (call $jm_setStartTimeTNT_0 (local.get $l_timeHelper)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (local.set $l_frame (call $Long__new_1 (call $SavedCaptureImagesWorker__uget_index (local.get $this))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (local.set $l_filePathStringBuffer (call $StringMaker__new_0))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_filePathStringBuffer) (call $jm_getPath_0 (call $SavedCaptureImagesWorker__uget_savedCaptureGenericProfileDataWorkerType (local.get $this)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_filePathStringBuffer) (call $LongUtil__s_fillIn_1__hS (call $jm_toString_0 (local.get $l_frame)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_filePathStringBuffer) (call $jm_getExtension_0 (call $jgetf_JPG (call $MediaDataFactory__s_getInstance_0)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (local.set $l_filePath (call $jm_toString_0 (local.get $l_filePathStringBuffer)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (drop (call $jm_putF_3__hSOS (call $SavedCaptureImagesWorker__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Loading Image File Path: ")) (local.get $l_filePath)) (local.get $this) (call $jgetf_RUN (call $SavedCaptureImagesWorker__uget_commonStrings (local.get $this)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (local.set $l_file (call $File__new_1 (local.get $l_filePath)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (if (call $jt (call $jm_isFile_0 (local.get $l_file)))
+            (then
+              (local.set $l_bufferedImage (call $ImageIO__s_read_1__hO (local.get $l_file)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+              (drop (call $SavedCaptureImagesWorker__sset_index (call $jladd (call $SavedCaptureImagesWorker__sget_index) (i64.const 1))))
+              (drop (call $jm_add_1__hO (call $CapturedBufferedImagesCacheSingleton__s_getInstance_0) (call $BufferedImageFrameCacheable__new_2 (local.get $l_bufferedImage) (local.get $l_frame))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+              (local.set $l_capturedImageEvent (call $CapturedImageWorkerResultsEvent__new_3 (local.get $this) (local.get $l_frame) (local.get $l_bufferedImage)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+              (drop (call $jm_fireEvent_1__hO (local.get $this) (local.get $l_capturedImageEvent)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+            )
+            (else
+              (drop (call $jm_putF_3__hSOS (call $SavedCaptureImagesWorker__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Could Not Load File: ")) (local.get $l_filePath)) (local.get $this) (call $jgetf_RUN (call $SavedCaptureImagesWorker__uget_commonStrings (local.get $this)))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+            )
+          )
+          (drop (call $jm_putF_3__hSOS (call $SavedCaptureImagesWorker__uget_logUtil (local.get $this)) (call $jr_concat (call $jgetf_ELAPSED (call $CommonLabels__s_getInstance_0)) (call $jr_strOfLong (call $jm_getElapsedTNT_0 (local.get $l_timeHelper)))) (local.get $this) (call $jgetf_RUN (call $SavedCaptureImagesWorker__uget_commonStrings (local.get $this)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (drop (call $jm_setRunning_1__hZ (local.get $this) (i64.const 0)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (br $c3)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_putF_3__hSOS (call $SavedCaptureImagesWorker__uget_logUtil (local.get $this)) (call $jgetf_END (call $SavedCaptureImagesWorker__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $SavedCaptureImagesWorker__uget_commonStrings (local.get $this)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (drop (call $jm_put_4__hSOSU (call $SavedCaptureImagesWorker__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $SavedCaptureImagesWorker__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $SavedCaptureImagesWorker__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

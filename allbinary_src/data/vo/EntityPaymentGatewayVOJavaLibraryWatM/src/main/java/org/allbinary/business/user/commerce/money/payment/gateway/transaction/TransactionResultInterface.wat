@@ -1,0 +1,52 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+;; jinterface TransactionResultInterface
+;; jabstract TransactionResultInterface toString_0
+;; jabstract TransactionResultInterface getValues_0
+;; jabstract TransactionResultInterface getResult_0
+;; jabstract TransactionResultInterface getPnRef_0
+;; jabstract TransactionResultInterface getRespMsg_0
+;; jabstract TransactionResultInterface getAvsAddr_0
+;; jabstract TransactionResultInterface getAvsZip_0
+;; jabstract TransactionResultInterface getOrigResult_0
+;; jabstract TransactionResultInterface getStatus_0
+;; jabstract TransactionResultInterface getFraudCode_0
+;; jabstract TransactionResultInterface getFraudMsg_0
+;; jabstract TransactionResultInterface getErrCode_0
+;; jabstract TransactionResultInterface getScore_0
+;; jabstract TransactionResultInterface getReason1_0
+;; jabstract TransactionResultInterface getReason2_0
+;; jabstract TransactionResultInterface getReason3_0
+;; jabstract TransactionResultInterface getException1_0
+;; jabstract TransactionResultInterface getException2_0
+;; jabstract TransactionResultInterface getException3_0
+;; jabstract TransactionResultInterface getException4_0
+;; jabstract TransactionResultInterface getException5_0
+;; jabstract TransactionResultInterface getException6_0
+;; jabstract TransactionResultInterface getException7_0
+(global $TransactionResultInterface__sinit (mut i64) (i64.const 0))
+(func $TransactionResultInterface__clinit (result i64)
+  (if (i64.ne (global.get $TransactionResultInterface__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $TransactionResultInterface__sinit (i64.const 1))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

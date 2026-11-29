@@ -1,0 +1,110 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2022 AllBinary 
+;;  *  
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  *  
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  *  
+;;  * Created By: Travis Berthelot 
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.image.opengles
+;; jclass OpenGLESImageDraw extends Object
+(global $OpenGLESImageDraw__sinit (mut i64) (i64.const 0))
+(global $OpenGLESImageDraw__sv_instance (mut i64) (i64.const 0))
+(func $OpenGLESImageDraw__sget_instance (result i64)
+  (drop (call $OpenGLESImageDraw__clinit))
+  (return (global.get $OpenGLESImageDraw__sv_instance))
+  (i64.const 0)
+)
+(func $OpenGLESImageDraw__sset_instance (param $v i64) (result i64)
+  (drop (call $OpenGLESImageDraw__clinit))
+  (global.set $OpenGLESImageDraw__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $OpenGLESImageDraw__clinit (result i64)
+  (if (i64.ne (global.get $OpenGLESImageDraw__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $OpenGLESImageDraw__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $OpenGLESImageDraw__sv_instance (call $OpenGLESImageDraw__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLESImageDraw__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLESImageDraw__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $OpenGLESImageDraw__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $OpenGLESImageDraw__new_0 (result i64)
+  (local $this i64)
+  (drop (call $OpenGLESImageDraw__clinit))
+  (local.set $this (call $jnew (global.get $jcid_OpenGLESImageDraw) (global.get $jsize_OpenGLESImageDraw)))
+  (drop (call $OpenGLESImageDraw__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $OpenGLESImageDraw__s_getInstance_0 (result i64)
+  (drop (call $OpenGLESImageDraw__clinit))
+  (return (call $OpenGLESImageDraw__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII (param $this i64) (param $p_gl i64) (param $p_viewHeight i64) (param $p_x_src i64) (param $p_y_src i64) (param $p_width i64) (param $p_height i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (result i64)
+  (local $l_gl i64)
+  (local $l_viewHeight i64)
+  (local $l_x_src i64)
+  (local $l_y_src i64)
+  (local $l_width i64)
+  (local $l_height i64)
+  (local $l_x i64)
+  (local $l_y i64)
+  (local $l_z i64)
+  (local.set $l_gl (local.get $p_gl))
+  (local.set $l_viewHeight (local.get $p_viewHeight))
+  (local.set $l_x_src (local.get $p_x_src))
+  (local.set $l_y_src (local.get $p_y_src))
+  (local.set $l_width (local.get $p_width))
+  (local.set $l_height (local.get $p_height))
+  (local.set $l_x (local.get $p_x))
+  (local.set $l_y (local.get $p_y))
+  (local.set $l_z (local.get $p_z))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLESImageDraw__m_draw_4__pOIII (param $this i64) (param $p_gl i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (result i64)
+  (local $l_gl i64)
+  (local $l_x i64)
+  (local $l_y i64)
+  (local $l_z i64)
+  (local.set $l_gl (local.get $p_gl))
+  (local.set $l_x (local.get $p_x))
+  (local.set $l_y (local.get $p_y))
+  (local.set $l_z (local.get $p_z))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

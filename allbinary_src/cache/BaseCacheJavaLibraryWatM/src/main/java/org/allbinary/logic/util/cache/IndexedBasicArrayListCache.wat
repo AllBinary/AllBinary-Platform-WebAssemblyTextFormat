@@ -1,0 +1,196 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.util.cache
+;; jclass IndexedBasicArrayListCache extends BaseBasicArrayListCache implements CacheInterface
+;; jfield IndexedBasicArrayListCache commonStrings size index
+(global $IndexedBasicArrayListCache__sinit (mut i64) (i64.const 0))
+(func $IndexedBasicArrayListCache__clinit (result i64)
+  (if (i64.ne (global.get $IndexedBasicArrayListCache__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $IndexedBasicArrayListCache__sinit (i64.const 1))
+  (drop (call $BaseBasicArrayListCache__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__initFields (param $this i64) (result i64)
+  (drop (call $IndexedBasicArrayListCache__uset_commonStrings (local.get $this) (call $CommonStrings__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $IndexedBasicArrayListCache__uset_size (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $IndexedBasicArrayListCache__uset_index (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__s_createCache_1__pI (param $p_size i64) (result i64)
+  (local $l_size i64)
+  (local $l_indexedBasicArrayListCache i64)
+  (drop (call $IndexedBasicArrayListCache__clinit))
+  (local.set $l_size (local.get $p_size))
+  (local.set $l_indexedBasicArrayListCache (call $IndexedBasicArrayListCache__new_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_init_1__hI (local.get $l_indexedBasicArrayListCache) (local.get $l_size)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_indexedBasicArrayListCache))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__init_0 (param $this i64) (result i64)
+  (drop (call $BaseBasicArrayListCache__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $IndexedBasicArrayListCache__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__new_0 (result i64)
+  (local $this i64)
+  (drop (call $IndexedBasicArrayListCache__clinit))
+  (local.set $this (call $jnew (global.get $jcid_IndexedBasicArrayListCache) (global.get $jsize_IndexedBasicArrayListCache)))
+  (drop (call $IndexedBasicArrayListCache__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__m_init_1__pI (param $this i64) (param $p_size i64) (result i64)
+  (local $l_size i64)
+  (local $l_index i64)
+  (local $jfirst_N67157 i32)
+  (local.set $l_size (local.get $p_size))
+  (if (call $jt (call $jb (i64.lt_s (call $IndexedBasicArrayListCache__uget_size (local.get $this)) (local.get $l_size))))
+    (then
+      (drop (call $jm_ensureCapacity_1__hI (call $IndexedBasicArrayListCache__uget_list (local.get $this)) (local.get $l_size)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_index (call $ji (i64.sub (local.get $l_size) (i64.const 1))))
+      (local.set $jfirst_N67157 (i32.const 1))
+      (block $b0
+        (loop $c1
+          (if (i32.eqz (local.get $jfirst_N67157))
+            (then
+              (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
+            )
+          )
+          (local.set $jfirst_N67157 (i32.const 0))
+          (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (call $IndexedBasicArrayListCache__uget_size (local.get $this))))))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_addDefault_0 (local.get $this)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (br $c1)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $IndexedBasicArrayListCache__uset_size (local.get $this) (local.get $l_size)))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__m_getAt_1__pI (param $this i64) (param $p_index i64) (result i64)
+  (local $l_index i64)
+  (local.set $l_index (local.get $p_index))
+  (return (call $jr_aget (call $jgetf_objectArray (call $IndexedBasicArrayListCache__uget_list (local.get $this))) (local.get $l_index)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__m_addDefault_0 (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__m_addObject_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+  (local $l_anyType i64)
+  (local.set $l_anyType (local.get $p_anyType))
+  (drop (call $jm_add_1__hO (call $IndexedBasicArrayListCache__uget_list (local.get $this)) (local.get $l_anyType)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__m_add_1__pO (param $this i64) (param $p_cacheableInterface i64) (result i64)
+  (local $l_cacheableInterface i64)
+  (local.set $l_cacheableInterface (local.get $p_cacheableInterface))
+  (drop (call $jm_add_1__hO (call $IndexedBasicArrayListCache__uget_list (local.get $this)) (local.get $l_cacheableInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__m_addArray_1__pA (param $this i64) (param $p_cacheableInterfaces i64) (result i64)
+  (local $l_cacheableInterfaces i64)
+  (local.set $l_cacheableInterfaces (local.get $p_cacheableInterfaces))
+  (drop (call $jthrow (call $Exception__new_1 (call $jr_str (jlit "No Imple")))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $IndexedBasicArrayListCache__m_clear_0 (param $this i64) (result i64)
+  (drop (call $IndexedBasicArrayListCache__uset_index (local.get $this) (i64.const 0)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

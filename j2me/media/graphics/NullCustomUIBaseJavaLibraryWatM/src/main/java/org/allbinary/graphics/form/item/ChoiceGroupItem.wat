@@ -1,0 +1,43 @@
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.graphics.form.item
+;; jclass ChoiceGroupItem extends Object
+(global $ChoiceGroupItem__sinit (mut i64) (i64.const 0))
+(func $ChoiceGroupItem__clinit (result i64)
+  (if (i64.ne (global.get $ChoiceGroupItem__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ChoiceGroupItem__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ChoiceGroupItem__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ChoiceGroupItem__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $ChoiceGroupItem__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $ChoiceGroupItem__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ChoiceGroupItem__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ChoiceGroupItem) (global.get $jsize_ChoiceGroupItem)))
+  (drop (call $ChoiceGroupItem__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+

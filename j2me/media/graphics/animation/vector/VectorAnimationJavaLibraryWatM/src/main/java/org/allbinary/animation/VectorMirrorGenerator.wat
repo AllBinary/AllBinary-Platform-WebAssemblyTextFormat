@@ -1,0 +1,285 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.animation
+;; jclass VectorMirrorGenerator extends Object
+;; jfield VectorMirrorGenerator logUtil vectorAnimationUtil
+(global $VectorMirrorGenerator__sinit (mut i64) (i64.const 0))
+(global $VectorMirrorGenerator__sv_instance (mut i64) (i64.const 0))
+(func $VectorMirrorGenerator__sget_instance (result i64)
+  (drop (call $VectorMirrorGenerator__clinit))
+  (return (global.get $VectorMirrorGenerator__sv_instance))
+  (i64.const 0)
+)
+(func $VectorMirrorGenerator__sset_instance (param $v i64) (result i64)
+  (drop (call $VectorMirrorGenerator__clinit))
+  (global.set $VectorMirrorGenerator__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $VectorMirrorGenerator__clinit (result i64)
+  (if (i64.ne (global.get $VectorMirrorGenerator__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $VectorMirrorGenerator__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $VectorMirrorGenerator__sv_instance (call $VectorMirrorGenerator__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $VectorMirrorGenerator__initFields (param $this i64) (result i64)
+  (drop (call $VectorMirrorGenerator__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $VectorMirrorGenerator__uset_vectorAnimationUtil (local.get $this) (call $VectorAnimationUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $VectorMirrorGenerator__s_getInstance_0 (result i64)
+  (drop (call $VectorMirrorGenerator__clinit))
+  (return (call $VectorMirrorGenerator__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $VectorMirrorGenerator__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $VectorMirrorGenerator__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $VectorMirrorGenerator__new_0 (result i64)
+  (local $this i64)
+  (drop (call $VectorMirrorGenerator__clinit))
+  (local.set $this (call $jnew (global.get $jcid_VectorMirrorGenerator) (global.get $jsize_VectorMirrorGenerator)))
+  (drop (call $VectorMirrorGenerator__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $VectorMirrorGenerator__m_getInstance_2__pAI (param $this i64) (param $p_points i64) (param $p_width i64) (result i64)
+  (local $l_points i64)
+  (local $l_width i64)
+  (local $l_pointFactory i64)
+  (local $l_pointBasicArrayList i64)
+  (local $l_nextPoints i64)
+  (local $l_size2 i64)
+  (local $l_size i64)
+  (local $l_pointsBasicArrayList i64)
+  (local $l_frame i64)
+  (local $jfirst_N68710 i32)
+  (local $l_index i64)
+  (local $jfirst_N68828 i32)
+  (local $jfirst_N69097 i32)
+  (local $l_newPoints i64)
+  (local $l_e i64)
+  (local $l_commonStrings i64)
+  (local.set $l_points (local.get $p_points))
+  (local.set $l_width (local.get $p_width))
+  (block $b0
+    (loop $c1
+      (local.set $l_pointFactory (call $PointFactory__s_getInstance_0))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_pointBasicArrayList (i64.const 0))
+      (local.set $l_nextPoints (i64.const 0))
+      (local.set $l_size2 (i64.const 0))
+      (local.set $l_size (call $jr_alen (local.get $l_points)))
+      (local.set $l_pointsBasicArrayList (call $BasicArrayListS__new_1 (local.get $l_size)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_frame (i64.const 0))
+      (local.set $jfirst_N68710 (i32.const 1))
+      (block $b2
+        (loop $c3
+          (if (i32.eqz (local.get $jfirst_N68710))
+            (then
+              (local.set $l_frame (call $ji (i64.add (local.get $l_frame) (i64.const 1))))
+            )
+          )
+          (local.set $jfirst_N68710 (i32.const 0))
+          (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_frame) (local.get $l_size)))))
+            (then
+              (br $b2)
+            )
+          )
+          (local.set $l_nextPoints (call $jr_aget (local.get $l_points) (local.get $l_frame)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (local.set $l_size2 (call $jr_alen (local.get $l_nextPoints)))
+          (local.set $l_pointBasicArrayList (call $BasicArrayListS__new_1 (local.get $l_size2)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (local.set $l_index (i64.const 0))
+          (local.set $jfirst_N68828 (i32.const 1))
+          (block $b4
+            (loop $c5
+              (if (i32.eqz (local.get $jfirst_N68828))
+                (then
+                  (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+                )
+              )
+              (local.set $jfirst_N68828 (i32.const 0))
+              (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size2)))))
+                (then
+                  (br $b4)
+                )
+              )
+              (drop (call $jm_add_1__hU (local.get $l_pointBasicArrayList) (call $jm_createXY_2__hUU (local.get $l_pointFactory) (call $jr_aget (call $jr_aget (local.get $l_nextPoints) (local.get $l_index)) (i64.const 0)) (call $jr_aget (call $jr_aget (local.get $l_nextPoints) (local.get $l_index)) (i64.const 1)))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b4)
+                )
+              )
+              (br $c5)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (drop (call $jm_add_1__hO (local.get $l_pointsBasicArrayList) (local.get $l_pointBasicArrayList)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (br $c3)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_index (i64.const 0))
+      (local.set $jfirst_N69097 (i32.const 1))
+      (block $b6
+        (loop $c7
+          (if (i32.eqz (local.get $jfirst_N69097))
+            (then
+              (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+            )
+          )
+          (local.set $jfirst_N69097 (i32.const 0))
+          (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_points))))))
+            (then
+              (br $b6)
+            )
+          )
+          (drop (call $jm_add_1__hU (local.get $l_pointsBasicArrayList) (call $jm_getInstance_2__hOI (local.get $this) (call $jr_aget (call $jgetf_objectArray (local.get $l_pointsBasicArrayList)) (local.get $l_index)) (local.get $l_width))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b6)
+            )
+          )
+          (br $c7)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_newPoints (call $jm_toAnimationArrayFromListOfPointList_1__hO (call $VectorMirrorGenerator__uget_vectorAnimationUtil (local.get $this)) (local.get $l_pointsBasicArrayList)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (return (local.get $l_newPoints))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (local.set $l_commonStrings (call $CommonStrings__s_getInstance_0))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jm_put_4__hSOSU (call $VectorMirrorGenerator__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (return (call $jgetf_NULL_INT_ARRAY_ARRAY_ARRAY (call $NullUtil__s_getInstance_0)))
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $VectorMirrorGenerator__m_getInstance_2__pOI (param $this i64) (param $p_pointBasicArrayList i64) (param $p_width i64) (result i64)
+  (local $l_pointBasicArrayList i64)
+  (local $l_width i64)
+  (local $l_graphicsPipe i64)
+  (local.set $l_pointBasicArrayList (local.get $p_pointBasicArrayList))
+  (local.set $l_width (local.get $p_width))
+  (local.set $l_graphicsPipe (call $BasicGraphicsPipeline__new_1 (local.get $l_pointBasicArrayList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_createMatrix_0 (local.get $l_graphicsPipe)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_mirror_1__hI (local.get $l_graphicsPipe) (local.get $l_width)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $jm_getMatrix_0 (local.get $l_graphicsPipe)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

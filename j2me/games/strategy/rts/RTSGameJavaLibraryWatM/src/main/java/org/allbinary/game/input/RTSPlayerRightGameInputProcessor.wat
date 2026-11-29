@@ -1,0 +1,74 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2003 AllBinary 
+;;  *  
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  *  
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  *  
+;;  * Created By: Travis Berthelot 
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.input
+;; jclass RTSPlayerRightGameInputProcessor extends RTSPlayerGameInputProcessor
+(global $RTSPlayerRightGameInputProcessor__sinit (mut i64) (i64.const 0))
+(func $RTSPlayerRightGameInputProcessor__clinit (result i64)
+  (if (i64.ne (global.get $RTSPlayerRightGameInputProcessor__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $RTSPlayerRightGameInputProcessor__sinit (i64.const 1))
+  (drop (call $RTSPlayerGameInputProcessor__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSPlayerRightGameInputProcessor__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSPlayerRightGameInputProcessor__init_1 (param $this i64) (param $p_rtsPlayerGameInput i64) (result i64)
+  (local $l_rtsPlayerGameInput i64)
+  (local.set $l_rtsPlayerGameInput (local.get $p_rtsPlayerGameInput))
+  (drop (call $RTSPlayerGameInputProcessor__init_1 (local.get $this) (local.get $l_rtsPlayerGameInput)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $RTSPlayerRightGameInputProcessor__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSPlayerRightGameInputProcessor__new_1 (param $p_rtsPlayerGameInput i64) (result i64)
+  (local $this i64)
+  (drop (call $RTSPlayerRightGameInputProcessor__clinit))
+  (local.set $this (call $jnew (global.get $jcid_RTSPlayerRightGameInputProcessor) (global.get $jsize_RTSPlayerRightGameInputProcessor)))
+  (drop (call $RTSPlayerRightGameInputProcessor__init_1 (local.get $this) (local.get $p_rtsPlayerGameInput)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $RTSPlayerRightGameInputProcessor__m_processEvent_2__pOO (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_gameKeyEvent i64) (result i64)
+  (local $l_allbinaryLayerManager i64)
+  (local $l_gameKeyEvent i64)
+  (local.set $l_allbinaryLayerManager (local.get $p_allbinaryLayerManager))
+  (local.set $l_gameKeyEvent (local.get $p_gameKeyEvent))
+  (drop (call $jm_right_0 (call $RTSPlayerRightGameInputProcessor__uget_rtsPlayerGameInput (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,74 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2025 AllBinary 
+;;  *  
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  *  
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  *  
+;;  * Created By: Travis Berthelot 
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.health
+;; jclass NullHealthListener extends Object implements HealthListenerInterface
+(global $NullHealthListener__sinit (mut i64) (i64.const 0))
+(global $NullHealthListener__sv_NULL_HEALTH_LISTENER (mut i64) (i64.const 0))
+(func $NullHealthListener__sget_NULL_HEALTH_LISTENER (result i64)
+  (drop (call $NullHealthListener__clinit))
+  (return (global.get $NullHealthListener__sv_NULL_HEALTH_LISTENER))
+  (i64.const 0)
+)
+(func $NullHealthListener__sset_NULL_HEALTH_LISTENER (param $v i64) (result i64)
+  (drop (call $NullHealthListener__clinit))
+  (global.set $NullHealthListener__sv_NULL_HEALTH_LISTENER (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $NullHealthListener__clinit (result i64)
+  (if (i64.ne (global.get $NullHealthListener__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $NullHealthListener__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $NullHealthListener__sv_NULL_HEALTH_LISTENER (call $NullHealthListener__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $NullHealthListener__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $NullHealthListener__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $NullHealthListener__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $NullHealthListener__new_0 (result i64)
+  (local $this i64)
+  (drop (call $NullHealthListener__clinit))
+  (local.set $this (call $jnew (global.get $jcid_NullHealthListener) (global.get $jsize_NullHealthListener)))
+  (drop (call $NullHealthListener__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $NullHealthListener__m_onHealthChange_0 (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

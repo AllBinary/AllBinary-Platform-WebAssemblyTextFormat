@@ -1,0 +1,117 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2025 AllBinary 
+;;  *  
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  *  
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  *  
+;;  * Created By: Travis Berthelot 
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.layer.building
+;; jclass SimulatedBuildingPropertiesFactory extends BuildingPropertiesFactory
+(global $SimulatedBuildingPropertiesFactory__sinit (mut i64) (i64.const 0))
+(global $SimulatedBuildingPropertiesFactory__sv_instanceC (mut i64) (i64.const 0))
+(func $SimulatedBuildingPropertiesFactory__sget_instanceC (result i64)
+  (drop (call $SimulatedBuildingPropertiesFactory__clinit))
+  (return (global.get $SimulatedBuildingPropertiesFactory__sv_instanceC))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__sset_instanceC (param $v i64) (result i64)
+  (drop (call $SimulatedBuildingPropertiesFactory__clinit))
+  (global.set $SimulatedBuildingPropertiesFactory__sv_instanceC (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__clinit (result i64)
+  (if (i64.ne (global.get $SimulatedBuildingPropertiesFactory__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $SimulatedBuildingPropertiesFactory__sinit (i64.const 1))
+  (drop (call $BuildingPropertiesFactory__clinit))
+  (global.set $SimulatedBuildingPropertiesFactory__sv_instanceC (call $SimulatedBuildingPropertiesFactory__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__init_0 (param $this i64) (result i64)
+  (drop (call $BuildingPropertiesFactory__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $SimulatedBuildingPropertiesFactory__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__new_0 (result i64)
+  (local $this i64)
+  (drop (call $SimulatedBuildingPropertiesFactory__clinit))
+  (local.set $this (call $jnew (global.get $jcid_SimulatedBuildingPropertiesFactory) (global.get $jsize_SimulatedBuildingPropertiesFactory)))
+  (drop (call $SimulatedBuildingPropertiesFactory__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__s_getInstance_0 (result i64)
+  (drop (call $SimulatedBuildingPropertiesFactory__clinit))
+  (return (call $SimulatedBuildingPropertiesFactory__sget_instanceC))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO (param $this i64) (param $p_buildingLayer i64) (result i64)
+  (local $l_buildingLayer i64)
+  (local.set $l_buildingLayer (local.get $p_buildingLayer))
+  (return (i64.const 0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO (param $this i64) (param $p_buildingLayer i64) (result i64)
+  (local $l_buildingLayer i64)
+  (local $l_damageFloaters i64)
+  (local.set $l_buildingLayer (local.get $p_buildingLayer))
+  (local.set $l_damageFloaters (call $DamageFloaters__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimulatedBuildingPropertiesFactory__uset_damageFloatersPaintableInterface (local.get $this) (local.get $l_damageFloaters)))
+  (return (local.get $l_damageFloaters))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO (param $this i64) (param $p_buildingLayer i64) (result i64)
+  (local $l_buildingLayer i64)
+  (local.set $l_buildingLayer (local.get $p_buildingLayer))
+  (return (call $NullPaintable__s_getInstance_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__m_getHashtable_0 (param $this i64) (result i64)
+  (return (call $jgetf_NULL_TABLE (call $StdUtil__s_getInstance_0)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO (param $this i64) (param $p_buildingLayer i64) (result i64)
+  (local $l_buildingLayer i64)
+  (local.set $l_buildingLayer (local.get $p_buildingLayer))
+  (return (call $TrackingEvent__new_1 (call $TrackingEventHandler__s_getInstance_0)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

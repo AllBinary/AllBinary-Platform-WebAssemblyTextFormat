@@ -1,0 +1,163 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.graphics.j2me.workarea.canvas
+;; jclass Grid extends Object
+;; jfield Grid grid isGridOn isGridPossible zoom isChanged
+(global $Grid__sinit (mut i64) (i64.const 0))
+(func $Grid__clinit (result i64)
+  (if (i64.ne (global.get $Grid__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $Grid__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Grid__initFields (param $this i64) (result i64)
+  (drop (call $Grid__uset_isGridOn (local.get $this) (i64.const 1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Grid__uset_isGridPossible (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Grid__uset_zoom (local.get $this) (i64.const 3)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Grid__uset_isChanged (local.get $this) (i64.const 1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Grid__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Grid__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Grid__new_0 (result i64)
+  (local $this i64)
+  (drop (call $Grid__clinit))
+  (local.set $this (call $jnew (global.get $jcid_Grid) (global.get $jsize_Grid)))
+  (drop (call $Grid__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $Grid__init_1 (param $this i64) (param $p_grid i64) (result i64)
+  (local $l_grid i64)
+  (local.set $l_grid (local.get $p_grid))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Grid__initFields (local.get $this)))
+  (drop (call $Grid__uset_grid (local.get $this) (call $jgetf_grid (local.get $l_grid))))
+  (drop (call $jm_showGrid_1__hU (local.get $this) (call $jgetf_isGridOn (local.get $l_grid))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Grid__uset_isGridPossible (local.get $this) (call $jgetf_isGridPossible (local.get $l_grid))))
+  (drop (call $jm_setZoom_1__hI (local.get $this) (call $jm_getZoom_0 (local.get $l_grid))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Grid__new_1 (param $p_grid i64) (result i64)
+  (local $this i64)
+  (drop (call $Grid__clinit))
+  (local.set $this (call $jnew (global.get $jcid_Grid) (global.get $jsize_Grid)))
+  (drop (call $Grid__init_1 (local.get $this) (local.get $p_grid)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $Grid__m_isGridOn_0 (param $this i64) (result i64)
+  (return (call $Grid__uget_isGridOn (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Grid__m_isGridPossible_0 (param $this i64) (result i64)
+  (return (call $Grid__uget_isGridPossible (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Grid__m_getGrid_0 (param $this i64) (result i64)
+  (return (call $Grid__uget_grid (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Grid__m_getZoom_0 (param $this i64) (result i64)
+  (return (call $Grid__uget_zoom (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Grid__m_showGrid_1__pZ (param $this i64) (param $p_value i64) (result i64)
+  (local $l_value i64)
+  (local.set $l_value (local.get $p_value))
+  (drop (call $Grid__uset_isGridOn (local.get $this) (local.get $l_value)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Grid__m_setZoom_1__pI (param $this i64) (param $p_zoom i64) (result i64)
+  (local $l_zoom i64)
+  (local.set $l_zoom (local.get $p_zoom))
+  (drop (call $Grid__uset_zoom (local.get $this) (local.get $l_zoom)))
+  (if (call $jt (call $jb (i64.lt_s (call $Grid__uget_zoom (local.get $this)) (i64.const 1))))
+    (then
+      (local.set $l_zoom (i64.const 1))
+    )
+  )
+  (drop (call $Grid__uset_isChanged (local.get $this) (i64.const 1)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

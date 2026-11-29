@@ -1,0 +1,215 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.identification
+;; jclass GroupFactory extends Object
+;; jfield GroupFactory logUtil NULL_GROUP_ARRAY list index
+(global $GroupFactory__sinit (mut i64) (i64.const 0))
+(global $GroupFactory__sv_instance (mut i64) (i64.const 0))
+(func $GroupFactory__sget_instance (result i64)
+  (drop (call $GroupFactory__clinit))
+  (return (global.get $GroupFactory__sv_instance))
+  (i64.const 0)
+)
+(func $GroupFactory__sset_instance (param $v i64) (result i64)
+  (drop (call $GroupFactory__clinit))
+  (global.set $GroupFactory__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $GroupFactory__clinit (result i64)
+  (if (i64.ne (global.get $GroupFactory__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $GroupFactory__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $GroupFactory__sv_instance (call $GroupFactory__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GroupFactory__initFields (param $this i64) (result i64)
+  (drop (call $GroupFactory__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $GroupFactory__uset_NULL_GROUP_ARRAY (local.get $this) (call $jr_newArray (i64.const 0))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $GroupFactory__uset_list (local.get $this) (call $BasicArrayListD__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $GroupFactory__uset_index (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GroupFactory__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $GroupFactory__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $GroupFactory__new_0 (result i64)
+  (local $this i64)
+  (drop (call $GroupFactory__clinit))
+  (local.set $this (call $jnew (global.get $jcid_GroupFactory) (global.get $jsize_GroupFactory)))
+  (drop (call $GroupFactory__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $GroupFactory__s_getInstance_0 (result i64)
+  (drop (call $GroupFactory__clinit))
+  (return (call $GroupFactory__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GroupFactory__m_getNextGroup_0 (param $this i64) (result i64)
+  (local $l_group i64)
+  (local.set $l_group (call $jr_aget (call $jgetf_objectArray (call $GroupFactory__uget_list (local.get $this))) (call $GroupFactory__uget_index (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $GroupFactory__uset_index (local.get $this) (call $ji (i64.add (call $GroupFactory__uget_index (local.get $this)) (i64.const 1)))))
+  (return (local.get $l_group))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GroupFactory__m_getNextGroupByName_1__pS (param $this i64) (param $p_name i64) (result i64)
+  (local $l_name i64)
+  (local $l_group i64)
+  (local.set $l_name (local.get $p_name))
+  (local.set $l_group (call $jm_getNextGroup_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_setName_1__hS (local.get $l_group) (local.get $l_name)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_group))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GroupFactory__m_init_2__pIA (param $this i64) (param $p_groups i64) (param $p_nameArray i64) (result i64)
+  (local $l_groups i64)
+  (local $l_nameArray i64)
+  (local $l_stringMaker i64)
+  (local $l_stringUtil i64)
+  (local $l_TEAM i64)
+  (local $l_size i64)
+  (local $l_name i64)
+  (local.set $l_groups (local.get $p_groups))
+  (local.set $l_nameArray (local.get $p_nameArray))
+  (local.set $l_stringMaker (call $StringMaker__new_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_stringUtil (call $StringUtil__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_TEAM (call $jr_str (jlit "Team ")))
+  (drop (call $jm_clear_0 (call $GroupFactory__uget_list (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $GroupFactory__uset_index (local.get $this) (i64.const 0)))
+  (local.set $l_size (call $jm_size_0 (call $GroupFactory__uget_list (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_name (i64.const 0))
+  (block $b0
+    (loop $c1
+      (br_if $b0 (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_size) (local.get $l_groups))))))
+      (local.set $l_name (call $jgetf_EMPTY_STRING (local.get $l_stringUtil)))
+      (if (call $jt (call $jb (i64.lt_s (local.get $l_size) (call $jr_alen (local.get $l_nameArray)))))
+        (then
+          (local.set $l_name (call $jr_aget (local.get $l_nameArray) (local.get $l_size)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+        (else
+          (drop (call $jm_delete_2__hII (local.get $l_stringMaker) (i64.const 0) (call $jm_length_0 (local.get $l_stringMaker))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (local.set $l_name (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringMaker) (local.get $l_TEAM)) (local.get $l_size))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (drop (call $jm_add_1__hO (call $GroupFactory__uget_list (local.get $this)) (call $Group__new_2 (local.get $l_name) (call $jr_i16 (call $ji (i64.add (local.get $l_size) (i64.const 3)))))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_size (call $ji (i64.add (local.get $l_size) (i64.const 1))))
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

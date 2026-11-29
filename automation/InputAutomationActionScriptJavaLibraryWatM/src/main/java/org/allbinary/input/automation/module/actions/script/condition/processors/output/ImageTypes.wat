@@ -1,0 +1,337 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+;; jclass ImageTypes extends Object
+;; jfield ImageTypes vector
+(global $ImageTypes__sinit (mut i64) (i64.const 0))
+(func $ImageTypes__clinit (result i64)
+  (if (i64.ne (global.get $ImageTypes__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ImageTypes__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageTypes__initFields (param $this i64) (result i64)
+  (drop (call $ImageTypes__uset_vector (local.get $this) (call $BasicArrayListD__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageTypes__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ImageTypes__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageTypes__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ImageTypes__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ImageTypes) (global.get $jsize_ImageTypes)))
+  (drop (call $ImageTypes__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ImageTypes__init_1 (param $this i64) (param $p_node i64) (result i64)
+  (local $l_node i64)
+  (local $l_nodeList i64)
+  (local $l_index i64)
+  (local $jfirst_N68504 i32)
+  (local $l_childNode i64)
+  (local $l_nextImageTypeString i64)
+  (local.set $l_node (local.get $p_node))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ImageTypes__initFields (local.get $this)))
+  (local.set $l_nodeList (call $jm_getChildNodes_0 (local.get $l_node)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N68504 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N68504))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N68504 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jm_getLength_0 (local.get $l_nodeList))))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_childNode (call $jm_item_1__hI (local.get $l_nodeList) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.eq (call $jm_compareTo_1__hS (call $jm_getNodeName_0 (local.get $l_childNode)) (call $ImageActionScriptOutputData__sget_TYPE)) (i64.const 0))))
+        (then
+          (local.set $l_nextImageTypeString (call $DomNodeHelper__s_getTextNodeValue_1__hO (local.get $l_childNode)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_add_1__hU (call $jm_getVector_0 (local.get $this)) (call $InputImageType__s_getInstance_1__hS (local.get $l_nextImageTypeString))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+        (else
+          (drop (call $jthrow (call $Exception__new_1 (call $jr_str (jlit "ImageTypes Unknown Node")))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageTypes__new_1 (param $p_node i64) (result i64)
+  (local $this i64)
+  (drop (call $ImageTypes__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ImageTypes) (global.get $jsize_ImageTypes)))
+  (drop (call $ImageTypes__init_1 (local.get $this) (local.get $p_node)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ImageTypes__s_valueOf_1__pA (param $p_anyType i64) (result i64)
+  (local $l_anyType i64)
+  (local $l_imageTypes i64)
+  (local $l_index i64)
+  (local $jfirst_N68932 i32)
+  (local $l_imageType i64)
+  (drop (call $ImageTypes__clinit))
+  (local.set $l_anyType (local.get $p_anyType))
+  (local.set $l_imageTypes (call $ImageTypes__new_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N68932 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N68932))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N68932 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_anyType))))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_imageType (call $InputImageType__s_getInstance_1__hO (call $jr_aget (local.get $l_anyType) (local.get $l_index))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_add_1__hO (call $jm_getVector_0 (local.get $l_imageTypes)) (local.get $l_imageType)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_imageTypes))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageTypes__m_getVector_0 (param $this i64) (result i64)
+  (return (call $ImageTypes__uget_vector (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageTypes__m_toXmlNode_1__pO (param $this i64) (param $p_document i64) (result i64)
+  (local $l_document i64)
+  (local $l_newNode i64)
+  (local $l_size i64)
+  (local $l_index i64)
+  (local $jfirst_N69369 i32)
+  (local $l_imageType i64)
+  (local.set $l_document (local.get $p_document))
+  (local.set $l_newNode (call $jm_createElement_1__hS (local.get $l_document) (call $ImageActionScriptOutputData__sget_TYPES)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_size (call $jm_size_0 (call $ImageTypes__uget_vector (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N69369 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69369))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69369 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_imageType (call $jm_get_1__hI (call $ImageTypes__uget_vector (local.get $this)) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_appendChild_1__hU (local.get $l_newNode) (call $ModDomHelper__s_createTextNode_3__hOSS (local.get $l_document) (call $ImageActionScriptOutputData__sget_TYPE) (call $jm_getName_0 (local.get $l_imageType)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_newNode))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageTypes__m_toString_0 (param $this i64) (result i64)
+  (local $l_stringBuffer i64)
+  (local $l_size i64)
+  (local $l_index i64)
+  (local $jfirst_N69789 i32)
+  (local $l_imageType i64)
+  (local.set $l_stringBuffer (call $StringMaker__new_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "ImageTypes: "))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_size (call $jm_size_0 (call $ImageTypes__uget_vector (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N69789 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69789))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69789 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_imageType (call $jm_get_1__hI (call $ImageTypes__uget_vector (local.get $this)) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_getName_0 (local.get $l_imageType))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $ji (i64.sub (local.get $l_size) (i64.const 1))))))
+        (then
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit ", "))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $jm_toString_0 (local.get $l_stringBuffer)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,76 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.media.audio
+;; jclass PrimaryPlayerQueueFactory extends Object
+(global $PrimaryPlayerQueueFactory__sinit (mut i64) (i64.const 0))
+(global $PrimaryPlayerQueueFactory__sv_SINGLETON (mut i64) (i64.const 0))
+(func $PrimaryPlayerQueueFactory__sget_SINGLETON (result i64)
+  (drop (call $PrimaryPlayerQueueFactory__clinit))
+  (return (global.get $PrimaryPlayerQueueFactory__sv_SINGLETON))
+  (i64.const 0)
+)
+(func $PrimaryPlayerQueueFactory__sset_SINGLETON (param $v i64) (result i64)
+  (drop (call $PrimaryPlayerQueueFactory__clinit))
+  (global.set $PrimaryPlayerQueueFactory__sv_SINGLETON (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $PrimaryPlayerQueueFactory__clinit (result i64)
+  (if (i64.ne (global.get $PrimaryPlayerQueueFactory__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $PrimaryPlayerQueueFactory__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $PrimaryPlayerQueueFactory__sv_SINGLETON (call $PlayerQueue__new_1 (i64.const 4)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PrimaryPlayerQueueFactory__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PrimaryPlayerQueueFactory__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $PrimaryPlayerQueueFactory__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $PrimaryPlayerQueueFactory__new_0 (result i64)
+  (local $this i64)
+  (drop (call $PrimaryPlayerQueueFactory__clinit))
+  (local.set $this (call $jnew (global.get $jcid_PrimaryPlayerQueueFactory) (global.get $jsize_PrimaryPlayerQueueFactory)))
+  (drop (call $PrimaryPlayerQueueFactory__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $PrimaryPlayerQueueFactory__s_getInstance_0 (result i64)
+  (drop (call $PrimaryPlayerQueueFactory__clinit))
+  (return (call $PrimaryPlayerQueueFactory__sget_SINGLETON))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

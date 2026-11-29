@@ -1,0 +1,286 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.image.opengles
+;; jclass OpenGLImageCache extends ImageCache
+;; jfield OpenGLImageCache imageCache preResourceImageUtil gl lock list renderer
+(global $OpenGLImageCache__sinit (mut i64) (i64.const 0))
+(func $OpenGLImageCache__clinit (result i64)
+  (if (i64.ne (global.get $OpenGLImageCache__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $OpenGLImageCache__sinit (i64.const 1))
+  (drop (call $ImageCache__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLImageCache__initFields (param $this i64) (result i64)
+  (drop (call $OpenGLImageCache__uset_imageCache (local.get $this) (call $ImageCacheFactory__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $OpenGLImageCache__uset_preResourceImageUtil (local.get $this) (call $PreResourceImageUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $OpenGLImageCache__uset_gl (local.get $this) (call $NullGL10__sget_NULL_GL10)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $OpenGLImageCache__uset_lock (local.get $this) (call $SynchObject__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $OpenGLImageCache__uset_list (local.get $this) (call $BasicArrayListD__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $OpenGLImageCache__uset_renderer (local.get $this) (call $AllBinaryRendererBase3__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLImageCache__init_0 (param $this i64) (result i64)
+  (drop (call $ImageCache__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $OpenGLImageCache__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLImageCache__new_0 (result i64)
+  (local $this i64)
+  (drop (call $OpenGLImageCache__clinit))
+  (local.set $this (call $jnew (global.get $jcid_OpenGLImageCache) (global.get $jsize_OpenGLImageCache)))
+  (drop (call $OpenGLImageCache__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $OpenGLImageCache__m_addListener_1__pO (param $this i64) (param $p_renderer i64) (result i64)
+  (local $l_renderer i64)
+  (local.set $l_renderer (local.get $p_renderer))
+  (drop (call $OpenGLImageCache__uset_renderer (local.get $this) (local.get $l_renderer)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLImageCache__m_update_1__pO (param $this i64) (param $p_gl i64) (result i64)
+  (local $l_gl i64)
+  (local $l_index i64)
+  (local $jfirst_N77471 i32)
+  (local $l_openGLESImage i64)
+  (local.set $l_gl (local.get $p_gl))
+  (drop (call $OpenGLImageCache__uset_gl (local.get $this) (local.get $l_gl)))
+  (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $OpenGLImageCache__uget_list (local.get $this))) (i64.const 1))))
+  (local.set $jfirst_N77471 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N77471))
+        (then
+          (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N77471 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_openGLESImage (call $jr_aget (call $jgetf_objectArray (call $OpenGLImageCache__uget_list (local.get $this))) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.ne (local.get $l_openGLESImage) (call $OpenGLESImage__sget_NULL_OPENGL_IMAGE))))
+        (then
+          (drop (call $jm_set_1__hO (local.get $l_openGLESImage) (local.get $l_gl)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLImageCache__m_createImage_3__pSII (param $this i64) (param $p_caller i64) (param $p_width i64) (param $p_height i64) (result i64)
+  (local $l_caller i64)
+  (local $l_width i64)
+  (local $l_height i64)
+  (local $l_textureSize i64)
+  (local $l_image2 i64)
+  (local $l_image i64)
+  (local.set $l_caller (local.get $p_caller))
+  (local.set $l_width (local.get $p_width))
+  (local.set $l_height (local.get $p_height))
+  (local.set $l_textureSize (local.get $l_width))
+  (if (call $jt (call $jb (i64.gt_s (local.get $l_height) (local.get $l_width))))
+    (then
+      (local.set $l_textureSize (local.get $l_height))
+    )
+  )
+  (block $b0
+    (loop $c1
+      (br_if $b0 (i32.eqz (call $jt (call $jb (i64.ne (call $jirem (local.get $l_textureSize) (i64.const 4)) (i64.const 0))))))
+      (local.set $l_textureSize (call $ji (i64.add (local.get $l_textureSize) (i64.const 1))))
+      (br $c1)))
+  (local.set $l_width (local.get $l_textureSize))
+  (local.set $l_height (local.get $l_textureSize))
+  (local.set $l_image2 (call $jm_get_3__hSII (call $OpenGLImageCache__uget_imageCache (local.get $this)) (local.get $l_caller) (local.get $l_width) (local.get $l_height)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_image (call $jm_encapsulate_1__hO (call $OpenGLImageCache__uget_preResourceImageUtil (local.get $this)) (local.get $l_image2)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.ne (local.get $l_image) (call $NullImage__sget_NULL_IMAGE))))
+    (then
+      (drop (call $jm_add_1__hO (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (local.get $l_image))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLImageCache__m_createImageFromInputStream_2__pOO (param $this i64) (param $p_key i64) (param $p_inputStream i64) (result i64)
+  (local $l_key i64)
+  (local $l_inputStream i64)
+  (local $l_cachedImage i64)
+  (local $l_image i64)
+  (local.set $l_key (local.get $p_key))
+  (local.set $l_inputStream (local.get $p_inputStream))
+  (local.set $l_cachedImage (call $jm_getWithKey_1__hO (call $OpenGLImageCache__uget_imageCache (local.get $this)) (local.get $l_key)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_image (call $jm_encapsulate_1__hO (call $OpenGLImageCache__uget_preResourceImageUtil (local.get $this)) (local.get $l_cachedImage)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.ne (local.get $l_image) (call $NullImage__sget_NULL_IMAGE))))
+    (then
+      (drop (call $jm_add_1__hO (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (local.get $l_image))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLImageCache__m_getGlP_0 (param $this i64) (result i64)
+  (return (call $OpenGLImageCache__uget_gl (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $OpenGLImageCache__m_init_1__pO (param $this i64) (param $p_image i64) (result i64)
+  (local $l_image i64)
+  (local $l_e i64)
+  (local.set $l_image (local.get $p_image))
+  (block $b0
+    (loop $c1
+      (if (call $jt (call $jm_contains_1__hO (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
+        (then
+          (drop (call $jthrow (call $RuntimeException__new_0)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (drop (call $jm_add_1__hO (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_add_1__hO (call $OpenGLImageCache__uget_renderer (local.get $this)) (local.get $l_image)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (drop (call $jm_put_4__hSOSU (call $OpenGLImageCache__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLImageCache__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $OpenGLImageCache__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,51 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2022 AllBinary 
+;;  *  
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  *  
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  *  
+;;  * Created By: Travis Berthelot 
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.layer.waypoint
+;; jinterface WaypointLayerInterface
+;; jabstract WaypointLayerInterface init_2
+;; jabstract WaypointLayerInterface getMoveOutOfBuildAreaPath_1
+;; jabstract WaypointLayerInterface setClosestGeographicMapCellHistory_1
+;; jabstract WaypointLayerInterface teleportTo_1
+;; jabstract WaypointLayerInterface setLoad_1
+;; jabstract WaypointLayerInterface getSurroundingGeographicMapCellPositionList_0
+;; jabstract WaypointLayerInterface isSelected_0
+;; jabstract WaypointLayerInterface shouldAddWaypointFromBuilding_0
+;; jabstract WaypointLayerInterface isShowMoreCaptionStates_0
+;; jabstract WaypointLayerInterface trackTo_1
+;; jabstract WaypointLayerInterface trackToDXY_2
+;; jabstract WaypointLayerInterface buildingChase_2
+;; jabstract WaypointLayerInterface getTrackingEvent_0
+;; jabstract WaypointLayerInterface allStop_0
+;; jabstract WaypointLayerInterface isWaypointListEmptyOrOnlyTargets_0
+;; jabstract WaypointLayerInterface getCurrentGeographicMapCellPosition_0
+;; jabstract WaypointLayerInterface getTopLeftGeographicMapCellPosition_0
+;; jabstract WaypointLayerInterface getCaptionAnimationHelper_0
+;; jabstract WaypointLayerInterface getWaypointBehavior_0
+;; jabstract WaypointLayerInterface getWaypointLogHelper_0
+;; jabstract WaypointLayerInterface getWaypoint2LogHelper_0
+;; jabstract WaypointLayerInterface getWaypointRunnableLogHelper_0
+(global $WaypointLayerInterface__sinit (mut i64) (i64.const 0))
+(func $WaypointLayerInterface__clinit (result i64)
+  (if (i64.ne (global.get $WaypointLayerInterface__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $WaypointLayerInterface__sinit (i64.const 1))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,171 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.media.image
+;; jclass ImageCompleteUtil extends Object
+;; jfield ImageCompleteUtil ISREADY COMPLETE
+(global $ImageCompleteUtil__sinit (mut i64) (i64.const 0))
+(global $ImageCompleteUtil__sv_instance (mut i64) (i64.const 0))
+(func $ImageCompleteUtil__sget_instance (result i64)
+  (drop (call $ImageCompleteUtil__clinit))
+  (return (global.get $ImageCompleteUtil__sv_instance))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__sset_instance (param $v i64) (result i64)
+  (drop (call $ImageCompleteUtil__clinit))
+  (global.set $ImageCompleteUtil__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__clinit (result i64)
+  (if (i64.ne (global.get $ImageCompleteUtil__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ImageCompleteUtil__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $ImageCompleteUtil__sv_instance (call $ImageCompleteUtil__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__initFields (param $this i64) (result i64)
+  (drop (call $ImageCompleteUtil__uset_ISREADY (local.get $this) (call $jr_str (jlit "isReady"))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ImageCompleteUtil__uset_COMPLETE (local.get $this) (call $jr_str (jlit "Image loading complete for: "))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $ImageCompleteUtil__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ImageCompleteUtil__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ImageCompleteUtil) (global.get $jsize_ImageCompleteUtil)))
+  (drop (call $ImageCompleteUtil__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__s_getInstance_0 (result i64)
+  (drop (call $ImageCompleteUtil__clinit))
+  (return (call $ImageCompleteUtil__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__m_waitForImage_2__pOS (param $this i64) (param $p_image i64) (param $p_name i64) (result i64)
+  (local $l_image i64)
+  (local $l_name i64)
+  (local.set $l_image (local.get $p_image))
+  (local.set $l_name (local.get $p_name))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__m_isReady_3__pOSO (param $this i64) (param $p_image i64) (param $p_name i64) (param $p_timeDelayHelper i64) (result i64)
+  (local $l_image i64)
+  (local $l_name i64)
+  (local $l_timeDelayHelper i64)
+  (local $l_playnImage i64)
+  (local $l_playnCoreImage i64)
+  (local $l_commonStrings i64)
+  (local.set $l_image (local.get $p_image))
+  (local.set $l_name (local.get $p_name))
+  (local.set $l_timeDelayHelper (local.get $p_timeDelayHelper))
+  (local.set $l_playnImage (local.get $l_image))
+  (local.set $l_playnCoreImage (call $jm_getImage_0 (local.get $l_playnImage)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jnot (call $jm_isReady_0 (local.get $l_playnCoreImage)))) (then (i32.const 1)) (else (call $jt (call $jb (i64.le_s (call $jladd (call $jm_width_0 (local.get $l_playnCoreImage)) (call $jm_height_0 (local.get $l_playnCoreImage))) (i64.const 0))))))))
+    (then
+      (drop (call $jm_handleTimeout_1__hS (local.get $this) (local.get $l_name)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jnot (call $jm_isReady_0 (local.get $l_image))))
+    (then
+      (drop (call $jm_init_1__hU (local.get $l_image) (call $jm_getImage_0 (local.get $l_image))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (if (call $jt (call $jnot (call $jm_isReady_0 (local.get $l_image))))
+        (then
+          (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_concat (call $jr_str (jlit "Waiting for Not Ready Image: ")) (call $jm_getName_0 (local.get $l_image))) (local.get $this) (call $ImageCompleteUtil__uget_ISREADY (local.get $this))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+    )
+  )
+  (local.set $l_commonStrings (call $CommonStrings__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_concat (call $ImageCompleteUtil__uget_COMPLETE (local.get $this)) (call $jm_getName_0 (local.get $l_image))) (local.get $this) (call $jgetf_SUCCESS (local.get $l_commonStrings))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 1))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__m_handleTimeout_1__pS (param $this i64) (param $p_name i64) (result i64)
+  (local $l_name i64)
+  (local.set $l_name (local.get $p_name))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCompleteUtil__m_waitForAll_0 (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

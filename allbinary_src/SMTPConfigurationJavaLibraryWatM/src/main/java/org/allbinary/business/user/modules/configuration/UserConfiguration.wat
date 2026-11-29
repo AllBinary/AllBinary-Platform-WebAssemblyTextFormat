@@ -1,0 +1,157 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.business.user.modules.configuration
+;; jclass UserConfiguration extends Object implements UserConfigurationInterface
+;; jfield UserConfiguration userEmailConfigurationInterface timeCreated timeLastModified
+(global $UserConfiguration__sinit (mut i64) (i64.const 0))
+(func $UserConfiguration__clinit (result i64)
+  (if (i64.ne (global.get $UserConfiguration__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $UserConfiguration__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $UserConfiguration__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $UserConfiguration__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $UserConfiguration__initFields (local.get $this)))
+  (drop (call $UserConfiguration__uset_userEmailConfigurationInterface (local.get $this) (call $UserEmailConfiguration__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $UserConfiguration__uset_timeCreated (local.get $this) (call $TimeCreated__new_1 (i64.const 0))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $UserConfiguration__uset_timeLastModified (local.get $this) (call $TimeLastModified__new_1 (i64.const 0))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $UserConfiguration__new_0 (result i64)
+  (local $this i64)
+  (drop (call $UserConfiguration__clinit))
+  (local.set $this (call $jnew (global.get $jcid_UserConfiguration) (global.get $jsize_UserConfiguration)))
+  (drop (call $UserConfiguration__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $UserConfiguration__init_1 (param $this i64) (param $p_hashMap i64) (result i64)
+  (local $l_hashMap i64)
+  (local.set $l_hashMap (local.get $p_hashMap))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $UserConfiguration__initFields (local.get $this)))
+  (drop (call $UserConfiguration__uset_userEmailConfigurationInterface (local.get $this) (call $UserEmailConfiguration__new_1 (local.get $l_hashMap))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $UserConfiguration__uset_timeCreated (local.get $this) (call $TimeCreated__new_1 (call $jm_get_1__hS (local.get $l_hashMap) (call $jgetf_TIMECREATED (call $EntryData__s_getInstance_0))))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $UserConfiguration__uset_timeLastModified (local.get $this) (call $TimeLastModified__new_1 (call $jm_get_1__hS (local.get $l_hashMap) (call $jgetf_LASTMODIFIED (call $EntryData__s_getInstance_0))))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $UserConfiguration__new_1 (param $p_hashMap i64) (result i64)
+  (local $this i64)
+  (drop (call $UserConfiguration__clinit))
+  (local.set $this (call $jnew (global.get $jcid_UserConfiguration) (global.get $jsize_UserConfiguration)))
+  (drop (call $UserConfiguration__init_1 (local.get $this) (local.get $p_hashMap)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $UserConfiguration__m_getUserEmailConfigurationInterface_0 (param $this i64) (result i64)
+  (return (call $UserConfiguration__uget_userEmailConfigurationInterface (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $UserConfiguration__m_setUserEmailConfigurationInterface_1__pO (param $this i64) (param $p_userEmailConfigurationInterface i64) (result i64)
+  (local $l_userEmailConfigurationInterface i64)
+  (local.set $l_userEmailConfigurationInterface (local.get $p_userEmailConfigurationInterface))
+  (drop (call $UserConfiguration__uset_userEmailConfigurationInterface (local.get $this) (local.get $l_userEmailConfigurationInterface)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $UserConfiguration__m_getTimeCreated_0 (param $this i64) (result i64)
+  (return (call $UserConfiguration__uget_timeCreated (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $UserConfiguration__m_getTimeLastModified_0 (param $this i64) (result i64)
+  (return (call $UserConfiguration__uget_timeLastModified (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $UserConfiguration__m_setTimeCreated_1__pO (param $this i64) (param $p_timeCreated i64) (result i64)
+  (local $l_timeCreated i64)
+  (local.set $l_timeCreated (local.get $p_timeCreated))
+  (drop (call $UserConfiguration__uset_timeCreated (local.get $this) (local.get $l_timeCreated)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $UserConfiguration__m_setTimeLastModified_1__pO (param $this i64) (param $p_timeLastModified i64) (result i64)
+  (local $l_timeLastModified i64)
+  (local.set $l_timeLastModified (local.get $p_timeLastModified))
+  (drop (call $UserConfiguration__uset_timeLastModified (local.get $this) (local.get $l_timeLastModified)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

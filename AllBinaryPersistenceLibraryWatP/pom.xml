@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPWat</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPWat</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryWatM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryWatM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryWatM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryWatM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryWatM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryWatM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryWatM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryWatM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryWatM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryWatM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryWatM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryWatM</module>-->
+        <module>../j2me/PCResourceLibraryWatM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryWatM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryWatM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryWatM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryWatM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryWatM</module>
+        -->
+    </modules>
+
+</project>
+

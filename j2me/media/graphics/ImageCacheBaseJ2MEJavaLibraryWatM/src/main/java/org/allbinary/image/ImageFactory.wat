@@ -1,0 +1,117 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2025 AllBinary 
+;;  *  
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  *  
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  *  
+;;  * Created By: Travis Berthelot 
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.image
+;; jclass ImageFactory extends Object
+(global $ImageFactory__sinit (mut i64) (i64.const 0))
+(global $ImageFactory__sv_instance (mut i64) (i64.const 0))
+(func $ImageFactory__sget_instance (result i64)
+  (drop (call $ImageFactory__clinit))
+  (return (global.get $ImageFactory__sv_instance))
+  (i64.const 0)
+)
+(func $ImageFactory__sset_instance (param $v i64) (result i64)
+  (drop (call $ImageFactory__clinit))
+  (global.set $ImageFactory__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $ImageFactory__clinit (result i64)
+  (if (i64.ne (global.get $ImageFactory__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ImageFactory__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $ImageFactory__sv_instance (call $ImageFactory__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageFactory__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageFactory__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $ImageFactory__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $ImageFactory__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ImageFactory__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ImageFactory) (global.get $jsize_ImageFactory)))
+  (drop (call $ImageFactory__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ImageFactory__s_getInstance_0 (result i64)
+  (drop (call $ImageFactory__clinit))
+  (return (call $ImageFactory__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageFactory__m_createImageUrl_1__pS (param $this i64) (param $p_url i64) (result i64)
+  (local $l_url i64)
+  (local.set $l_url (local.get $p_url))
+  (return (call $Image__s_createImage_1 (local.get $l_url)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageFactory__m_createImage_3__pSII (param $this i64) (param $p_caller i64) (param $p_width i64) (param $p_height i64) (result i64)
+  (local $l_caller i64)
+  (local $l_width i64)
+  (local $l_height i64)
+  (local.set $l_caller (local.get $p_caller))
+  (local.set $l_width (local.get $p_width))
+  (local.set $l_height (local.get $p_height))
+  (return (call $jm_createImageWH_2__hII (call $MIDPUtil__s_getInstance_0) (local.get $l_width) (local.get $l_height)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageFactory__m_createImageFromInputStream_2__pOO (param $this i64) (param $p_key i64) (param $p_inputStream i64) (result i64)
+  (local $l_key i64)
+  (local $l_inputStream i64)
+  (local $l_image i64)
+  (local.set $l_key (local.get $p_key))
+  (local.set $l_inputStream (local.get $p_inputStream))
+  (local.set $l_image (call $jm_createImageFromInputStream_1__hO (call $MIDPUtil__s_getInstance_0) (local.get $l_inputStream)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_image))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageFactory__m_createImageFromInputStream_1__pO (param $this i64) (param $p_inputStream i64) (result i64)
+  (local $l_inputStream i64)
+  (local.set $l_inputStream (local.get $p_inputStream))
+  (return (call $jm_createImageFromInputStream_1__hO (call $MIDPUtil__s_getInstance_0) (local.get $l_inputStream)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

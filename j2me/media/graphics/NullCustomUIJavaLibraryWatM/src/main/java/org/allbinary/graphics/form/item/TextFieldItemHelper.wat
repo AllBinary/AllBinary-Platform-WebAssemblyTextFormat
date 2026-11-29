@@ -1,0 +1,43 @@
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.graphics.form.item
+;; jclass TextFieldItemHelper extends Object
+(global $TextFieldItemHelper__sinit (mut i64) (i64.const 0))
+(func $TextFieldItemHelper__clinit (result i64)
+  (if (i64.ne (global.get $TextFieldItemHelper__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $TextFieldItemHelper__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TextFieldItemHelper__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TextFieldItemHelper__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $TextFieldItemHelper__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $TextFieldItemHelper__new_0 (result i64)
+  (local $this i64)
+  (drop (call $TextFieldItemHelper__clinit))
+  (local.set $this (call $jnew (global.get $jcid_TextFieldItemHelper) (global.get $jsize_TextFieldItemHelper)))
+  (drop (call $TextFieldItemHelper__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+

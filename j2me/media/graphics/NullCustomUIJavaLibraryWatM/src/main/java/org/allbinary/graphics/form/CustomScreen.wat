@@ -1,0 +1,43 @@
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.graphics.form
+;; jclass CustomScreen extends CustomDisplayable
+(global $CustomScreen__sinit (mut i64) (i64.const 0))
+(func $CustomScreen__clinit (result i64)
+  (if (i64.ne (global.get $CustomScreen__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $CustomScreen__sinit (i64.const 1))
+  (drop (call $CustomDisplayable__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CustomScreen__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CustomScreen__init_0 (param $this i64) (result i64)
+  (drop (call $CustomDisplayable__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $CustomScreen__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $CustomScreen__new_0 (result i64)
+  (local $this i64)
+  (drop (call $CustomScreen__clinit))
+  (local.set $this (call $jnew (global.get $jcid_CustomScreen) (global.get $jsize_CustomScreen)))
+  (drop (call $CustomScreen__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+

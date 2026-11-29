@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPWat</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPWat</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryWatP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryWatM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryWatM</module>        
+
+        <module>../data/DataTableInterfacesWatM</module>
+        
+        <module>../QueueJavaLibraryWatM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryWatM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryWatM</module>
+
+        <module>../JavaUtilLibraryWatM</module>
+        <module>../NullInitInfoJavaLibraryWatM</module>        
+        <module>../InitInfoJavaLibraryWatM</module>
+        <module>../PreLoaderHttpJavaLibraryWatM</module>
+        
+        <module>../TagsBaseJavaLibraryWatM</module>
+        <module>../CustomLoaderJavaLibraryWatM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryWatM</module>
+        <module>../logic/data/file/FileJavaLibraryWatM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryWatM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryWatM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryWatM</module>
+
+        <module>../VisualStyleJavaLibraryWatM</module>
+
+        <module>../ConfigurationJavaLibraryWatM</module>
+
+        <module>../VisualTransformBaseJavaLibraryWatM</module>
+
+        <module>../CategoryBaseJavaLibraryWatM</module>
+        <module>../CategoryJavaLibraryWatM</module>
+
+        <module>../UserJavaLibraryWatM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryWatM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryWatM</module>
+        <module>../PaymentGatewayJavaLibraryWatM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryWatM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryWatM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryWatM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryWatM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryWatM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryWatM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryWatM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryWatM</module>
+        <module>../data/EntityVisualTransformJavaLibraryWatM</module>
+        <module>../data/EntityUserJavaLibraryWatM</module>
+        <module>../data/EntityWorkflowJavaLibraryWatM</module>
+
+        <module>../SMTPConfigurationJavaLibraryWatM</module>
+        <module>../SMTPBaseJavaLibraryWatM</module>
+
+        <module>../VisualTransformJavaLibraryWatM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryWatM</module>
+        <module>../GatewayJavaLibraryWatM</module>
+        
+        <module>../WorkflowBaseJavaLibraryWatM</module>
+        <module>../WorkflowJavaLibraryWatM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryWatM</module>
+        <module>../BlisketPreVOJavaLibraryWatM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryWatM</module>
+
+        <module>../UserCommerceJavaLibraryWatM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryWatM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryWatM</module>
+        <module>../BlisketBaseJavaLibraryWatM</module>
+
+        <module>../logging/LoggingGAEAllWatM</module>
+        <module>../BlisketJavaLibraryWatM</module>
+        
+    </modules>
+
+</project>
+

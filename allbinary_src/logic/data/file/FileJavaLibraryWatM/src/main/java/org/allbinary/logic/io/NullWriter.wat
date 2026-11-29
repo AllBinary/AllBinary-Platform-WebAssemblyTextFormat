@@ -1,0 +1,110 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2025 AllBinary 
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  * 
+;;  * Created By: Travis Berthelot 
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.io
+;; jclass NullWriter extends Writer
+(global $NullWriter__sinit (mut i64) (i64.const 0))
+(global $NullWriter__sv_NULL_WRITER (mut i64) (i64.const 0))
+(func $NullWriter__sget_NULL_WRITER (result i64)
+  (drop (call $NullWriter__clinit))
+  (return (global.get $NullWriter__sv_NULL_WRITER))
+  (i64.const 0)
+)
+(func $NullWriter__sset_NULL_WRITER (param $v i64) (result i64)
+  (drop (call $NullWriter__clinit))
+  (global.set $NullWriter__sv_NULL_WRITER (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $NullWriter__clinit (result i64)
+  (if (i64.ne (global.get $NullWriter__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $NullWriter__sinit (i64.const 1))
+  (drop (call $Writer__clinit))
+  (global.set $NullWriter__sv_NULL_WRITER (call $NullWriter__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $NullWriter__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $NullWriter__init_0 (param $this i64) (result i64)
+  (drop (call $Writer__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $NullWriter__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $NullWriter__new_0 (result i64)
+  (local $this i64)
+  (drop (call $NullWriter__clinit))
+  (local.set $this (call $jnew (global.get $jcid_NullWriter) (global.get $jsize_NullWriter)))
+  (drop (call $NullWriter__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $NullWriter__m_write_1__pI (param $this i64) (param $p_c i64) (result i64)
+  (local $l_c i64)
+  (local.set $l_c (local.get $p_c))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $NullWriter__m_write_3__pAII (param $this i64) (param $p_cbuf i64) (param $p_off i64) (param $p_len i64) (result i64)
+  (local $l_cbuf i64)
+  (local $l_off i64)
+  (local $l_len i64)
+  (local.set $l_cbuf (local.get $p_cbuf))
+  (local.set $l_off (local.get $p_off))
+  (local.set $l_len (local.get $p_len))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $NullWriter__m_write_1__pS (param $this i64) (param $p_str i64) (result i64)
+  (local $l_str i64)
+  (local.set $l_str (local.get $p_str))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $NullWriter__m_write_3__pSII (param $this i64) (param $p_str i64) (param $p_off i64) (param $p_len i64) (result i64)
+  (local $l_str i64)
+  (local $l_off i64)
+  (local $l_len i64)
+  (local.set $l_str (local.get $p_str))
+  (local.set $l_off (local.get $p_off))
+  (local.set $l_len (local.get $p_len))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $NullWriter__m_flush_0 (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $NullWriter__m_close_0 (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

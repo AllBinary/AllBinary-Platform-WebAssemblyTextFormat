@@ -1,0 +1,272 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.input
+;; jclass GameInput extends Object
+;; jfield GameInput logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
+(global $GameInput__sinit (mut i64) (i64.const 0))
+(func $GameInput__clinit (result i64)
+  (if (i64.ne (global.get $GameInput__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $GameInput__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__initFields (param $this i64) (result i64)
+  (drop (call $GameInput__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $GameInput__uset_commonStrings (local.get $this) (call $CommonStrings__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__init_2 (param $this i64) (param $p_gameKeyEventList i64) (param $p_removalGameKeyEventList i64) (result i64)
+  (local $l_gameKeyEventList i64)
+  (local $l_removalGameKeyEventList i64)
+  (local.set $l_gameKeyEventList (local.get $p_gameKeyEventList))
+  (local.set $l_removalGameKeyEventList (local.get $p_removalGameKeyEventList))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $GameInput__initFields (local.get $this)))
+  (drop (call $GameInput__uset_gameKeyEventList (local.get $this) (local.get $l_gameKeyEventList)))
+  (drop (call $GameInput__uset_removalGameKeyEventList (local.get $this) (local.get $l_removalGameKeyEventList)))
+  (drop (call $GameInput__uset_isRemoveDuplicateKeyPresses (local.get $this) (call $jm_isFeature_1__hU (call $Features__s_getInstance_0) (call $jgetf_REMOVE_DUPLICATE_KEY_PRESSES (call $InputFeatureFactory__s_getInstance_0)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__new_2 (param $p_gameKeyEventList i64) (param $p_removalGameKeyEventList i64) (result i64)
+  (local $this i64)
+  (drop (call $GameInput__clinit))
+  (local.set $this (call $jnew (global.get $jcid_GameInput) (global.get $jsize_GameInput)))
+  (drop (call $GameInput__init_2 (local.get $this) (local.get $p_gameKeyEventList) (local.get $p_removalGameKeyEventList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $GameInput__m_add_1__pO (param $this i64) (param $p_gameKeyEvent i64) (result i64)
+  (local $l_gameKeyEvent i64)
+  (local.set $l_gameKeyEvent (local.get $p_gameKeyEvent))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $GameInput__uget_isRemoveDuplicateKeyPresses (local.get $this))) (then (call $jt (call $jm_contains_1__hO (call $GameInput__uget_gameKeyEventList (local.get $this)) (local.get $l_gameKeyEvent)))) (else (i32.const 0)))))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.ne (local.get $l_gameKeyEvent) (i64.const 0))))
+    (then
+      (drop (call $jm_add_1__hO (call $GameInput__uget_gameKeyEventList (local.get $this)) (local.get $l_gameKeyEvent)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+    (else
+      (drop (call $jm_putF_3__hSOS (call $GameInput__uget_logUtil (local.get $this)) (call $jr_str (jlit "Danger Passed Null GameKeyEvent")) (local.get $this) (call $jgetf_ADD (call $GameInput__uget_commonStrings (local.get $this)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__m_addForRemoval_1__pO (param $this i64) (param $p_gameKeyEvent i64) (result i64)
+  (local $l_gameKeyEvent i64)
+  (local.set $l_gameKeyEvent (local.get $p_gameKeyEvent))
+  (drop (call $jm_add_1__hO (call $GameInput__uget_removalGameKeyEventList (local.get $this)) (local.get $l_gameKeyEvent)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__m_isForRemoval_1__pO (param $this i64) (param $p_gameKeyEvent i64) (result i64)
+  (local $l_gameKeyEvent i64)
+  (local.set $l_gameKeyEvent (local.get $p_gameKeyEvent))
+  (return (call $jm_contains_1__hO (call $GameInput__uget_removalGameKeyEventList (local.get $this)) (local.get $l_gameKeyEvent)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__m_clear_0 (param $this i64) (result i64)
+  (drop (call $jm_clear_0 (call $GameInput__uget_gameKeyEventList (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__m_removeNonAIInputGameKeyEvents_0 (param $this i64) (result i64)
+  (local $l_list i64)
+  (local $l_gameKeyEvent i64)
+  (local $l_index i64)
+  (local $jfirst_N69046 i32)
+  (local.set $l_list (call $GameInput__uget_gameKeyEventList (local.get $this)))
+  (local.set $l_gameKeyEvent (i64.const 0))
+  (local.set $l_index (call $jm_size_0 (local.get $l_list)))
+  (local.set $jfirst_N69046 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (local.set $jfirst_N69046 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_gameKeyEvent (call $jr_aget (call $jgetf_objectArray (local.get $l_list)) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.ne (call $jm_getSourceId_0 (local.get $l_gameKeyEvent)) (i64.const 1))))
+        (then
+          (drop (call $jm_removeAt_1__hI (local.get $l_list) (local.get $l_index)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__m_update_0 (param $this i64) (result i64)
+  (local $l_removeList i64)
+  (local $l_list i64)
+  (local $l_size i64)
+  (local $l_index i64)
+  (local $jfirst_N69389 i32)
+  (local $l_anyType i64)
+  (local $l_index2 i64)
+  (local $jfirst_N69452 i32)
+  (local.set $l_removeList (call $GameInput__uget_removalGameKeyEventList (local.get $this)))
+  (local.set $l_list (call $GameInput__uget_gameKeyEventList (local.get $this)))
+  (local.set $l_size (call $jm_size_0 (local.get $l_removeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N69389 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69389))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69389 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_anyType (call $jr_aget (call $jgetf_objectArray (local.get $l_removeList)) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_index2 (call $jm_size_0 (local.get $l_list)))
+      (local.set $jfirst_N69452 (i32.const 1))
+      (block $b2
+        (loop $c3
+          (local.set $jfirst_N69452 (i32.const 0))
+          (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index2 (i64.extend32_s (i64.sub (local.get $l_index2) (i64.const 1)))) (i64.const 0)))))
+            (then
+              (br $b2)
+            )
+          )
+          (if (call $jt (call $jb (i64.eq (call $jr_aget (call $jgetf_objectArray (local.get $l_list)) (local.get $l_index2)) (local.get $l_anyType))))
+            (then
+              (drop (call $jm_removeAt_1__hI (local.get $l_list) (local.get $l_index2)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+            )
+          )
+          (br $c3)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_clear_0 (local.get $l_removeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__m_getRemovalGameKeyEventList_0 (param $this i64) (result i64)
+  (return (call $GameInput__uget_removalGameKeyEventList (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $GameInput__m_getGameKeyEventList_0 (param $this i64) (result i64)
+  (return (call $GameInput__uget_gameKeyEventList (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

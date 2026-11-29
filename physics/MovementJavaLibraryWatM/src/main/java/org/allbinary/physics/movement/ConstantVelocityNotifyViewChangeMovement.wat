@@ -1,0 +1,195 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.physics.movement
+;; jclass ConstantVelocityNotifyViewChangeMovement extends Movement
+;; jfield ConstantVelocityNotifyViewChangeMovement basicVelocityProperties speedBasicDecimal axisMathVectorUtil
+(global $ConstantVelocityNotifyViewChangeMovement__sinit (mut i64) (i64.const 0))
+(func $ConstantVelocityNotifyViewChangeMovement__clinit (result i64)
+  (if (i64.ne (global.get $ConstantVelocityNotifyViewChangeMovement__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ConstantVelocityNotifyViewChangeMovement__sinit (i64.const 1))
+  (drop (call $Movement__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstantVelocityNotifyViewChangeMovement__initFields (param $this i64) (result i64)
+  (drop (call $ConstantVelocityNotifyViewChangeMovement__uset_axisMathVectorUtil (local.get $this) (call $AxisMathVectorUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstantVelocityNotifyViewChangeMovement__init_0 (param $this i64) (result i64)
+  (drop (call $Movement__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ConstantVelocityNotifyViewChangeMovement__initFields (local.get $this)))
+  (drop (call $ConstantVelocityNotifyViewChangeMovement__uset_speedBasicDecimal (local.get $this) (call $BasicDecimal__sget_ZERO_BIGDECIMAL)))
+  (drop (call $ConstantVelocityNotifyViewChangeMovement__uset_basicVelocityProperties (local.get $this) (call $BasicVelocityProperties__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstantVelocityNotifyViewChangeMovement__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ConstantVelocityNotifyViewChangeMovement__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ConstantVelocityNotifyViewChangeMovement) (global.get $jsize_ConstantVelocityNotifyViewChangeMovement)))
+  (drop (call $ConstantVelocityNotifyViewChangeMovement__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII (param $this i64) (param $p_speedBasicDecimal i64) (param $p_angle i64) (param $p_otherAngle i64) (result i64)
+  (local $l_speedBasicDecimal i64)
+  (local $l_angle i64)
+  (local $l_otherAngle i64)
+  (local $l_angleFactory i64)
+  (local.set $l_speedBasicDecimal (local.get $p_speedBasicDecimal))
+  (local.set $l_angle (local.get $p_angle))
+  (local.set $l_otherAngle (local.get $p_otherAngle))
+  (drop (call $ConstantVelocityNotifyViewChangeMovement__uset_speedBasicDecimal (local.get $this) (local.get $l_speedBasicDecimal)))
+  (local.set $l_angleFactory (call $AngleFactory__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_setVelocityWithBigDecimal_3__hOUU (call $ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties (local.get $this)) (local.get $l_speedBasicDecimal) (call $jm_getAt_1__hI (local.get $l_angleFactory) (local.get $l_angle)) (call $jm_getAt_1__hI (local.get $l_angleFactory) (local.get $l_otherAngle))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII (param $this i64) (param $p_layer i64) (param $p_radius i64) (param $p_angle i64) (param $p_otherAngle i64) (result i64)
+  (local $l_layer i64)
+  (local $l_radius i64)
+  (local $l_angle i64)
+  (local $l_otherAngle i64)
+  (local $l_scaleFactorValue i64)
+  (local $l_xVector i64)
+  (local $l_yVector i64)
+  (local $l_zVector i64)
+  (local.set $l_layer (local.get $p_layer))
+  (local.set $l_radius (local.get $p_radius))
+  (local.set $l_angle (local.get $p_angle))
+  (local.set $l_otherAngle (local.get $p_otherAngle))
+  (local.set $l_scaleFactorValue (call $jm_getScaledFactorValue_0 (call $ConstantVelocityNotifyViewChangeMovement__uget_speedBasicDecimal (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_xVector (call $ji (call $jldiv (call $jm_calculateX_2__hLI (call $ConstantVelocityNotifyViewChangeMovement__uget_axisMathVectorUtil (local.get $this)) (local.get $l_radius) (local.get $l_angle)) (local.get $l_scaleFactorValue))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_yVector (call $ji (call $jldiv (call $jm_calculateY_2__hLI (call $ConstantVelocityNotifyViewChangeMovement__uget_axisMathVectorUtil (local.get $this)) (local.get $l_radius) (local.get $l_angle)) (local.get $l_scaleFactorValue))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_zVector (call $ji (call $jldiv (call $jm_calculateZ_2__hLI (call $ConstantVelocityNotifyViewChangeMovement__uget_axisMathVectorUtil (local.get $this)) (local.get $l_radius) (local.get $l_otherAngle)) (local.get $l_scaleFactorValue))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_moveDXYZ_3__hIII (local.get $l_layer) (local.get $l_xVector) (local.get $l_yVector) (local.get $l_zVector)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstantVelocityNotifyViewChangeMovement__m_process_1__pO (param $this i64) (param $p_layer i64) (result i64)
+  (local $l_layer i64)
+  (local $l_x i64)
+  (local $l_y i64)
+  (local $l_z i64)
+  (local.set $l_layer (local.get $p_layer))
+  (local.set $l_x (call $jm_getScaled_0 (call $jm_getVelocityXBasicDecimalP_0 (call $ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_y (call $jm_getScaled_0 (call $jm_getVelocityYBasicDecimalP_0 (call $ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_z (call $jm_getScaled_0 (call $jm_getVelocityZBasicDecimalP_0 (call $ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_moveDXYZ_3__hIII (local.get $l_layer) (local.get $l_x) (local.get $l_y) (local.get $l_z)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_x) (i64.const 0)))) (then (i32.const 1)) (else (call $jt (call $jb (i64.ne (local.get $l_y) (i64.const 0)))))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.ne (local.get $l_z) (i64.const 0))))))))
+    (then
+      (drop (call $jm_onViewPositionChangeEvent_0 (local.get $l_layer)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ConstantVelocityNotifyViewChangeMovement__m_stop_0 (param $this i64) (result i64)
+  (drop (call $jm_zero_0 (call $ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

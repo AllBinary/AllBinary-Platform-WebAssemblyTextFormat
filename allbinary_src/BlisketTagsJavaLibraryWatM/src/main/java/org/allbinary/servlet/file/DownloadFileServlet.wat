@@ -1,0 +1,366 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.servlet.file
+;; jclass DownloadFileServlet extends HttpServlet
+;; jfield DownloadFileServlet logUtil commonStrings DOWNLOAD DEFAULT_BUFFER_SIZE
+(global $DownloadFileServlet__sinit (mut i64) (i64.const 0))
+(func $DownloadFileServlet__clinit (result i64)
+  (if (i64.ne (global.get $DownloadFileServlet__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $DownloadFileServlet__sinit (i64.const 1))
+  (drop (call $HttpServlet__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DownloadFileServlet__initFields (param $this i64) (result i64)
+  (drop (call $DownloadFileServlet__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $DownloadFileServlet__uset_commonStrings (local.get $this) (call $CommonStrings__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $DownloadFileServlet__uset_DOWNLOAD (local.get $this) (call $jr_str (jlit "download"))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $DownloadFileServlet__uset_DEFAULT_BUFFER_SIZE (local.get $this) (i64.const 16384)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DownloadFileServlet__init_0 (param $this i64) (result i64)
+  (drop (call $HttpServlet__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $DownloadFileServlet__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $DownloadFileServlet__new_0 (result i64)
+  (local $this i64)
+  (drop (call $DownloadFileServlet__clinit))
+  (local.set $this (call $jnew (global.get $jcid_DownloadFileServlet) (global.get $jsize_DownloadFileServlet)))
+  (drop (call $DownloadFileServlet__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $DownloadFileServlet__m_processRequest_2__pOO (param $this i64) (param $p_request i64) (param $p_response i64) (result i64)
+  (local $l_request i64)
+  (local $l_response i64)
+  (local $l_inputStream i64)
+  (local $l_requestPath i64)
+  (local $l_beginIndex i64)
+  (local $l_filePath i64)
+  (local $l_file i64)
+  (local $l_hashMap i64)
+  (local $l_authenticationHelper i64)
+  (local $l_contentType i64)
+  (local $l_stringBuffer i64)
+  (local $l_e i64)
+  (local $jsave_N72801 i64)
+  (local.set $l_request (local.get $p_request))
+  (local.set $l_response (local.get $p_response))
+  (local.set $l_inputStream (i64.const 0))
+  (block $b0
+    (loop $c1
+      (drop (call $jm_init_1__hO (call $BlisketServletUtil__s_getInstance_0) (local.get $l_request)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_requestPath (call $jm_getRequestURI_0 (local.get $l_request)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.eq (local.get $l_requestPath) (i64.const 0))))
+        (then
+          (drop (call $jm_sendError_1__hU (local.get $l_response) (call $HttpServletResponse__sget_SC_NOT_FOUND)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_beginIndex (call $jm_indexOf_1__hS (local.get $l_requestPath) (call $DownloadFileServlet__uget_DOWNLOAD (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_filePath (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.ge_s (local.get $l_beginIndex) (i64.const 0))))
+        (then
+          (local.set $l_filePath (call $jm_substring_1__hI (local.get $l_requestPath) (call $ji (i64.add (local.get $l_beginIndex) (call $jm_length_0 (call $DownloadFileServlet__uget_DOWNLOAD (local.get $this)))))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+        (else
+          (drop (call $jm_sendError_1__hU (local.get $l_response) (call $HttpServletResponse__sget_SC_NOT_FOUND)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (local.set $l_file (call $AbFile__s_createAbFile_1__hS (call $jr_concat (call $URLGLOBALS__s_getWebappPath_0) (local.get $l_filePath))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jnot (call $jm_exists_0 (local.get $l_file))))
+        (then
+          (drop (call $jm_sendError_1__hU (local.get $l_response) (call $HttpServletResponse__sget_SC_NOT_FOUND)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_hashMap (call $jm_createHashMap_0 (call $StdUtil__s_getInstance_0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_authenticationHelper (call $jm_getInstance_2__hOO (call $AuthenticationHelperFactory__new_0) (local.get $l_hashMap) (local.get $l_request)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jm_isAuthenticated_0 (local.get $l_authenticationHelper)))
+        (then
+          (if (call $jt (call $jm_isAuthorized_2__hOS (call $AuthenticationHelperUtil__s_getInstance_0) (local.get $l_authenticationHelper) (local.get $l_filePath)))
+            (then
+              (local.set $l_inputStream (call $jm_getFile_1__hO (call $CloudStreamUtil__s_getInstance_0) (local.get $l_file)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (local.set $l_contentType (call $jm_getMimeType_1__hS (call $DownloadFileServlet__u_getServletContext_0 (local.get $this)) (call $jm_getName_0 (local.get $l_file))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (if (call $jt (call $jb (i64.eq (local.get $l_contentType) (i64.const 0))))
+                (then
+                  (local.set $l_contentType (call $jr_str (jlit "application/octet-stream")))
+                )
+              )
+              (drop (call $jm_reset_0 (local.get $l_response)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_setBufferSize_1__hI (local.get $l_response) (call $DownloadFileServlet__uget_DEFAULT_BUFFER_SIZE (local.get $this))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_setContentType_1__hS (local.get $l_response) (local.get $l_contentType)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_setHeader_2__hSS (local.get $l_response) (call $jr_str (jlit "Content-Length")) (call $jr_strOfLong (call $jm_length_0 (local.get $l_file)))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (local.set $l_stringBuffer (call $StringMaker__new_0))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "attachment; filename=\""))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_getName_0 (local.get $l_file))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_QUOTE (call $CommonSeps__s_getInstance_0))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_setHeader_2__hSS (local.get $l_response) (call $jr_str (jlit "Content-Disposition")) (call $jm_toString_0 (local.get $l_stringBuffer))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_get_3__hOUA (call $StreamUtil__s_getInstance_0) (local.get $l_inputStream) (call $jm_getOutputStream_0 (local.get $l_response)) (call $jr_newArray (i64.const 16348))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+            )
+            (else
+              (drop (call $jm_sendError_2__hUS (local.get $l_response) (call $HttpServletResponse__sget_SC_UNAUTHORIZED) (call $jr_str (jlit "You are not Authorized"))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+            )
+          )
+        )
+        (else
+          (drop (call $jm_sendError_2__hUS (local.get $l_response) (call $HttpServletResponse__sget_SC_UNAUTHORIZED) (call $jr_str (jlit "Please Login"))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_VIEWERROR (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_put_4__hSOSU (call $DownloadFileServlet__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $DownloadFileServlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "processRequest()")) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+      (drop (call $jm_sendError_1__hU (local.get $l_response) (call $HttpServletResponse__sget_SC_NOT_FOUND)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (local.set $jsave_N72801 (global.get $jexc))
+  (global.set $jexc (i64.const 0))
+  (drop (call $jm_close_1__hU (call $StreamUtil__s_getInstance_0) (call $jm_getOutputStream_0 (local.get $l_response))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jnot (call $jm_close_1__hO (call $StreamUtil__s_getInstance_0) (local.get $l_inputStream))))
+    (then
+    )
+  )
+  (if (i64.eq (global.get $jexc) (i64.const 0))
+    (then
+      (global.set $jexc (local.get $jsave_N72801))
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DownloadFileServlet__m_doGet_2__pOO (param $this i64) (param $p_request i64) (param $p_response i64) (result i64)
+  (local $l_request i64)
+  (local $l_response i64)
+  (local.set $l_request (local.get $p_request))
+  (local.set $l_response (local.get $p_response))
+  (drop (call $jm_processRequest_2__hOO (local.get $this) (local.get $l_request) (local.get $l_response)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DownloadFileServlet__m_doPost_2__pOO (param $this i64) (param $p_request i64) (param $p_response i64) (result i64)
+  (local $l_request i64)
+  (local $l_response i64)
+  (local.set $l_request (local.get $p_request))
+  (local.set $l_response (local.get $p_response))
+  (drop (call $jm_processRequest_2__hOO (local.get $this) (local.get $l_request) (local.get $l_response)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DownloadFileServlet__m_getServletInfo_0 (param $this i64) (result i64)
+  (return (call $jr_str (jlit "Serves Up Cloud Files")))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,203 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2003 AllBinary 
+;;  *  
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  *  
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  *  
+;;  * Created By: Travis Berthelot 
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.layer
+;; jclass RTSLayerHudPaintable extends SelectionHudPaintable implements UpdateMyFontInterface
+;; jfield RTSLayerHudPaintable weaponProperties rtsLayer costY costY1 fontHeight
+(global $RTSLayerHudPaintable__sinit (mut i64) (i64.const 0))
+(global $RTSLayerHudPaintable__sv_instance (mut i64) (i64.const 0))
+(func $RTSLayerHudPaintable__sget_instance (result i64)
+  (drop (call $RTSLayerHudPaintable__clinit))
+  (return (global.get $RTSLayerHudPaintable__sv_instance))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__sset_instance (param $v i64) (result i64)
+  (drop (call $RTSLayerHudPaintable__clinit))
+  (global.set $RTSLayerHudPaintable__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__clinit (result i64)
+  (if (i64.ne (global.get $RTSLayerHudPaintable__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $RTSLayerHudPaintable__sinit (i64.const 1))
+  (drop (call $SelectionHudPaintable__clinit))
+  (global.set $RTSLayerHudPaintable__sv_instance (call $RTSLayerHudPaintable__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__initFields (param $this i64) (result i64)
+  (drop (call $RTSLayerHudPaintable__uset_weaponProperties (local.get $this) (call $jm_getArrayInstance_0 (call $StringUtil__s_getInstance_0))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $RTSLayerHudPaintable__uset_rtsLayer (local.get $this) (call $CollidableDestroyableDamageableLayer__s_getNullInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__s_getInstance_0 (result i64)
+  (drop (call $RTSLayerHudPaintable__clinit))
+  (return (call $RTSLayerHudPaintable__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__init_0 (param $this i64) (result i64)
+  (drop (call $SelectionHudPaintable__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $RTSLayerHudPaintable__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__new_0 (result i64)
+  (local $this i64)
+  (drop (call $RTSLayerHudPaintable__clinit))
+  (local.set $this (call $jnew (global.get $jcid_RTSLayerHudPaintable) (global.get $jsize_RTSLayerHudPaintable)))
+  (drop (call $RTSLayerHudPaintable__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+  (local $l_graphics i64)
+  (local $l_font i64)
+  (local.set $l_graphics (local.get $p_graphics))
+  (drop (call $SelectionHudPaintable__m_updateMeasurement_1__hO (local.get $this) (local.get $l_graphics)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_font (call $jm_getFont_0 (local.get $l_graphics)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $RTSLayerHudPaintable__uset_fontHeight (local.get $this) (call $jm_getHeight_0 (local.get $l_font))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $RTSLayerHudPaintable__uset_costY1 (local.get $this) (call $ji (i64.add (call $RTSLayerHudPaintable__uget_y (local.get $this)) (call $ji (i64.mul (call $ji (i64.add (call $jr_alen (call $RTSLayerHudPaintable__uget_weaponProperties (local.get $this))) (i64.const 1))) (call $RTSLayerHudPaintable__uget_fontHeight (local.get $this))))))))
+  (if (call $jt (call $jnot (call $AndroidUtil__s_isAndroid_0)))
+    (then
+      (drop (call $RTSLayerHudPaintable__uset_costY (local.get $this) (call $RTSLayerHudPaintable__uget_costY1 (local.get $this))))
+    )
+    (else
+      (drop (call $RTSLayerHudPaintable__uset_costY (local.get $this) (call $ji (i64.add (call $RTSLayerHudPaintable__uget_y (local.get $this)) (call $ji (i64.mul (call $ji (i64.add (call $jr_alen (call $RTSLayerHudPaintable__uget_weaponProperties (local.get $this))) (i64.const 2))) (call $RTSLayerHudPaintable__uget_fontHeight (local.get $this))))))))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__m_updateSelectionInfo_0 (param $this i64) (result i64)
+  (local $l_partInterface i64)
+  (drop (call $jm_setName_1__hS (local.get $this) (call $jm_getName_0 (call $jm_getRtsLayer_0 (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_partInterface (call $jr_aget (call $jm_getPartInterfaceArray_0 (call $jm_getRtsLayer_0 (local.get $this))) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $RTSLayerHudPaintable__uset_weaponProperties (local.get $this) (call $jm_toStringArray_0 (call $jm_getWeaponProperties_0 (local.get $l_partInterface)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $RTSLayerHudPaintable__uset_myFontProcessor (local.get $this) (call $RTSLayerHudPaintable__uget_updateMyFontProcessor (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+  (local $l_graphics i64)
+  (local $l_size i64)
+  (local $l_index i64)
+  (local $jfirst_N77858 i32)
+  (local.set $l_graphics (local.get $p_graphics))
+  (drop (call $SelectionHudPaintable__m_paint_1__hO (local.get $this) (local.get $l_graphics)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_size (call $jr_alen (call $RTSLayerHudPaintable__uget_weaponProperties (local.get $this))))
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N77858 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N77858))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N77858 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_drawString_4__hSUUI (local.get $l_graphics) (call $jr_aget (call $RTSLayerHudPaintable__uget_weaponProperties (local.get $this)) (local.get $l_index)) (call $RTSLayerHudPaintable__uget_textX (local.get $this)) (call $ji (i64.add (call $RTSLayerHudPaintable__uget_y (local.get $this)) (call $ji (i64.mul (call $ji (i64.add (local.get $l_index) (i64.const 1))) (call $RTSLayerHudPaintable__uget_fontHeight (local.get $this)))))) (i64.const 0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__m_setRtsLayer_1__pO (param $this i64) (param $p_rtsLayer i64) (result i64)
+  (local $l_rtsLayer i64)
+  (local.set $l_rtsLayer (local.get $p_rtsLayer))
+  (drop (call $RTSLayerHudPaintable__uset_rtsLayer (local.get $this) (local.get $l_rtsLayer)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RTSLayerHudPaintable__m_getRtsLayer_0 (param $this i64) (result i64)
+  (return (call $RTSLayerHudPaintable__uget_rtsLayer (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,358 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage admin.taghelpers
+;; jclass StaticPagesRequestHelper extends AbContext implements TagHelperInterface
+;; jfield StaticPagesRequestHelper logUtil abeClientInformation request storeName searchParams xslFile
+(global $StaticPagesRequestHelper__sinit (mut i64) (i64.const 0))
+(func $StaticPagesRequestHelper__clinit (result i64)
+  (if (i64.ne (global.get $StaticPagesRequestHelper__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $StaticPagesRequestHelper__sinit (i64.const 1))
+  (drop (call $AbContext__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $StaticPagesRequestHelper__initFields (param $this i64) (result i64)
+  (drop (call $StaticPagesRequestHelper__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $StaticPagesRequestHelper__uset_abeClientInformation (local.get $this) (call $ServiceClientInformationInterfaceFactory__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $StaticPagesRequestHelper__init_2 (param $this i64) (param $p_propertiesHashMap i64) (param $p_pageContext i64) (result i64)
+  (local $l_propertiesHashMap i64)
+  (local $l_pageContext i64)
+  (local.set $l_propertiesHashMap (local.get $p_propertiesHashMap))
+  (local.set $l_pageContext (local.get $p_pageContext))
+  (drop (call $AbContext__init_2 (local.get $this) (local.get $l_propertiesHashMap) (local.get $l_pageContext)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $StaticPagesRequestHelper__initFields (local.get $this)))
+  (drop (call $StaticPagesRequestHelper__uset_request (local.get $this) (call $jm_getRequest_0 (local.get $l_pageContext))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $StaticPagesRequestHelper__uset_xslFile (local.get $this) (call $jm_get_1__hS (local.get $l_propertiesHashMap) (call $jgetf_TEMPLATEFILENAME (call $TransformInfoData__s_getInstance_0)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_getFormData_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $StaticPagesRequestHelper__new_2 (param $p_propertiesHashMap i64) (param $p_pageContext i64) (result i64)
+  (local $this i64)
+  (drop (call $StaticPagesRequestHelper__clinit))
+  (local.set $this (call $jnew (global.get $jcid_StaticPagesRequestHelper) (global.get $jsize_StaticPagesRequestHelper)))
+  (drop (call $StaticPagesRequestHelper__init_2 (local.get $this) (local.get $p_propertiesHashMap) (local.get $p_pageContext)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $StaticPagesRequestHelper__m_getFormData_0 (param $this i64) (result i64)
+  (drop (call $StaticPagesRequestHelper__uset_storeName (local.get $this) (call $jm_getParameter_1__hS (call $StaticPagesRequestHelper__uget_request (local.get $this)) (call $jgetf_NAME (call $StoreFrontData__s_getInstance_0)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $StaticPagesRequestHelper__uset_searchParams (local.get $this) (call $SearchParams__new_1 (call $StaticPagesRequestHelper__uget_request (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $StaticPagesRequestHelper__m_email_0 (param $this i64) (result i64)
+  (local $l_storeFrontInterface i64)
+  (local $l_adminEmailSubject i64)
+  (local $l_adminEmailTextBody i64)
+  (local $l_adminBasicEmailInfo i64)
+  (local $l_storeAdminBasicEmailInfo i64)
+  (local $l_storeAdminEmailInfo i64)
+  (local $l_adminEmailInfo i64)
+  (local $l_adminUserEmailEventHandler i64)
+  (local $l_storeAdminUserEmailEventHandler i64)
+  (local $l_e i64)
+  (block $b0
+    (loop $c1
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_EMAILLOGGING (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_putF_3__hSOS (call $StaticPagesRequestHelper__uget_logUtil (local.get $this)) (call $jr_str (jlit "Generated Static Pages Notification Email")) (local.get $this) (call $jr_str (jlit "email"))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (local.set $l_storeFrontInterface (call $StoreFrontFactory__s_getInstance_1__hS (call $StaticPagesRequestHelper__uget_storeName (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_adminEmailSubject (call $jr_str (jlit "Generated Static Pages Email Notification")))
+      (local.set $l_adminEmailTextBody (call $jr_concat (call $jr_str (jlit "Generated static pages for store: ")) (call $StaticPagesRequestHelper__uget_storeName (local.get $this))))
+      (local.set $l_adminBasicEmailInfo (call $AdminEmailInfo__new_2 (local.get $l_adminEmailSubject) (local.get $l_adminEmailTextBody)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_storeAdminBasicEmailInfo (call $StoreEmailInfo__new_3 (local.get $l_storeFrontInterface) (local.get $l_adminEmailSubject) (local.get $l_adminEmailTextBody)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_storeAdminEmailInfo (call $EmailInfo__new_1 (local.get $l_storeAdminBasicEmailInfo)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_adminEmailInfo (call $EmailInfo__new_1 (local.get $l_adminBasicEmailInfo)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_adminUserEmailEventHandler (call $jm_getInstance_2__hOU (call $AdminUserEmailEventHandlerSingletons__s_getInstance_0) (call $StaticPagesRequestHelper__uget_abeClientInformation (local.get $this)) (call $UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_storeAdminUserEmailEventHandler (call $jm_getInstance_3__hUOO (call $StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0) (call $UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES) (call $StaticPagesRequestHelper__uget_abeClientInformation (local.get $this)) (local.get $l_storeFrontInterface)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_receiveEmailInfo_2__hUO (local.get $l_storeAdminUserEmailEventHandler) (call $UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES) (local.get $l_storeAdminEmailInfo)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_receiveEmailInfo_2__hUO (local.get $l_adminUserEmailEventHandler) (call $UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES) (local.get $l_adminEmailInfo)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_EMAILLOGGINGERROR (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_put_4__hSOSU (call $StaticPagesRequestHelper__uget_logUtil (local.get $this)) (call $jgetf_FAILURE (call $StaticPagesRequestHelper__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "email")) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $StaticPagesRequestHelper__m_generateStaticPages_0 (param $this i64) (result i64)
+  (local $l_contentType i64)
+  (local $l_searchRequest i64)
+  (local $l_success i64)
+  (local $l_e i64)
+  (local $l_error i64)
+  (block $b0
+    (loop $c1
+      (local.set $l_contentType (call $jm_get_1__hO (call $AcceptableResponseGenerator__s_getInstance_0) (call $StaticPagesRequestHelper__uget_request (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_searchRequest (call $SearchRequest__new_6 (i64.const 0) (call $StaticPagesRequestHelper__uget_searchParams (local.get $this)) (call $StaticPagesRequestHelper__uget_xslFile (local.get $this)) (local.get $l_contentType) (call $jm_getPropertiesHashMap_0 (local.get $this)) (call $jm_getPageContext_0 (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_success (call $jm_generateAll_1__hS (call $ProductListingFactory__s_getInstance_1__hO (local.get $l_searchRequest)) (call $StaticPagesRequestHelper__uget_storeName (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_email_0 (local.get $this)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_SQLTAGS (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_putF_3__hSOS (call $StaticPagesRequestHelper__uget_logUtil (local.get $this)) (local.get $l_success) (local.get $this) (call $jr_str (jlit "generateStaticPages()"))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (return (local.get $l_success))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (local.set $l_error (call $jr_str (jlit "Failed to generate staticpages table")))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_SQLTAGSERROR (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_put_4__hUOSU (call $StaticPagesRequestHelper__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StaticPagesRequestHelper__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "generateStaticPages()")) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+      (return (local.get $l_error))
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $StaticPagesRequestHelper__m_makePublic_0 (param $this i64) (result i64)
+  (local $l_storeFrontInterface i64)
+  (local $l_fromAbPath i64)
+  (local $l_toAbPath i64)
+  (local $l_success i64)
+  (local $l_e i64)
+  (local $l_error i64)
+  (block $b0
+    (loop $c1
+      (local.set $l_storeFrontInterface (call $StoreFrontFactory__s_getInstance_1__hS (call $StaticPagesRequestHelper__uget_storeName (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_fromAbPath (call $AbPath__new_2 (call $jr_concat (call $jm_getTestHtmlPath_0 (local.get $l_storeFrontInterface)) (call $jm_getStaticPath_0 (local.get $l_storeFrontInterface))) (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_toAbPath (call $AbPath__new_2 (call $jr_concat (call $jr_concat (call $jr_concat (call $URLGLOBALS__s_getWebappPath_0) (call $jm_getName_0 (local.get $l_storeFrontInterface))) (call $jgetf_SEPARATOR (call $AbPathData__s_getInstance_0))) (call $jm_getStaticPath_0 (local.get $l_storeFrontInterface))) (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_copy_2__hOO (call $FileUtil__s_getInstance_0) (local.get $l_fromAbPath) (local.get $l_toAbPath)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_success (call $jr_str (jlit "Made Public")))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_SQLTAGS (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_putF_3__hSOS (call $StaticPagesRequestHelper__uget_logUtil (local.get $this)) (local.get $l_success) (local.get $this) (call $jr_str (jlit "makePublic()"))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (return (local.get $l_success))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (local.set $l_error (call $jr_str (jlit "Failed to makePublic")))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_SQLTAGSERROR (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_put_4__hUOSU (call $StaticPagesRequestHelper__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StaticPagesRequestHelper__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "makePublic()")) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+      (return (local.get $l_error))
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

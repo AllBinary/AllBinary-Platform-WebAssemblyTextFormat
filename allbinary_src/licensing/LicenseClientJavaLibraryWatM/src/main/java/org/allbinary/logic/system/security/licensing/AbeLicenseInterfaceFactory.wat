@@ -1,0 +1,258 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.system.security.licensing
+;; jclass AbeLicenseInterfaceFactory extends Object
+;; jfield AbeLicenseInterfaceFactory logUtil commonStrings time check checkPeriod abeLicenseInterface
+(global $AbeLicenseInterfaceFactory__sinit (mut i64) (i64.const 0))
+(global $AbeLicenseInterfaceFactory__sv_SINGLETON (mut i64) (i64.const 0))
+(func $AbeLicenseInterfaceFactory__sget_SINGLETON (result i64)
+  (drop (call $AbeLicenseInterfaceFactory__clinit))
+  (return (global.get $AbeLicenseInterfaceFactory__sv_SINGLETON))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__sset_SINGLETON (param $v i64) (result i64)
+  (drop (call $AbeLicenseInterfaceFactory__clinit))
+  (global.set $AbeLicenseInterfaceFactory__sv_SINGLETON (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__clinit (result i64)
+  (if (i64.ne (global.get $AbeLicenseInterfaceFactory__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $AbeLicenseInterfaceFactory__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $AbeLicenseInterfaceFactory__sv_SINGLETON (call $AbeLicenseInterfaceFactory__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__initFields (param $this i64) (result i64)
+  (drop (call $AbeLicenseInterfaceFactory__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AbeLicenseInterfaceFactory__uset_commonStrings (local.get $this) (call $CommonStrings__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AbeLicenseInterfaceFactory__uset_time (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AbeLicenseInterfaceFactory__uset_check (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AbeLicenseInterfaceFactory__uset_checkPeriod (local.get $this) (i64.const 36000000)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AbeLicenseInterfaceFactory__uset_abeLicenseInterface (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__s_getInstance_0 (result i64)
+  (drop (call $AbeLicenseInterfaceFactory__clinit))
+  (return (call $AbeLicenseInterfaceFactory__sget_SINGLETON))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AbeLicenseInterfaceFactory__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__new_0 (result i64)
+  (local $this i64)
+  (drop (call $AbeLicenseInterfaceFactory__clinit))
+  (local.set $this (call $jnew (global.get $jcid_AbeLicenseInterfaceFactory) (global.get $jsize_AbeLicenseInterfaceFactory)))
+  (drop (call $AbeLicenseInterfaceFactory__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+  (local $l_abeClientInformation i64)
+  (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
+  (if (call $jt (call $AbeLicenseInterfaceFactory__u_isTimeToGetKey_0 (local.get $this)))
+    (then
+      (return (call $jm_get_1__hO (local.get $this) (local.get $l_abeClientInformation)))
+    )
+    (else
+      (return (call $AbeLicenseInterfaceFactory__uget_abeLicenseInterface (local.get $this)))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__m_get_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+  (local $l_abeClientInformation i64)
+  (local $l_licenseClient i64)
+  (local $l_e i64)
+  (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
+  (block $b0
+    (loop $c1
+      (drop (call $jm_putF_3__hSOS (call $AbeLicenseInterfaceFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Getting Keys")) (local.get $this) (call $jgetf_GET (call $AbeLicenseInterfaceFactory__uget_commonStrings (local.get $this)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $AbeLicenseInterfaceFactory__uset_abeLicenseInterface (local.get $this) (call $AbeNoLicense__s_getInstance_0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_licenseClient (call $AbeLicenseClient__new_0))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $AbeLicenseInterfaceFactory__uset_abeLicenseInterface (local.get $this) (call $jm_get_1__hO (local.get $l_licenseClient) (local.get $l_abeClientInformation))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.ne (call $AbeLicenseInterfaceFactory__uget_abeLicenseInterface (local.get $this)) (i64.const 0))))
+        (then
+          (drop (call $jm_putF_3__hSOS (call $AbeLicenseInterfaceFactory__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Default Key: ")) (call $jm_getKey_1__hS (call $AbeLicenseInterfaceFactory__uget_abeLicenseInterface (local.get $this)) (call $jgetf_KEY (call $AbeClientInformationData__s_getInstance_0)))) (local.get $this) (call $jgetf_GET (call $AbeLicenseInterfaceFactory__uget_commonStrings (local.get $this)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (return (call $AbeLicenseInterfaceFactory__uget_abeLicenseInterface (local.get $this)))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_IOException))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (drop (call $jm_put_4__hSOSU (call $AbeLicenseInterfaceFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Licensing IO Error")) (local.get $this) (call $jgetf_GET (call $AbeLicenseInterfaceFactory__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jthrow (call $LicensingException__new_1 (call $jr_str (jlit "License Server Connection Error")))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+    (else
+      (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+        (then
+          (local.set $l_e (global.get $jexc))
+          (global.set $jexc (i64.const 0))
+          (drop (call $jm_put_4__hSOSU (call $AbeLicenseInterfaceFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Licensing Failure")) (local.get $this) (call $jgetf_GET (call $AbeLicenseInterfaceFactory__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (drop (call $jthrow (call $LicensingException__new_1 (call $jr_concat (call $jr_str (jlit "Unknown License Failure: ")) (call $jr_classNameOf (local.get $this))))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__m_isTimeToGetKey_0 (param $this i64) (result i64)
+  (local $l_calendar i64)
+  (local $l_currentTime i64)
+  (local.set $l_calendar (call $Calendar__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_currentTime (call $jm_getTimeInMillis_0 (local.get $l_calendar)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (call $AbeLicenseInterfaceFactory__uget_abeLicenseInterface (local.get $this)) (i64.const 0)))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (call $AbeLicenseInterfaceFactory__uget_abeLicenseInterface (local.get $this)) (call $AbeNoLicense__s_getInstance_0)))))))) (then (i32.const 1)) (else (call $jt (call $jnot (call $jm_hasKey_0 (call $AbeLicenseInterfaceFactory__uget_abeLicenseInterface (local.get $this))))))))) (then (i32.const 1)) (else (call $jt (call $AbeLicenseInterfaceFactory__u_isCheck_0 (local.get $this))))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.gt_s (call $jlsub (local.get $l_currentTime) (call $AbeLicenseInterfaceFactory__uget_checkPeriod (local.get $this))) (call $AbeLicenseInterfaceFactory__uget_time (local.get $this)))))))))
+    (then
+      (drop (call $AbeLicenseInterfaceFactory__uset_abeLicenseInterface (local.get $this) (i64.const 0)))
+      (drop (call $AbeLicenseInterfaceFactory__uset_time (local.get $this) (local.get $l_currentTime)))
+      (return (i64.const 1))
+    )
+    (else
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__m_setCheck_1__pZ (param $this i64) (param $p_check i64) (result i64)
+  (local $l_check i64)
+  (local.set $l_check (local.get $p_check))
+  (drop (call $AbeLicenseInterfaceFactory__uset_check (local.get $this) (local.get $l_check)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeLicenseInterfaceFactory__m_isCheck_0 (param $this i64) (result i64)
+  (return (call $AbeLicenseInterfaceFactory__uget_check (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

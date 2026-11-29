@@ -1,0 +1,215 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.combat.destroy.event
+;; jclass DestroyedEventHandler extends BasicEventHandler
+;; jfield DestroyedEventHandler list
+(global $DestroyedEventHandler__sinit (mut i64) (i64.const 0))
+(global $DestroyedEventHandler__sv_instance (mut i64) (i64.const 0))
+(func $DestroyedEventHandler__sget_instance (result i64)
+  (drop (call $DestroyedEventHandler__clinit))
+  (return (global.get $DestroyedEventHandler__sv_instance))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__sset_instance (param $v i64) (result i64)
+  (drop (call $DestroyedEventHandler__clinit))
+  (global.set $DestroyedEventHandler__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__clinit (result i64)
+  (if (i64.ne (global.get $DestroyedEventHandler__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $DestroyedEventHandler__sinit (i64.const 1))
+  (drop (call $BasicEventHandler__clinit))
+  (global.set $DestroyedEventHandler__sv_instance (call $DestroyedEventHandler__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__initFields (param $this i64) (result i64)
+  (drop (call $DestroyedEventHandler__uset_list (local.get $this) (call $BasicArrayListD__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__s_getInstance_0 (result i64)
+  (drop (call $DestroyedEventHandler__clinit))
+  (return (call $DestroyedEventHandler__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__init_0 (param $this i64) (result i64)
+  (drop (call $BasicEventHandler__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $DestroyedEventHandler__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__new_0 (result i64)
+  (local $this i64)
+  (drop (call $DestroyedEventHandler__clinit))
+  (local.set $this (call $jnew (global.get $jcid_DestroyedEventHandler) (global.get $jsize_DestroyedEventHandler)))
+  (drop (call $DestroyedEventHandler__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__m_addListener_1__pO (param $this i64) (param $p_collidableDestroyableDamageableLayer i64) (result i64)
+  (local $l_collidableDestroyableDamageableLayer i64)
+  (local.set $l_collidableDestroyableDamageableLayer (local.get $p_collidableDestroyableDamageableLayer))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $DestroyedEventHandler__uget_list (local.get $this)) (local.get $l_collidableDestroyableDamageableLayer))))
+    (then
+      (drop (call $jm_add_1__hO (call $DestroyedEventHandler__uget_list (local.get $this)) (local.get $l_collidableDestroyableDamageableLayer)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__m_removeAllListeners_0 (param $this i64) (result i64)
+  (drop (call $jm_clear_0 (call $DestroyedEventHandler__uget_list (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicEventHandler__m_removeAllListeners_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__m_removeListener_1__pO (param $this i64) (param $p_eventListenerInterface i64) (result i64)
+  (local $l_eventListenerInterface i64)
+  (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
+  (drop (call $jm_remove_1__hO (call $DestroyedEventHandler__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicEventHandler__m_removeListener_1__hO (local.get $this) (local.get $l_eventListenerInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__m_fireEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+  (local $l_eventObject i64)
+  (local $l_index i64)
+  (local $jfirst_N74330 i32)
+  (local $l_collidableDestroyableDamageableLayer i64)
+  (local $l_e i64)
+  (local.set $l_eventObject (local.get $p_eventObject))
+  (local.set $l_index (call $jm_size_0 (call $DestroyedEventHandler__uget_list (local.get $this))))
+  (local.set $jfirst_N74330 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (local.set $jfirst_N74330 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
+        (then
+          (br $b0)
+        )
+      )
+      (block $b2
+        (loop $c3
+          (local.set $l_collidableDestroyableDamageableLayer (call $jr_aget (call $jgetf_objectArray (call $DestroyedEventHandler__uget_list (local.get $this))) (local.get $l_index)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (drop (call $jm_onDestroyed_1__hO (local.get $l_collidableDestroyableDamageableLayer) (local.get $l_eventObject)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (br $b2)
+          (br $c3)))
+      (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+        (then
+          (local.set $l_e (global.get $jexc))
+          (global.set $jexc (i64.const 0))
+          (drop (call $jm_put_4__hSOSU (call $DestroyedEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $DestroyedEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicEventHandler__m_fireEvent_1__hO (local.get $this) (local.get $l_eventObject)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DestroyedEventHandler__m_process_2__pOO (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
+  (local $l_eventObject i64)
+  (local $l_eventListenerInterface i64)
+  (local $l_destroyedEventListenerInterface i64)
+  (local.set $l_eventObject (local.get $p_eventObject))
+  (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
+  (local.set $l_destroyedEventListenerInterface (local.get $l_eventListenerInterface))
+  (drop (call $jm_onDestroyed_1__hO (local.get $l_destroyedEventListenerInterface) (local.get $l_eventObject)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,110 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.communication.http.request
+;; jclass RequestData extends Object
+(global $RequestData__sinit (mut i64) (i64.const 0))
+(global $RequestData__sv_REQUEST (mut i64) (i64.const 0))
+(func $RequestData__sget_REQUEST (result i64)
+  (drop (call $RequestData__clinit))
+  (return (global.get $RequestData__sv_REQUEST))
+  (i64.const 0)
+)
+(func $RequestData__sset_REQUEST (param $v i64) (result i64)
+  (drop (call $RequestData__clinit))
+  (global.set $RequestData__sv_REQUEST (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(global $RequestData__sv_PARAMETER (mut i64) (i64.const 0))
+(func $RequestData__sget_PARAMETER (result i64)
+  (drop (call $RequestData__clinit))
+  (return (global.get $RequestData__sv_PARAMETER))
+  (i64.const 0)
+)
+(func $RequestData__sset_PARAMETER (param $v i64) (result i64)
+  (drop (call $RequestData__clinit))
+  (global.set $RequestData__sv_PARAMETER (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(global $RequestData__sv_VIEWS (mut i64) (i64.const 0))
+(func $RequestData__sget_VIEWS (result i64)
+  (drop (call $RequestData__clinit))
+  (return (global.get $RequestData__sv_VIEWS))
+  (i64.const 0)
+)
+(func $RequestData__sset_VIEWS (param $v i64) (result i64)
+  (drop (call $RequestData__clinit))
+  (global.set $RequestData__sv_VIEWS (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(global $RequestData__sv_VISITORS (mut i64) (i64.const 0))
+(func $RequestData__sget_VISITORS (result i64)
+  (drop (call $RequestData__clinit))
+  (return (global.get $RequestData__sv_VISITORS))
+  (i64.const 0)
+)
+(func $RequestData__sset_VISITORS (param $v i64) (result i64)
+  (drop (call $RequestData__clinit))
+  (global.set $RequestData__sv_VISITORS (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $RequestData__clinit (result i64)
+  (if (i64.ne (global.get $RequestData__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $RequestData__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $RequestData__sv_REQUEST (call $jr_str (jlit "REQUESTDATA_REQUEST")))
+  (global.set $RequestData__sv_PARAMETER (call $jr_str (jlit "REQUESTDATA_PARAMETER")))
+  (global.set $RequestData__sv_VIEWS (call $jr_str (jlit "REQUESTDATA_VIEWS")))
+  (global.set $RequestData__sv_VISITORS (call $jr_str (jlit "REQUESTDATA_VISITORS")))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RequestData__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RequestData__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $RequestData__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $RequestData__new_0 (result i64)
+  (local $this i64)
+  (drop (call $RequestData__clinit))
+  (local.set $this (call $jnew (global.get $jcid_RequestData) (global.get $jsize_RequestData)))
+  (drop (call $RequestData__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+

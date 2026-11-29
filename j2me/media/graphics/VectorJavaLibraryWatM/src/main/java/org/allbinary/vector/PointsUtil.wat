@@ -1,0 +1,265 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.vector
+;; jclass PointsUtil extends Object
+(global $PointsUtil__sinit (mut i64) (i64.const 0))
+(global $PointsUtil__sv_instance (mut i64) (i64.const 0))
+(func $PointsUtil__sget_instance (result i64)
+  (drop (call $PointsUtil__clinit))
+  (return (global.get $PointsUtil__sv_instance))
+  (i64.const 0)
+)
+(func $PointsUtil__sset_instance (param $v i64) (result i64)
+  (drop (call $PointsUtil__clinit))
+  (global.set $PointsUtil__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $PointsUtil__clinit (result i64)
+  (if (i64.ne (global.get $PointsUtil__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $PointsUtil__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $PointsUtil__sv_instance (call $PointsUtil__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PointsUtil__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PointsUtil__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $PointsUtil__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $PointsUtil__new_0 (result i64)
+  (local $this i64)
+  (drop (call $PointsUtil__clinit))
+  (local.set $this (call $jnew (global.get $jcid_PointsUtil) (global.get $jsize_PointsUtil)))
+  (drop (call $PointsUtil__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $PointsUtil__s_getInstance_0 (result i64)
+  (drop (call $PointsUtil__clinit))
+  (return (call $PointsUtil__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PointsUtil__m_adjustXY_3__pAII (param $this i64) (param $p_points i64) (param $p_x i64) (param $p_y i64) (result i64)
+  (local $l_points i64)
+  (local $l_x i64)
+  (local $l_y i64)
+  (local $l_size i64)
+  (local $l_newPoints i64)
+  (local $l_index i64)
+  (local $jfirst_N66026 i32)
+  (local $l_size2 i64)
+  (local $l_index2 i64)
+  (local $jfirst_N66152 i32)
+  (local.set $l_points (local.get $p_points))
+  (local.set $l_x (local.get $p_x))
+  (local.set $l_y (local.get $p_y))
+  (local.set $l_size (call $jr_alen (local.get $l_points)))
+  (local.set $l_newPoints (call $jr_newArray3 (local.get $l_size) (i64.const 0) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N66026 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N66026))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N66026 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_size2 (call $jr_alen (call $jr_aget (local.get $l_points) (local.get $l_index))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jr_aset (local.get $l_newPoints) (local.get $l_index) (call $jr_newArray2 (local.get $l_size2) (i64.const 2))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_index2 (i64.const 0))
+      (local.set $jfirst_N66152 (i32.const 1))
+      (block $b2
+        (loop $c3
+          (if (i32.eqz (local.get $jfirst_N66152))
+            (then
+              (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
+            )
+          )
+          (local.set $jfirst_N66152 (i32.const 0))
+          (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (local.get $l_size2)))))
+            (then
+              (br $b2)
+            )
+          )
+          (if (call $jt (call $jb (i64.ne (call $jr_aget (call $jr_aget (call $jr_aget (local.get $l_points) (local.get $l_index)) (local.get $l_index2)) (i64.const 0)) (i64.const 1000))))
+            (then
+              (drop (call $jr_aset (call $jr_aget (call $jr_aget (local.get $l_newPoints) (local.get $l_index)) (local.get $l_index2)) (i64.const 0) (call $ji (i64.add (call $jr_aget (call $jr_aget (call $jr_aget (local.get $l_points) (local.get $l_index)) (local.get $l_index2)) (i64.const 0)) (local.get $l_x)))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+              (drop (call $jr_aset (call $jr_aget (call $jr_aget (local.get $l_newPoints) (local.get $l_index)) (local.get $l_index2)) (i64.const 1) (call $ji (i64.add (call $jr_aget (call $jr_aget (call $jr_aget (local.get $l_points) (local.get $l_index)) (local.get $l_index2)) (i64.const 1)) (local.get $l_y)))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+            )
+            (else
+              (drop (call $jr_aset (call $jr_aget (call $jr_aget (local.get $l_newPoints) (local.get $l_index)) (local.get $l_index2)) (i64.const 0) (i64.const 1000)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+              (drop (call $jr_aset (call $jr_aget (call $jr_aget (local.get $l_newPoints) (local.get $l_index)) (local.get $l_index2)) (i64.const 1) (i64.const 1000)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b2)
+                )
+              )
+            )
+          )
+          (br $c3)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_newPoints))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PointsUtil__m_adjust_2__pAI (param $this i64) (param $p_points i64) (param $p_both i64) (result i64)
+  (local $l_points i64)
+  (local $l_both i64)
+  (local.set $l_points (local.get $p_points))
+  (local.set $l_both (local.get $p_both))
+  (return (call $jm_adjust_3__hAII (local.get $this) (local.get $l_points) (local.get $l_both) (local.get $l_both)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PointsUtil__m_adjust_3__pAII (param $this i64) (param $p_points i64) (param $p_x i64) (param $p_y i64) (result i64)
+  (local $l_points i64)
+  (local $l_x i64)
+  (local $l_y i64)
+  (local $l_newPoints i64)
+  (local $l_index2 i64)
+  (local $jfirst_N67001 i32)
+  (local.set $l_points (local.get $p_points))
+  (local.set $l_x (local.get $p_x))
+  (local.set $l_y (local.get $p_y))
+  (local.set $l_newPoints (call $jr_newArray2 (call $jr_alen (local.get $l_points)) (i64.const 2)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_index2 (i64.const 0))
+  (local.set $jfirst_N67001 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N67001))
+        (then
+          (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N67001 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (call $jr_alen (local.get $l_points))))))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.ne (call $jr_aget (call $jr_aget (local.get $l_points) (local.get $l_index2)) (i64.const 0)) (i64.const 1000))))
+        (then
+          (drop (call $jr_aset (call $jr_aget (local.get $l_newPoints) (local.get $l_index2)) (i64.const 0) (call $ji (i64.add (call $jr_aget (call $jr_aget (local.get $l_points) (local.get $l_index2)) (i64.const 0)) (local.get $l_x)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jr_aset (call $jr_aget (local.get $l_newPoints) (local.get $l_index2)) (i64.const 1) (call $ji (i64.add (call $jr_aget (call $jr_aget (local.get $l_points) (local.get $l_index2)) (i64.const 1)) (local.get $l_y)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+        (else
+          (drop (call $jr_aset (call $jr_aget (local.get $l_newPoints) (local.get $l_index2)) (i64.const 0) (i64.const 1000)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jr_aset (call $jr_aget (local.get $l_newPoints) (local.get $l_index2)) (i64.const 1) (i64.const 1000)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_newPoints))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

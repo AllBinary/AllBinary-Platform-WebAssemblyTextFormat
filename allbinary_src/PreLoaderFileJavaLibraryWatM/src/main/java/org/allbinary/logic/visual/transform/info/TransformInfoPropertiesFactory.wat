@@ -1,0 +1,218 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.visual.transform.info
+;; jclass TransformInfoPropertiesFactory extends Object
+;; jfield TransformInfoPropertiesFactory logUtil
+(global $TransformInfoPropertiesFactory__sinit (mut i64) (i64.const 0))
+(global $TransformInfoPropertiesFactory__sv_instance (mut i64) (i64.const 0))
+(func $TransformInfoPropertiesFactory__sget_instance (result i64)
+  (drop (call $TransformInfoPropertiesFactory__clinit))
+  (return (global.get $TransformInfoPropertiesFactory__sv_instance))
+  (i64.const 0)
+)
+(func $TransformInfoPropertiesFactory__sset_instance (param $v i64) (result i64)
+  (drop (call $TransformInfoPropertiesFactory__clinit))
+  (global.set $TransformInfoPropertiesFactory__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $TransformInfoPropertiesFactory__clinit (result i64)
+  (if (i64.ne (global.get $TransformInfoPropertiesFactory__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $TransformInfoPropertiesFactory__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $TransformInfoPropertiesFactory__sv_instance (call $TransformInfoPropertiesFactory__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TransformInfoPropertiesFactory__initFields (param $this i64) (result i64)
+  (drop (call $TransformInfoPropertiesFactory__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TransformInfoPropertiesFactory__s_getInstance_0 (result i64)
+  (drop (call $TransformInfoPropertiesFactory__clinit))
+  (return (call $TransformInfoPropertiesFactory__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TransformInfoPropertiesFactory__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $TransformInfoPropertiesFactory__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TransformInfoPropertiesFactory__new_0 (result i64)
+  (local $this i64)
+  (drop (call $TransformInfoPropertiesFactory__clinit))
+  (local.set $this (call $jnew (global.get $jcid_TransformInfoPropertiesFactory) (global.get $jsize_TransformInfoPropertiesFactory)))
+  (drop (call $TransformInfoPropertiesFactory__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $TransformInfoPropertiesFactory__m_getInstance_1__pO (param $this i64) (param $p_node i64) (result i64)
+  (local $l_node i64)
+  (local $l_transformInfoChildNodeList i64)
+  (local $l_transformInfoData i64)
+  (local $l_attributes i64)
+  (local $l_attrNode i64)
+  (local $l_name i64)
+  (local $l_labelNode i64)
+  (local $l_label i64)
+  (local $l_descriptionNode i64)
+  (local $l_description i64)
+  (local $l_objectFileNode i64)
+  (local $l_objectFileName i64)
+  (local $l_objectConfigFileNode i64)
+  (local $l_objectConfigFileName i64)
+  (local $l_templateFileNode i64)
+  (local $l_templateFileName i64)
+  (local $l_transformInfoProperties i64)
+  (local.set $l_node (local.get $p_node))
+  (local.set $l_transformInfoChildNodeList (call $jm_getChildNodes_0 (local.get $l_node)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_transformInfoData (call $TransformInfoData__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_attributes (call $jm_getAttributes_0 (local.get $l_node)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_attrNode (call $jm_getNamedItem_1__hS (local.get $l_attributes) (call $jgetf_NAME (local.get $l_transformInfoData))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_name (call $jm_getValue_0 (local.get $l_attrNode)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_VIEW (call $LogConfigTypeFactory__s_getInstance_0))))
+    (then
+      (drop (call $jm_putF_3__hSOS (call $TransformInfoPropertiesFactory__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_concat (call $jgetf_NEXT (call $CommonLabels__s_getInstance_0)) (call $jr_str (jlit " View Name: "))) (local.get $l_name)) (local.get $this) (call $jr_str (jlit "toTransformInfoPropertiesHashMap()"))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (local.set $l_labelNode (call $DomSearchHelper__s_getNodeNoThrow_2__hSO (call $jgetf_LABEL (local.get $l_transformInfoData)) (local.get $l_transformInfoChildNodeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_label (call $DomNodeHelper__s_getTextNodesValue_1__hO (local.get $l_labelNode)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.eq (local.get $l_label) (i64.const 0))))
+    (then
+      (local.set $l_label (local.get $l_name))
+    )
+  )
+  (local.set $l_descriptionNode (call $DomSearchHelper__s_getNode_2__hSO (call $jgetf_DESCRIPTION (local.get $l_transformInfoData)) (local.get $l_transformInfoChildNodeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_description (call $DomNodeHelper__s_getTextNodesValue_1__hO (local.get $l_descriptionNode)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_objectFileNode (call $DomSearchHelper__s_getNode_2__hSO (call $jgetf_OBJECTFILENAME (local.get $l_transformInfoData)) (local.get $l_transformInfoChildNodeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_objectFileName (call $DomNodeHelper__s_getTextNodeValue_1__hO (local.get $l_objectFileNode)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_objectConfigFileNode (call $DomSearchHelper__s_getNode_2__hSO (call $jgetf_OBJECTCONFIGFILENAME (local.get $l_transformInfoData)) (local.get $l_transformInfoChildNodeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_objectConfigFileName (call $DomNodeHelper__s_getTextNodeValue_1__hO (local.get $l_objectConfigFileNode)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_templateFileNode (call $DomSearchHelper__s_getNode_2__hSO (call $jgetf_TEMPLATEFILENAME (local.get $l_transformInfoData)) (local.get $l_transformInfoChildNodeList)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_templateFileName (call $DomNodeHelper__s_getTextNodeValue_1__hO (local.get $l_templateFileNode)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_transformInfoProperties (call $TransformInfoProperties__new_6 (local.get $l_name) (local.get $l_label) (local.get $l_description) (local.get $l_objectFileName) (local.get $l_objectConfigFileName) (local.get $l_templateFileName)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_transformInfoProperties))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

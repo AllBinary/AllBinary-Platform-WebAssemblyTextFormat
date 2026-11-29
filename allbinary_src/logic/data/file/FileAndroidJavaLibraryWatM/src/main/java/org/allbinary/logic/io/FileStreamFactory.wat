@@ -1,0 +1,141 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.io
+;; jclass FileStreamFactory extends Object
+;; jfield FileStreamFactory context
+(global $FileStreamFactory__sinit (mut i64) (i64.const 0))
+(global $FileStreamFactory__sv_SINGLETON (mut i64) (i64.const 0))
+(func $FileStreamFactory__sget_SINGLETON (result i64)
+  (drop (call $FileStreamFactory__clinit))
+  (return (global.get $FileStreamFactory__sv_SINGLETON))
+  (i64.const 0)
+)
+(func $FileStreamFactory__sset_SINGLETON (param $v i64) (result i64)
+  (drop (call $FileStreamFactory__clinit))
+  (global.set $FileStreamFactory__sv_SINGLETON (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $FileStreamFactory__clinit (result i64)
+  (if (i64.ne (global.get $FileStreamFactory__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $FileStreamFactory__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $FileStreamFactory__sv_SINGLETON (call $jgetf_NULL_OBJECT (call $NullUtil__s_getInstance_0)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FileStreamFactory__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FileStreamFactory__s_getInstance_0 (result i64)
+  (drop (call $FileStreamFactory__clinit))
+  (if (call $jt (call $jb (i64.eq (call $FileStreamFactory__sget_SINGLETON) (call $jgetf_NULL_OBJECT (call $NullUtil__s_getInstance_0)))))
+    (then
+      (drop (call $FileStreamFactory__sset_SINGLETON (call $FileStreamFactory__new_1 (call $jm_getContext_0 (call $ResourceUtil__s_getInstance_0)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (call $FileStreamFactory__sget_SINGLETON))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FileStreamFactory__init_1 (param $this i64) (param $p_context i64) (result i64)
+  (local $l_context i64)
+  (local.set $l_context (local.get $p_context))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $FileStreamFactory__initFields (local.get $this)))
+  (drop (call $FileStreamFactory__uset_context (local.get $this) (local.get $l_context)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FileStreamFactory__new_1 (param $p_context i64) (result i64)
+  (local $this i64)
+  (drop (call $FileStreamFactory__clinit))
+  (local.set $this (call $jnew (global.get $jcid_FileStreamFactory) (global.get $jsize_FileStreamFactory)))
+  (drop (call $FileStreamFactory__init_1 (local.get $this) (local.get $p_context)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $FileStreamFactory__m_getFileInputStreamInstance_2__pSS (param $this i64) (param $p_path i64) (param $p_fileName i64) (result i64)
+  (local $l_path i64)
+  (local $l_fileName i64)
+  (local.set $l_path (local.get $p_path))
+  (local.set $l_fileName (local.get $p_fileName))
+  (return (call $AbFileInputStream__new_1 (call $jm_openFileInput_1__hS (call $jm_getContext_0 (local.get $this)) (local.get $l_fileName))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FileStreamFactory__m_getFileOutputStreamInstance_2__pSS (param $this i64) (param $p_path i64) (param $p_fileName i64) (result i64)
+  (local $l_path i64)
+  (local $l_fileName i64)
+  (local $l_context i64)
+  (local.set $l_path (local.get $p_path))
+  (local.set $l_fileName (local.get $p_fileName))
+  (local.set $l_context (call $jm_getContext_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_deleteFile_1__hS (local.get $l_context) (local.get $l_fileName)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $AbFileOutputStream__new_1 (call $jm_openFileOutput_2__hSI (local.get $l_context) (local.get $l_fileName) (i64.const 0))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FileStreamFactory__m_delete_2__pSS (param $this i64) (param $p_path i64) (param $p_fileName i64) (result i64)
+  (local $l_path i64)
+  (local $l_fileName i64)
+  (local.set $l_path (local.get $p_path))
+  (local.set $l_fileName (local.get $p_fileName))
+  (drop (call $jm_deleteFile_1__hS (call $jm_getContext_0 (local.get $this)) (local.get $l_fileName)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $FileStreamFactory__m_getContext_0 (param $this i64) (result i64)
+  (return (call $FileStreamFactory__uget_context (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

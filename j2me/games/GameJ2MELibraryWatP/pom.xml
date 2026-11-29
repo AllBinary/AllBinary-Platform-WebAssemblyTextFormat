@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMWat</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMWat</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryWatM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryWatM</module>
+        <!--
+        <module>../../../../working_thirdpartywat/security/BouncyCastleDESJavaLibraryWatM</module>
+        <module>../../../../working_thirdpartywat/communication/XmlRpc/XmlRpcJavaLibraryWatM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryWatM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryWatM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryWatM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryWatM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryWatM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryWatM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryWatM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryWatM</module>
+
+        <module>../../DebugJavaLibraryWatM</module>             
+        <module>../../ResourceLibraryWatM</module>
+        <module>../../ResourceJ2MEJavaLibraryWatM</module>
+        <!--<module>../../AndroidResourceLibraryWatM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryWatM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryWatM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryWatM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryWatM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryWatM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryWatM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryWatM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryWatM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryWatM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryWatM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryWatM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryWatM</module>
+
+        <module>../../games/GameInputLibraryWatM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryWatM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryWatM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryWatM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryWatM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryWatM</module>   
+        <module>../../games/GameConfigurationJavaLibraryWatM</module>
+
+        <module>../../games/GameIntermissionLibraryWatM</module>
+
+        <module>../../GroupLibraryWatM</module>
+
+        <module>../../input/NoSensorJavaLibraryWatM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryWatM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryWatM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryWatM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryWatM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryWatM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryWatM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryWatM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryWatM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryWatM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryWatM</module>
+        <module>../../input/MotionGestureJavaLibraryWatM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryWatM</module>
+
+        <module>../../games/GameInputPersistanceLibraryWatM</module>
+        <module>../../games/GameInputNoPersistanceLibraryWatM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryWatM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryWatM</module>
+        <module>../../input/NoGyroSensorJavaLibraryWatM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryWatM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryWatM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryWatM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryWatM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryWatM</module>
+        <module>../../media/sound/SoundJ2MELibraryWatM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryWatM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryWatM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryWatM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryWatM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryWatM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryWatM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryWatM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryWatM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryWatM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryWatM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryWatM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryWatM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryWatM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryWatM</module>
+        <module>../../games/GameResourceJavaLibraryWatM</module>
+        <module>../../games/GameSoundsJavaLibraryWatM</module>
+
+        <module>../../input/TouchInputLibraryWatP</module>
+
+        <module>../../media/MediaDataWatM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryWatM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryWatM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryWatM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryWatM</module>
+
+        <module>../../FullScreenNoneJavaLibraryWatM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryWatM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryWatM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryWatM</module>
+
+        <module>../../lib/TrigJ2MELibraryWatM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryWatM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryWatM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryWatM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryWatM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryWatM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryWatM</module>
+
+        <module>../GameNotificationJavaLibraryWatM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryWatM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryWatM</module>
+        <module>../SWTJavaLibraryWatM</module>
+        <module>../GameJ2MELibraryWatM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOWatM</module>
+        -->
+    
+    </modules>
+
+</project>
+

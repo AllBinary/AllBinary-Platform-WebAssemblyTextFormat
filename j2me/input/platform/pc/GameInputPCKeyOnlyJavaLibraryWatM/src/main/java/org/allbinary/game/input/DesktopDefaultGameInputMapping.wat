@@ -1,0 +1,361 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.input
+;; jclass DesktopDefaultGameInputMapping extends PersistentInputMapping
+(global $DesktopDefaultGameInputMapping__sinit (mut i64) (i64.const 0))
+(func $DesktopDefaultGameInputMapping__clinit (result i64)
+  (if (i64.ne (global.get $DesktopDefaultGameInputMapping__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $DesktopDefaultGameInputMapping__sinit (i64.const 1))
+  (drop (call $PersistentInputMapping__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DesktopDefaultGameInputMapping__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DesktopDefaultGameInputMapping__init_0 (param $this i64) (result i64)
+  (local $l_inputToGameKeyMapping i64)
+  (local $l_pcKeyFactory i64)
+  (local $l_gameKeyFactory i64)
+  (drop (call $PersistentInputMapping__init_1 (local.get $this) (call $jgetf_DEFAULT_INPUT_MAPPING_RECORD_ID (call $GamePersistanceStrings__s_getInstance_0))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $DesktopDefaultGameInputMapping__initFields (local.get $this)))
+  (local.set $l_inputToGameKeyMapping (call $jm_getInputMapping_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_pcKeyFactory (call $PCKeyFactory__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_gameKeyFactory (call $GameKeyFactory__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_FIRE (local.get $l_gameKeyFactory)) (call $jgetf_ENTER (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM1 (local.get $l_gameKeyFactory)) (call $jgetf_FOUR (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM1 (local.get $l_gameKeyFactory)) (call $jgetf__P (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM1 (local.get $l_gameKeyFactory)) (call $jgetf_p (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_UP (local.get $l_gameKeyFactory)) (call $jgetf_DPAD_UP (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_DOWN (local.get $l_gameKeyFactory)) (call $jgetf_DPAD_DOWN (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_LEFT (local.get $l_gameKeyFactory)) (call $jgetf_DPAD_LEFT (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_RIGHT (local.get $l_gameKeyFactory)) (call $jgetf_DPAD_RIGHT (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM1 (local.get $l_gameKeyFactory)) (call $jgetf_FIVE (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM7 (local.get $l_gameKeyFactory)) (call $jgetf__Y (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM9 (local.get $l_gameKeyFactory)) (call $jgetf__I (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_UP (local.get $l_gameKeyFactory)) (call $jgetf__U (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_LEFT (local.get $l_gameKeyFactory)) (call $jgetf__H (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_RIGHT (local.get $l_gameKeyFactory)) (call $jgetf__J (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_DOWN (local.get $l_gameKeyFactory)) (call $jgetf__N (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM5 (local.get $l_gameKeyFactory)) (call $jgetf__M (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM7 (local.get $l_gameKeyFactory)) (call $jgetf_y (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM9 (local.get $l_gameKeyFactory)) (call $jgetf_i (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_UP (local.get $l_gameKeyFactory)) (call $jgetf_u (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_LEFT (local.get $l_gameKeyFactory)) (call $jgetf_h (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_RIGHT (local.get $l_gameKeyFactory)) (call $jgetf_j (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_DOWN (local.get $l_gameKeyFactory)) (call $jgetf_n (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM5 (local.get $l_gameKeyFactory)) (call $jgetf_m (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM7 (local.get $l_gameKeyFactory)) (call $jgetf__Q (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM9 (local.get $l_gameKeyFactory)) (call $jgetf__E (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_UP (local.get $l_gameKeyFactory)) (call $jgetf__W (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_LEFT (local.get $l_gameKeyFactory)) (call $jgetf__A (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_RIGHT (local.get $l_gameKeyFactory)) (call $jgetf__D (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_DOWN (local.get $l_gameKeyFactory)) (call $jgetf__S (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM5 (local.get $l_gameKeyFactory)) (call $jgetf__X (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM7 (local.get $l_gameKeyFactory)) (call $jgetf_q (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM9 (local.get $l_gameKeyFactory)) (call $jgetf_e (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_UP (local.get $l_gameKeyFactory)) (call $jgetf_w (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_LEFT (local.get $l_gameKeyFactory)) (call $jgetf_a (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_RIGHT (local.get $l_gameKeyFactory)) (call $jgetf_d (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_DOWN (local.get $l_gameKeyFactory)) (call $jgetf_s (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM5 (local.get $l_gameKeyFactory)) (call $jgetf_x (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM3 (local.get $l_gameKeyFactory)) (call $jgetf_THREE (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM0 (local.get $l_gameKeyFactory)) (call $jgetf_ZERO (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM0 (local.get $l_gameKeyFactory)) (call $jgetf_ONE (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_NUM0 (local.get $l_gameKeyFactory)) (call $jgetf_SPACE (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_POUND (local.get $l_gameKeyFactory)) (call $jgetf_DEL (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_POUND (local.get $l_gameKeyFactory)) (call $jgetf_TWO (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_STAR (local.get $l_gameKeyFactory)) (call $jgetf_ESCAPE (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_KEY_STAR (local.get $l_gameKeyFactory)) (call $jgetf_STAR (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_LEVEL_DOWN (local.get $l_gameKeyFactory)) (call $jgetf_COMMA (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_add_2__hUU (local.get $l_inputToGameKeyMapping) (call $jgetf_LEVEL_UP (local.get $l_gameKeyFactory)) (call $jgetf_PERIOD (local.get $l_pcKeyFactory))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DesktopDefaultGameInputMapping__new_0 (result i64)
+  (local $this i64)
+  (drop (call $DesktopDefaultGameInputMapping__clinit))
+  (local.set $this (call $jnew (global.get $jcid_DesktopDefaultGameInputMapping) (global.get $jsize_DesktopDefaultGameInputMapping)))
+  (drop (call $DesktopDefaultGameInputMapping__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+

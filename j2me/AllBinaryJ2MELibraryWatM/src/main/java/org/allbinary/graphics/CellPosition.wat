@@ -1,0 +1,152 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.graphics
+;; jclass CellPosition extends V
+;; jfield CellPosition id column row
+(global $CellPosition__sinit (mut i64) (i64.const 0))
+(func $CellPosition__clinit (result i64)
+  (if (i64.ne (global.get $CellPosition__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $CellPosition__sinit (i64.const 1))
+  (drop (call $V__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CellPosition__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CellPosition__init_4 (param $this i64) (param $p_column i64) (param $p_row i64) (param $p_columns i64) (param $p_rows i64) (result i64)
+  (local $l_column i64)
+  (local $l_row i64)
+  (local $l_columns i64)
+  (local $l_rows i64)
+  (local.set $l_column (local.get $p_column))
+  (local.set $l_row (local.get $p_row))
+  (local.set $l_columns (local.get $p_columns))
+  (local.set $l_rows (local.get $p_rows))
+  (drop (call $V__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $CellPosition__initFields (local.get $this)))
+  (drop (call $CellPosition__uset_column (local.get $this) (local.get $l_column)))
+  (drop (call $CellPosition__uset_row (local.get $this) (local.get $l_row)))
+  (drop (call $CellPosition__uset_id (local.get $this) (call $ji (i64.add (call $ji (i64.mul (local.get $l_row) (local.get $l_columns))) (local.get $l_column)))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CellPosition__new_4 (param $p_column i64) (param $p_row i64) (param $p_columns i64) (param $p_rows i64) (result i64)
+  (local $this i64)
+  (drop (call $CellPosition__clinit))
+  (local.set $this (call $jnew (global.get $jcid_CellPosition) (global.get $jsize_CellPosition)))
+  (drop (call $CellPosition__init_4 (local.get $this) (local.get $p_column) (local.get $p_row) (local.get $p_columns) (local.get $p_rows)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $CellPosition__m_getColumn_0 (param $this i64) (result i64)
+  (return (call $CellPosition__uget_column (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CellPosition__m_getRow_0 (param $this i64) (result i64)
+  (return (call $CellPosition__uget_row (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CellPosition__m_toString_0 (param $this i64) (result i64)
+  (return (call $CellPosition__s_toStringColRow_2__hII (call $jm_getColumn_0 (local.get $this)) (call $jm_getRow_0 (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CellPosition__s_toStringCellPosition_1__pO (param $p_basicGeographicMapCellPosition i64) (result i64)
+  (local $l_basicGeographicMapCellPosition i64)
+  (drop (call $CellPosition__clinit))
+  (local.set $l_basicGeographicMapCellPosition (local.get $p_basicGeographicMapCellPosition))
+  (return (call $CellPosition__s_toStringColRow_2__hII (call $jm_getColumn_0 (local.get $l_basicGeographicMapCellPosition)) (call $jm_getRow_0 (local.get $l_basicGeographicMapCellPosition))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CellPosition__s_toStringColRow_2__pII (param $p_i_column i64) (param $p_i_row i64) (result i64)
+  (local $l_i_column i64)
+  (local $l_i_row i64)
+  (local $l_stringBuffer i64)
+  (local $l_commonSeps i64)
+  (drop (call $CellPosition__clinit))
+  (local.set $l_i_column (local.get $p_i_column))
+  (local.set $l_i_row (local.get $p_i_row))
+  (local.set $l_stringBuffer (call $StringMaker__new_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_commonSeps (call $CommonSeps__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_PARENTHESIS_OPEN (local.get $l_commonSeps))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_appendint_1__hI (local.get $l_stringBuffer) (local.get $l_i_column)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_COMMA (local.get $l_commonSeps))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_appendint_1__hI (local.get $l_stringBuffer) (local.get $l_i_row)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_PARENTHESIS_CLOSE (local.get $l_commonSeps))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $jm_toString_0 (local.get $l_stringBuffer)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $CellPosition__m_getId_0 (param $this i64) (result i64)
+  (return (call $CellPosition__uget_id (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

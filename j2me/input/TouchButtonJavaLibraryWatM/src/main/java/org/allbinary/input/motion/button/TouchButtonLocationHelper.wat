@@ -1,0 +1,213 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.input.motion.button
+;; jclass TouchButtonLocationHelper extends Object
+;; jfield TouchButtonLocationHelper totalColumns totalRows columnsRemainder rowsRemainder columnsRemainderHalf rowsRemainderHalf
+(global $TouchButtonLocationHelper__sinit (mut i64) (i64.const 0))
+(func $TouchButtonLocationHelper__clinit (result i64)
+  (if (i64.ne (global.get $TouchButtonLocationHelper__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $TouchButtonLocationHelper__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__init_0 (param $this i64) (result i64)
+  (local $l_buttonSize i64)
+  (local $l_displayInfo i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $TouchButtonLocationHelper__initFields (local.get $this)))
+  (local.set $l_buttonSize (call $jgetf_STANDARD_BUTTON_SIZE (call $CommonButtons__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_displayInfo (call $DisplayInfoSingleton__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $TouchButtonLocationHelper__uset_totalColumns (local.get $this) (call $Math__s_roundFloat_1 (call $jd2f (call $jd (f64.div (call $jf (call $jd2f (call $jl2d (call $jm_getLastWidth_0 (local.get $l_displayInfo))))) (call $jf (call $jd2f (call $jl2d (local.get $l_buttonSize))))))))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $TouchButtonLocationHelper__uset_totalRows (local.get $this) (call $Math__s_roundFloat_1 (call $jd2f (call $jd (f64.div (call $jf (call $jd2f (call $jl2d (call $jm_getLastHeight_0 (local.get $l_displayInfo))))) (call $jf (call $jd2f (call $jl2d (local.get $l_buttonSize))))))))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $TouchButtonLocationHelper__uset_columnsRemainder (local.get $this) (call $jirem (call $jm_getLastWidth_0 (local.get $l_displayInfo)) (local.get $l_buttonSize))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $TouchButtonLocationHelper__uset_columnsRemainderHalf (local.get $this) (call $jishr (call $TouchButtonLocationHelper__uget_columnsRemainder (local.get $this)) (i64.const 1))))
+  (drop (call $TouchButtonLocationHelper__uset_rowsRemainder (local.get $this) (call $jirem (call $jm_getLastHeight_0 (local.get $l_displayInfo)) (local.get $l_buttonSize))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $TouchButtonLocationHelper__uset_rowsRemainderHalf (local.get $this) (call $jishr (call $TouchButtonLocationHelper__uget_rowsRemainder (local.get $this)) (i64.const 1))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__new_0 (result i64)
+  (local $this i64)
+  (drop (call $TouchButtonLocationHelper__clinit))
+  (local.set $this (call $jnew (global.get $jcid_TouchButtonLocationHelper) (global.get $jsize_TouchButtonLocationHelper)))
+  (drop (call $TouchButtonLocationHelper__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__m_getTotalColumns_0 (param $this i64) (result i64)
+  (return (call $TouchButtonLocationHelper__uget_totalColumns (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__m_getTotalRows_0 (param $this i64) (result i64)
+  (return (call $TouchButtonLocationHelper__uget_totalRows (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__m_getColumnsRemainder_0 (param $this i64) (result i64)
+  (return (call $TouchButtonLocationHelper__uget_columnsRemainder (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__m_getRowsRemainder_0 (param $this i64) (result i64)
+  (return (call $TouchButtonLocationHelper__uget_rowsRemainder (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__m_getColumnsRemainderHalf_0 (param $this i64) (result i64)
+  (return (call $TouchButtonLocationHelper__uget_columnsRemainderHalf (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__m_getRowsRemainderHalf_0 (param $this i64) (result i64)
+  (return (call $TouchButtonLocationHelper__uget_rowsRemainderHalf (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $TouchButtonLocationHelper__m_toString_0 (param $this i64) (result i64)
+  (local $l_stringBuffer i64)
+  (local.set $l_stringBuffer (call $StringMaker__new_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "totalColumns: "))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_appendint_1__hI (local.get $l_stringBuffer) (call $TouchButtonLocationHelper__uget_totalColumns (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit " totalRows: "))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_appendint_1__hI (local.get $l_stringBuffer) (call $TouchButtonLocationHelper__uget_totalRows (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit " columnsRemainder: "))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_appendint_1__hI (local.get $l_stringBuffer) (call $TouchButtonLocationHelper__uget_columnsRemainder (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit " rowsRemainder: "))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_appendint_1__hI (local.get $l_stringBuffer) (call $TouchButtonLocationHelper__uget_rowsRemainder (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit " columnsRemainderHalf: "))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_appendint_1__hI (local.get $l_stringBuffer) (call $TouchButtonLocationHelper__uget_columnsRemainderHalf (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit " rowsRemainderHalf: "))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_appendint_1__hI (local.get $l_stringBuffer) (call $TouchButtonLocationHelper__uget_rowsRemainderHalf (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $jm_toString_0 (local.get $l_stringBuffer)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

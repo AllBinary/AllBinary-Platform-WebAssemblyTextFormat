@@ -1,0 +1,121 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.system.security.licensing
+;; jclass AbeNoLicense extends Object implements AbeLicenseInterface
+;; jfield AbeNoLicense serverVector
+(global $AbeNoLicense__sinit (mut i64) (i64.const 0))
+(global $AbeNoLicense__sv_abeNoLicense (mut i64) (i64.const 0))
+(func $AbeNoLicense__sget_abeNoLicense (result i64)
+  (drop (call $AbeNoLicense__clinit))
+  (return (global.get $AbeNoLicense__sv_abeNoLicense))
+  (i64.const 0)
+)
+(func $AbeNoLicense__sset_abeNoLicense (param $v i64) (result i64)
+  (drop (call $AbeNoLicense__clinit))
+  (global.set $AbeNoLicense__sv_abeNoLicense (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $AbeNoLicense__clinit (result i64)
+  (if (i64.ne (global.get $AbeNoLicense__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $AbeNoLicense__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $AbeNoLicense__sv_abeNoLicense (call $AbeNoLicense__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__initFields (param $this i64) (result i64)
+  (drop (call $AbeNoLicense__uset_serverVector (local.get $this) (call $BasicArrayListD__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AbeNoLicense__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__new_0 (result i64)
+  (local $this i64)
+  (drop (call $AbeNoLicense__clinit))
+  (local.set $this (call $jnew (global.get $jcid_AbeNoLicense) (global.get $jsize_AbeNoLicense)))
+  (drop (call $AbeNoLicense__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $AbeNoLicense__s_getInstance_0 (result i64)
+  (drop (call $AbeNoLicense__clinit))
+  (return (call $AbeNoLicense__sget_abeNoLicense))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__m_hasKey_0 (param $this i64) (result i64)
+  (return (i64.const 0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__m_getKey_1__pS (param $this i64) (param $p_keyName i64) (result i64)
+  (local $l_keyName i64)
+  (local.set $l_keyName (local.get $p_keyName))
+  (return (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__m_getLicenseId_0 (param $this i64) (result i64)
+  (return (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__m_getSpecial_0 (param $this i64) (result i64)
+  (return (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__m_getServers_0 (param $this i64) (result i64)
+  (return (call $AbeNoLicense__uget_serverVector (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__m_isValid_0 (param $this i64) (result i64)
+  (return (i64.const 0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AbeNoLicense__m_getLicenseType_0 (param $this i64) (result i64)
+  (return (call $jgetf_UNKNOWN (call $LicenseTypeFactory__s_getInstance_0)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

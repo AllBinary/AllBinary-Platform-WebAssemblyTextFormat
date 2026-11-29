@@ -1,0 +1,43 @@
+;; Generated Code Do Not Modify
+;; jpackage org.osgi.framework
+;; jclass BundleException extends Exception
+(global $BundleException__sinit (mut i64) (i64.const 0))
+(func $BundleException__clinit (result i64)
+  (if (i64.ne (global.get $BundleException__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $BundleException__sinit (i64.const 1))
+  (drop (call $Exception__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BundleException__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BundleException__init_0 (param $this i64) (result i64)
+  (drop (call $Exception__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $BundleException__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $BundleException__new_0 (result i64)
+  (local $this i64)
+  (drop (call $BundleException__clinit))
+  (local.set $this (call $jnew (global.get $jcid_BundleException) (global.get $jsize_BundleException)))
+  (drop (call $BundleException__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+

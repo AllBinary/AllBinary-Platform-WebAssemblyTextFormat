@@ -1,0 +1,188 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.graphics.paint
+;; jclass SimpleTextPaintable extends Paintable implements UpdateMyFontInterface
+;; jfield SimpleTextPaintable displayInfoSingleton updateMyFontProcessor myFontProcessor text basicColor topScoresWidth fontHeight anchor
+(global $SimpleTextPaintable__sinit (mut i64) (i64.const 0))
+(func $SimpleTextPaintable__clinit (result i64)
+  (if (i64.ne (global.get $SimpleTextPaintable__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $SimpleTextPaintable__sinit (i64.const 1))
+  (drop (call $Paintable__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimpleTextPaintable__initFields (param $this i64) (result i64)
+  (drop (call $SimpleTextPaintable__uset_displayInfoSingleton (local.get $this) (call $DisplayInfoSingleton__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimpleTextPaintable__uset_updateMyFontProcessor (local.get $this) (call $UpdateMyFontProcessor__new_1 (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimpleTextPaintable__uset_myFontProcessor (local.get $this) (call $SimpleTextPaintable__uget_updateMyFontProcessor (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimpleTextPaintable__uset_topScoresWidth (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimpleTextPaintable__uset_fontHeight (local.get $this) (i64.const 0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimpleTextPaintable__uset_anchor (local.get $this) (call $Anchor__sget_TOP_LEFT)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimpleTextPaintable__init_2 (param $this i64) (param $p_text i64) (param $p_basicColor i64) (result i64)
+  (local $l_text i64)
+  (local $l_basicColor i64)
+  (local.set $l_text (local.get $p_text))
+  (local.set $l_basicColor (local.get $p_basicColor))
+  (drop (call $Paintable__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimpleTextPaintable__initFields (local.get $this)))
+  (drop (call $SimpleTextPaintable__uset_text (local.get $this) (local.get $l_text)))
+  (drop (call $SimpleTextPaintable__uset_basicColor (local.get $this) (local.get $l_basicColor)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimpleTextPaintable__new_2 (param $p_text i64) (param $p_basicColor i64) (result i64)
+  (local $this i64)
+  (drop (call $SimpleTextPaintable__clinit))
+  (local.set $this (call $jnew (global.get $jcid_SimpleTextPaintable) (global.get $jsize_SimpleTextPaintable)))
+  (drop (call $SimpleTextPaintable__init_2 (local.get $this) (local.get $p_text) (local.get $p_basicColor)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $SimpleTextPaintable__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+  (local $l_graphics i64)
+  (local $l_font i64)
+  (local.set $l_graphics (local.get $p_graphics))
+  (local.set $l_font (call $jm_getFont_0 (local.get $l_graphics)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimpleTextPaintable__uset_topScoresWidth (local.get $this) (call $jishr (call $jm_stringWidth_1__hS (local.get $l_font) (call $SimpleTextPaintable__uget_text (local.get $this))) (i64.const 1))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimpleTextPaintable__uset_fontHeight (local.get $this) (call $jm_getHeight_0 (local.get $l_font))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $SimpleTextPaintable__uset_myFontProcessor (local.get $this) (call $MyFontProcessor__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimpleTextPaintable__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+  (local $l_graphics i64)
+  (local $l_width i64)
+  (local.set $l_graphics (local.get $p_graphics))
+  (drop (call $jm_process_1__hO (call $SimpleTextPaintable__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_width (call $jr_aget (call $jm_getLast_0 (call $SimpleTextPaintable__uget_displayInfoSingleton (local.get $this))) (call $jgetf_WIDTH (call $SimpleTextPaintable__uget_displayInfoSingleton (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_setColor_1__hI (local.get $l_graphics) (call $jm_intValue_0 (call $jm_getBasicColorP_0 (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_drawString_4__hSIII (local.get $l_graphics) (call $SimpleTextPaintable__uget_text (local.get $this)) (call $ji (i64.sub (call $jishr (local.get $l_width) (i64.const 1)) (call $SimpleTextPaintable__uget_topScoresWidth (local.get $this)))) (call $SimpleTextPaintable__uget_fontHeight (local.get $this)) (call $SimpleTextPaintable__uget_anchor (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimpleTextPaintable__m_setBasicColorP_1__pO (param $this i64) (param $p_basicColor i64) (result i64)
+  (local $l_basicColor i64)
+  (local.set $l_basicColor (local.get $p_basicColor))
+  (drop (call $SimpleTextPaintable__uset_basicColor (local.get $this) (local.get $l_basicColor)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimpleTextPaintable__m_getBasicColorP_0 (param $this i64) (result i64)
+  (return (call $SimpleTextPaintable__uget_basicColor (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimpleTextPaintable__m_setText_1__pS (param $this i64) (param $p_text i64) (result i64)
+  (local $l_text i64)
+  (local.set $l_text (local.get $p_text))
+  (drop (call $SimpleTextPaintable__uset_text (local.get $this) (local.get $l_text)))
+  (drop (call $SimpleTextPaintable__uset_myFontProcessor (local.get $this) (call $SimpleTextPaintable__uget_updateMyFontProcessor (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $SimpleTextPaintable__m_getText_0 (param $this i64) (result i64)
+  (return (call $SimpleTextPaintable__uget_text (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

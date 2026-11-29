@@ -1,0 +1,446 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage tags
+;; jclass ValidationTransformTag extends TransformTag
+;; jfield ValidationTransformTag logUtil xslFile logic
+(global $ValidationTransformTag__sinit (mut i64) (i64.const 0))
+(func $ValidationTransformTag__clinit (result i64)
+  (if (i64.ne (global.get $ValidationTransformTag__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ValidationTransformTag__sinit (i64.const 1))
+  (drop (call $TransformTag__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ValidationTransformTag__initFields (param $this i64) (result i64)
+  (drop (call $ValidationTransformTag__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ValidationTransformTag__init_0 (param $this i64) (result i64)
+  (drop (call $TransformTag__init_1 (local.get $this) (call $ValidatedViewHelperFactory__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ValidationTransformTag__initFields (local.get $this)))
+  (drop (call $ValidationTransformTag__uset_logic (local.get $this) (i64.const 1)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ValidationTransformTag__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ValidationTransformTag__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ValidationTransformTag) (global.get $jsize_ValidationTransformTag)))
+  (drop (call $ValidationTransformTag__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ValidationTransformTag__m_setXsl_1__pS (param $this i64) (param $p_value i64) (result i64)
+  (local $l_value i64)
+  (local.set $l_value (local.get $p_value))
+  (drop (call $ValidationTransformTag__uset_xslFile (local.get $this) (local.get $l_value)))
+  (drop (call $jm_setTemplateFile_1__hS (local.get $this) (call $ValidationTransformTag__uget_xslFile (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ValidationTransformTag__m_setLogic_1__pZ (param $this i64) (param $p_logic i64) (result i64)
+  (local $l_logic i64)
+  (local.set $l_logic (local.get $p_logic))
+  (drop (call $ValidationTransformTag__uset_logic (local.get $this) (local.get $l_logic)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ValidationTransformTag__m_isValid_0 (param $this i64) (result i64)
+  (local $l_helperClass i64)
+  (local $l_method i64)
+  (local $l_result i64)
+  (local $l_e i64)
+  (block $b0
+    (loop $c1
+      (local.set $l_helperClass (call $jr_classNameOf (call $jm_getHelper_0 (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_method (call $jm_getMethod_2__hSN (local.get $l_helperClass) (call $jgetf_IS_VALID (call $ValidationTransformTag__uget_commonStrings (local.get $this))) (i64.const 0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_result (call $jm_invoke_2__hUN (local.get $l_method) (call $jm_getHelper_0 (local.get $this)) (i64.const 0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (return (call $jm_booleanValue_0 (local.get $l_result)))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_SQLTAGSERROR (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_put_4__hSOSU (call $ValidationTransformTag__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ValidationTransformTag__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_IS_VALID (call $ValidationTransformTag__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+      (drop (call $jthrow (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ValidationTransformTag__m_validationInfo_0 (param $this i64) (result i64)
+  (local $l_addressHelperClass i64)
+  (local $l_method i64)
+  (local $l_result i64)
+  (local $l_e i64)
+  (block $b0
+    (loop $c1
+      (local.set $l_addressHelperClass (call $jr_classNameOf (call $jm_getHelper_0 (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_method (call $jm_getMethod_2__hSN (local.get $l_addressHelperClass) (call $jr_str (jlit "validationInfo")) (i64.const 0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_result (call $jm_invoke_2__hUN (local.get $l_method) (call $jm_getHelper_0 (local.get $this)) (i64.const 0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (return (local.get $l_result))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_SQLTAGSERROR (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_put_4__hSOSU (call $ValidationTransformTag__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ValidationTransformTag__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "validationInfo()")) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+      (drop (call $jthrow (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ValidationTransformTag__m_doStartTag_0 (param $this i64) (result i64)
+  (local $l_stringBuffer i64)
+  (local $l_request i64)
+  (local $l_e i64)
+  (block $b0
+    (loop $c1
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_JSPTAG (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (local.set $l_stringBuffer (call $StringMaker__new_0))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (local.set $l_request (call $jm_getRequest_0 (call $ValidationTransformTag__uget_pageContext (local.get $this))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "ValidationViewTag Start For: "))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_getName_0 (local.get $this))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "\u{a}View FIle: "))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hU (local.get $l_stringBuffer) (call $jm_getObjectFile_0 (local.get $this))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "\u{a}Request URI: "))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hU (local.get $l_stringBuffer) (call $jm_getRequestURI_0 (local.get $l_request))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_putF_3__hSOS (call $ValidationTransformTag__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_DO_START_TAG (call $ValidationTransformTag__uget_tagStrings (local.get $this)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (drop (call $jm_setHelper_0 (local.get $this)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jm_isValid_0 (local.get $this)))
+        (then
+          (drop (call $TransformTag__m_doStartTag_0 (local.get $this)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_JSPTAG (call $LogConfigTypeFactory__s_getInstance_0))))
+            (then
+              (local.set $l_stringBuffer (call $StringMaker__new_0))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "View File: "))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hU (local.get $l_stringBuffer) (call $jm_getObjectFile_0 (local.get $this))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "\u{a}Logic includes body if true="))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_appendboolean_1__hZ (local.get $l_stringBuffer) (call $ValidationTransformTag__uget_logic (local.get $this))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_putF_3__hSOS (call $ValidationTransformTag__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_DO_START_TAG (call $ValidationTransformTag__uget_tagStrings (local.get $this)))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+            )
+          )
+          (if (call $jt (call $ValidationTransformTag__uget_logic (local.get $this)))
+            (then
+              (return (call $ValidationTransformTag__uget_EVAL_BODY_INCLUDE (local.get $this)))
+            )
+            (else
+              (return (call $ValidationTransformTag__uget_SKIP_BODY (local.get $this)))
+            )
+          )
+        )
+        (else
+          (drop (call $jm_print_1 (call $jm_getOut_0 (call $ValidationTransformTag__uget_pageContext (local.get $this))) (call $jr_strOf (call $jm_validationInfo_0 (local.get $this)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_JSPTAG (call $LogConfigTypeFactory__s_getInstance_0))))
+            (then
+              (local.set $l_stringBuffer (call $StringMaker__new_0))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "View File: "))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hU (local.get $l_stringBuffer) (call $jm_getObjectFile_0 (local.get $this))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "\u{a}isValid()=false"))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_str (jlit "\u{a}Logic skips body if true="))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_appendboolean_1__hZ (local.get $l_stringBuffer) (call $ValidationTransformTag__uget_logic (local.get $this))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_putF_3__hSOS (call $ValidationTransformTag__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_DO_START_TAG (call $ValidationTransformTag__uget_tagStrings (local.get $this)))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+            )
+          )
+          (if (call $jt (call $ValidationTransformTag__uget_logic (local.get $this)))
+            (then
+              (return (call $ValidationTransformTag__uget_SKIP_BODY (local.get $this)))
+            )
+            (else
+              (return (call $ValidationTransformTag__uget_EVAL_BODY_INCLUDE (local.get $this)))
+            )
+          )
+        )
+      )
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_LicensingException))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (drop (call $AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU (call $ValidationTransformTag__uget_pageContext (local.get $this)) (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (return (call $ValidationTransformTag__uget_SKIP_BODY (local.get $this)))
+    )
+    (else
+      (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+        (then
+          (local.set $l_e (global.get $jexc))
+          (global.set $jexc (i64.const 0))
+          (drop (call $AbResponseHandler__s_sendJspTagRedirect_2__hUU (call $ValidationTransformTag__uget_pageContext (local.get $this)) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (return (call $ValidationTransformTag__uget_SKIP_BODY (local.get $this)))
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ValidationTransformTag__m_doEndTag_0 (param $this i64) (result i64)
+  (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_JSPTAG (call $LogConfigTypeFactory__s_getInstance_0))))
+    (then
+      (drop (call $jm_putF_3__hSOS (call $ValidationTransformTag__uget_logUtil (local.get $this)) (call $jr_str (jlit "Tag Ended")) (local.get $this) (call $jr_str (jlit "doEndTag"))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (drop (call $ValidationTransformTag__uset_logic (local.get $this) (i64.const 1)))
+  (return (call $TransformTag__m_doEndTag_0 (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

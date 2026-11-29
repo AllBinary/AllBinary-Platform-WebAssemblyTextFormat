@@ -1,0 +1,220 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.media.image
+;; jclass ImageCopyUtil extends Object
+;; jfield ImageCopyUtil logUtil imageCreationUtil anchor
+(global $ImageCopyUtil__sinit (mut i64) (i64.const 0))
+(global $ImageCopyUtil__sv_instance (mut i64) (i64.const 0))
+(func $ImageCopyUtil__sget_instance (result i64)
+  (drop (call $ImageCopyUtil__clinit))
+  (return (global.get $ImageCopyUtil__sv_instance))
+  (i64.const 0)
+)
+(func $ImageCopyUtil__sset_instance (param $v i64) (result i64)
+  (drop (call $ImageCopyUtil__clinit))
+  (global.set $ImageCopyUtil__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $ImageCopyUtil__clinit (result i64)
+  (if (i64.ne (global.get $ImageCopyUtil__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ImageCopyUtil__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $ImageCopyUtil__sv_instance (call $ImageCopyUtil__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCopyUtil__initFields (param $this i64) (result i64)
+  (drop (call $ImageCopyUtil__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ImageCopyUtil__uset_imageCreationUtil (local.get $this) (call $ImageCreationUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ImageCopyUtil__uset_anchor (local.get $this) (call $Anchor__sget_TOP_LEFT)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCopyUtil__s_getInstance_0 (result i64)
+  (drop (call $ImageCopyUtil__clinit))
+  (return (call $ImageCopyUtil__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCopyUtil__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ImageCopyUtil__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCopyUtil__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ImageCopyUtil__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ImageCopyUtil) (global.get $jsize_ImageCopyUtil)))
+  (drop (call $ImageCopyUtil__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ImageCopyUtil__m_createImageForRotation_1__pO (param $this i64) (param $p_originalImage i64) (result i64)
+  (local $l_originalImage i64)
+  (local.set $l_originalImage (local.get $p_originalImage))
+  (return (call $jm_createImage_1__hO (local.get $this) (local.get $l_originalImage)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCopyUtil__m_createImage_1__pO (param $this i64) (param $p_originalImage i64) (result i64)
+  (local $l_originalImage i64)
+  (local $l_image i64)
+  (local.set $l_originalImage (local.get $p_originalImage))
+  (local.set $l_image (call $jm_getInstance_2__hII (call $ImageCopyUtil__uget_imageCreationUtil (local.get $this)) (call $jm_getWidth_0 (local.get $l_originalImage)) (call $jm_getHeight_0 (local.get $l_originalImage))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jm_isMutable_0 (local.get $l_image)))
+    (then
+      (drop (call $jm_drawImage_4__hOIII (call $jm_getGraphics_0 (local.get $l_image)) (local.get $l_originalImage) (i64.const 0) (i64.const 0) (call $ImageCopyUtil__uget_anchor (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (return (local.get $l_image))
+    )
+    (else
+      (drop (call $jthrow (call $Exception__new_1 (call $jr_str (jlit "Not Mutable")))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageCopyUtil__m_createImageScale_3__pODZ (param $this i64) (param $p_originalImage i64) (param $p_canvasScale i64) (param $p_resize i64) (result i64)
+  (local $l_originalImage i64)
+  (local $l_canvasScale i64)
+  (local $l_resize i64)
+  (local $l_newWidth i64)
+  (local $l_newHeight i64)
+  (local $l_image i64)
+  (local $l_halfWidthDelta i64)
+  (local $l_halfHeightDelta i64)
+  (local $l_graphics i64)
+  (local.set $l_originalImage (local.get $p_originalImage))
+  (local.set $l_canvasScale (local.get $p_canvasScale))
+  (local.set $l_resize (local.get $p_resize))
+  (local.set $l_newWidth (call $jr_d2i (call $jd2f (call $jd (f64.mul (call $jf (call $jd2f (call $jl2d (call $jm_getWidth_0 (local.get $l_originalImage))))) (call $jf (local.get $l_canvasScale)))))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_newHeight (call $jr_d2i (call $jd2f (call $jd (f64.mul (call $jf (call $jd2f (call $jl2d (call $jm_getHeight_0 (local.get $l_originalImage))))) (call $jf (local.get $l_canvasScale)))))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (local.get $l_resize))
+    (then
+      (if (call $jt (call $jb (i64.lt_s (local.get $l_newWidth) (local.get $l_newHeight))))
+        (then
+          (local.set $l_newWidth (local.get $l_newHeight))
+        )
+      )
+      (if (call $jt (call $jb (i64.lt_s (local.get $l_newHeight) (local.get $l_newWidth))))
+        (then
+          (local.set $l_newHeight (local.get $l_newWidth))
+        )
+      )
+    )
+  )
+  (local.set $l_image (call $jm_getInstance_2__hII (call $ImageCopyUtil__uget_imageCreationUtil (local.get $this)) (local.get $l_newWidth) (local.get $l_newHeight)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jm_isMutable_0 (local.get $l_image)))
+    (then
+      (local.set $l_halfWidthDelta (call $jidiv (call $ji (i64.sub (local.get $l_newWidth) (call $jm_getWidth_0 (local.get $l_originalImage)))) (i64.const 2)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_halfHeightDelta (call $jidiv (call $ji (i64.sub (local.get $l_newHeight) (call $jm_getHeight_0 (local.get $l_originalImage)))) (i64.const 2)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_graphics (call $jm_getGraphics_0 (local.get $l_image)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jm_drawImage_4__hOIII (local.get $l_graphics) (local.get $l_originalImage) (local.get $l_halfWidthDelta) (local.get $l_halfHeightDelta) (call $ImageCopyUtil__uget_anchor (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (return (local.get $l_image))
+    )
+    (else
+      (drop (call $jthrow (call $Exception__new_1 (call $jr_str (jlit "Not Mutable")))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

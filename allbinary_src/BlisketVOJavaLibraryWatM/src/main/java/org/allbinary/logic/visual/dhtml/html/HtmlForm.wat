@@ -1,0 +1,212 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.visual.dhtml.html
+;; jclass HtmlForm extends Object
+;; jfield HtmlForm FORMBEGIN END FORMEND ACTION GET POST METHODS METHOD method action inputs
+(global $HtmlForm__sinit (mut i64) (i64.const 0))
+(func $HtmlForm__clinit (result i64)
+  (if (i64.ne (global.get $HtmlForm__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $HtmlForm__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $HtmlForm__initFields (param $this i64) (result i64)
+  (drop (call $HtmlForm__uset_FORMBEGIN (local.get $this) (call $jr_str (jlit "<form "))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $HtmlForm__uset_END (local.get $this) (call $jr_str (jlit ">"))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $HtmlForm__uset_FORMEND (local.get $this) (call $jr_str (jlit "</form>"))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $HtmlForm__uset_ACTION (local.get $this) (call $jr_str (jlit "ACTION=\""))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $HtmlForm__uset_GET (local.get $this) (call $jr_str (jlit "GET\""))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $HtmlForm__uset_POST (local.get $this) (call $jr_str (jlit "POST\""))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $HtmlForm__uset_METHODS (local.get $this) (call $jr_arrayWrap (array.new_fixed $I64Arr 2 (call $HtmlForm__uget_GET (local.get $this)) (call $HtmlForm__uget_POST (local.get $this))))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $HtmlForm__uset_METHOD (local.get $this) (call $jr_str (jlit "METHOD=\""))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $HtmlForm__init_1 (param $this i64) (param $p_action i64) (result i64)
+  (local $l_action i64)
+  (local.set $l_action (local.get $p_action))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $HtmlForm__initFields (local.get $this)))
+  (drop (call $HtmlForm__uset_action (local.get $this) (local.get $l_action)))
+  (drop (call $HtmlForm__uset_inputs (local.get $this) (call $BasicArrayListD__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $HtmlForm__new_1 (param $p_action i64) (result i64)
+  (local $this i64)
+  (drop (call $HtmlForm__clinit))
+  (local.set $this (call $jnew (global.get $jcid_HtmlForm) (global.get $jsize_HtmlForm)))
+  (drop (call $HtmlForm__init_1 (local.get $this) (local.get $p_action)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $HtmlForm__m_setPost_0 (param $this i64) (result i64)
+  (drop (call $HtmlForm__uset_method (local.get $this) (call $HtmlForm__uget_POST (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $HtmlForm__m_setGet_0 (param $this i64) (result i64)
+  (drop (call $HtmlForm__uset_method (local.get $this) (call $HtmlForm__uget_GET (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $HtmlForm__m_addInput_1__pO (param $this i64) (param $p_htmlInput i64) (result i64)
+  (local $l_htmlInput i64)
+  (local.set $l_htmlInput (local.get $p_htmlInput))
+  (drop (call $jm_add_1__hO (call $HtmlForm__uget_inputs (local.get $this)) (local.get $l_htmlInput)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $HtmlForm__m_addTable_1__pO (param $this i64) (param $p_htmlTable i64) (result i64)
+  (local $l_htmlTable i64)
+  (local.set $l_htmlTable (local.get $p_htmlTable))
+  (drop (call $jm_add_1__hO (call $HtmlForm__uget_inputs (local.get $this)) (local.get $l_htmlTable)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $HtmlForm__m_toString_0 (param $this i64) (result i64)
+  (local $l_stringUtil i64)
+  (local $l_result i64)
+  (local $l_inputArray i64)
+  (local $l_inputSize i64)
+  (local $l_i i64)
+  (local $jfirst_N69034 i32)
+  (local.set $l_stringUtil (call $StringUtil__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_result (call $jgetf_EMPTY_STRING (local.get $l_stringUtil)))
+  (local.set $l_inputArray (call $jm_toArray_0 (call $HtmlForm__uget_inputs (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_inputSize (call $jr_alen (local.get $l_inputArray)))
+  (local.set $l_result (call $HtmlForm__uget_FORMBEGIN (local.get $this)))
+  (local.set $l_result (call $jr_concat (local.get $l_result) (call $HtmlForm__uget_METHOD (local.get $this))))
+  (local.set $l_result (call $jr_concat (local.get $l_result) (call $HtmlForm__uget_method (local.get $this))))
+  (local.set $l_result (call $jr_concat (local.get $l_result) (call $jr_str (jlit "\" "))))
+  (local.set $l_result (call $jr_concat (local.get $l_result) (call $HtmlForm__uget_ACTION (local.get $this))))
+  (local.set $l_result (call $jr_concat (local.get $l_result) (call $HtmlForm__uget_action (local.get $this))))
+  (local.set $l_result (call $jr_concat (local.get $l_result) (call $jr_str (jlit "\" "))))
+  (local.set $l_result (call $jr_concat (local.get $l_result) (call $HtmlForm__uget_END (local.get $this))))
+  (local.set $l_i (i64.const 0))
+  (local.set $jfirst_N69034 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69034))
+        (then
+          (local.set $l_i (call $ji (i64.add (local.get $l_i) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69034 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_i) (local.get $l_inputSize)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_result (call $jr_concat (local.get $l_result) (call $jm_toString_0 (call $jr_aget (local.get $l_inputArray) (local.get $l_i)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_result (call $jr_concat (local.get $l_result) (call $jr_str (jlit " "))))
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_result (call $jr_concat (local.get $l_result) (call $HtmlForm__uget_FORMEND (local.get $this))))
+  (return (local.get $l_result))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

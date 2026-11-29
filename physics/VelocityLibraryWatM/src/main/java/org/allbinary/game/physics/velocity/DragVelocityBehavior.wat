@@ -1,0 +1,191 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.game.physics.velocity
+;; jclass DragVelocityBehavior extends VelocityBehaviorBase
+(global $DragVelocityBehavior__sinit (mut i64) (i64.const 0))
+(global $DragVelocityBehavior__sv_instance (mut i64) (i64.const 0))
+(func $DragVelocityBehavior__sget_instance (result i64)
+  (drop (call $DragVelocityBehavior__clinit))
+  (return (global.get $DragVelocityBehavior__sv_instance))
+  (i64.const 0)
+)
+(func $DragVelocityBehavior__sset_instance (param $v i64) (result i64)
+  (drop (call $DragVelocityBehavior__clinit))
+  (global.set $DragVelocityBehavior__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $DragVelocityBehavior__clinit (result i64)
+  (if (i64.ne (global.get $DragVelocityBehavior__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $DragVelocityBehavior__sinit (i64.const 1))
+  (drop (call $VelocityBehaviorBase__clinit))
+  (global.set $DragVelocityBehavior__sv_instance (call $DragVelocityBehavior__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DragVelocityBehavior__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DragVelocityBehavior__init_0 (param $this i64) (result i64)
+  (drop (call $VelocityBehaviorBase__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $DragVelocityBehavior__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $DragVelocityBehavior__new_0 (result i64)
+  (local $this i64)
+  (drop (call $DragVelocityBehavior__clinit))
+  (local.set $this (call $jnew (global.get $jcid_DragVelocityBehavior) (global.get $jsize_DragVelocityBehavior)))
+  (drop (call $DragVelocityBehavior__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $DragVelocityBehavior__m_reduce_3__pOII (param $this i64) (param $p_velocityProperties i64) (param $p_nominator i64) (param $p_denominator i64) (result i64)
+  (local $l_velocityProperties i64)
+  (local $l_nominator i64)
+  (local $l_denominator i64)
+  (local $l_basicDecimal i64)
+  (local.set $l_velocityProperties (local.get $p_velocityProperties))
+  (local.set $l_nominator (local.get $p_nominator))
+  (local.set $l_denominator (local.get $p_denominator))
+  (if (call $jt (call $jb (i64.ne (call $jm_getUnscaled_0 (call $jm_getVelocityXBasicDecimalP_0 (local.get $l_velocityProperties))) (i64.const 0))))
+    (then
+      (local.set $l_basicDecimal (call $jm_getVelocityXBasicDecimalP_0 (local.get $l_velocityProperties)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jm_multiplyint_1__hI (local.get $l_basicDecimal) (local.get $l_nominator)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jm_divideint_1__hI (local.get $l_basicDecimal) (local.get $l_denominator)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (if (call $jt (call $jb (i64.ne (call $jm_getUnscaled_0 (call $jm_getVelocityYBasicDecimalP_0 (local.get $l_velocityProperties))) (i64.const 0))))
+    (then
+      (local.set $l_basicDecimal (call $jm_getVelocityYBasicDecimalP_0 (local.get $l_velocityProperties)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jm_multiplyint_1__hI (local.get $l_basicDecimal) (local.get $l_nominator)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jm_divideint_1__hI (local.get $l_basicDecimal) (local.get $l_denominator)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DragVelocityBehavior__m_reduceX_3__pOII (param $this i64) (param $p_velocityProperties i64) (param $p_nominator i64) (param $p_denominator i64) (result i64)
+  (local $l_velocityProperties i64)
+  (local $l_nominator i64)
+  (local $l_denominator i64)
+  (local $l_basicDecimal i64)
+  (local.set $l_velocityProperties (local.get $p_velocityProperties))
+  (local.set $l_nominator (local.get $p_nominator))
+  (local.set $l_denominator (local.get $p_denominator))
+  (local.set $l_basicDecimal (call $jm_getVelocityXBasicDecimalP_0 (local.get $l_velocityProperties)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.ne (call $jm_getUnscaled_0 (local.get $l_basicDecimal)) (i64.const 0))))
+    (then
+      (drop (call $jm_multiplyint_1__hI (local.get $l_basicDecimal) (local.get $l_nominator)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jm_divideint_1__hI (local.get $l_basicDecimal) (local.get $l_denominator)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $DragVelocityBehavior__m_reduceY_3__pOII (param $this i64) (param $p_velocityProperties i64) (param $p_nominator i64) (param $p_denominator i64) (result i64)
+  (local $l_velocityProperties i64)
+  (local $l_nominator i64)
+  (local $l_denominator i64)
+  (local $l_basicDecimal i64)
+  (local.set $l_velocityProperties (local.get $p_velocityProperties))
+  (local.set $l_nominator (local.get $p_nominator))
+  (local.set $l_denominator (local.get $p_denominator))
+  (if (call $jt (call $jb (i64.ne (call $jm_getUnscaled_0 (call $jm_getVelocityYBasicDecimalP_0 (local.get $l_velocityProperties))) (i64.const 0))))
+    (then
+      (local.set $l_basicDecimal (call $jm_getVelocityYBasicDecimalP_0 (local.get $l_velocityProperties)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jm_multiplyint_1__hI (local.get $l_basicDecimal) (local.get $l_nominator)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jm_divideint_1__hI (local.get $l_basicDecimal) (local.get $l_denominator)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,192 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.thread
+;; jclass ThreadFactoryUtil extends Object
+;; jfield ThreadFactoryUtil logUtil
+(global $ThreadFactoryUtil__sinit (mut i64) (i64.const 0))
+(global $ThreadFactoryUtil__sv_instance (mut i64) (i64.const 0))
+(func $ThreadFactoryUtil__sget_instance (result i64)
+  (drop (call $ThreadFactoryUtil__clinit))
+  (return (global.get $ThreadFactoryUtil__sv_instance))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__sset_instance (param $v i64) (result i64)
+  (drop (call $ThreadFactoryUtil__clinit))
+  (global.set $ThreadFactoryUtil__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__clinit (result i64)
+  (if (i64.ne (global.get $ThreadFactoryUtil__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ThreadFactoryUtil__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $ThreadFactoryUtil__sv_instance (call $ThreadFactoryUtil__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__initFields (param $this i64) (result i64)
+  (drop (call $ThreadFactoryUtil__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $ThreadFactoryUtil__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ThreadFactoryUtil__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ThreadFactoryUtil) (global.get $jsize_ThreadFactoryUtil)))
+  (drop (call $ThreadFactoryUtil__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__s_getInstance_0 (result i64)
+  (drop (call $ThreadFactoryUtil__clinit))
+  (return (call $ThreadFactoryUtil__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO (param $this i64) (param $p_runnable i64) (result i64)
+  (local $l_runnable i64)
+  (local.set $l_runnable (local.get $p_runnable))
+  (return (call $jm_getInstanceType_2__hOI (local.get $this) (local.get $l_runnable) (call $jm_getType_0 (local.get $l_runnable))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__m_getInstanceForRunnable_1__pO (param $this i64) (param $p_runnable i64) (result i64)
+  (local $l_runnable i64)
+  (local.set $l_runnable (local.get $p_runnable))
+  (return (call $jm_getInstanceType_2__hOI (local.get $this) (local.get $l_runnable) (call $jm_getType_0 (local.get $l_runnable))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__m_getInstanceType_2__pOI (param $this i64) (param $p_runnable i64) (param $p_type i64) (result i64)
+  (local $l_runnable i64)
+  (local $l_type i64)
+  (local $l_commonStrings i64)
+  (local $l_demoGameSingleThreadStartRunnable i64)
+  (local $l_primaryThreadPool i64)
+  (local $l_thread i64)
+  (local.set $l_runnable (local.get $p_runnable))
+  (local.set $l_type (local.get $p_type))
+  (local.set $l_commonStrings (call $CommonStrings__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $J2MEUtil__s_isHTML_0))
+    (then
+      (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (local.get $l_type) (call $DemoCanvas__sget_TYPE)))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_type) (call $AllBinaryGameCanvas__sget_TYPE))))))))
+        (then
+          (local.set $l_demoGameSingleThreadStartRunnable (call $RunnableCanvasSingleThreadStartRunnable__new_1 (local.get $l_runnable)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_runnable)))) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (local.set $l_primaryThreadPool (call $PrimaryThreadPool__s_getInstance_0))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (drop (call $jm_runTask_1__hO (local.get $l_primaryThreadPool) (local.get $l_demoGameSingleThreadStartRunnable)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+        (else
+          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Using Pseudo Thread for Runnable under PlayN/HTML5: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_runnable)))) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (local.set $l_primaryThreadPool (call $PrimaryThreadPool__s_getInstance_0))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (drop (call $jm_runTask_1__hO (local.get $l_primaryThreadPool) (local.get $l_runnable)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+    )
+  )
+  (local.set $l_thread (call $Thread__new_2 (local.get $l_runnable) (call $jm_toString_0 (local.get $l_runnable))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_putF_3__hSOS (call $ThreadFactoryUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_thread)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_thread))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ThreadFactoryUtil__m_start_1__pO (param $this i64) (param $p_thread i64) (result i64)
+  (local $l_thread i64)
+  (local.set $l_thread (local.get $p_thread))
+  (drop (call $jm_start_0 (local.get $l_thread)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

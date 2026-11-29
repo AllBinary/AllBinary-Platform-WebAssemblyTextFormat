@@ -1,0 +1,43 @@
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.graphics.form.item
+;; jclass ImageItem extends Object
+(global $ImageItem__sinit (mut i64) (i64.const 0))
+(func $ImageItem__clinit (result i64)
+  (if (i64.ne (global.get $ImageItem__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ImageItem__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageItem__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageItem__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $ImageItem__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $ImageItem__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ImageItem__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ImageItem) (global.get $jsize_ImageItem)))
+  (drop (call $ImageItem__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+

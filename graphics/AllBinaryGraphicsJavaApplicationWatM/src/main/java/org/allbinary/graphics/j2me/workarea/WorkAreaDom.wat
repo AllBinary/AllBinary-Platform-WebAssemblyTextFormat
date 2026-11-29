@@ -1,0 +1,181 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.graphics.j2me.workarea
+;; jclass WorkAreaDom extends Object
+;; jfield WorkAreaDom name canvasNodeList
+(global $WorkAreaDom__sinit (mut i64) (i64.const 0))
+(global $WorkAreaDom__sv_WORKAREA (mut i64) (i64.const 0))
+(func $WorkAreaDom__sget_WORKAREA (result i64)
+  (drop (call $WorkAreaDom__clinit))
+  (return (global.get $WorkAreaDom__sv_WORKAREA))
+  (i64.const 0)
+)
+(func $WorkAreaDom__sset_WORKAREA (param $v i64) (result i64)
+  (drop (call $WorkAreaDom__clinit))
+  (global.set $WorkAreaDom__sv_WORKAREA (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(global $WorkAreaDom__sv_NAME (mut i64) (i64.const 0))
+(func $WorkAreaDom__sget_NAME (result i64)
+  (drop (call $WorkAreaDom__clinit))
+  (return (global.get $WorkAreaDom__sv_NAME))
+  (i64.const 0)
+)
+(func $WorkAreaDom__sset_NAME (param $v i64) (result i64)
+  (drop (call $WorkAreaDom__clinit))
+  (global.set $WorkAreaDom__sv_NAME (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(global $WorkAreaDom__sv_FRAMES (mut i64) (i64.const 0))
+(func $WorkAreaDom__sget_FRAMES (result i64)
+  (drop (call $WorkAreaDom__clinit))
+  (return (global.get $WorkAreaDom__sv_FRAMES))
+  (i64.const 0)
+)
+(func $WorkAreaDom__sset_FRAMES (param $v i64) (result i64)
+  (drop (call $WorkAreaDom__clinit))
+  (global.set $WorkAreaDom__sv_FRAMES (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $WorkAreaDom__clinit (result i64)
+  (if (i64.ne (global.get $WorkAreaDom__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $WorkAreaDom__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $WorkAreaDom__sv_WORKAREA (call $jr_str (jlit "workArea")))
+  (global.set $WorkAreaDom__sv_NAME (call $jr_str (jlit "name")))
+  (global.set $WorkAreaDom__sv_FRAMES (call $jr_str (jlit "frames")))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $WorkAreaDom__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $WorkAreaDom__init_1 (param $this i64) (param $p_document i64) (result i64)
+  (local $l_document i64)
+  (local $l_workAreaNodeList i64)
+  (local $l_numberOfworkAreas i64)
+  (local $l_numberOfNodes i64)
+  (local $l_nameNode i64)
+  (local $l_nameTextNode i64)
+  (local.set $l_document (local.get $p_document))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $WorkAreaDom__initFields (local.get $this)))
+  (local.set $l_workAreaNodeList (call $jm_getElementsByTagName_1__hS (local.get $l_document) (call $WorkAreaDom__uget_WORKAREA (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.ne (local.get $l_workAreaNodeList) (i64.const 0))))
+    (then
+      (local.set $l_numberOfworkAreas (call $jm_getLength_0 (local.get $l_workAreaNodeList)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (if (call $jt (call $jb (i64.eq (local.get $l_numberOfworkAreas) (i64.const 1))))
+        (then
+          (local.set $l_numberOfNodes (call $jm_getLength_0 (local.get $l_workAreaNodeList)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (local.set $l_nameNode (call $jm_searchNodeList_2__hSU (call $DomHelper__s_getInstance_0) (call $WorkAreaDom__uget_NAME (local.get $this)) (call $jm_getChildNodes_0 (call $jm_item_1__hI (local.get $l_workAreaNodeList) (i64.const 0)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (local.set $l_nameTextNode (call $jm_getFirstChild_0 (local.get $l_nameNode)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (drop (call $WorkAreaDom__uset_name (local.get $this) (call $jm_getNodeValue_0 (local.get $l_nameTextNode))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+        (else
+          (drop (call $jthrow (call $Exception__new_1 (call $jr_concat (call $jr_str (jlit "Wrong Number of WorkAreas: ")) (call $jr_strOfLong (local.get $l_numberOfworkAreas))))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+      (drop (call $WorkAreaDom__uset_canvasNodeList (local.get $this) (call $jm_getChildrenWithoutTextNodes_2__hSU (call $DomHelper__s_getInstance_0) (call $WorkAreaDom__sget_FRAMES) (call $jm_getChildNodes_0 (call $jm_item_1__hI (local.get $l_workAreaNodeList) (i64.const 0))))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+    (else
+      (drop (call $jthrow (call $Exception__new_1 (call $jr_str (jlit "workArea Node Not Found")))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $WorkAreaDom__new_1 (param $p_document i64) (result i64)
+  (local $this i64)
+  (drop (call $WorkAreaDom__clinit))
+  (local.set $this (call $jnew (global.get $jcid_WorkAreaDom) (global.get $jsize_WorkAreaDom)))
+  (drop (call $WorkAreaDom__init_1 (local.get $this) (local.get $p_document)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $WorkAreaDom__m_getName_0 (param $this i64) (result i64)
+  (return (call $WorkAreaDom__uget_name (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $WorkAreaDom__m_getCanvasNodes_0 (param $this i64) (result i64)
+  (return (call $WorkAreaDom__uget_canvasNodeList (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

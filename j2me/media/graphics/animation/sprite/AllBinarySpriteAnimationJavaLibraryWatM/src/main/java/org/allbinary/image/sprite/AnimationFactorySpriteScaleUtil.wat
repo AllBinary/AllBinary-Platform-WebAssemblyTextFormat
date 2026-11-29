@@ -1,0 +1,223 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2022 AllBinary 
+;;  *  
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  *  
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  *  
+;;  * Created By: Travis Berthelot 
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.image.sprite
+;; jclass AnimationFactorySpriteScaleUtil extends Object
+;; jfield AnimationFactorySpriteScaleUtil imageCache imageScaleUtil openGLUtil j2seMath openGLESImageExclusionUtil
+(global $AnimationFactorySpriteScaleUtil__sinit (mut i64) (i64.const 0))
+(global $AnimationFactorySpriteScaleUtil__sv_instance (mut i64) (i64.const 0))
+(func $AnimationFactorySpriteScaleUtil__sget_instance (result i64)
+  (drop (call $AnimationFactorySpriteScaleUtil__clinit))
+  (return (global.get $AnimationFactorySpriteScaleUtil__sv_instance))
+  (i64.const 0)
+)
+(func $AnimationFactorySpriteScaleUtil__sset_instance (param $v i64) (result i64)
+  (drop (call $AnimationFactorySpriteScaleUtil__clinit))
+  (global.set $AnimationFactorySpriteScaleUtil__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $AnimationFactorySpriteScaleUtil__clinit (result i64)
+  (if (i64.ne (global.get $AnimationFactorySpriteScaleUtil__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $AnimationFactorySpriteScaleUtil__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $AnimationFactorySpriteScaleUtil__sv_instance (call $AnimationFactorySpriteScaleUtil__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnimationFactorySpriteScaleUtil__initFields (param $this i64) (result i64)
+  (drop (call $AnimationFactorySpriteScaleUtil__uset_imageCache (local.get $this) (call $ImageCacheFactory__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AnimationFactorySpriteScaleUtil__uset_imageScaleUtil (local.get $this) (call $ImageScaleUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AnimationFactorySpriteScaleUtil__uset_openGLUtil (local.get $this) (call $OpenGLUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AnimationFactorySpriteScaleUtil__uset_j2seMath (local.get $this) (call $J2SEMath__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AnimationFactorySpriteScaleUtil__uset_openGLESImageExclusionUtil (local.get $this) (call $OpenGLESImageExclusionUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnimationFactorySpriteScaleUtil__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $AnimationFactorySpriteScaleUtil__initFields (local.get $this)))
+  (i64.const 0)
+)
+(func $AnimationFactorySpriteScaleUtil__new_0 (result i64)
+  (local $this i64)
+  (drop (call $AnimationFactorySpriteScaleUtil__clinit))
+  (local.set $this (call $jnew (global.get $jcid_AnimationFactorySpriteScaleUtil) (global.get $jsize_AnimationFactorySpriteScaleUtil)))
+  (drop (call $AnimationFactorySpriteScaleUtil__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $AnimationFactorySpriteScaleUtil__s_getInstance_0 (result i64)
+  (drop (call $AnimationFactorySpriteScaleUtil__clinit))
+  (return (call $AnimationFactorySpriteScaleUtil__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII (param $this i64) (param $p_image i64) (param $p_width i64) (param $p_height i64) (param $p_scaleWidth i64) (param $p_scaleHeight i64) (result i64)
+  (local $l_image i64)
+  (local $l_width i64)
+  (local $l_height i64)
+  (local $l_scaleWidth i64)
+  (local $l_scaleHeight i64)
+  (local $l_spriteFactory i64)
+  (local $l_sprite i64)
+  (local $l_scaledImage i64)
+  (local $l_scaleX i64)
+  (local $l_scaleY i64)
+  (local $l_width2 i64)
+  (local $l_height2 i64)
+  (local $l_multiplesOf16Width i64)
+  (local $l_by16Width i64)
+  (local $l_multiplesOf16Height i64)
+  (local $l_by16Height i64)
+  (local.set $l_image (local.get $p_image))
+  (local.set $l_width (local.get $p_width))
+  (local.set $l_height (local.get $p_height))
+  (local.set $l_scaleWidth (local.get $p_scaleWidth))
+  (local.set $l_scaleHeight (local.get $p_scaleHeight))
+  (local.set $l_spriteFactory (call $SpriteFactory__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_sprite (i64.const 0))
+  (local.set $l_scaledImage (i64.const 0))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_scaleWidth) (i64.const 0)))) (then (call $jt (call $jb (i64.ne (local.get $l_scaleHeight) (i64.const 0))))) (else (i32.const 0)))))
+    (then
+      (local.set $l_scaleX (call $jd2f (call $jd (f64.div (call $jf (call $jd2f (call $jl2d (local.get $l_scaleWidth)))) (call $jf (call $jd2f (call $jl2d (local.get $l_width))))))))
+      (local.set $l_scaleY (call $jd2f (call $jd (f64.div (call $jf (call $jd2f (call $jl2d (local.get $l_scaleHeight)))) (call $jf (call $jd2f (call $jl2d (local.get $l_height))))))))
+      (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (f64.eq (call $jf (local.get $l_scaleX)) (call $jf (call $jd (f64.const 1.0)))))) (then (call $jt (call $jb (f64.eq (call $jf (local.get $l_scaleY)) (call $jf (call $jd (f64.const 1.0))))))) (else (i32.const 0))))) (then (i32.const 1)) (else (call $jt (call $jb (if (result i32) (call $jt (call $jb (f64.eq (call $jf (local.get $l_scaleX)) (call $jf (call $jd (f64.const 0.0)))))) (then (i32.const 1)) (else (call $jt (call $jb (f64.eq (call $jf (local.get $l_scaleY)) (call $jf (call $jd (f64.const 0.0))))))))))))))
+        (then
+          (local.set $l_scaledImage (call $jm_addImage_1__hO (call $AnimationFactorySpriteScaleUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (local.set $l_sprite (call $jm_createSprite_3__hOII (local.get $l_spriteFactory) (local.get $l_scaledImage) (local.get $l_width) (local.get $l_height)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+        (else
+          (if (call $jt (call $jm_isCustomScaling_1__hO (call $AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil (local.get $this)) (local.get $l_image)))
+            (then
+              (local.set $l_width2 (call $jm_round_1__hD (call $AnimationFactorySpriteScaleUtil__uget_j2seMath (local.get $this)) (call $jd2f (call $jd (f64.sub (call $jf (call $jd2f (call $jl2d (local.get $l_scaleWidth)))) (call $jf (call $jd (f64.const 0.5))))))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (return (i64.const 0))
+                )
+              )
+              (local.set $l_height2 (call $jm_round_1__hD (call $AnimationFactorySpriteScaleUtil__uget_j2seMath (local.get $this)) (call $jd2f (call $jd (f64.sub (call $jf (call $jd2f (call $jl2d (local.get $l_scaleHeight)))) (call $jf (call $jd (f64.const 0.5))))))))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (return (i64.const 0))
+                )
+              )
+              (local.set $l_multiplesOf16Width (call $jidiv (local.get $l_width2) (i64.const 16)))
+              (local.set $l_by16Width (call $ji (i64.mul (local.get $l_multiplesOf16Width) (i64.const 16))))
+              (local.set $l_scaleX (call $jd2f (call $jd (f64.div (call $jf (call $jd2f (call $jl2d (local.get $l_by16Width)))) (call $jf (call $jd2f (call $jl2d (local.get $l_width))))))))
+              (local.set $l_multiplesOf16Height (call $jidiv (local.get $l_height2) (i64.const 16)))
+              (local.set $l_by16Height (call $ji (i64.mul (local.get $l_multiplesOf16Height) (i64.const 16))))
+              (local.set $l_scaleY (call $jd2f (call $jd (f64.div (call $jf (call $jd2f (call $jl2d (local.get $l_by16Height)))) (call $jf (call $jd2f (call $jl2d (local.get $l_height))))))))
+              (if (call $jt (call $jb (i64.lt_s (local.get $l_scaleWidth) (local.get $l_width))))
+                (then
+                  (local.set $l_scaleX (call $jd2f (call $jd (f64.mul (call $jf (local.get $l_scaleX)) (call $jf (call $jd (f64.const 2.35)))))))
+                )
+              )
+              (if (call $jt (call $jb (i64.lt_s (local.get $l_scaleHeight) (local.get $l_height))))
+                (then
+                  (local.set $l_scaleY (call $jd2f (call $jd (f64.mul (call $jf (local.get $l_scaleY)) (call $jf (call $jd (f64.const 2.35)))))))
+                )
+              )
+            )
+          )
+          (local.set $l_scaledImage (call $jm_createImage2_7__hOODDDDZ (call $AnimationFactorySpriteScaleUtil__uget_imageScaleUtil (local.get $this)) (call $AnimationFactorySpriteScaleUtil__uget_imageCache (local.get $this)) (local.get $l_image) (local.get $l_scaleX) (call $jd (f64.const 1.0)) (local.get $l_scaleY) (call $jd (f64.const 1.0)) (i64.const 1)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (local.set $l_sprite (call $jm_createSprite_3__hOII (local.get $l_spriteFactory) (local.get $l_scaledImage) (call $jr_d2i (call $jd2f (call $jd (f64.mul (call $jf (call $jd2f (call $jl2d (local.get $l_width)))) (call $jf (local.get $l_scaleX)))))) (call $jr_d2i (call $jd2f (call $jd (f64.mul (call $jf (call $jd2f (call $jl2d (local.get $l_height)))) (call $jf (local.get $l_scaleY))))))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+    )
+    (else
+      (local.set $l_scaledImage (call $jm_addImage_1__hO (call $AnimationFactorySpriteScaleUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (local.set $l_sprite (call $jm_createSprite_3__hOII (local.get $l_spriteFactory) (local.get $l_scaledImage) (local.get $l_width) (local.get $l_height)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (local.get $l_sprite))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

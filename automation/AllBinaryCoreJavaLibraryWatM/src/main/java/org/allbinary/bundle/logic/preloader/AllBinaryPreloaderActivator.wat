@@ -1,0 +1,202 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.bundle.logic.preloader
+;; jclass AllBinaryPreloaderActivator extends Object implements BundleActivator
+;; jfield AllBinaryPreloaderActivator logUtil commonStrings
+(global $AllBinaryPreloaderActivator__sinit (mut i64) (i64.const 0))
+(global $AllBinaryPreloaderActivator__sv_context (mut i64) (i64.const 0))
+(func $AllBinaryPreloaderActivator__sget_context (result i64)
+  (drop (call $AllBinaryPreloaderActivator__clinit))
+  (return (global.get $AllBinaryPreloaderActivator__sv_context))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__sset_context (param $v i64) (result i64)
+  (drop (call $AllBinaryPreloaderActivator__clinit))
+  (global.set $AllBinaryPreloaderActivator__sv_context (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(global $AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME (mut i64) (i64.const 0))
+(func $AllBinaryPreloaderActivator__sget_CRYPT_REGISTRY_NAME (result i64)
+  (drop (call $AllBinaryPreloaderActivator__clinit))
+  (return (global.get $AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__sset_CRYPT_REGISTRY_NAME (param $v i64) (result i64)
+  (drop (call $AllBinaryPreloaderActivator__clinit))
+  (global.set $AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__clinit (result i64)
+  (if (i64.ne (global.get $AllBinaryPreloaderActivator__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $AllBinaryPreloaderActivator__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME (call $jr_str (jlit "bundle.abcs.logic.system.loader.CryptService")))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__initFields (param $this i64) (result i64)
+  (drop (call $AllBinaryPreloaderActivator__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AllBinaryPreloaderActivator__uset_commonStrings (local.get $this) (call $CommonStrings__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AllBinaryPreloaderActivator__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__new_0 (result i64)
+  (local $this i64)
+  (drop (call $AllBinaryPreloaderActivator__clinit))
+  (local.set $this (call $jnew (global.get $jcid_AllBinaryPreloaderActivator) (global.get $jsize_AllBinaryPreloaderActivator)))
+  (drop (call $AllBinaryPreloaderActivator__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__s_getBundleContext_0 (result i64)
+  (drop (call $AllBinaryPreloaderActivator__clinit))
+  (return (call $AllBinaryPreloaderActivator__sget_context))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__m_start_1__pO (param $this i64) (param $p_context i64) (result i64)
+  (local $l_context i64)
+  (local $l_e i64)
+  (local.set $l_context (local.get $p_context))
+  (block $b0
+    (loop $c1
+      (drop (call $jm_putF_3__hSOS (call $AllBinaryPreloaderActivator__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryPreloaderActivator__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "start"))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $AllBinaryPreloaderActivator__sset_context (local.get $l_context)))
+      (drop (call $jm_registerAsService_0 (local.get $this)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (drop (call $jm_put_4__hSOSU (call $AllBinaryPreloaderActivator__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryPreloaderActivator__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "start")) (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+      (drop (call $jthrow (local.get $l_e)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__m_registerAsService_0 (param $this i64) (result i64)
+  (local $l_properties i64)
+  (local $l_serviceRegistration i64)
+  (local $l_serviceReference i64)
+  (local.set $l_properties (call $jm_createHashtable_0 (call $StdUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_serviceRegistration (call $jm_registerService_3__hSOO (call $AllBinaryPreloaderActivator__sget_context) (call $AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME (local.get $this)) (call $CryptServiceFactory__new_0) (local.get $l_properties)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_serviceReference (call $jm_getReference_0 (local.get $l_serviceRegistration)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_serviceReference (call $jm_getServiceReference_1__hS (call $AllBinaryPreloaderActivator__sget_context) (call $AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.eq (local.get $l_serviceReference) (i64.const 0))))
+    (then
+      (drop (call $jthrow (call $Exception__new_1 (call $jr_str (jlit "No Such Service Reference")))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AllBinaryPreloaderActivator__m_stop_1__pO (param $this i64) (param $p_context i64) (result i64)
+  (local $l_context i64)
+  (local.set $l_context (local.get $p_context))
+  (drop (call $jm_putF_3__hSOS (call $AllBinaryPreloaderActivator__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryPreloaderActivator__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "stop"))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,39 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.logic.system.os
+;; jinterface OperatingSystemInterface
+;; jabstract OperatingSystemInterface getName_0
+;; jabstract OperatingSystemInterface getVersion_0
+;; jabstract OperatingSystemInterface getArch_0
+;; jabstract OperatingSystemInterface getCharacterSet_0
+;; jabstract OperatingSystemInterface isOverScan_0
+;; jabstract OperatingSystemInterface getOverScanXPercent_0
+;; jabstract OperatingSystemInterface getOverScanYPercent_0
+;; jabstract OperatingSystemInterface isScalable_0
+;; jabstract OperatingSystemInterface isAutoHide_0
+;; jabstract OperatingSystemInterface toString_0
+(global $OperatingSystemInterface__sinit (mut i64) (i64.const 0))
+(func $OperatingSystemInterface__clinit (result i64)
+  (if (i64.ne (global.get $OperatingSystemInterface__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $OperatingSystemInterface__sinit (i64.const 1))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

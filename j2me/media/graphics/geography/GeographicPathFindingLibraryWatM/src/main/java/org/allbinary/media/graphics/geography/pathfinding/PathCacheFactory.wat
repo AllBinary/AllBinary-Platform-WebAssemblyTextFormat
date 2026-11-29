@@ -1,0 +1,165 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.media.graphics.geography.pathfinding
+;; jclass PathCacheFactory extends Object
+;; jfield PathCacheFactory basicArrayListUtil hashtable
+(global $PathCacheFactory__sinit (mut i64) (i64.const 0))
+(global $PathCacheFactory__sv_pathFactory (mut i64) (i64.const 0))
+(func $PathCacheFactory__sget_pathFactory (result i64)
+  (drop (call $PathCacheFactory__clinit))
+  (return (global.get $PathCacheFactory__sv_pathFactory))
+  (i64.const 0)
+)
+(func $PathCacheFactory__sset_pathFactory (param $v i64) (result i64)
+  (drop (call $PathCacheFactory__clinit))
+  (global.set $PathCacheFactory__sv_pathFactory (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $PathCacheFactory__clinit (result i64)
+  (if (i64.ne (global.get $PathCacheFactory__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $PathCacheFactory__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $PathCacheFactory__sv_pathFactory (call $PathCacheFactory__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PathCacheFactory__initFields (param $this i64) (result i64)
+  (drop (call $PathCacheFactory__uset_basicArrayListUtil (local.get $this) (call $BasicArrayListUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $PathCacheFactory__uset_hashtable (local.get $this) (call $jm_createHashtable_0 (call $StdUtil__s_getInstance_0))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PathCacheFactory__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $PathCacheFactory__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PathCacheFactory__new_0 (result i64)
+  (local $this i64)
+  (drop (call $PathCacheFactory__clinit))
+  (local.set $this (call $jnew (global.get $jcid_PathCacheFactory) (global.get $jsize_PathCacheFactory)))
+  (drop (call $PathCacheFactory__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $PathCacheFactory__s_getInstance_0 (result i64)
+  (drop (call $PathCacheFactory__clinit))
+  (return (call $PathCacheFactory__sget_pathFactory))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PathCacheFactory__m_getSize_0 (param $this i64) (result i64)
+  (return (call $jm_size_0 (call $PathCacheFactory__uget_hashtable (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PathCacheFactory__m_add_2__pOO (param $this i64) (param $p_pathId i64) (param $p_list i64) (result i64)
+  (local $l_pathId i64)
+  (local $l_list i64)
+  (local.set $l_pathId (local.get $p_pathId))
+  (local.set $l_list (local.get $p_list))
+  (drop (call $jm_put_2__hOO (call $PathCacheFactory__uget_hashtable (local.get $this)) (local.get $l_pathId) (local.get $l_list)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PathCacheFactory__m_remove_1__pO (param $this i64) (param $p_pathId i64) (result i64)
+  (local $l_pathId i64)
+  (local.set $l_pathId (local.get $p_pathId))
+  (drop (call $jm_remove_1__hO (call $PathCacheFactory__uget_hashtable (local.get $this)) (local.get $l_pathId)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PathCacheFactory__m_removeAll_0 (param $this i64) (result i64)
+  (drop (call $jm_clear_0 (call $PathCacheFactory__uget_hashtable (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.gt_s (call $jm_size_0 (call $PathCacheFactory__uget_hashtable (local.get $this))) (i64.const 0))))
+    (then
+      (drop (call $jthrow (call $Exception__new_1 (call $jr_str (jlit "Did not clear")))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $PathCacheFactory__m_getOrCreate_1__pO (param $this i64) (param $p_pathIdInteger i64) (result i64)
+  (local $l_pathIdInteger i64)
+  (local $l_listCanBeNull i64)
+  (local.set $l_pathIdInteger (local.get $p_pathIdInteger))
+  (local.set $l_listCanBeNull (call $jm_get_1__hO (call $PathCacheFactory__uget_hashtable (local.get $this)) (local.get $l_pathIdInteger)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (if (call $jt (call $jb (i64.eq (local.get $l_listCanBeNull) (i64.const 0))))
+    (then
+      (local.set $l_listCanBeNull (call $jm_getImmutableInstance_0 (call $PathCacheFactory__uget_basicArrayListUtil (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (local.get $l_listCanBeNull))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

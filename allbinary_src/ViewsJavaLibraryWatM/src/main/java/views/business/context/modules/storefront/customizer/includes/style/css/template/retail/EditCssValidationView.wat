@@ -1,0 +1,181 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage views.business.context.modules.storefront.customizer.includes.style.css.template.retail
+;; jclass EditCssValidationView extends CssCustomizerView implements ValidationComponentInterface
+;; jfield EditCssValidationView logUtil
+(global $EditCssValidationView__sinit (mut i64) (i64.const 0))
+(func $EditCssValidationView__clinit (result i64)
+  (if (i64.ne (global.get $EditCssValidationView__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $EditCssValidationView__sinit (i64.const 1))
+  (drop (call $CssCustomizerView__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $EditCssValidationView__initFields (param $this i64) (result i64)
+  (drop (call $EditCssValidationView__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $EditCssValidationView__init_1 (param $this i64) (param $p_transformInfoInterface i64) (result i64)
+  (local $l_transformInfoInterface i64)
+  (local.set $l_transformInfoInterface (local.get $p_transformInfoInterface))
+  (drop (call $CssCustomizerView__init_1 (local.get $this) (local.get $l_transformInfoInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $EditCssValidationView__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $EditCssValidationView__new_1 (param $p_transformInfoInterface i64) (result i64)
+  (local $this i64)
+  (drop (call $EditCssValidationView__clinit))
+  (local.set $this (call $jnew (global.get $jcid_EditCssValidationView) (global.get $jsize_EditCssValidationView)))
+  (drop (call $EditCssValidationView__init_1 (local.get $this) (local.get $p_transformInfoInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $EditCssValidationView__m_isValid_0 (param $this i64) (result i64)
+  (local $l_document i64)
+  (local $l_isValid i64)
+  (local $l_e i64)
+  (block $b0
+    (loop $c1
+      (local.set $l_document (call $jm_getViewDataForComponentsInObjectConfig_1__hO (call $CustomizerUtil__s_getInstance_0) (call $jm_getTransformInfoInterface_0 (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $EditCssValidationView__uset_styleValidationInterface (local.get $this) (call $EditCssStyleValidation__new_1 (local.get $l_document))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_isValid (call $jm_isValid_0 (call $EditCssValidationView__uget_styleValidationInterface (local.get $this))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (return (local.get $l_isValid))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_VIEWERROR (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_put_4__hSOSU (call $EditCssValidationView__uget_logUtil (local.get $this)) (call $jr_str (jlit "Failed to validate")) (local.get $this) (call $jgetf_IS_VALID (call $EditCssValidationView__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+      (return (i64.const 0))
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $EditCssValidationView__m_validationInfo_0 (param $this i64) (result i64)
+  (local $l_stringBuffer i64)
+  (local $l_e i64)
+  (block $b0
+    (loop $c1
+      (local.set $l_stringBuffer (call $StringMaker__new_0))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_append_1__hU (local.get $l_stringBuffer) (call $jm_validationInfo_0 (call $EditCssValidationView__uget_styleValidationInterface (local.get $this)))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (return (call $jm_toString_0 (local.get $l_stringBuffer)))
+      (br $b0)
+      (br $c1)))
+  (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+    (then
+      (local.set $l_e (global.get $jexc))
+      (global.set $jexc (i64.const 0))
+      (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_VIEWERROR (call $LogConfigTypeFactory__s_getInstance_0))))
+        (then
+          (drop (call $jm_put_4__hSOSU (call $EditCssValidationView__uget_logUtil (local.get $this)) (call $jr_str (jlit "Failed to generate validation error info")) (local.get $this) (call $jr_str (jlit "validationInfo()")) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+        )
+      )
+      (return (call $jr_str (jlit "Error Getting Validation Info")))
+    )
+  )
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $EditCssValidationView__m_toValidationInfoDoc_0 (param $this i64) (result i64)
+  (return (i64.const 0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $EditCssValidationView__m_toValidationInfoNode_1__pO (param $this i64) (param $p_document i64) (result i64)
+  (local $l_document i64)
+  (local.set $l_document (local.get $p_document))
+  (return (i64.const 0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $EditCssValidationView__m_getTransformInfoInterface_0 (param $this i64) (result i64)
+  (return (call $CssCustomizerView__m_getTransformInfoInterface_0 (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

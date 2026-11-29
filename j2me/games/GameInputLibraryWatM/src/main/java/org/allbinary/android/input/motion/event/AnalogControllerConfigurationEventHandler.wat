@@ -1,0 +1,215 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.android.input.motion.event
+;; jclass AnalogControllerConfigurationEventHandler extends BasicEventHandler
+;; jfield AnalogControllerConfigurationEventHandler list
+(global $AnalogControllerConfigurationEventHandler__sinit (mut i64) (i64.const 0))
+(global $AnalogControllerConfigurationEventHandler__sv_instance (mut i64) (i64.const 0))
+(func $AnalogControllerConfigurationEventHandler__sget_instance (result i64)
+  (drop (call $AnalogControllerConfigurationEventHandler__clinit))
+  (return (global.get $AnalogControllerConfigurationEventHandler__sv_instance))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__sset_instance (param $v i64) (result i64)
+  (drop (call $AnalogControllerConfigurationEventHandler__clinit))
+  (global.set $AnalogControllerConfigurationEventHandler__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__clinit (result i64)
+  (if (i64.ne (global.get $AnalogControllerConfigurationEventHandler__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $AnalogControllerConfigurationEventHandler__sinit (i64.const 1))
+  (drop (call $BasicEventHandler__clinit))
+  (global.set $AnalogControllerConfigurationEventHandler__sv_instance (call $AnalogControllerConfigurationEventHandler__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__initFields (param $this i64) (result i64)
+  (drop (call $AnalogControllerConfigurationEventHandler__uset_list (local.get $this) (call $BasicArrayListD__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__s_getInstance_0 (result i64)
+  (drop (call $AnalogControllerConfigurationEventHandler__clinit))
+  (return (call $AnalogControllerConfigurationEventHandler__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__init_0 (param $this i64) (result i64)
+  (drop (call $BasicEventHandler__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $AnalogControllerConfigurationEventHandler__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__new_0 (result i64)
+  (local $this i64)
+  (drop (call $AnalogControllerConfigurationEventHandler__clinit))
+  (local.set $this (call $jnew (global.get $jcid_AnalogControllerConfigurationEventHandler) (global.get $jsize_AnalogControllerConfigurationEventHandler)))
+  (drop (call $AnalogControllerConfigurationEventHandler__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__m_addListener_1__pO (param $this i64) (param $p_analogControllerConfigurationEventListenerInterface i64) (result i64)
+  (local $l_analogControllerConfigurationEventListenerInterface i64)
+  (local.set $l_analogControllerConfigurationEventListenerInterface (local.get $p_analogControllerConfigurationEventListenerInterface))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $AnalogControllerConfigurationEventHandler__uget_list (local.get $this)) (local.get $l_analogControllerConfigurationEventListenerInterface))))
+    (then
+      (drop (call $jm_add_1__hO (call $AnalogControllerConfigurationEventHandler__uget_list (local.get $this)) (local.get $l_analogControllerConfigurationEventListenerInterface)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__m_removeAllListeners_0 (param $this i64) (result i64)
+  (drop (call $jm_clear_0 (call $AnalogControllerConfigurationEventHandler__uget_list (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicEventHandler__m_removeAllListeners_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__m_removeListener_1__pO (param $this i64) (param $p_eventListenerInterface i64) (result i64)
+  (local $l_eventListenerInterface i64)
+  (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
+  (drop (call $jm_remove_1__hO (call $AnalogControllerConfigurationEventHandler__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicEventHandler__m_removeListener_1__hO (local.get $this) (local.get $l_eventListenerInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+  (local $l_eventObject i64)
+  (local $l_index i64)
+  (local $jfirst_N67668 i32)
+  (local $l_playerGameInput i64)
+  (local $l_e i64)
+  (local.set $l_eventObject (local.get $p_eventObject))
+  (local.set $l_index (call $jm_size_0 (call $AnalogControllerConfigurationEventHandler__uget_list (local.get $this))))
+  (local.set $jfirst_N67668 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (local.set $jfirst_N67668 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
+        (then
+          (br $b0)
+        )
+      )
+      (block $b2
+        (loop $c3
+          (local.set $l_playerGameInput (call $jr_aget (call $jgetf_objectArray (call $AnalogControllerConfigurationEventHandler__uget_list (local.get $this))) (local.get $l_index)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (drop (call $jm_onAnalogControllerConfigurationEvent_1__hO (local.get $l_playerGameInput) (local.get $l_eventObject)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b2)
+            )
+          )
+          (br $b2)
+          (br $c3)))
+      (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
+        (then
+          (local.set $l_e (global.get $jexc))
+          (global.set $jexc (i64.const 0))
+          (drop (call $jm_put_4__hSOSU (call $AnalogControllerConfigurationEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AnalogControllerConfigurationEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicEventHandler__m_fireEvent_1__hO (local.get $this) (local.get $l_eventObject)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $AnalogControllerConfigurationEventHandler__m_process_2__pOO (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
+  (local $l_eventObject i64)
+  (local $l_eventListenerInterface i64)
+  (local $l_analogControllerConfigurationEventListenerInterface i64)
+  (local.set $l_eventObject (local.get $p_eventObject))
+  (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
+  (local.set $l_analogControllerConfigurationEventListenerInterface (local.get $l_eventListenerInterface))
+  (drop (call $jm_onAnalogControllerConfigurationEvent_1__hO (local.get $l_analogControllerConfigurationEventListenerInterface) (local.get $l_eventObject)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

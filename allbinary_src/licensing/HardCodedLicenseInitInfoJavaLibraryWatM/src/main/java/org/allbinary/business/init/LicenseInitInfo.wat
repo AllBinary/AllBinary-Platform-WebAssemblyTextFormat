@@ -1,0 +1,147 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.business.init
+;; jclass LicenseInitInfo extends Object
+;; jfield LicenseInitInfo id serverList
+(global $LicenseInitInfo__sinit (mut i64) (i64.const 0))
+(func $LicenseInitInfo__clinit (result i64)
+  (if (i64.ne (global.get $LicenseInitInfo__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $LicenseInitInfo__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__initFields (param $this i64) (result i64)
+  (drop (call $LicenseInitInfo__uset_id (local.get $this) (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $LicenseInitInfo__uset_serverList (local.get $this) (call $BasicArrayListD__new_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $LicenseInitInfo__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__new_0 (result i64)
+  (local $this i64)
+  (drop (call $LicenseInitInfo__clinit))
+  (local.set $this (call $jnew (global.get $jcid_LicenseInitInfo) (global.get $jsize_LicenseInitInfo)))
+  (drop (call $LicenseInitInfo__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__m_getLicenseId_0 (param $this i64) (result i64)
+  (return (call $LicenseInitInfo__uget_id (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__m_getServer_1__pI (param $this i64) (param $p_index i64) (result i64)
+  (local $l_index i64)
+  (local.set $l_index (local.get $p_index))
+  (return (call $jm_get_1__hI (call $LicenseInitInfo__uget_serverList (local.get $this)) (local.get $l_index)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__m_getNumberOfServers_0 (param $this i64) (result i64)
+  (return (call $jm_size_0 (call $LicenseInitInfo__uget_serverList (local.get $this))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__m_setLicenseId_1__pS (param $this i64) (param $p_value i64) (result i64)
+  (local $l_value i64)
+  (local.set $l_value (local.get $p_value))
+  (drop (call $LicenseInitInfo__uset_id (local.get $this) (local.get $l_value)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__m_clearServers_0 (param $this i64) (result i64)
+  (drop (call $jm_clear_0 (call $LicenseInitInfo__uget_serverList (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__m_setServer_2__pSI (param $this i64) (param $p_value i64) (param $p_index i64) (result i64)
+  (local $l_value i64)
+  (local $l_index i64)
+  (local.set $l_value (local.get $p_value))
+  (local.set $l_index (local.get $p_index))
+  (drop (call $jm_addAt_2__hIS (call $LicenseInitInfo__uget_serverList (local.get $this)) (local.get $l_index) (local.get $l_value)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__m_addServer_1__pS (param $this i64) (param $p_value i64) (result i64)
+  (local $l_value i64)
+  (local.set $l_value (local.get $p_value))
+  (drop (call $jm_add_1__hS (call $LicenseInitInfo__uget_serverList (local.get $this)) (local.get $l_value)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__m_getServerList_0 (param $this i64) (result i64)
+  (return (call $LicenseInitInfo__uget_serverList (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $LicenseInitInfo__m_setServerList_1__pO (param $this i64) (param $p_servers i64) (result i64)
+  (local $l_servers i64)
+  (local.set $l_servers (local.get $p_servers))
+  (if (call $jt (call $jb (i64.eq (call $DebugFactory__s_getInstance_0) (call $NoDebug__s_getInstance_0))))
+    (then
+      (drop (call $LicenseInitInfo__uset_serverList (local.get $this) (local.get $l_servers)))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

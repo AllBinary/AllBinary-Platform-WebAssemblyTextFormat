@@ -1,0 +1,391 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.media.audio
+;; jclass Sounds extends Object
+;; jfield Sounds logUtil commonStrings soundStrings soundsFactoryInterface
+(global $Sounds__sinit (mut i64) (i64.const 0))
+(func $Sounds__clinit (result i64)
+  (if (i64.ne (global.get $Sounds__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $Sounds__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Sounds__initFields (param $this i64) (result i64)
+  (drop (call $Sounds__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Sounds__uset_commonStrings (local.get $this) (call $CommonStrings__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Sounds__uset_soundStrings (local.get $this) (call $SoundStrings__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Sounds__init_1 (param $this i64) (param $p_soundsFactoryInterface i64) (result i64)
+  (local $l_soundsFactoryInterface i64)
+  (local.set $l_soundsFactoryInterface (local.get $p_soundsFactoryInterface))
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $Sounds__initFields (local.get $this)))
+  (drop (call $Sounds__uset_soundsFactoryInterface (local.get $this) (local.get $l_soundsFactoryInterface)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Sounds__new_1 (param $p_soundsFactoryInterface i64) (result i64)
+  (local $this i64)
+  (drop (call $Sounds__clinit))
+  (local.set $this (call $jnew (global.get $jcid_Sounds) (global.get $jsize_Sounds)))
+  (drop (call $Sounds__init_1 (local.get $this) (local.get $p_soundsFactoryInterface)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $Sounds__m_init_0 (param $this i64) (result i64)
+  (local $l_commonLabels i64)
+  (local $l_progressCanvas i64)
+  (local $l_soundInterfaceArray i64)
+  (local $l_smallIntegerSingletonFactory i64)
+  (local $l_indexInteger i64)
+  (local $l_indexString i64)
+  (local $l_stringBuffer i64)
+  (local $l_i i64)
+  (local $jfirst_N82500 i32)
+  (local $l_soundInterface i64)
+  (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_START (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $Sounds__uget_commonStrings (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_commonLabels (call $CommonLabels__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_progressCanvas (call $ProgressCanvasFactory__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_init_0 (call $Sounds__uget_soundsFactoryInterface (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_soundInterfaceArray (call $jm_getSoundInterfaceArray_0 (call $Sounds__uget_soundsFactoryInterface (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_smallIntegerSingletonFactory (call $SmallIntegerSingletonFactory__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_indexInteger (i64.const 0))
+  (local.set $l_indexString (i64.const 0))
+  (local.set $l_stringBuffer (call $StringMaker__new_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_i (i64.const 0))
+  (local.set $jfirst_N82500 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N82500))
+        (then
+          (local.set $l_i (call $ji (i64.add (local.get $l_i) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N82500 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_i) (call $jr_alen (local.get $l_soundInterfaceArray))))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_soundInterface (call $jr_aget (local.get $l_soundInterfaceArray) (local.get $l_i)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.ne (local.get $l_soundInterface) (i64.const 0))))
+        (then
+          (local.set $l_indexInteger (call $jm_getAt_1__hI (local.get $l_smallIntegerSingletonFactory) (local.get $l_i)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (local.set $l_indexString (call $jm_toString_0 (local.get $l_indexInteger)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_delete_2__hII (local.get $l_stringBuffer) (i64.const 0) (call $jm_length_0 (local.get $l_stringBuffer))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_INDEX_LABEL (local.get $l_commonLabels))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (local.get $l_indexString)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_SOUND (call $Sounds__uget_soundStrings (local.get $this)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jr_classNameOf (local.get $l_soundInterface))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (call $Sounds__uget_commonStrings (local.get $this)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_init_0 (local.get $l_soundInterface)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (drop (call $jm_addNormalPortion_2__hIS (local.get $l_progressCanvas) (i64.const 100) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_INIT_SOUND (call $Sounds__uget_soundStrings (local.get $this)))) (local.get $l_indexString)))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_setInitialized_1__hZ (call $Sounds__uget_soundsFactoryInterface (local.get $this)) (i64.const 1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_END (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $Sounds__uget_commonStrings (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Sounds__m_stopAll_0 (param $this i64) (result i64)
+  (local $l_soundInterfaceArray i64)
+  (local $l_progressCanvas i64)
+  (local $l_player i64)
+  (local $l_index i64)
+  (local $jfirst_N83457 i32)
+  (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_START (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_STOP_ALL (call $Sounds__uget_soundStrings (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_soundInterfaceArray (call $jm_getSoundInterfaceArray_0 (call $Sounds__uget_soundsFactoryInterface (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_progressCanvas (call $ProgressCanvasFactory__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_player (i64.const 0))
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N83457 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N83457))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N83457 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_soundInterfaceArray))))))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.ne (call $jr_aget (local.get $l_soundInterfaceArray) (local.get $l_index)) (i64.const 0))))
+        (then
+          (local.set $l_player (call $jm_getPlayerP_0 (call $jr_aget (local.get $l_soundInterfaceArray) (local.get $l_index))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (if (call $jt (call $jb (i64.ne (local.get $l_player) (i64.const 0))))
+            (then
+              (drop (call $jm_stop_0 (local.get $l_player)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_addPortion_3__hISI (local.get $l_progressCanvas) (i64.const 100) (call $jgetf_STOPPING_SOUND (call $Sounds__uget_soundStrings (local.get $this))) (local.get $l_index)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $Sounds__m_closeAll_0 (param $this i64) (result i64)
+  (local $l_soundInterfaceArray i64)
+  (local $l_progressCanvas i64)
+  (local $l_player i64)
+  (local $l_index i64)
+  (local $jfirst_N83962 i32)
+  (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_START (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE_ALL (call $Sounds__uget_soundStrings (local.get $this)))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_soundInterfaceArray (call $jm_getSoundInterfaceArray_0 (call $Sounds__uget_soundsFactoryInterface (local.get $this))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_progressCanvas (call $ProgressCanvasFactory__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_player (i64.const 0))
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N83962 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N83962))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N83962 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_soundInterfaceArray))))))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.ne (call $jr_aget (local.get $l_soundInterfaceArray) (local.get $l_index)) (i64.const 0))))
+        (then
+          (local.set $l_player (call $jm_getPlayerP_0 (call $jr_aget (local.get $l_soundInterfaceArray) (local.get $l_index))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (if (call $jt (call $jb (i64.ne (local.get $l_player) (i64.const 0))))
+            (then
+              (drop (call $jm_close_0 (local.get $l_player)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (drop (call $jm_addPortion_3__hISI (local.get $l_progressCanvas) (i64.const 100) (call $jgetf_CLOSING_SOUND (call $Sounds__uget_soundStrings (local.get $this))) (local.get $l_index)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

@@ -1,0 +1,217 @@
+;; 
+;;  *
+;;  * AllBinary Open License Version 1
+;;  * Copyright (c) 2011 AllBinary
+;;  * 
+;;  * By agreeing to this license you and any business entity you represent are
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;;  * 
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;  * 
+;;  * Created By: Travis Berthelot
+;;  *  
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.media.image
+;; jclass ImageUnifierUtil extends Object
+;; jfield ImageUnifierUtil logUtil imageUtil
+(global $ImageUnifierUtil__sinit (mut i64) (i64.const 0))
+(global $ImageUnifierUtil__sv_instance (mut i64) (i64.const 0))
+(func $ImageUnifierUtil__sget_instance (result i64)
+  (drop (call $ImageUnifierUtil__clinit))
+  (return (global.get $ImageUnifierUtil__sv_instance))
+  (i64.const 0)
+)
+(func $ImageUnifierUtil__sset_instance (param $v i64) (result i64)
+  (drop (call $ImageUnifierUtil__clinit))
+  (global.set $ImageUnifierUtil__sv_instance (local.get $v))
+  (return (local.get $v))
+  (i64.const 0)
+)
+(func $ImageUnifierUtil__clinit (result i64)
+  (if (i64.ne (global.get $ImageUnifierUtil__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $ImageUnifierUtil__sinit (i64.const 1))
+  (drop (call $Object__clinit))
+  (global.set $ImageUnifierUtil__sv_instance (call $ImageUnifierUtil__new_0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageUnifierUtil__initFields (param $this i64) (result i64)
+  (drop (call $ImageUnifierUtil__uset_logUtil (local.get $this) (call $LogUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ImageUnifierUtil__uset_imageUtil (local.get $this) (call $ImageUtil__s_getInstance_0)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageUnifierUtil__s_getInstance_0 (result i64)
+  (drop (call $ImageUnifierUtil__clinit))
+  (return (call $ImageUnifierUtil__sget_instance))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageUnifierUtil__init_0 (param $this i64) (result i64)
+  (drop (call $Object__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $ImageUnifierUtil__initFields (local.get $this)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageUnifierUtil__new_0 (result i64)
+  (local $this i64)
+  (drop (call $ImageUnifierUtil__clinit))
+  (local.set $this (call $jnew (global.get $jcid_ImageUnifierUtil) (global.get $jsize_ImageUnifierUtil)))
+  (drop (call $ImageUnifierUtil__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $ImageUnifierUtil__m_getDefaultConfiguration_0 (param $this i64) (result i64)
+  (local $l_ge i64)
+  (local $l_gd i64)
+  (local.set $l_ge (call $GraphicsEnvironment__s_getLocalGraphicsEnvironment_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_gd (call $jm_getDefaultScreenDevice_0 (local.get $l_ge)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (call $jm_getDefaultConfiguration_0 (local.get $l_gd)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $ImageUnifierUtil__m_getImage_2__pAO (param $this i64) (param $p_bufferedImageArray i64) (param $p_imageUnifierProperties i64) (result i64)
+  (local $l_bufferedImageArray i64)
+  (local $l_imageUnifierProperties i64)
+  (local $l_newBufferedImage i64)
+  (local $l_commonLabels i64)
+  (local $l_g i64)
+  (local $l_columnIndex i64)
+  (local $l_rowIndex i64)
+  (local $l_index i64)
+  (local $jfirst_N69965 i32)
+  (local $l_x i64)
+  (local $l_y i64)
+  (local $l_totalColumnsMinusOne i64)
+  (local.set $l_bufferedImageArray (local.get $p_bufferedImageArray))
+  (local.set $l_imageUnifierProperties (local.get $p_imageUnifierProperties))
+  (local.set $l_newBufferedImage (call $jm_create_2__hII (call $ImageUnifierUtil__uget_imageUtil (local.get $this)) (call $jm_getWidth_0 (local.get $l_imageUnifierProperties)) (call $jm_getHeight_0 (local.get $l_imageUnifierProperties))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_commonLabels (call $CommonLabels__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_putF_3__hSOS (call $ImageUnifierUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_concat (call $jr_concat (call $jr_concat (call $jr_str (jlit "Setting Image - ")) (call $jgetf_WIDTH_LABEL (local.get $l_commonLabels))) (call $jr_strOf (call $jm_getWidth_0 (local.get $l_newBufferedImage)))) (call $jgetf_HEIGHT_LABEL (local.get $l_commonLabels))) (call $jr_strOf (call $jm_getHeight_0 (local.get $l_newBufferedImage)))) (local.get $this) (call $jr_str (jlit "getImage"))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_g (call $jm_createGraphics_0 (local.get $l_newBufferedImage)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_columnIndex (i64.const 0))
+  (local.set $l_rowIndex (i64.const 0))
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N69965 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69965))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69965 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_bufferedImageArray))))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_x (call $ji (i64.mul (call $jm_intValue_0 (call $jm_getWidth_0 (call $jm_getImageUnifierCell_0 (local.get $l_imageUnifierProperties)))) (block (result i64) (local.get $l_columnIndex) (local.set $l_columnIndex (i64.extend32_s (i64.add (local.get $l_columnIndex) (i64.const 1))))))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_y (call $ji (i64.mul (call $jm_intValue_0 (call $jm_getHeight_0 (call $jm_getImageUnifierCell_0 (local.get $l_imageUnifierProperties)))) (local.get $l_rowIndex))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_putF_3__hSOS (call $ImageUnifierUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_concat (call $jr_concat (call $jr_concat (call $jr_concat (call $jr_str (jlit "Adding Image: ")) (call $jr_strOfLong (local.get $l_index))) (call $jr_str (jlit " x: "))) (call $jr_strOfLong (local.get $l_x))) (call $jr_str (jlit " y: "))) (call $jr_strOfLong (local.get $l_y))) (local.get $this) (call $jr_str (jlit "getImage"))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (drop (call $jm_drawImage_6__hOIIIIN (local.get $l_g) (call $jr_aget (local.get $l_bufferedImageArray) (local.get $l_index)) (local.get $l_x) (local.get $l_y) (call $jm_intValue_0 (call $jm_getWidth_0 (call $jm_getImageUnifierCell_0 (local.get $l_imageUnifierProperties)))) (call $jm_intValue_0 (call $jm_getHeight_0 (call $jm_getImageUnifierCell_0 (local.get $l_imageUnifierProperties)))) (i64.const 0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_totalColumnsMinusOne (call $ji (i64.sub (call $jm_intValue_0 (call $jm_getColumns_0 (local.get $l_imageUnifierProperties))) (i64.const 1))))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jb (i64.gt_s (local.get $l_columnIndex) (local.get $l_totalColumnsMinusOne))))
+        (then
+          (local.set $l_rowIndex (call $ji (i64.add (local.get $l_rowIndex) (i64.const 1))))
+          (local.set $l_columnIndex (i64.const 0))
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_dispose_0 (local.get $l_g)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $l_newBufferedImage))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+

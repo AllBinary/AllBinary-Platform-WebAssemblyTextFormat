@@ -1,0 +1,335 @@
+;; 
+;;  * 
+;;  * AllBinary Open License Version 1 
+;;  * Copyright (c) 2022 AllBinary 
+;;  *  
+;;  * By agreeing to this license you and any business entity you represent are 
+;;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;;  *  
+;;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;;  *  
+;;  * Created By: Travis Berthelot 
+;;  *   
+;;  
+;; Generated Code Do Not Modify
+;; jpackage org.allbinary.media.graphics.geography.map.topview
+;; jclass BasicTopViewGeographicMapCellTypeFactory extends GeographicMapCellTypeFactory
+;; jfield BasicTopViewGeographicMapCellTypeFactory BLOCK_CELL_TYPE OFF_MAP_CELL_TYPE FLOOR_CELL_TYPE DOOR_CELL_TYPE STAIRS_UP_CELL_TYPE STAIRS_DOWN_CELL_TYPE OTHER_CELL_TYPE maxTileId
+(global $BasicTopViewGeographicMapCellTypeFactory__sinit (mut i64) (i64.const 0))
+(func $BasicTopViewGeographicMapCellTypeFactory__clinit (result i64)
+  (if (i64.ne (global.get $BasicTopViewGeographicMapCellTypeFactory__sinit) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (global.set $BasicTopViewGeographicMapCellTypeFactory__sinit (i64.const 1))
+  (drop (call $GeographicMapCellTypeFactory__clinit))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicTopViewGeographicMapCellTypeFactory__initFields (param $this i64) (result i64)
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicTopViewGeographicMapCellTypeFactory__init_2 (param $this i64) (param $p_tileTypeToTileIdsMap i64) (param $p_maxTileId i64) (result i64)
+  (local $l_tileTypeToTileIdsMap i64)
+  (local $l_maxTileId i64)
+  (local $l_commonStrings i64)
+  (local $l_basicTopViewGeographicMapStrings i64)
+  (local $l_geographicMapCellTypeFactory i64)
+  (local $l_geographicMapCellTypeArray i64)
+  (local $l_type i64)
+  (local $l_BLOCK_CELL_TYPE i64)
+  (local $l_OFF_MAP_CELL_TYPE i64)
+  (local $l_FLOOR_CELL_TYPE i64)
+  (local $l_DOOR_CELL_TYPE i64)
+  (local $l_STAIRS_UP_CELL_TYPE i64)
+  (local $l_STAIRS_DOWN_CELL_TYPE i64)
+  (local $l_OTHER_CELL_TYPE i64)
+  (local $l_keyArray i64)
+  (local $l_size i64)
+  (local $l_idsWithTypeList i64)
+  (local $l_key i64)
+  (local $l_basicPlatormGeographicMapCellType i64)
+  (local $l_index i64)
+  (local $jfirst_N69310 i32)
+  (local.set $l_tileTypeToTileIdsMap (local.get $p_tileTypeToTileIdsMap))
+  (local.set $l_maxTileId (local.get $p_maxTileId))
+  (drop (call $GeographicMapCellTypeFactory__init_0 (local.get $this)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__initFields (local.get $this)))
+  (local.set $l_commonStrings (call $CommonStrings__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $jm_putF_3__hSOS (call $BasicTopViewGeographicMapCellTypeFactory__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__uset_maxTileId (local.get $this) (local.get $l_maxTileId)))
+  (local.set $l_basicTopViewGeographicMapStrings (call $BasicTopViewGeographicMapStrings__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_geographicMapCellTypeFactory (call $GeographicMapCellTypeFactory__s_getInstance_0))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_geographicMapCellTypeArray (call $jm_getGeographicMapCellTypeArray_0 (local.get $l_geographicMapCellTypeFactory)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_type (i64.const 0))
+  (if (call $jt (call $jb (i64.eq (call $jr_aget (local.get $l_geographicMapCellTypeArray) (local.get $l_type)) (i64.const 0))))
+    (then
+      (drop (call $RaceTrackGeographicMapCellType__new_4 (call $jgetf_UNKNOWN (call $CommonStrings__s_getInstance_0)) (local.get $l_type) (i64.const 999) (i64.const 0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+    (else
+    )
+  )
+  (local.set $l_BLOCK_CELL_TYPE (call $BasicTopViewGeographicMapCellType__s_createType_3__hSII (call $jgetf_DEFAULT (local.get $l_basicTopViewGeographicMapStrings)) (i64.const 1) (i64.const 1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_OFF_MAP_CELL_TYPE (local.get $l_BLOCK_CELL_TYPE))
+  (local.set $l_FLOOR_CELL_TYPE (local.get $l_BLOCK_CELL_TYPE))
+  (local.set $l_DOOR_CELL_TYPE (local.get $l_BLOCK_CELL_TYPE))
+  (local.set $l_STAIRS_UP_CELL_TYPE (local.get $l_BLOCK_CELL_TYPE))
+  (local.set $l_STAIRS_DOWN_CELL_TYPE (local.get $l_BLOCK_CELL_TYPE))
+  (local.set $l_OTHER_CELL_TYPE (local.get $l_BLOCK_CELL_TYPE))
+  (local.set $l_keyArray (call $jm_getKeysAsArray_1__hO (call $HashtableUtil__s_getInstance_0) (local.get $l_tileTypeToTileIdsMap)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (local.set $l_size (call $jr_alen (local.get $l_keyArray)))
+  (local.set $l_idsWithTypeList (i64.const 0))
+  (local.set $l_key (i64.const 0))
+  (local.set $l_basicPlatormGeographicMapCellType (i64.const 0))
+  (local.set $l_index (i64.const 0))
+  (local.set $jfirst_N69310 (i32.const 1))
+  (block $b0
+    (loop $c1
+      (if (i32.eqz (local.get $jfirst_N69310))
+        (then
+          (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
+        )
+      )
+      (local.set $jfirst_N69310 (i32.const 0))
+      (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_key (call $jr_aget (local.get $l_keyArray) (local.get $l_index)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (local.set $l_idsWithTypeList (call $jm_get_1__hS (local.get $l_tileTypeToTileIdsMap) (local.get $l_key)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (br $b0)
+        )
+      )
+      (if (call $jt (call $jm_equals_1__hS (local.get $l_key) (call $jgetf_WALL (local.get $l_basicTopViewGeographicMapStrings))))
+        (then
+          (local.set $l_basicPlatormGeographicMapCellType (call $BasicTopViewGeographicMapCellType__new_3 (call $jgetf_WALL (local.get $l_basicTopViewGeographicMapStrings)) (local.get $l_idsWithTypeList) (i64.const 1000)))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (br $b0)
+            )
+          )
+          (local.set $l_BLOCK_CELL_TYPE (local.get $l_basicPlatormGeographicMapCellType))
+        )
+        (else
+          (if (call $jt (call $jm_equals_1__hS (local.get $l_key) (call $jgetf_OFF_MAP (local.get $l_basicTopViewGeographicMapStrings))))
+            (then
+              (local.set $l_basicPlatormGeographicMapCellType (call $BasicTopViewGeographicMapCellType__new_3 (call $jgetf_OFF_MAP (local.get $l_basicTopViewGeographicMapStrings)) (local.get $l_idsWithTypeList) (i64.const 1001)))
+              (if (i64.ne (global.get $jexc) (i64.const 0))
+                (then
+                  (br $b0)
+                )
+              )
+              (local.set $l_OFF_MAP_CELL_TYPE (local.get $l_basicPlatormGeographicMapCellType))
+            )
+            (else
+              (if (call $jt (call $jm_equals_1__hS (local.get $l_key) (call $jgetf_FLOOR (local.get $l_basicTopViewGeographicMapStrings))))
+                (then
+                  (local.set $l_basicPlatormGeographicMapCellType (call $BasicTopViewGeographicMapCellType__new_3 (call $jgetf_FLOOR (local.get $l_basicTopViewGeographicMapStrings)) (local.get $l_idsWithTypeList) (i64.const 1)))
+                  (if (i64.ne (global.get $jexc) (i64.const 0))
+                    (then
+                      (br $b0)
+                    )
+                  )
+                  (local.set $l_FLOOR_CELL_TYPE (local.get $l_basicPlatormGeographicMapCellType))
+                )
+                (else
+                  (if (call $jt (call $jm_equals_1__hS (local.get $l_key) (call $jgetf_DOOR (local.get $l_basicTopViewGeographicMapStrings))))
+                    (then
+                      (local.set $l_basicPlatormGeographicMapCellType (call $BasicTopViewGeographicMapCellType__new_3 (call $jgetf_DOOR (local.get $l_basicTopViewGeographicMapStrings)) (local.get $l_idsWithTypeList) (i64.const 1)))
+                      (if (i64.ne (global.get $jexc) (i64.const 0))
+                        (then
+                          (br $b0)
+                        )
+                      )
+                      (local.set $l_DOOR_CELL_TYPE (local.get $l_basicPlatormGeographicMapCellType))
+                    )
+                    (else
+                      (if (call $jt (call $jm_equals_1__hS (local.get $l_key) (call $jgetf_STAIRS_UP (local.get $l_basicTopViewGeographicMapStrings))))
+                        (then
+                          (local.set $l_basicPlatormGeographicMapCellType (call $BasicTopViewGeographicMapCellType__new_3 (call $jgetf_STAIRS_UP (local.get $l_basicTopViewGeographicMapStrings)) (local.get $l_idsWithTypeList) (i64.const 1)))
+                          (if (i64.ne (global.get $jexc) (i64.const 0))
+                            (then
+                              (br $b0)
+                            )
+                          )
+                          (local.set $l_STAIRS_UP_CELL_TYPE (local.get $l_basicPlatormGeographicMapCellType))
+                        )
+                        (else
+                          (if (call $jt (call $jm_equals_1__hS (local.get $l_key) (call $jgetf_STAIRS_DOWN (local.get $l_basicTopViewGeographicMapStrings))))
+                            (then
+                              (local.set $l_basicPlatormGeographicMapCellType (call $BasicTopViewGeographicMapCellType__new_3 (call $jgetf_STAIRS_DOWN (local.get $l_basicTopViewGeographicMapStrings)) (local.get $l_idsWithTypeList) (i64.const 1)))
+                              (if (i64.ne (global.get $jexc) (i64.const 0))
+                                (then
+                                  (br $b0)
+                                )
+                              )
+                              (local.set $l_STAIRS_DOWN_CELL_TYPE (local.get $l_basicPlatormGeographicMapCellType))
+                            )
+                            (else
+                              (if (call $jt (call $jm_equals_1__hS (local.get $l_key) (call $jgetf_OTHER (local.get $l_basicTopViewGeographicMapStrings))))
+                                (then
+                                  (local.set $l_basicPlatormGeographicMapCellType (call $BasicTopViewGeographicMapCellType__new_3 (call $jgetf_OTHER (local.get $l_basicTopViewGeographicMapStrings)) (local.get $l_idsWithTypeList) (i64.const 1)))
+                                  (if (i64.ne (global.get $jexc) (i64.const 0))
+                                    (then
+                                      (br $b0)
+                                    )
+                                  )
+                                  (local.set $l_OTHER_CELL_TYPE (local.get $l_basicPlatormGeographicMapCellType))
+                                )
+                              )
+                            )
+                          )
+                        )
+                      )
+                    )
+                  )
+                )
+              )
+            )
+          )
+        )
+      )
+      (br $c1)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE (local.get $this) (local.get $l_BLOCK_CELL_TYPE)))
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__uset_OFF_MAP_CELL_TYPE (local.get $this) (local.get $l_OFF_MAP_CELL_TYPE)))
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__uset_FLOOR_CELL_TYPE (local.get $this) (local.get $l_FLOOR_CELL_TYPE)))
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__uset_DOOR_CELL_TYPE (local.get $this) (local.get $l_DOOR_CELL_TYPE)))
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__uset_STAIRS_UP_CELL_TYPE (local.get $this) (local.get $l_STAIRS_UP_CELL_TYPE)))
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__uset_STAIRS_DOWN_CELL_TYPE (local.get $this) (local.get $l_STAIRS_DOWN_CELL_TYPE)))
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__uset_OTHER_CELL_TYPE (local.get $this) (local.get $l_OTHER_CELL_TYPE)))
+  (local.set $l_type (call $ji (i64.sub (call $BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId (local.get $this)) (i64.const 1))))
+  (if (call $jt (call $jb (i64.eq (call $jr_aget (local.get $l_geographicMapCellTypeArray) (local.get $l_type)) (i64.const 0))))
+    (then
+      (drop (call $RaceTrackGeographicMapCellType__new_4 (call $jgetf_START (local.get $l_commonStrings)) (local.get $l_type) (i64.const 1) (i64.const 0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+    (else
+    )
+  )
+  (local.set $l_type (call $ji (i64.sub (call $BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId (local.get $this)) (i64.const 2))))
+  (if (call $jt (call $jb (i64.eq (call $jr_aget (local.get $l_geographicMapCellTypeArray) (local.get $l_type)) (i64.const 0))))
+    (then
+      (drop (call $RaceTrackGeographicMapCellType__new_4 (call $jgetf_START (local.get $l_commonStrings)) (local.get $l_type) (i64.const 1) (i64.const 0)))
+      (if (i64.ne (global.get $jexc) (i64.const 0))
+        (then
+          (return (i64.const 0))
+        )
+      )
+    )
+    (else
+    )
+  )
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicTopViewGeographicMapCellTypeFactory__new_2 (param $p_tileTypeToTileIdsMap i64) (param $p_maxTileId i64) (result i64)
+  (local $this i64)
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__clinit))
+  (local.set $this (call $jnew (global.get $jcid_BasicTopViewGeographicMapCellTypeFactory) (global.get $jsize_BasicTopViewGeographicMapCellTypeFactory)))
+  (drop (call $BasicTopViewGeographicMapCellTypeFactory__init_2 (local.get $this) (local.get $p_tileTypeToTileIdsMap) (local.get $p_maxTileId)))
+  (if (i64.ne (global.get $jexc) (i64.const 0))
+    (then
+      (return (i64.const 0))
+    )
+  )
+  (return (local.get $this))
+  (i64.const 0)
+)
+(func $BasicTopViewGeographicMapCellTypeFactory__m_getStartType_0 (param $this i64) (result i64)
+  (return (call $ji (i64.sub (call $BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId (local.get $this)) (i64.const 1))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicTopViewGeographicMapCellTypeFactory__m_getEndType_0 (param $this i64) (result i64)
+  (return (call $ji (i64.sub (call $BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId (local.get $this)) (i64.const 2))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0 (param $this i64) (result i64)
+  (return (call $jr_aget (call $jm_getTypes_0 (call $BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE (local.get $this))) (i64.const 0)))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO (param $this i64) (param $p_cellType i64) (result i64)
+  (local $l_cellType i64)
+  (local.set $l_cellType (local.get $p_cellType))
+  (if (call $jt (call $jm_isType_1__hO (call $BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE (local.get $this)) (local.get $l_cellType)))
+    (then
+      (return (i64.const 1))
+    )
+  )
+  (return (i64.const 0))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+(func $BasicTopViewGeographicMapCellTypeFactory__m_toString_0 (param $this i64) (result i64)
+  (return (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "key: WALL/BLOCK_CELL_TYPE: "))) (call $jm_toString_0 (call $BasicTopViewGeographicMapCellTypeFactory__uget_BLOCK_CELL_TYPE (local.get $this)))) (call $jr_str (jlit "key: FLOOR_CELL_TYPE: "))) (call $jm_toString_0 (call $BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE (local.get $this)))) (call $jr_str (jlit "key: OTHER_CELL_TYPE: "))) (call $jm_toString_0 (call $BasicTopViewGeographicMapCellTypeFactory__uget_OTHER_CELL_TYPE (local.get $this)))) (call $jr_str (jlit "key: OFF_MAP_CELL_TYPE: "))) (call $jm_toString_0 (call $BasicTopViewGeographicMapCellTypeFactory__uget_OFF_MAP_CELL_TYPE (local.get $this)))) (call $jr_str (jlit "key: DOOR_CELL_TYPE: "))) (call $jm_toString_0 (call $BasicTopViewGeographicMapCellTypeFactory__uget_DOOR_CELL_TYPE (local.get $this)))) (call $jr_str (jlit "key: STAIRS_DOWN_CELL_TYPE: "))) (call $jm_toString_0 (call $BasicTopViewGeographicMapCellTypeFactory__uget_STAIRS_DOWN_CELL_TYPE (local.get $this)))) (call $jr_str (jlit "key: STAIRS_UP_CELL_TYPE: "))) (call $jm_toString_0 (call $BasicTopViewGeographicMapCellTypeFactory__uget_STAIRS_UP_CELL_TYPE (local.get $this))))))
+  (return (i64.const 0))
+  (i64.const 0)
+)
+
