@@ -1,4 +1,4 @@
-                             AllBinary Platform WebAssembly Text Format
+                             AllBinary Platform WebAssembly Text Format (WAT)
 
 What is it?
 
