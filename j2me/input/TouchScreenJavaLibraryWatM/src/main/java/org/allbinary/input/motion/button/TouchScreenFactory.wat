@@ -93,7 +93,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $TouchScreenFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (call $TouchScreenFactory__sget_SINGLETON) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $TouchScreenFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (call $TouchScreenFactory__sget_SINGLETON) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -164,7 +164,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TouchScreenFactory__m_setTouchScreenType_1__pO (param $this i64) (param $p_touchScreenType i64) (result i64)
+(func $TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType (param $this i64) (param $p_touchScreenType i64) (result i64)
   (local $l_touchScreenType i64)
   (local.set $l_touchScreenType (local.get $p_touchScreenType))
   (drop (call $TouchScreenFactory__uset_touchScreenType (local.get $this) (local.get $l_touchScreenType)))

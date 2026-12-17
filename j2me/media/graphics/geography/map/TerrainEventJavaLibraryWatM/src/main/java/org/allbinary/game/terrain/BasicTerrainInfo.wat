@@ -77,7 +77,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicTerrainInfo__m_setAngle_1__pO (param $this i64) (param $p_angle i64) (result i64)
+(func $BasicTerrainInfo__m_setAngle_1__pO__xAngle (param $this i64) (param $p_angle i64) (result i64)
   (local $l_angle i64)
   (local.set $l_angle (local.get $p_angle))
   (drop (call $BasicTerrainInfo__uset_angle (local.get $this) (local.get $l_angle)))

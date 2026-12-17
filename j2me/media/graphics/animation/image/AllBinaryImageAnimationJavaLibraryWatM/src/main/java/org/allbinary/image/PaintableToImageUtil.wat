@@ -89,7 +89,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (local.get $l_paintableInterface) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (local.get $l_paintableInterface) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

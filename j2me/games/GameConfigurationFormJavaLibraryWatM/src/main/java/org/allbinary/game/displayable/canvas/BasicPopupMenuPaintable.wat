@@ -98,7 +98,7 @@
       )
     )
   )
-  (drop (call $jm_init_1__hO (local.get $this) (local.get $l_rectangle)))
+  (drop (call $jm_init_1__hO__xRectangle (local.get $this) (local.get $l_rectangle)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -120,7 +120,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicPopupMenuPaintable__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_font i64)
   (local $l_features i64)
@@ -145,7 +145,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_updateMeasurement_2__hOS (call $BasicPopupMenuPaintable__uget_drawStringUtil (local.get $this)) (local.get $l_graphics) (call $BasicPopupMenuPaintable__uget_label (local.get $this))))
+  (drop (call $jm_updateMeasurement_2__hOS__xGraphics_String (call $BasicPopupMenuPaintable__uget_drawStringUtil (local.get $this)) (local.get $l_graphics) (call $BasicPopupMenuPaintable__uget_label (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -154,7 +154,7 @@
   (local.set $l_BORDER (i64.const 0))
   (if (call $jt (call $jb (if (result i32) (call $jt (call $J2MEUtil__s_isHTML_0)) (then (i32.const 1)) (else (call $jt (local.get $l_isOpenGL))))))
     (then
-      (local.set $l_BORDER (call $jidiv (call $MyFontProcessor__s_defaultCharWidth_1__hO (local.get $l_font)) (i64.const 2)))
+      (local.set $l_BORDER (call $jidiv (call $MyFontProcessor__s_defaultCharWidth_1__hO__xFont (local.get $l_font)) (i64.const 2)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -164,7 +164,7 @@
     (else
       (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $AndroidUtil__s_isAndroid_0)) (then (i32.const 1)) (else (call $jt (call $J2MEUtil__s_isJ2SE_0)))))) (then (i32.const 1)) (else (call $jt (call $SWTUtil__sget_isSWT))))))
         (then
-          (local.set $l_BORDER (call $MyFontProcessor__s_defaultCharWidth_1__hO (local.get $l_font)))
+          (local.set $l_BORDER (call $MyFontProcessor__s_defaultCharWidth_1__hO__xFont (local.get $l_font)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -172,7 +172,7 @@
           )
         )
         (else
-          (local.set $l_BORDER (call $ji (i64.mul (call $MyFontProcessor__s_defaultCharWidth_1__hO (local.get $l_font)) (i64.const 2))))
+          (local.set $l_BORDER (call $ji (i64.mul (call $MyFontProcessor__s_defaultCharWidth_1__hO__xFont (local.get $l_font)) (i64.const 2))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -232,7 +232,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicPopupMenuPaintable__m_init_1__pO (param $this i64) (param $p_rectangle i64) (result i64)
+(func $BasicPopupMenuPaintable__m_init_1__pO__xRectangle (param $this i64) (param $p_rectangle i64) (result i64)
   (local $l_rectangle i64)
   (local $l_width i64)
   (local $l_height i64)
@@ -273,7 +273,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicPopupMenuPaintable__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $BasicPopupMenuPaintable__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_point i64)
   (local $l_x i64)
@@ -281,7 +281,7 @@
   (local $l_width i64)
   (local $l_height i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_process_1__hO (call $BasicPopupMenuPaintable__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_process_1__hO__xGraphics (call $BasicPopupMenuPaintable__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -317,19 +317,19 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paintXY_3__hOII (call $BasicPopupMenuPaintable__uget_animationInterface (local.get $this)) (local.get $l_graphics) (local.get $l_x) (local.get $l_y)))
+  (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (call $BasicPopupMenuPaintable__uget_animationInterface (local.get $this)) (local.get $l_graphics) (local.get $l_x) (local.get $l_y)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setBasicColorP_2__hOO (call $BasicPopupMenuPaintable__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $BasicPopupMenuPaintable__uget_foregroundBasicColor (local.get $this))))
+  (drop (call $jm_setBasicColorP_2__hOO__xGraphics_0 (call $BasicPopupMenuPaintable__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $BasicPopupMenuPaintable__uget_foregroundBasicColor (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paintVerticle_5__hOSIII (call $BasicPopupMenuPaintable__uget_drawStringUtil (local.get $this)) (local.get $l_graphics) (call $BasicPopupMenuPaintable__uget_label (local.get $this)) (call $ji (i64.add (local.get $l_x) (call $BasicPopupMenuPaintable__uget_BORDER (local.get $this)))) (call $ji (i64.add (local.get $l_y) (call $BasicPopupMenuPaintable__uget_offset (local.get $this)))) (i64.const 0)))
+  (drop (call $jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int (call $BasicPopupMenuPaintable__uget_drawStringUtil (local.get $this)) (local.get $l_graphics) (call $BasicPopupMenuPaintable__uget_label (local.get $this)) (call $ji (i64.add (local.get $l_x) (call $BasicPopupMenuPaintable__uget_BORDER (local.get $this)))) (call $ji (i64.add (local.get $l_y) (call $BasicPopupMenuPaintable__uget_offset (local.get $this)))) (i64.const 0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

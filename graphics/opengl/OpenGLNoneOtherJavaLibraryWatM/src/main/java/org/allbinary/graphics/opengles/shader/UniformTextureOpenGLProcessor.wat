@@ -59,7 +59,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $UniformTextureOpenGLProcessor__m_process_3__pOOI (param $this i64) (param $p_gl i64) (param $p_unused i64) (param $p_index i64) (result i64)
+(func $UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int (param $this i64) (param $p_gl i64) (param $p_unused i64) (param $p_index i64) (result i64)
   (local $l_gl i64)
   (local $l_unused i64)
   (local $l_index i64)

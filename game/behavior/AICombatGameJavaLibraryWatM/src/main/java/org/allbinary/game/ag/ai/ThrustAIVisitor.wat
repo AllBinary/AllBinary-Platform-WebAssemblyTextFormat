@@ -68,7 +68,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ThrustAIVisitor__m_visit_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+(func $ThrustAIVisitor__m_visit_1__pO__xAny (param $this i64) (param $p_anyType i64) (result i64)
   (local $l_anyType i64)
   (local $l_basicAI i64)
   (local $l_e i64)
@@ -95,7 +95,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $ThrustAIVisitor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_VISIT (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ThrustAIVisitor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_VISIT (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

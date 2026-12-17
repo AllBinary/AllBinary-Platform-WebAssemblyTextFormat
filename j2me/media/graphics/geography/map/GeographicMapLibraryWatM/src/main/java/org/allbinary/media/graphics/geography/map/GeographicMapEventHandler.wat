@@ -81,12 +81,12 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $GeographicMapEventHandler__m_addListener_1__pO (param $this i64) (param $p_gameLayer i64) (result i64)
+(func $GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer (param $this i64) (param $p_gameLayer i64) (result i64)
   (local $l_gameLayer i64)
   (local.set $l_gameLayer (local.get $p_gameLayer))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $GeographicMapEventHandler__uget_list (local.get $this)) (local.get $l_gameLayer))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xAllBinaryGameLayer (call $GeographicMapEventHandler__uget_list (local.get $this)) (local.get $l_gameLayer))))
     (then
-      (drop (call $jm_add_1__hO (call $GeographicMapEventHandler__uget_list (local.get $this)) (local.get $l_gameLayer)))
+      (drop (call $jm_add_1__hO__xAllBinaryGameLayer (call $GeographicMapEventHandler__uget_list (local.get $this)) (local.get $l_gameLayer)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -113,16 +113,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GeographicMapEventHandler__m_removeListener_1__pO (param $this i64) (param $p_eventListenerInterface i64) (result i64)
+(func $GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface (param $this i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventListenerInterface i64)
   (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
-  (drop (call $jm_remove_1__hO (call $GeographicMapEventHandler__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
+  (drop (call $jm_remove_1__hO__xEventListenerInterface (call $GeographicMapEventHandler__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $BasicEventHandler__m_removeListener_1__hO (local.get $this) (local.get $l_eventListenerInterface)))
+  (drop (call $BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (local.get $this) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -133,14 +133,14 @@
 )
 (func $GeographicMapEventHandler__m_fireEvent_0 (param $this i64) (result i64)
   (local $l_index i64)
-  (local $jfirst_N69961 i32)
+  (local $jfirst_N69976 i32)
   (local $l_gameLayer i64)
   (local $l_e i64)
   (local.set $l_index (call $jm_size_0 (call $GeographicMapEventHandler__uget_list (local.get $this))))
-  (local.set $jfirst_N69961 (i32.const 1))
+  (local.set $jfirst_N69976 (i32.const 1))
   (block $b0
     (loop $c1
-      (local.set $jfirst_N69961 (i32.const 0))
+      (local.set $jfirst_N69976 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
         (then
           (br $b0)
@@ -166,7 +166,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $GeographicMapEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GeographicMapEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GeographicMapEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GeographicMapEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)

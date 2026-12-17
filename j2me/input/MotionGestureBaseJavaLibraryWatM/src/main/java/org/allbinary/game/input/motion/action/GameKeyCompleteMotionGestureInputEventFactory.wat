@@ -86,10 +86,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO (param $this i64) (param $p_gameKeyCompleteMotionGestureInputEvent i64) (result i64)
+(func $GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent (param $this i64) (param $p_gameKeyCompleteMotionGestureInputEvent i64) (result i64)
   (local $l_gameKeyCompleteMotionGestureInputEvent i64)
   (local.set $l_gameKeyCompleteMotionGestureInputEvent (local.get $p_gameKeyCompleteMotionGestureInputEvent))
-  (drop (call $jm_add_1__hO (call $GameKeyCompleteMotionGestureInputEventFactory__uget_eventList (local.get $this)) (local.get $l_gameKeyCompleteMotionGestureInputEvent)))
+  (drop (call $jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent (call $GameKeyCompleteMotionGestureInputEventFactory__uget_eventList (local.get $this)) (local.get $l_gameKeyCompleteMotionGestureInputEvent)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -102,7 +102,7 @@
   (local $l_index i64)
   (local $jfirst_N68532 i32)
   (local $l_gameKeyCompleteMotionGestureInputEvent i64)
-  (drop (call $jm_putF_3__hSOS (call $GameKeyCompleteMotionGestureInputEventFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_size_0 (call $GameKeyCompleteMotionGestureInputEventFactory__uget_eventList (local.get $this))))) (local.get $this) (call $jr_str (jlit "updateAll"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameKeyCompleteMotionGestureInputEventFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_size_0 (call $GameKeyCompleteMotionGestureInputEventFactory__uget_eventList (local.get $this))))) (local.get $this) (call $jr_str (jlit "updateAll"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO (param $this i64) (param $p_diveBombAI i64) (result i64)
+(func $DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI (param $this i64) (param $p_diveBombAI i64) (result i64)
   (local $l_diveBombAI i64)
   (local.set $l_diveBombAI (local.get $p_diveBombAI))
   (return (call $Visitor__s_getInstance_0))

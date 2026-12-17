@@ -53,7 +53,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $OpenGLProcessor__m_process_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $OpenGLProcessor__m_process_1__pO__xGL10 (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local.set $l_gl (local.get $p_gl))
   (return (i64.const 0))

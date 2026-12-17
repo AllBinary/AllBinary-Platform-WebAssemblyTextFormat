@@ -201,7 +201,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ThreadPool__m_runTaskWithPriority_1__pO (param $this i64) (param $p_task i64) (result i64)
+(func $ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (param $this i64) (param $p_task i64) (result i64)
   (local $l_task i64)
   (local $l_size i64)
   (local $l_runnable i64)
@@ -264,7 +264,7 @@
       )
       (if (call $jt (call $jb (i64.eq (local.get $l_lowerPriorityRunnable) (call $jgetf_NULL_PRIORITY_RUNNABLE (call $ThreadPool__uget_threadObjectUtil (local.get $this))))))
         (then
-          (drop (call $jm_add_1__hO (call $ThreadPool__uget_taskQueue (local.get $this)) (local.get $l_task)))
+          (drop (call $jm_add_1__hO__xPriorityRunnable (call $ThreadPool__uget_taskQueue (local.get $this)) (local.get $l_task)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -272,13 +272,13 @@
           )
         )
         (else
-          (local.set $l_index (call $jm_indexOf_1__hO (call $ThreadPool__uget_taskQueue (local.get $this)) (local.get $l_lowerPriorityRunnable)))
+          (local.set $l_index (call $jm_indexOf_1__hO__xPriorityRunnable (call $ThreadPool__uget_taskQueue (local.get $this)) (local.get $l_lowerPriorityRunnable)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_addAt_2__hIO (call $ThreadPool__uget_taskQueue (local.get $this)) (local.get $l_index) (local.get $l_task)))
+          (drop (call $jm_addAt_2__hIO__xint_PriorityRunnable (call $ThreadPool__uget_taskQueue (local.get $this)) (local.get $l_index) (local.get $l_task)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -297,7 +297,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ThreadPool__m_runTask_1__pO (param $this i64) (param $p_task i64) (result i64)
+(func $ThreadPool__m_runTask_1__pO__xRunnable (param $this i64) (param $p_task i64) (result i64)
   (local $l_task i64)
   (local.set $l_task (local.get $p_task))
   (if (call $jt (call $jnot (call $ThreadPool__uget_isAlive (local.get $this))))
@@ -312,7 +312,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_task) (i64.const 0))))
     (then
-      (drop (call $jm_add_1__hO (call $ThreadPool__uget_taskQueue (local.get $this)) (local.get $l_task)))
+      (drop (call $jm_add_1__hO__xRunnable (call $ThreadPool__uget_taskQueue (local.get $this)) (local.get $l_task)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -446,13 +446,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ThreadPool__m_startTask_1__pO (param $this i64) (param $p_task i64) (result i64)
+(func $ThreadPool__m_startTask_1__pO__xRunnable (param $this i64) (param $p_task i64) (result i64)
   (local $l_task i64)
   (local.set $l_task (local.get $p_task))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ThreadPool__m_completedTask_1__pO (param $this i64) (param $p_task i64) (result i64)
+(func $ThreadPool__m_completedTask_1__pO__xRunnable (param $this i64) (param $p_task i64) (result i64)
   (local $l_task i64)
   (local.set $l_task (local.get $p_task))
   (return (i64.const 0))

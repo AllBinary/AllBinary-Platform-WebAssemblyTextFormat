@@ -65,7 +65,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NumberOnOwnGroupSequenceAI__m_processAI_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_layerInterface i64)
   (local $l_index i64)
@@ -85,7 +85,7 @@
   )
   (if (call $jt (call $jb (i64.gt_s (call $jr_alen (call $NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam (local.get $this))) (local.get $l_index))))
     (then
-      (local.set $l_size (call $jm_getGroupSizeFromInterface_1__hO (call $GroupLayerManagerListener__s_getInstance_0) (local.get $l_layerInterface)))
+      (local.set $l_size (call $jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer (call $GroupLayerManagerListener__s_getInstance_0) (local.get $l_layerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -103,7 +103,7 @@
       )
     )
   )
-  (drop (call $SequenceAI__m_processAI_1__hO (local.get $this) (local.get $l_allBinaryLayerManager)))
+  (drop (call $SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager (local.get $this) (local.get $l_allBinaryLayerManager)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

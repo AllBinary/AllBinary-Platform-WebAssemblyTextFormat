@@ -34,7 +34,7 @@
 (func $AbFileLocalInputStream__init_1 (param $this i64) (param $p_file i64) (result i64)
   (local $l_file i64)
   (local.set $l_file (local.get $p_file))
-  (drop (call $AbFileInputStream__init_1 (local.get $this) (call $jm_getPath_0 (call $AbFileNativeUtil__s_get_1__hO (local.get $l_file)))))
+  (drop (call $AbFileInputStream__init_1 (local.get $this) (call $jm_getPath_0 (call $AbFileNativeUtil__s_get_1__hO__xAbFile (local.get $l_file)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -93,7 +93,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SystemHardwareFactory__m_getInstance_1__pO (param $this i64) (param $p_operatingSystemInterface i64) (result i64)
+(func $SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem (param $this i64) (param $p_operatingSystemInterface i64) (result i64)
   (local $l_operatingSystemInterface i64)
   (local $l_e i64)
   (local.set $l_operatingSystemInterface (local.get $p_operatingSystemInterface))
@@ -101,7 +101,7 @@
     (loop $c1
       (if (call $jt (call $jb (i64.eq (call $SystemHardwareFactory__uget_hardwareInterface (local.get $this)) (call $NoHardware__s_getInstance_0))))
         (then
-          (drop (call $SystemHardwareFactory__uset_hardwareInterface (local.get $this) (call $jm_getInstance_1__hO (call $HardwareFactory__s_getInstance_0) (local.get $l_operatingSystemInterface))))
+          (drop (call $SystemHardwareFactory__uset_hardwareInterface (local.get $this) (call $jm_getInstance_1__hO__xGenericOperatingSystem (call $HardwareFactory__s_getInstance_0) (local.get $l_operatingSystemInterface))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -109,7 +109,7 @@
           )
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $SystemHardwareFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Found Hardware")) (local.get $this) (call $jgetf_CONSTRUCTOR (call $SystemHardwareFactory__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $SystemHardwareFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Found Hardware")) (local.get $this) (call $jgetf_CONSTRUCTOR (call $SystemHardwareFactory__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -121,7 +121,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $SystemHardwareFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $SystemHardwareFactory__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $SystemHardwareFactory__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $SystemHardwareFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $SystemHardwareFactory__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $SystemHardwareFactory__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

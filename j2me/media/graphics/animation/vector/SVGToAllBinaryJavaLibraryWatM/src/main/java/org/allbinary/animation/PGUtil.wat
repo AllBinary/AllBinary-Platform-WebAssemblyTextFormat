@@ -59,7 +59,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI (param $this i64) (param $p_x0 i64) (param $p_y0 i64) (param $p_x1 i64) (param $p_y1 i64) (param $p_x2 i64) (param $p_y2 i64) (param $p_x3 i64) (param $p_y3 i64) (param $p_outX i64) (param $p_outY i64) (param $p_count i64) (param $p_maxPoints i64) (result i64)
+(func $PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int (param $this i64) (param $p_x0 i64) (param $p_y0 i64) (param $p_x1 i64) (param $p_y1 i64) (param $p_x2 i64) (param $p_y2 i64) (param $p_x3 i64) (param $p_y3 i64) (param $p_outX i64) (param $p_outY i64) (param $p_count i64) (param $p_maxPoints i64) (result i64)
   (local $l_x0 i64)
   (local $l_y0 i64)
   (local $l_x1 i64)

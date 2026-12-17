@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LevelLayersFinder__m_get_1__pO (param $this i64) (param $p_hashtable i64) (result i64)
+(func $LevelLayersFinder__m_get_1__pO__xABHashtable (param $this i64) (param $p_hashtable i64) (result i64)
   (local $l_hashtable i64)
   (local $l_smallIntegerSingletonFactory i64)
   (local $l_list i64)
@@ -112,14 +112,14 @@
   (local.set $l_cachedIntegerCanBeNull (i64.const 0))
   (block $b0
     (loop $c1
-      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO (call $LevelLayersFinder__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
-      (local.set $l_layerHashtableCanBeNull (call $jm_get_1__hO (local.get $l_hashtable) (call $jm_nextElement_1__hO (call $LevelLayersFinder__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration))))
+      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO__xEnumeration (call $LevelLayersFinder__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
+      (local.set $l_layerHashtableCanBeNull (call $jm_get_1__hO__xAny (local.get $l_hashtable) (call $jm_nextElement_1__hO__xEnumeration (call $LevelLayersFinder__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_integerCanBeNull (call $jm_get_1__hO (local.get $l_layerHashtableCanBeNull) (call $Layer__sget_ID)))
+      (local.set $l_integerCanBeNull (call $jm_get_1__hO__xAny (local.get $l_layerHashtableCanBeNull) (call $Layer__sget_ID)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -131,9 +131,9 @@
           (br $b0)
         )
       )
-      (if (call $jt (call $jnot (call $jm_contains_1__hO (local.get $l_list) (local.get $l_cachedIntegerCanBeNull))))
+      (if (call $jt (call $jnot (call $jm_contains_1__hO__xInteger (local.get $l_list) (local.get $l_cachedIntegerCanBeNull))))
         (then
-          (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_cachedIntegerCanBeNull)))
+          (drop (call $jm_add_1__hO__xInteger (local.get $l_list) (local.get $l_cachedIntegerCanBeNull)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)

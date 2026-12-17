@@ -161,7 +161,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_toArrayType_1__hA (local.get $l_tokens) (local.get $l_res)))
+  (drop (call $jm_toArrayType_1__hA__xStringA (local.get $l_tokens) (local.get $l_res)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -405,7 +405,7 @@
                           (local.set $l_y3 (call $ji (i64.add (local.get $l_y3) (local.get $l_curY))))
                         )
                       )
-                      (drop (call $jm_flattenCubicBezier_12__hIIIIIIIIAAAI (call $PGUtil__s_getInstance_0) (local.get $l_curX) (local.get $l_curY) (local.get $l_x1) (local.get $l_y1) (local.get $l_x2) (local.get $l_y2) (local.get $l_x3) (local.get $l_y3) (local.get $l_outX) (local.get $l_outY) (local.get $l_count) (local.get $l_maxPoints)))
+                      (drop (call $jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int (call $PGUtil__s_getInstance_0) (local.get $l_curX) (local.get $l_curY) (local.get $l_x1) (local.get $l_y1) (local.get $l_x2) (local.get $l_y2) (local.get $l_x3) (local.get $l_y3) (local.get $l_outX) (local.get $l_outY) (local.get $l_count) (local.get $l_maxPoints)))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (br $b0)

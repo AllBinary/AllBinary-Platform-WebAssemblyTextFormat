@@ -53,13 +53,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $ResolveCompleteMotionGestureListener__uget_logUtil (local.get $this)) (call $jr_str (jlit "MotionGesture to CompleteMotionGesture Reciever")) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $ResolveCompleteMotionGestureListener__uget_logUtil (local.get $this)) (call $jr_str (jlit "MotionGesture to CompleteMotionGesture Reciever")) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addListener_1__hO (call $CompleteMotionGestureInputEventHandler__s_getInstance_0) (call $GameKeyFromMotionGestureEventListener__new_0)))
+  (drop (call $jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener (call $CompleteMotionGestureInputEventHandler__s_getInstance_0) (call $GameKeyFromMotionGestureEventListener__new_0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -81,7 +81,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO (param $this i64) (param $p_list i64) (result i64)
+(func $ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList (param $this i64) (param $p_list i64) (result i64)
   (local $l_list i64)
   (local $l_configuration i64)
   (local $l_commandActionsList i64)
@@ -130,7 +130,7 @@
           (br $b0)
         )
       )
-      (if (call $jt (call $jb (i64.eq (call $jm_isMotionGestureArrayEquals_1__hO (local.get $l_association) (local.get $l_list)) (i64.const 1))))
+      (if (call $jt (call $jb (i64.eq (call $jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList (local.get $l_association) (local.get $l_list)) (i64.const 1))))
         (then
           (local.set $l_completeMotionGestureInputEvent (call $jm_getCommandAction_0 (local.get $l_association)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -138,7 +138,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $CompleteMotionGestureInputEventHandler__s_getInstance_0) (local.get $l_completeMotionGestureInputEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent (call $CompleteMotionGestureInputEventHandler__s_getInstance_0) (local.get $l_completeMotionGestureInputEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)

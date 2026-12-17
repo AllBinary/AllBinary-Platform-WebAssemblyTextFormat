@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO (param $this i64) (param $p_hashtable i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
+(func $HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (param $this i64) (param $p_hashtable i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
   (local $l_hashtable i64)
   (local $l_ownerLayerInterface i64)
   (local $l_gameInput i64)

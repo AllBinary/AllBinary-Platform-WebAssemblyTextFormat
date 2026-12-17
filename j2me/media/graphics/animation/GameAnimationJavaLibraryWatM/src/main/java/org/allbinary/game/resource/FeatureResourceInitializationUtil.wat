@@ -91,7 +91,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $FeatureResourceInitializationUtil__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $FeatureResourceInitializationUtil__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

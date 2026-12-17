@@ -40,7 +40,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $Collision2DProcessor__m_isCollision_2__pOO (param $this i64) (param $p_myLayer i64) (param $p_myLayer2 i64) (result i64)
+(func $Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer (param $this i64) (param $p_myLayer i64) (param $p_myLayer2 i64) (result i64)
   (local $l_myLayer i64)
   (local $l_myLayer2 i64)
   (local.set $l_myLayer (local.get $p_myLayer))

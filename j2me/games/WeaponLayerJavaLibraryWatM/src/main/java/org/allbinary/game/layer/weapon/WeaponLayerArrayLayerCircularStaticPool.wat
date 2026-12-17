@@ -106,17 +106,17 @@
 )
 (func $WeaponLayerArrayLayerCircularStaticPool__m_init_0 (param $this i64) (result i64)
   (local $l_index i64)
-  (local $jfirst_N72117 i32)
+  (local $jfirst_N72132 i32)
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N72117 (i32.const 1))
+  (local.set $jfirst_N72132 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N72117))
+      (if (i32.eqz (local.get $jfirst_N72132))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N72117 (i32.const 0))
+      (local.set $jfirst_N72132 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $WeaponLayerArrayLayerCircularStaticPool__uget_MAX (local.get $this))))))
         (then
           (br $b0)

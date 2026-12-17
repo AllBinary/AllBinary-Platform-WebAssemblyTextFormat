@@ -71,7 +71,7 @@
   (drop (call $AllBinarySpriteRotationAnimationFactory__clinit))
   (local.set $l_image (local.get $p_image))
   (local.set $l_animationBehaviorFactory (local.get $p_animationBehaviorFactory))
-  (return (call $AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO (local.get $l_image) (i64.const 0) (i64.const 0) (local.get $l_animationBehaviorFactory)))
+  (return (call $AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory (local.get $l_image) (i64.const 0) (i64.const 0) (local.get $l_animationBehaviorFactory)))
   (return (i64.const 0))
   (i64.const 0)
 )
@@ -173,7 +173,7 @@
   (drop (call $AllBinarySpriteRotationAnimationFactory__initFields (local.get $this)))
   (if (call $jt (call $jb (i64.eq (local.get $l_animationBehaviorFactory) (call $AnimationBehaviorFactory__s_getInstance_0))))
     (then
-      (drop (call $ForcedLogUtil__s_log_2__hSO (call $jr_str (jlit "Using default AnimationBehaviorFactory with IndexedAnimationFactory")) (local.get $this)))
+      (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jr_str (jlit "Using default AnimationBehaviorFactory with IndexedAnimationFactory")) (local.get $this)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -227,7 +227,7 @@
   (local $l_instanceId i64)
   (local $l_sprite i64)
   (local.set $l_instanceId (local.get $p_instanceId))
-  (local.set $l_sprite (call $jm_createImage_5__hUIIII (call $AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil (local.get $this)) (call $jm_getImage_0 (local.get $this)) (call $jgetf_width (call $AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_height (call $AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_scaleWidth (call $AllBinarySpriteRotationAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $AllBinarySpriteRotationAnimationFactory__uget_scaleProperties (local.get $this)))))
+  (local.set $l_sprite (call $jm_createImage_5__hUIIII__x0_int_int_int_int (call $AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil (local.get $this)) (call $jm_getImage_0 (local.get $this)) (call $jgetf_width (call $AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_height (call $AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_scaleWidth (call $AllBinarySpriteRotationAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $AllBinarySpriteRotationAnimationFactory__uget_scaleProperties (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -244,7 +244,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO (param $this i64) (param $p_animationInterface i64) (result i64)
+(func $AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (param $this i64) (param $p_animationInterface i64) (result i64)
   (local $l_animationInterface i64)
   (local.set $l_animationInterface (local.get $p_animationInterface))
   (return (call $jm_getInstance_1__hI (local.get $this) (i64.const 0)))

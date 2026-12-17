@@ -53,7 +53,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NullCommandListener__m_commandAction_2__pOO (param $this i64) (param $p_c i64) (param $p_d i64) (result i64)
+(func $NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable (param $this i64) (param $p_c i64) (param $p_d i64) (result i64)
   (local $l_c i64)
   (local $l_d i64)
   (local.set $l_c (local.get $p_c))

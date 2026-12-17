@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PlatformBitmapBaseFactory__m_createBitmap_1__pO (param $this i64) (param $p_image i64) (result i64)
+(func $PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage (param $this i64) (param $p_image i64) (result i64)
   (local $l_image i64)
   (local.set $l_image (local.get $p_image))
   (return (call $PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE))

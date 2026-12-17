@@ -194,7 +194,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $GameConfigurationCentral__m_load_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_commonStrings i64)
   (local $l_smallIntegerSingletonFactory i64)
@@ -231,7 +231,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_loadAll_1__hO (local.get $l_keyValuePersistance) (local.get $l_abeClientInformation)))
+      (drop (call $jm_loadAll_1__hO__xAbeClientInformationInterface (local.get $l_keyValuePersistance) (local.get $l_abeClientInformation)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -257,7 +257,7 @@
               (br $b0)
             )
           )
-          (local.set $l_value (call $jm_get_1__hO (local.get $l_hashtable) (local.get $l_anyType)))
+          (local.set $l_value (call $jm_get_1__hO__xAny (local.get $l_hashtable) (local.get $l_anyType)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -271,7 +271,7 @@
           )
         )
         (else
-          (drop (call $jm_putF_3__hSOS (call $GameConfigurationCentral__uget_logUtil (local.get $this)) (call $jr_str (jlit "No Game Configuration To Load")) (local.get $this) (call $jgetf_LOAD (local.get $l_commonStrings))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameConfigurationCentral__uget_logUtil (local.get $this)) (call $jr_str (jlit "No Game Configuration To Load")) (local.get $this) (call $jgetf_LOAD (local.get $l_commonStrings))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -285,7 +285,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $GameConfigurationCentral__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_LOAD (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GameConfigurationCentral__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_LOAD (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

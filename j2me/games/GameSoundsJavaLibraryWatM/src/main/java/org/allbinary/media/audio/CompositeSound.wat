@@ -58,7 +58,7 @@
   (i64.const 0)
 )
 (func $CompositeSound__m_init_0 (param $this i64) (result i64)
-  (drop (call $jm_setPlayerP_1__hO (local.get $this) (call $PlayerComposite__new_2 (call $AllBinaryMediaManager__s_createPlayer_1__hU (call $jm_getResource_0 (local.get $this))) (i64.const 570))))
+  (drop (call $jm_setPlayerP_1__hO__xPlayerComposite (local.get $this) (call $PlayerComposite__new_2 (call $AllBinaryMediaManager__s_createPlayer_1__hU (call $jm_getResource_0 (local.get $this))) (i64.const 570))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

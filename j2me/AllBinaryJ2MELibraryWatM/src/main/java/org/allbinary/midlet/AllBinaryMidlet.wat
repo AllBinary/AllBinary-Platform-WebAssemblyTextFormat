@@ -111,7 +111,7 @@
     )
   )
   (drop (call $AllBinaryMidlet__initFields (local.get $this)))
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jgetf_CONSTRUCTOR (call $AllBinaryMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "AllBinaryMidlet::AllBinaryMidlet"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jgetf_CONSTRUCTOR (call $AllBinaryMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "AllBinaryMidlet::AllBinaryMidlet"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -133,7 +133,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AllBinaryMidlet__m_setDisplay_1__pO (param $this i64) (param $p_newDisplay i64) (result i64)
+(func $AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable (param $this i64) (param $p_newDisplay i64) (result i64)
   (local $l_newDisplay i64)
   (local $l_title i64)
   (local $l_display i64)
@@ -152,7 +152,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $AllBinaryMidlet__uget_SETTING_ (local.get $this))) (local.get $l_title)) (call $AllBinaryMidlet__uget__DISPLAY_ (local.get $this))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_newDisplay)))) (local.get $this) (call $AllBinaryMidlet__uget_SET_DISPLAY (local.get $this))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $AllBinaryMidlet__uget_SETTING_ (local.get $this))) (local.get $l_title)) (call $AllBinaryMidlet__uget__DISPLAY_ (local.get $this))) (call $jm_toString_1__hO__xDisplayable (call $StringUtil__s_getInstance_0) (local.get $l_newDisplay)))) (local.get $this) (call $AllBinaryMidlet__uget_SET_DISPLAY (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -166,7 +166,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCurrent_1__hO (local.get $l_display) (local.get $l_newDisplay)))
+  (drop (call $jm_setCurrent_1__hO__xDisplayable (local.get $l_display) (local.get $l_newDisplay)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -198,7 +198,7 @@
   (i64.const 0)
 )
 (func $AllBinaryMidlet__m_startApp_0 (param $this i64) (result i64)
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -208,7 +208,7 @@
   (i64.const 0)
 )
 (func $AllBinaryMidlet__m_pauseApp_0 (param $this i64) (result i64)
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -233,13 +233,13 @@
   (local.set $l_METHOD_NAME (call $jr_str (jlit "AllBinaryMidlet::destroyApp")))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryMidlet__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryMidlet__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $Memory__s_getInfo_0) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $Memory__s_getInfo_0) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -257,7 +257,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryMidlet__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryMidlet__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -273,10 +273,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryMidlet__m_setStartStateHashtable_1__pO (param $this i64) (param $p_hashtable i64) (result i64)
+(func $AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable (param $this i64) (param $p_hashtable i64) (result i64)
   (local $l_hashtable i64)
   (local.set $l_hashtable (local.get $p_hashtable))
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_hashtable)))) (local.get $this) (call $jr_str (jlit "setStartStateHashtable"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO__xABHashtable (call $StringUtil__s_getInstance_0) (local.get $l_hashtable)))) (local.get $this) (call $jr_str (jlit "setStartStateHashtable"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -287,7 +287,7 @@
   (i64.const 0)
 )
 (func $AllBinaryMidlet__m_getStartStateHashtable_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (call $AllBinaryMidlet__uget_hashtable (local.get $this))))) (local.get $this) (call $jr_str (jlit "getStartStateHashtable"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (call $AllBinaryMidlet__uget_hashtable (local.get $this))))) (local.get $this) (call $jr_str (jlit "getStartStateHashtable"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -298,7 +298,7 @@
   (i64.const 0)
 )
 (func $AllBinaryMidlet__m_getCurrentStateHashtable_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "getStateHashtable"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryMidlet__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "getStateHashtable"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -308,7 +308,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryMidlet__m_commandAction_2__pOO (param $this i64) (param $p_command i64) (param $p_displayable i64) (result i64)
+(func $AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable (param $this i64) (param $p_command i64) (param $p_displayable i64) (result i64)
   (local $l_command i64)
   (local $l_displayable i64)
   (local.set $l_command (local.get $p_command))

@@ -137,7 +137,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BufferedGameCanvasPaintHelper__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (drop (call $BufferedGameCanvasPaintHelper__uset_previousImage (local.get $this) (call $jr_aget (call $BufferedGameCanvasPaintHelper__uget_offScreenImage (local.get $this)) (call $jm_getIndex_0 (call $BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil (local.get $this))))))
@@ -146,7 +146,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_drawImage_4__hOIII (local.get $l_graphics) (call $BufferedGameCanvasPaintHelper__uget_previousImage (local.get $this)) (i64.const 0) (i64.const 0) (call $BufferedGameCanvasPaintHelper__uget_anchor (local.get $this))))
+  (drop (call $jm_drawImage_4__hOIII__x0_int_int_int (local.get $l_graphics) (call $BufferedGameCanvasPaintHelper__uget_previousImage (local.get $this)) (i64.const 0) (i64.const 0) (call $BufferedGameCanvasPaintHelper__uget_anchor (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -93,7 +93,7 @@
     )
   )
   (drop (call $InputToGameKeyMapping__initFields (local.get $this)))
-  (drop (call $jm_putF_3__hSOS (call $InputToGameKeyMapping__uget_logUtil (local.get $this)) (call $jgetf_START (call $InputToGameKeyMapping__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $InputToGameKeyMapping__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $InputToGameKeyMapping__uget_logUtil (local.get $this)) (call $jgetf_START (call $InputToGameKeyMapping__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $InputToGameKeyMapping__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -123,17 +123,17 @@
 )
 (func $InputToGameKeyMapping__m_clear_0 (param $this i64) (result i64)
   (local $l_index i64)
-  (local $jfirst_N75509 i32)
+  (local $jfirst_N75587 i32)
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $InputToGameKeyMapping__uget_platformToGameKeyMapping (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N75509 (i32.const 1))
+  (local.set $jfirst_N75587 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N75509))
+      (if (i32.eqz (local.get $jfirst_N75587))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75509 (i32.const 0))
+      (local.set $jfirst_N75587 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -170,22 +170,22 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputToGameKeyMapping__m_addMapping_1__pO (param $this i64) (param $p_inputToGameKeyMapping i64) (result i64)
+(func $InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping (param $this i64) (param $p_inputToGameKeyMapping i64) (result i64)
   (local $l_inputToGameKeyMapping i64)
   (local $l_index i64)
-  (local $jfirst_N75745 i32)
+  (local $jfirst_N75823 i32)
   (local $l_input i64)
   (local.set $l_inputToGameKeyMapping (local.get $p_inputToGameKeyMapping))
   (local.set $l_index (call $ji (i64.sub (call $jm_getMaxMappable_0 (local.get $l_inputToGameKeyMapping)) (i64.const 1))))
-  (local.set $jfirst_N75745 (i32.const 1))
+  (local.set $jfirst_N75823 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N75745))
+      (if (i32.eqz (local.get $jfirst_N75823))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75745 (i32.const 0))
+      (local.set $jfirst_N75823 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -199,7 +199,7 @@
       )
       (if (call $jt (call $jb (i64.ne (local.get $l_input) (call $jgetf_NONE (call $InputToGameKeyMapping__uget_gameKeyFactory (local.get $this))))))
         (then
-          (drop (call $jm_addAll_2__hOU (local.get $this) (local.get $l_input) (call $jm_getMappedInput_1__hO (local.get $l_inputToGameKeyMapping) (local.get $l_input))))
+          (drop (call $jm_addAll_2__hOU__xInput_0 (local.get $this) (local.get $l_input) (call $jm_getMappedInput_1__hO__xInput (local.get $l_inputToGameKeyMapping) (local.get $l_input))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -216,24 +216,24 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputToGameKeyMapping__m_addAll_2__pOO (param $this i64) (param $p_input i64) (param $p_list i64) (result i64)
+(func $InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList (param $this i64) (param $p_input i64) (param $p_list i64) (result i64)
   (local $l_input i64)
   (local $l_list i64)
   (local $l_index i64)
-  (local $jfirst_N76064 i32)
+  (local $jfirst_N76142 i32)
   (local $l_mappedToInput i64)
   (local.set $l_input (local.get $p_input))
   (local.set $l_list (local.get $p_list))
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (local.get $l_list)) (i64.const 1))))
-  (local.set $jfirst_N76064 (i32.const 1))
+  (local.set $jfirst_N76142 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N76064))
+      (if (i32.eqz (local.get $jfirst_N76142))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N76064 (i32.const 0))
+      (local.set $jfirst_N76142 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -245,7 +245,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_add_2__hOO (local.get $this) (local.get $l_input) (local.get $l_mappedToInput)))
+      (drop (call $jm_add_2__hOO__xInput_Input (local.get $this) (local.get $l_input) (local.get $l_mappedToInput)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -260,18 +260,18 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputToGameKeyMapping__m_add_2__pOO (param $this i64) (param $p_input i64) (param $p_mappedToInput i64) (result i64)
+(func $InputToGameKeyMapping__m_add_2__pOO__xInput_Input (param $this i64) (param $p_input i64) (param $p_mappedToInput i64) (result i64)
   (local $l_input i64)
   (local $l_mappedToInput i64)
   (local.set $l_input (local.get $p_input))
   (local.set $l_mappedToInput (local.get $p_mappedToInput))
-  (drop (call $InputMapping__m_add_2__hOO (local.get $this) (local.get $l_input) (local.get $l_mappedToInput)))
+  (drop (call $InputMapping__m_add_2__hOO__xInput_Input (local.get $this) (local.get $l_input) (local.get $l_mappedToInput)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_set_2__hOO (local.get $this) (local.get $l_input) (local.get $l_mappedToInput)))
+  (drop (call $jm_set_2__hOO__xInput_Input (local.get $this) (local.get $l_input) (local.get $l_mappedToInput)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -280,24 +280,24 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputToGameKeyMapping__m_remove_2__pOO (param $this i64) (param $p_input i64) (param $p_mappedToInput i64) (result i64)
+(func $InputToGameKeyMapping__m_remove_2__pOO__xInput_Input (param $this i64) (param $p_input i64) (param $p_mappedToInput i64) (result i64)
   (local $l_input i64)
   (local $l_mappedToInput i64)
   (local.set $l_input (local.get $p_input))
   (local.set $l_mappedToInput (local.get $p_mappedToInput))
-  (drop (call $jm_putF_3__hSOS (call $InputToGameKeyMapping__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_input))) (call $jr_str (jlit " == "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_mappedToInput)))) (local.get $this) (call $jr_str (jlit "InputToGameKeyMapping::remove"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $InputToGameKeyMapping__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO__xInput (call $StringUtil__s_getInstance_0) (local.get $l_input))) (call $jr_str (jlit " == "))) (call $jm_toString_1__hO__xInput (call $StringUtil__s_getInstance_0) (local.get $l_mappedToInput)))) (local.get $this) (call $jr_str (jlit "InputToGameKeyMapping::remove"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $InputMapping__m_remove_2__hOO (local.get $this) (local.get $l_input) (local.get $l_mappedToInput)))
+  (drop (call $InputMapping__m_remove_2__hOO__xInput_Input (local.get $this) (local.get $l_input) (local.get $l_mappedToInput)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_set_2__hOU (local.get $this) (local.get $l_input) (call $jgetf_NONE (call $InputToGameKeyMapping__uget_gameKeyFactory (local.get $this)))))
+  (drop (call $jm_set_2__hOU__xInput_0 (local.get $this) (local.get $l_input) (call $jgetf_NONE (call $InputToGameKeyMapping__uget_gameKeyFactory (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -306,7 +306,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputToGameKeyMapping__m_set_2__pOO (param $this i64) (param $p_input i64) (param $p_mappedToInput i64) (result i64)
+(func $InputToGameKeyMapping__m_set_2__pOO__xInput_Input (param $this i64) (param $p_input i64) (param $p_mappedToInput i64) (result i64)
   (local $l_input i64)
   (local $l_mappedToInput i64)
   (local $l_id i64)
@@ -341,7 +341,7 @@
   (local $l_list i64)
   (local $l_inputFactory i64)
   (local $l_index i64)
-  (local $jfirst_N77178 i32)
+  (local $jfirst_N77256 i32)
   (local $l_input i64)
   (local.set $l_id (local.get $p_id))
   (local.set $l_list (call $BasicArrayListD__new_0))
@@ -357,15 +357,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N77178 (i32.const 1))
+  (local.set $jfirst_N77256 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N77178))
+      (if (i32.eqz (local.get $jfirst_N77256))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N77178 (i32.const 0))
+      (local.set $jfirst_N77256 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (call $InputToGameKeyMapping__uget_platformToGameKeyMapping (local.get $this)))))))
         (then
           (br $b0)
@@ -381,7 +381,7 @@
           )
           (if (call $jt (call $jb (i64.ne (local.get $l_input) (i64.const 0))))
             (then
-              (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_input)))
+              (drop (call $jm_add_1__hO__xInput (local.get $l_list) (local.get $l_input)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -401,7 +401,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputToGameKeyMapping__m_initGameKey_2__pOO (param $this i64) (param $p_canvas i64) (param $p_gameKey i64) (result i64)
+(func $InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey (param $this i64) (param $p_canvas i64) (param $p_gameKey i64) (result i64)
   (local $l_canvas i64)
   (local $l_gameKey i64)
   (local $l_key i64)
@@ -437,7 +437,7 @@
           )
         )
         (else
-          (drop (call $PreLogUtil__s_putOE_4__hSOSO (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jm_toString_0 (local.get $l_gameKey))) (call $jgetf_COLON_SEP (call $CommonSeps__s_getInstance_0))) (local.get $l_key))) (local.get $this) (call $jgetf_INIT (call $InputToGameKeyMapping__uget_commonStrings (local.get $this))) (call $Exception__new_0)))
+          (drop (call $PreLogUtil__s_putOE_4__hSOSO__xString_0_String_Exception (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jm_toString_0 (local.get $l_gameKey))) (call $jgetf_COLON_SEP (call $CommonSeps__s_getInstance_0))) (local.get $l_key))) (local.get $this) (call $jgetf_INIT (call $InputToGameKeyMapping__uget_commonStrings (local.get $this))) (call $Exception__new_0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -450,20 +450,20 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO (param $this i64) (param $p_canvas i64) (result i64)
+(func $InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas (param $this i64) (param $p_canvas i64) (result i64)
   (local $l_canvas i64)
   (local $l_nextKey i64)
   (local $l_smallestKey i64)
   (local $l_index i64)
-  (local $jfirst_N78087 i32)
+  (local $jfirst_N78165 i32)
   (local.set $l_canvas (local.get $p_canvas))
   (local.set $l_nextKey (i64.const 0))
   (local.set $l_smallestKey (i64.const 0))
   (local.set $l_index (call $jr_alen (call $InputToGameKeyMapping__uget_mappedGameKeys (local.get $this))))
-  (local.set $jfirst_N78087 (i32.const 1))
+  (local.set $jfirst_N78165 (i32.const 1))
   (block $b0
     (loop $c1
-      (local.set $jfirst_N78087 (i32.const 0))
+      (local.set $jfirst_N78165 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
         (then
           (br $b0)
@@ -490,13 +490,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputToGameKeyMapping__m_init_1__pO (param $this i64) (param $p_canvas i64) (result i64)
+(func $InputToGameKeyMapping__m_init_1__pO__xCanvas (param $this i64) (param $p_canvas i64) (result i64)
   (local $l_canvas i64)
   (local $l_negativePlatformToGameKeyMapping i64)
   (local $l_smallestKey i64)
   (local $l_index i64)
-  (local $jfirst_N78612 i32)
-  (local $jfirst_N78762 i32)
+  (local $jfirst_N78690 i32)
+  (local $jfirst_N78840 i32)
   (local $l_t i64)
   (local.set $l_canvas (local.get $p_canvas))
   (block $b0
@@ -507,7 +507,7 @@
           (br $b0)
         )
       )
-      (local.set $l_smallestKey (call $jm_getSmallestCanvasGameKeyCode_1__hO (local.get $this) (local.get $l_canvas)))
+      (local.set $l_smallestKey (call $jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas (local.get $this) (local.get $l_canvas)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -528,10 +528,10 @@
             )
           )
           (local.set $l_index (call $jr_alen (local.get $l_negativePlatformToGameKeyMapping)))
-          (local.set $jfirst_N78612 (i32.const 1))
+          (local.set $jfirst_N78690 (i32.const 1))
           (block $b2
             (loop $c3
-              (local.set $jfirst_N78612 (i32.const 0))
+              (local.set $jfirst_N78690 (i32.const 0))
               (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
                 (then
                   (br $b2)
@@ -553,16 +553,16 @@
         )
       )
       (local.set $l_index (call $jr_alen (call $InputToGameKeyMapping__uget_mappedGameKeys (local.get $this))))
-      (local.set $jfirst_N78762 (i32.const 1))
+      (local.set $jfirst_N78840 (i32.const 1))
       (block $b4
         (loop $c5
-          (local.set $jfirst_N78762 (i32.const 0))
+          (local.set $jfirst_N78840 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
             (then
               (br $b4)
             )
           )
-          (drop (call $jm_initGameKey_2__hOO (local.get $this) (local.get $l_canvas) (call $jr_aget (call $InputToGameKeyMapping__uget_mappedGameKeys (local.get $this)) (local.get $l_index))))
+          (drop (call $jm_initGameKey_2__hOO__xCanvas_0 (local.get $this) (local.get $l_canvas) (call $jr_aget (call $InputToGameKeyMapping__uget_mappedGameKeys (local.get $this)) (local.get $l_index))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b4)
@@ -580,7 +580,7 @@
     (then
       (local.set $l_t (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $InputToGameKeyMapping__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $InputToGameKeyMapping__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $InputToGameKeyMapping__uget_commonStrings (local.get $this))) (local.get $l_t)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $InputToGameKeyMapping__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $InputToGameKeyMapping__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $InputToGameKeyMapping__uget_commonStrings (local.get $this))) (local.get $l_t)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -596,7 +596,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI (param $this i64) (param $p_canvas i64) (param $p_id i64) (result i64)
+(func $InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int (param $this i64) (param $p_canvas i64) (param $p_id i64) (result i64)
   (local $l_canvas i64)
   (local $l_id i64)
   (local.set $l_canvas (local.get $p_canvas))

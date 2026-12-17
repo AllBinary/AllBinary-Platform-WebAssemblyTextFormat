@@ -59,13 +59,13 @@
     )
   )
   (drop (call $WaypointLayer__initFields (local.get $this)))
-  (drop (call $jm_setCollidableInferface_1__hO (local.get $this) (call $CollidableWaypointBehavior__new_1 (i64.const 1))))
+  (drop (call $jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior (local.get $this) (call $CollidableWaypointBehavior__new_1 (i64.const 1))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setWaypoint_1__hO (call $jm_getWaypointBehavior_0 (local.get $this)) (call $Waypoint__new_2 (local.get $this) (call $AttackSound__s_getInstance_0))))
+  (drop (call $jm_setWaypoint_1__hO__xWaypoint (call $jm_getWaypointBehavior_0 (local.get $this)) (call $Waypoint__new_2 (local.get $this) (call $AttackSound__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -93,11 +93,11 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $WaypointLayer__m_construct_1__pO (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
+(func $WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local.set $l_rtsPlayerLayerInterface (local.get $p_rtsPlayerLayerInterface))
   (drop (call $WaypointLayer__uset_percentCompleteP (local.get $this) (i64.const 100)))
-  (drop (call $jm_initVisibility_1__hO (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
+  (drop (call $jm_initVisibility_1__hO__xRTSPlayerLayerInterface (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -106,12 +106,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $WaypointLayer__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $WaypointLayer__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (if (call $jt (call $jm_isVisible_0 (local.get $this)))
     (then
-      (drop (call $AdvancedRTSGameLayer__m_paint_1__hO (local.get $this) (local.get $l_graphics)))
+      (drop (call $AdvancedRTSGameLayer__m_paint_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -122,7 +122,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $WaypointLayer__m_processTick_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_e i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
@@ -140,7 +140,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $WaypointLayer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $WaypointLayer__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "processTick")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $WaypointLayer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $WaypointLayer__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "processTick")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

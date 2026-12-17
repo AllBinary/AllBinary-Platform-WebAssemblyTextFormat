@@ -111,7 +111,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GeographicMapCellPosition__m_setMidPoint_1__pO (param $this i64) (param $p_midPoint i64) (result i64)
+(func $GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint (param $this i64) (param $p_midPoint i64) (result i64)
   (local $l_midPoint i64)
   (local.set $l_midPoint (local.get $p_midPoint))
   (drop (call $GeographicMapCellPosition__uset_midPoint (local.get $this) (local.get $l_midPoint)))

@@ -80,13 +80,13 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO (param $this i64) (param $p_displayChangeEvent i64) (result i64)
+(func $OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (param $this i64) (param $p_displayChangeEvent i64) (result i64)
   (local $l_displayChangeEvent i64)
   (local $l_e i64)
   (local.set $l_displayChangeEvent (local.get $p_displayChangeEvent))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $OpenGLESGL11ExtImage__uget_logUtil (local.get $this)) (call $jgetf_START (call $OpenGLESGL11ExtImage__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onResize"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $OpenGLESGL11ExtImage__uget_logUtil (local.get $this)) (call $jgetf_START (call $OpenGLESGL11ExtImage__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onResize"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -104,7 +104,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $OpenGLESGL11ExtImage__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLESGL11ExtImage__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onResize")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OpenGLESGL11ExtImage__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLESGL11ExtImage__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onResize")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -120,7 +120,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLESGL11ExtImage__m_set_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $OpenGLESGL11ExtImage__m_set_1__pO__xGL (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local $l_gl11 i64)
   (local.set $l_gl (local.get $p_gl))
@@ -131,15 +131,15 @@
     )
   )
   (local.set $l_gl11 (local.get $l_gl))
-  (if (call $jt (call $OpenGLESImage__m_initTexture_1__hO (local.get $this) (local.get $l_gl11)))
+  (if (call $jt (call $OpenGLESImage__m_initTexture_1__hO__xGL11 (local.get $this) (local.get $l_gl11)))
     (then
-      (drop (call $jm_load_6__hOIIOIZ (call $OpenGLESGL11ExtImage__uget_textureFactory (local.get $this)) (local.get $l_gl11) (call $GL10__sget_GL_TEXTURE_2D) (i64.const 0) (local.get $this) (i64.const 0) (i64.const 1)))
+      (drop (call $jm_load_6__hOIIOIZ__xGL11_int_int_0_int_boolean (call $OpenGLESGL11ExtImage__uget_textureFactory (local.get $this)) (local.get $l_gl11) (call $GL10__sget_GL_TEXTURE_2D) (i64.const 0) (local.get $this) (i64.const 0) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_glTexParameteriv_4__hIIAI (local.get $l_gl11) (call $GL10__sget_GL_TEXTURE_2D) (call $GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES) (call $OpenGLESGL11ExtImage__uget_rectangle (local.get $this)) (i64.const 0)))
+      (drop (call $jm_glTexParameteriv_4__hIIAI__xint_int_0_int (local.get $l_gl11) (call $GL10__sget_GL_TEXTURE_2D) (call $GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES) (call $OpenGLESGL11ExtImage__uget_rectangle (local.get $this)) (i64.const 0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -151,7 +151,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_logError_2__hOO (call $OpenGLLogUtil__s_getInstance_0) (local.get $l_gl11) (local.get $this)))
+      (drop (call $jm_logError_2__hOO__xGL11_0 (call $OpenGLLogUtil__s_getInstance_0) (local.get $l_gl11) (local.get $this)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -162,7 +162,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLESGL11ExtImage__m_draw_4__pOIII (param $this i64) (param $p_gl i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (result i64)
+(func $OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int (param $this i64) (param $p_gl i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (result i64)
   (local $l_gl i64)
   (local $l_x i64)
   (local $l_y i64)

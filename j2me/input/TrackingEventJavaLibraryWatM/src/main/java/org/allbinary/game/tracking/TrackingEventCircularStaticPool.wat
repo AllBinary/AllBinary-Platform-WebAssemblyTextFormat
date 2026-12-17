@@ -81,7 +81,7 @@
   (i64.const 0)
 )
 (func $TrackingEventCircularStaticPool__m_init_0 (param $this i64) (result i64)
-  (drop (call $jm_initAllBinaryEventCircularPool_1__hO (call $TrackingEventCircularStaticPool__uget_EVENT_POOL (local.get $this)) (call $TrackingEventFactory__new_0)))
+  (drop (call $jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory (call $TrackingEventCircularStaticPool__uget_EVENT_POOL (local.get $this)) (call $TrackingEventFactory__new_0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -90,7 +90,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TrackingEventCircularStaticPool__m_getNextInstance_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_trackingEvent i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
@@ -100,7 +100,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setLayerInterfaceForCircularStaticPool_1__hO (local.get $l_trackingEvent) (local.get $l_layerInterface)))
+  (drop (call $jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer (local.get $l_trackingEvent) (local.get $l_layerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryRenderer__m_setRunnable_1__pO (param $this i64) (param $p_runnable i64) (result i64)
+(func $AllBinaryRenderer__m_setRunnable_1__pO__xRunnable (param $this i64) (param $p_runnable i64) (result i64)
   (local $l_runnable i64)
   (local.set $l_runnable (local.get $p_runnable))
   (return (i64.const 0))

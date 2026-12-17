@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LayerPartialCellPositionsUtil__m_getAll_3__pOOO (param $this i64) (param $p_geographicMapInterface i64) (param $p_layerInterface i64) (param $p_reusableList i64) (result i64)
+(func $LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList (param $this i64) (param $p_geographicMapInterface i64) (param $p_layerInterface i64) (param $p_reusableList i64) (result i64)
   (local $l_geographicMapInterface i64)
   (local $l_layerInterface i64)
   (local $l_reusableList i64)
@@ -110,7 +110,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_topLeftGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))))
     (then
-      (drop (call $jm_add_1__hO (local.get $l_reusableList) (local.get $l_topLeftGeographicMapCellPosition)))
+      (drop (call $jm_add_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_topLeftGeographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -120,7 +120,7 @@
   )
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_topRightGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jb (i64.ne (local.get $l_topLeftGeographicMapCellPosition) (local.get $l_topRightGeographicMapCellPosition))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_add_1__hO (local.get $l_reusableList) (local.get $l_topRightGeographicMapCellPosition)))
+      (drop (call $jm_add_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_topRightGeographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -128,9 +128,9 @@
       )
     )
   )
-  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_bottomLeftGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jnot (call $jm_contains_1__hO (local.get $l_reusableList) (local.get $l_bottomLeftGeographicMapCellPosition))))) (else (i32.const 0)))))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_bottomLeftGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jnot (call $jm_contains_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_bottomLeftGeographicMapCellPosition))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_add_1__hO (local.get $l_reusableList) (local.get $l_bottomLeftGeographicMapCellPosition)))
+      (drop (call $jm_add_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_bottomLeftGeographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -138,9 +138,9 @@
       )
     )
   )
-  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_bottomRightGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jnot (call $jm_contains_1__hO (local.get $l_reusableList) (local.get $l_bottomRightGeographicMapCellPosition))))) (else (i32.const 0)))))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_bottomRightGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jnot (call $jm_contains_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_bottomRightGeographicMapCellPosition))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_add_1__hO (local.get $l_reusableList) (local.get $l_bottomRightGeographicMapCellPosition)))
+      (drop (call $jm_add_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_bottomRightGeographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -152,7 +152,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO (param $this i64) (param $p_geographicMapInterface i64) (param $p_layerInterface i64) (param $p_dx i64) (param $p_dy i64) (param $p_reusableList i64) (result i64)
+(func $LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList (param $this i64) (param $p_geographicMapInterface i64) (param $p_layerInterface i64) (param $p_dx i64) (param $p_dy i64) (param $p_reusableList i64) (result i64)
   (local $l_geographicMapInterface i64)
   (local $l_layerInterface i64)
   (local $l_dx i64)
@@ -199,7 +199,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_topLeftGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION))))
     (then
-      (drop (call $jm_add_1__hO (local.get $l_reusableList) (local.get $l_topLeftGeographicMapCellPosition)))
+      (drop (call $jm_add_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_topLeftGeographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -209,7 +209,7 @@
   )
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_topRightGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jb (i64.ne (local.get $l_topLeftGeographicMapCellPosition) (local.get $l_topRightGeographicMapCellPosition))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_add_1__hO (local.get $l_reusableList) (local.get $l_topRightGeographicMapCellPosition)))
+      (drop (call $jm_add_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_topRightGeographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -217,9 +217,9 @@
       )
     )
   )
-  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_bottomLeftGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jnot (call $jm_contains_1__hO (local.get $l_reusableList) (local.get $l_bottomLeftGeographicMapCellPosition))))) (else (i32.const 0)))))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_bottomLeftGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jnot (call $jm_contains_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_bottomLeftGeographicMapCellPosition))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_add_1__hO (local.get $l_reusableList) (local.get $l_bottomLeftGeographicMapCellPosition)))
+      (drop (call $jm_add_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_bottomLeftGeographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -227,9 +227,9 @@
       )
     )
   )
-  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_bottomRightGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jnot (call $jm_contains_1__hO (local.get $l_reusableList) (local.get $l_bottomRightGeographicMapCellPosition))))) (else (i32.const 0)))))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_bottomRightGeographicMapCellPosition) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))) (then (call $jt (call $jnot (call $jm_contains_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_bottomRightGeographicMapCellPosition))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_add_1__hO (local.get $l_reusableList) (local.get $l_bottomRightGeographicMapCellPosition)))
+      (drop (call $jm_add_1__hO__xGeographicMapCellPosition (local.get $l_reusableList) (local.get $l_bottomRightGeographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

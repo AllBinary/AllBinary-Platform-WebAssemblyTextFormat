@@ -114,7 +114,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setWaypointBehavior_1__hO (local.get $this) (call $WaypointBehaviorBase__new_0)))
+  (drop (call $jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase (local.get $this) (call $WaypointBehaviorBase__new_0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -123,7 +123,7 @@
   (drop (call $AdvancedRTSGameLayer__uset_shakeListener (local.get $this) (call $jgetf_shakeListener (local.get $l_advancedRTSProperties))))
   (drop (call $AdvancedRTSGameLayer__uset_vibration (local.get $this) (call $jgetf_vibration (local.get $l_advancedRTSProperties))))
   (drop (call $AdvancedRTSGameLayer__uset_duration (local.get $this) (call $jgetf_duration (local.get $l_advancedRTSProperties))))
-  (drop (call $jm_setParentLayer_1__hO (local.get $this) (local.get $l_parentLayer)))
+  (drop (call $jm_setParentLayer_1__hO__xPathFindingLayerInterface (local.get $this) (local.get $l_parentLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -145,10 +145,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO (param $this i64) (param $p_geographicMapInterface i64) (result i64)
+(func $AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (param $this i64) (param $p_geographicMapInterface i64) (result i64)
   (local $l_geographicMapInterface i64)
   (local.set $l_geographicMapInterface (local.get $p_geographicMapInterface))
-  (drop (call $RTSLayer__m_updateWaypointBehavior_1__hO (local.get $this) (local.get $l_geographicMapInterface)))
+  (drop (call $RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap (local.get $this) (local.get $l_geographicMapInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -163,7 +163,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AdvancedRTSGameLayer__m_initVisibility_1__pO (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
+(func $AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_advancedRTSPlayerLayerInterface i64)
   (local.set $l_rtsPlayerLayerInterface (local.get $p_rtsPlayerLayerInterface))
@@ -189,16 +189,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AdvancedRTSGameLayer__m_construct_1__pO (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
+(func $AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local.set $l_rtsPlayerLayerInterface (local.get $p_rtsPlayerLayerInterface))
-  (drop (call $RTSLayer__m_construct_1__hO (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
+  (drop (call $RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_initVisibility_1__hO (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
+  (drop (call $jm_initVisibility_1__hO__xRTSPlayerLayerInterface (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -258,7 +258,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AdvancedRTSGameLayer__m_setParentLayer_1__pO (param $this i64) (param $p_parentLayer i64) (result i64)
+(func $AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface (param $this i64) (param $p_parentLayer i64) (result i64)
   (local $l_parentLayer i64)
   (local.set $l_parentLayer (local.get $p_parentLayer))
   (drop (call $AdvancedRTSGameLayer__uset_parentLayer (local.get $this) (local.get $l_parentLayer)))
@@ -270,7 +270,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO (param $this i64) (param $p_unitWaypointHelper i64) (result i64)
+(func $AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase (param $this i64) (param $p_unitWaypointHelper i64) (result i64)
   (local $l_unitWaypointHelper i64)
   (local.set $l_unitWaypointHelper (local.get $p_unitWaypointHelper))
   (drop (call $AdvancedRTSGameLayer__uset_waypointBehaviorBase (local.get $this) (local.get $l_unitWaypointHelper)))
@@ -318,7 +318,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AdvancedRTSGameLayer__m_buildingChase_2__pOO (param $this i64) (param $p_allbinaryLayer i64) (param $p_cellPosition i64) (result i64)
+(func $AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (param $this i64) (param $p_allbinaryLayer i64) (param $p_cellPosition i64) (result i64)
   (local $l_allbinaryLayer i64)
   (local $l_cellPosition i64)
   (local $l_geographicMapCellPosition i64)
@@ -334,7 +334,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_buildingDirection (call $jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (call $GeographicMapDirectionUtil__s_getInstance_0) (local.get $l_geographicMapCellPosition) (local.get $l_cellPosition)))
+  (local.set $l_buildingDirection (call $jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (call $GeographicMapDirectionUtil__s_getInstance_0) (local.get $l_geographicMapCellPosition) (local.get $l_cellPosition)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -368,7 +368,7 @@
       )
       (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.gt_s (local.get $l_angle) (i64.const 180)))) (then (call $jt (call $jb (i64.lt_s (local.get $l_angle) (i64.const 360))))) (else (i32.const 0)))))
         (then
-          (drop (call $jm_buildingChaseLeft_2__hOI (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
+          (drop (call $jm_buildingChaseLeft_2__hOI__x0_int (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -387,7 +387,7 @@
           )
         )
         (else
-          (drop (call $jm_buildingChaseRight_2__hOI (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
+          (drop (call $jm_buildingChaseRight_2__hOI__x0_int (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -418,7 +418,7 @@
           )
           (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.gt_s (local.get $l_angle) (i64.const 180)))) (then (call $jt (call $jb (i64.lt_s (local.get $l_angle) (i64.const 360))))) (else (i32.const 0)))))
             (then
-              (drop (call $jm_buildingChaseLeft_2__hOI (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
+              (drop (call $jm_buildingChaseLeft_2__hOI__x0_int (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -437,7 +437,7 @@
               )
             )
             (else
-              (drop (call $jm_buildingChaseRight_2__hOI (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
+              (drop (call $jm_buildingChaseRight_2__hOI__x0_int (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -468,7 +468,7 @@
               )
               (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.gt_s (local.get $l_angle) (i64.const 90)))) (then (call $jt (call $jb (i64.lt_s (local.get $l_angle) (i64.const 270))))) (else (i32.const 0)))))
                 (then
-                  (drop (call $jm_buildingChaseDown_2__hOI (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
+                  (drop (call $jm_buildingChaseDown_2__hOI__x0_int (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -487,7 +487,7 @@
                   )
                 )
                 (else
-                  (drop (call $jm_buildingChaseUp_2__hOI (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
+                  (drop (call $jm_buildingChaseUp_2__hOI__x0_int (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -518,7 +518,7 @@
                   )
                   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.gt_s (local.get $l_angle) (i64.const 90)))) (then (call $jt (call $jb (i64.lt_s (local.get $l_angle) (i64.const 270))))) (else (i32.const 0)))))
                     (then
-                      (drop (call $jm_buildingChaseDown_2__hOI (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
+                      (drop (call $jm_buildingChaseDown_2__hOI__x0_int (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (return (i64.const 0))
@@ -537,7 +537,7 @@
                       )
                     )
                     (else
-                      (drop (call $jm_buildingChaseUp_2__hOI (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
+                      (drop (call $jm_buildingChaseUp_2__hOI__x0_int (call $AdvancedRTSGameLayer__uget_rtsLayer2LogHelper (local.get $this)) (local.get $this) (local.get $l_angle)))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (return (i64.const 0))
@@ -581,7 +581,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_update_1__hO (call $AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase (local.get $this)) (local.get $l_geographicMapInterface)))
+  (drop (call $jm_update_1__hO__xBasicGeographicMap (call $AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase (local.get $this)) (local.get $l_geographicMapInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -649,7 +649,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AdvancedRTSGameLayer__m_onDestroyed_1__pO (param $this i64) (param $p_destroyedEvent i64) (result i64)
+(func $AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent (param $this i64) (param $p_destroyedEvent i64) (result i64)
   (local $l_destroyedEvent i64)
   (local $l_layerInterface i64)
   (local $l_waypoint i64)
@@ -691,7 +691,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AdvancedRTSGameLayer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AdvancedRTSGameLayer__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onDestroyed")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AdvancedRTSGameLayer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AdvancedRTSGameLayer__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onDestroyed")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

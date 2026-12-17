@@ -66,7 +66,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LineAnimationFactory__m_setInitialScale_1__pO (param $this i64) (param $p_scaleProperties i64) (result i64)
+(func $LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (param $this i64) (param $p_scaleProperties i64) (result i64)
   (local $l_scaleProperties i64)
   (local.set $l_scaleProperties (local.get $p_scaleProperties))
   (return (i64.const 0))

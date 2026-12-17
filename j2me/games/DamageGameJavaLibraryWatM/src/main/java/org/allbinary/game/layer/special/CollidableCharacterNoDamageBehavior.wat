@@ -57,7 +57,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CollidableCharacterNoDamageBehavior__m_collide_2__pOO (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
+(func $CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
   (local $l_ownerLayer i64)
   (local $l_collidableInterfaceCompositeInterface i64)
   (local $l_collisionTypeFactory i64)
@@ -71,7 +71,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_collisionType (call $jm_getCollisionTypeWith_1__hO (call $jm_getCollidableInferface_0 (local.get $l_collidableInterfaceCompositeInterface)) (local.get $l_ownerLayer)))
+  (local.set $l_collisionType (call $jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (call $jm_getCollidableInferface_0 (local.get $l_collidableInterfaceCompositeInterface)) (local.get $l_ownerLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -80,7 +80,7 @@
   (if (call $jt (call $jb (i64.eq (local.get $l_collisionType) (call $jgetf_PICKUP (local.get $l_collisionTypeFactory)))))
     (then
       (local.set $l_collidableDestroyableDamageableLayer (local.get $l_ownerLayer))
-      (drop (call $jm_doPickupLayer_1__hO (call $jm_getPickupBehavior_0 (local.get $l_collidableDestroyableDamageableLayer)) (local.get $l_collidableInterfaceCompositeInterface)))
+      (drop (call $jm_doPickupLayer_1__hO__xPickedUpLayerInterface (call $jm_getPickupBehavior_0 (local.get $l_collidableDestroyableDamageableLayer)) (local.get $l_collidableInterfaceCompositeInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -93,12 +93,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
+(func $CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
   (local $l_ownerLayer i64)
   (local $l_collidableInterfaceCompositeInterface i64)
   (local.set $l_ownerLayer (local.get $p_ownerLayer))
   (local.set $l_collidableInterfaceCompositeInterface (local.get $p_collidableInterfaceCompositeInterface))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_NOT_IMPLEMENTED (call $CollidableCharacterNoDamageBehavior__uget_commonStrings (local.get $this))) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_NOT_IMPLEMENTED (call $CollidableCharacterNoDamageBehavior__uget_commonStrings (local.get $this))) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

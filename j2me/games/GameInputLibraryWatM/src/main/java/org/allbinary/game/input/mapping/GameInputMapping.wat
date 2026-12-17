@@ -62,7 +62,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setGameKey_1__hO (local.get $this) (local.get $l_gameKey)))
+  (drop (call $jm_setGameKey_1__hO__xGameKey (local.get $this) (local.get $l_gameKey)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -84,7 +84,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $GameInputMapping__m_setGameKey_1__pO (param $this i64) (param $p_gameKey i64) (result i64)
+(func $GameInputMapping__m_setGameKey_1__pO__xGameKey (param $this i64) (param $p_gameKey i64) (result i64)
   (local $l_gameKey i64)
   (local.set $l_gameKey (local.get $p_gameKey))
   (drop (call $GameInputMapping__uset_gameKey (local.get $this) (local.get $l_gameKey)))

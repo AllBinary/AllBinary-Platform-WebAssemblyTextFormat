@@ -92,7 +92,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MyFormUtil__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $MyFormUtil__m_updateMeasurement_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_font i64)
   (local $l_displayInfo i64)
@@ -132,7 +132,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_width (call $MyFontProcessor__s_defaultStringWidth_2__hOI (local.get $l_font) (local.get $l_TOTAL_CHAR_WIDTH)))
+  (local.set $l_width (call $MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (local.get $l_font) (local.get $l_TOTAL_CHAR_WIDTH)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

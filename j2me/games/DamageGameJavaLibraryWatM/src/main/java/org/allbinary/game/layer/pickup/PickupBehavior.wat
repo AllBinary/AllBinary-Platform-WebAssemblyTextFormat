@@ -97,7 +97,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PickupBehavior__m_doPickup_1__pO (param $this i64) (param $p_pickupProcessorInterface i64) (result i64)
+(func $PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface (param $this i64) (param $p_pickupProcessorInterface i64) (result i64)
   (local $l_pickupProcessorInterface i64)
   (local $l_healthInterfaceCompositeInterface i64)
   (local $l_e i64)
@@ -128,7 +128,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $PickupBehavior__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "doPickup")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $PickupBehavior__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "doPickup")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -144,7 +144,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PickupBehavior__m_doPickupLayer_1__pO (param $this i64) (param $p_pickupLayerInterface i64) (result i64)
+(func $PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface (param $this i64) (param $p_pickupLayerInterface i64) (result i64)
   (local $l_pickupLayerInterface i64)
   (local $l_pickedUpLayerInterfaceFactoryInterface i64)
   (local $l_pickedUpLayerType i64)
@@ -176,7 +176,7 @@
       )
       (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (local.get $l_pickedUpLayerType) (call $jgetf_BEAM (local.get $l_pickedUpLayerTypeFactory))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_pickedUpLayerType) (call $jgetf_MINE (local.get $l_pickedUpLayerTypeFactory))))))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_pickedUpLayerType) (call $jgetf_PROJECTILE (local.get $l_pickedUpLayerTypeFactory))))))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_pickedUpLayerType) (call $jgetf_ENHANCEMENT (local.get $l_pickedUpLayerTypeFactory)))))))))
         (then
-          (drop (call $jm_add_1__hO (local.get $this) (local.get $l_pickedUpLayerInterfaceFactoryInterface)))
+          (drop (call $jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface (local.get $this) (local.get $l_pickedUpLayerInterfaceFactoryInterface)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -187,7 +187,7 @@
           (if (call $jt (call $jb (i64.eq (call $jm_getPickedUpLayerType_0 (local.get $l_pickedUpLayerInterfaceFactoryInterface)) (call $jgetf_PART (local.get $l_pickedUpLayerTypeFactory)))))
             (then
               (local.set $l_collidableDestroyableDamageableLayer (call $PickupBehavior__uget_ownerLayerInterface (local.get $this)))
-              (drop (call $jm_addPart_1__hO (local.get $l_collidableDestroyableDamageableLayer) (local.get $l_pickedUpLayerInterfaceFactoryInterface)))
+              (drop (call $jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface (local.get $l_collidableDestroyableDamageableLayer) (local.get $l_pickedUpLayerInterfaceFactoryInterface)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -200,7 +200,7 @@
                 )
                 (else
                   (local.set $l_pickupProcessorInterface (local.get $l_pickedUpLayerInterfaceFactoryInterface))
-                  (drop (call $jm_doPickup_1__hO (local.get $this) (local.get $l_pickupProcessorInterface)))
+                  (drop (call $jm_doPickup_1__hO__xPickupProcessorInterface (local.get $this) (local.get $l_pickupProcessorInterface)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b0)
@@ -230,7 +230,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "doPickup")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "doPickup")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -246,7 +246,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PickupBehavior__m_add_1__pO (param $this i64) (param $p_countedPickedUpLayerInterfaceFactoryInterface i64) (result i64)
+(func $PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface (param $this i64) (param $p_countedPickedUpLayerInterfaceFactoryInterface i64) (result i64)
   (local $l_countedPickedUpLayerInterfaceFactoryInterface i64)
   (local $l_partIndex i64)
   (local.set $l_countedPickedUpLayerInterfaceFactoryInterface (local.get $p_countedPickedUpLayerInterfaceFactoryInterface))
@@ -256,7 +256,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addAt_2__hOI (local.get $this) (local.get $l_countedPickedUpLayerInterfaceFactoryInterface) (local.get $l_partIndex)))
+  (drop (call $jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int (local.get $this) (local.get $l_countedPickedUpLayerInterfaceFactoryInterface) (local.get $l_partIndex)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -265,7 +265,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PickupBehavior__m_addAt_2__pOI (param $this i64) (param $p_countedPickedUpLayerInterfaceFactoryInterface i64) (param $p_partIndex i64) (result i64)
+(func $PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int (param $this i64) (param $p_countedPickedUpLayerInterfaceFactoryInterface i64) (param $p_partIndex i64) (result i64)
   (local $l_countedPickedUpLayerInterfaceFactoryInterface i64)
   (local $l_partIndex i64)
   (local $l_collidableDestroyableDamageableLayer i64)
@@ -288,7 +288,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (param $this i64) (param $p_pickedUpLayerTypeArray i64) (result i64)
+(func $PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA (param $this i64) (param $p_pickedUpLayerTypeArray i64) (result i64)
   (local $l_pickedUpLayerTypeArray i64)
   (local $l_collidableDestroyableDamageableLayer i64)
   (local $l_partInterfaceArray i64)
@@ -296,9 +296,9 @@
   (local $l_nextCountedLayerInterfaceFactory i64)
   (local $l_countedPickedUpLayerInterfaceFactory i64)
   (local $l_index i64)
-  (local $jfirst_N74677 i32)
+  (local $jfirst_N74692 i32)
   (local $l_index2 i64)
-  (local $jfirst_N74775 i32)
+  (local $jfirst_N74790 i32)
   (local.set $l_pickedUpLayerTypeArray (local.get $p_pickedUpLayerTypeArray))
   (local.set $l_collidableDestroyableDamageableLayer (call $PickupBehavior__uget_ownerLayerInterface (local.get $this)))
   (local.set $l_partInterfaceArray (call $jm_getPartInterfaceArray_0 (local.get $l_collidableDestroyableDamageableLayer)))
@@ -311,15 +311,15 @@
   (local.set $l_nextCountedLayerInterfaceFactory (i64.const 0))
   (local.set $l_countedPickedUpLayerInterfaceFactory (i64.const 0))
   (local.set $l_index (call $PickupBehavior__uget_countedIndex (local.get $this)))
-  (local.set $jfirst_N74677 (i32.const 1))
+  (local.set $jfirst_N74692 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N74677))
+      (if (i32.eqz (local.get $jfirst_N74692))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N74677 (i32.const 0))
+      (local.set $jfirst_N74692 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -338,10 +338,10 @@
         )
       )
       (local.set $l_index2 (call $jr_alen (local.get $l_pickedUpLayerTypeArray)))
-      (local.set $jfirst_N74775 (i32.const 1))
+      (local.set $jfirst_N74790 (i32.const 1))
       (block $b2
         (loop $c3
-          (local.set $jfirst_N74775 (i32.const 0))
+          (local.set $jfirst_N74790 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index2 (i64.extend32_s (i64.sub (local.get $l_index2) (i64.const 1)))) (i64.const 0)))))
             (then
               (br $b2)
@@ -380,7 +380,7 @@
   (local $l_size i64)
   (local $l_nextCountedLayerInterfaceFactory i64)
   (local $l_index i64)
-  (local $jfirst_N75310 i32)
+  (local $jfirst_N75325 i32)
   (local.set $l_slotIndex (local.get $p_slotIndex))
   (local.set $l_currentSlot (i64.const 0))
   (local.set $l_collidableDestroyableDamageableLayer (call $PickupBehavior__uget_ownerLayerInterface (local.get $this)))
@@ -393,15 +393,15 @@
   (local.set $l_size (call $jr_alen (local.get $l_partInterfaceArray)))
   (local.set $l_nextCountedLayerInterfaceFactory (i64.const 0))
   (local.set $l_index (call $PickupBehavior__uget_countedIndex (local.get $this)))
-  (local.set $jfirst_N75310 (i32.const 1))
+  (local.set $jfirst_N75325 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N75310))
+      (if (i32.eqz (local.get $jfirst_N75325))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75310 (i32.const 0))
+      (local.set $jfirst_N75325 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)

@@ -68,7 +68,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ABStringComponent__m_setForegroundBasicColor_1__pO (param $this i64) (param $p_foregroundBasicColor i64) (result i64)
+(func $ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor (param $this i64) (param $p_foregroundBasicColor i64) (result i64)
   (local $l_foregroundBasicColor i64)
   (local.set $l_foregroundBasicColor (local.get $p_foregroundBasicColor))
   (return (i64.const 0))

@@ -56,7 +56,7 @@
   )
   (drop (call $Feature__initFields (local.get $this)))
   (drop (call $Feature__uset_name (local.get $this) (local.get $l_name)))
-  (drop (call $Feature__s_add_2__hSO (local.get $l_name) (local.get $this)))
+  (drop (call $Feature__s_add_2__hSO__xString_0 (local.get $l_name) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -98,7 +98,7 @@
   (drop (call $Feature__clinit))
   (local.set $l_name (local.get $p_name))
   (local.set $l_gameFeature (local.get $p_gameFeature))
-  (drop (call $jm_put_2__hSO (call $Feature__sget_hashtable) (local.get $l_name) (local.get $l_gameFeature)))
+  (drop (call $jm_put_2__hSO__xString_Feature (call $Feature__sget_hashtable) (local.get $l_name) (local.get $l_gameFeature)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

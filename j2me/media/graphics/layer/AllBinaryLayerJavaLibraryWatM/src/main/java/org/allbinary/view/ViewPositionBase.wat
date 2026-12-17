@@ -89,7 +89,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ViewPositionBase__m_setAllbinaryLayer_1__pO (param $this i64) (param $p_allbinaryLayer i64) (result i64)
+(func $ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny (param $this i64) (param $p_allbinaryLayer i64) (result i64)
   (local $l_allbinaryLayer i64)
   (local.set $l_allbinaryLayer (local.get $p_allbinaryLayer))
   (return (i64.const 0))

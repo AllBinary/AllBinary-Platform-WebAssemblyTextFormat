@@ -116,7 +116,7 @@
                   (return (i64.const 0))
                 )
               )
-              (drop (call $jm_putF_3__hSOS (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Android InputFactory was initialized before GameMidlet: "))) (call $SmallIntegerSingletonFactory__uget_MIN (local.get $this)))) (local.get $this) (call $jr_str (jlit "getMin"))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Android InputFactory was initialized before GameMidlet: "))) (call $SmallIntegerSingletonFactory__uget_MIN (local.get $this)))) (local.get $this) (call $jr_str (jlit "getMin"))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -136,7 +136,7 @@
                   (return (i64.const 0))
                 )
               )
-              (drop (call $jm_putF_3__hSOS (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "InputFactory was initialized before GameMidlet or KeyFactoryInitializer - Currently this is occurs on JS build by TouchMotionGestureFactory constructor: "))) (call $SmallIntegerSingletonFactory__uget_MIN (local.get $this)))) (local.get $this) (call $jr_str (jlit "getMin"))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "InputFactory was initialized before GameMidlet or KeyFactoryInitializer - Currently this is occurs on JS build by TouchMotionGestureFactory constructor: "))) (call $SmallIntegerSingletonFactory__uget_MIN (local.get $this)))) (local.get $this) (call $jr_str (jlit "getMin"))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -162,7 +162,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSO (local.get $l_logUtil) (call $jr_str (jlit "This means you loaded the InputFactory before determining the platform input size requirements.")) (local.get $this) (call $jr_str (jlit "getMin")) (call $Exception__new_0)))
+      (drop (call $jm_put_4__hSOSO__xString_0_String_Exception (local.get $l_logUtil) (call $jr_str (jlit "This means you loaded the InputFactory before determining the platform input size requirements.")) (local.get $this) (call $jr_str (jlit "getMin")) (call $Exception__new_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

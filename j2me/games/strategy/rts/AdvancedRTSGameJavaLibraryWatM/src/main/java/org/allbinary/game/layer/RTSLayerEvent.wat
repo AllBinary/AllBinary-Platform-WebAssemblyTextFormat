@@ -98,7 +98,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RTSLayerEvent__m_setRtsLayer_1__pO (param $this i64) (param $p_rtsLayer i64) (result i64)
+(func $RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface (param $this i64) (param $p_rtsLayer i64) (result i64)
   (local $l_rtsLayer i64)
   (local.set $l_rtsLayer (local.get $p_rtsLayer))
   (drop (call $RTSLayerEvent__uset_rtsLayer (local.get $this) (local.get $l_rtsLayer)))

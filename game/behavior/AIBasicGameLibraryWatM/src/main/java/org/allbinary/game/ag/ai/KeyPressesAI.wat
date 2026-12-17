@@ -45,7 +45,7 @@
   (local $l_objectArray i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N71134 i32)
+  (local $jfirst_N71192 i32)
   (local.set $l_hashtable (local.get $p_hashtable))
   (local.set $l_ownerLayerInterface (local.get $p_ownerLayerInterface))
   (local.set $l_gameInput (local.get $p_gameInput))
@@ -62,7 +62,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_objectArray (call $jm_getKeysAsArray_1__hO (call $HashtableUtil__s_getInstance_0) (local.get $l_hashtable)))
+  (local.set $l_objectArray (call $jm_getKeysAsArray_1__hO__xABHashtable (call $HashtableUtil__s_getInstance_0) (local.get $l_hashtable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -70,21 +70,21 @@
   )
   (local.set $l_size (call $jr_alen (local.get $l_objectArray)))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N71134 (i32.const 1))
+  (local.set $jfirst_N71192 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71134))
+      (if (i32.eqz (local.get $jfirst_N71192))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71134 (i32.const 0))
+      (local.set $jfirst_N71192 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
         )
       )
-      (drop (call $jr_aset (call $KeyPressesAI__uget_keys (local.get $this)) (local.get $l_index) (call $jm_get_1__hO (local.get $l_hashtable) (call $jr_aget (local.get $l_objectArray) (local.get $l_index)))))
+      (drop (call $jr_aset (call $KeyPressesAI__uget_keys (local.get $this)) (local.get $l_index) (call $jm_get_1__hO__xAny (local.get $l_hashtable) (call $jr_aget (local.get $l_objectArray) (local.get $l_index)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -112,23 +112,23 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $KeyPressesAI__m_processAI_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_index i64)
-  (local $jfirst_N71417 i32)
+  (local $jfirst_N71475 i32)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
   (if (call $jt (call $KeyPressesAI__uget_on (local.get $this)))
     (then
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N71417 (i32.const 1))
+      (local.set $jfirst_N71475 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N71417))
+          (if (i32.eqz (local.get $jfirst_N71475))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N71417 (i32.const 0))
+          (local.set $jfirst_N71475 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (call $KeyPressesAI__uget_keys (local.get $this)))))))
             (then
               (br $b0)

@@ -128,7 +128,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GeographicMapCellTypeFactory__m_isPath_1__pO (param $this i64) (param $p_cellType i64) (result i64)
+(func $GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (param $this i64) (param $p_cellType i64) (result i64)
   (local $l_cellType i64)
   (local.set $l_cellType (local.get $p_cellType))
   (drop (call $jthrow (call $RuntimeException__new_0)))

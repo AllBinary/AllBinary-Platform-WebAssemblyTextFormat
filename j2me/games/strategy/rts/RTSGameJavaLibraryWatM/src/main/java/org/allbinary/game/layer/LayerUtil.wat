@@ -104,7 +104,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_hashtable))))
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO__xABHashtable (call $StringUtil__s_getInstance_0) (local.get $l_hashtable))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

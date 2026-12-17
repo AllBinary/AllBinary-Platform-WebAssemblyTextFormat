@@ -96,7 +96,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InGameOptionsFormFactory__m_init_5__pOOSOO (param $this i64) (param $p_commandListener i64) (param $p_initInterface i64) (param $p_title i64) (param $p_backgrounBasicColor i64) (param $p_foregroundBasicColor i64) (result i64)
+(func $InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor (param $this i64) (param $p_commandListener i64) (param $p_initInterface i64) (param $p_title i64) (param $p_backgrounBasicColor i64) (param $p_foregroundBasicColor i64) (result i64)
   (local $l_commandListener i64)
   (local $l_initInterface i64)
   (local $l_title i64)
@@ -139,7 +139,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $InGameOptionsFormFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $InGameOptionsFormFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

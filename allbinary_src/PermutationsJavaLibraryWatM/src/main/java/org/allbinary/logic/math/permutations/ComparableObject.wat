@@ -54,15 +54,15 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ComparableObject__m_compareTo_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+(func $ComparableObject__m_compareTo_1__pO__xAny (param $this i64) (param $p_anyType i64) (result i64)
   (local $l_anyType i64)
   (local.set $l_anyType (local.get $p_anyType))
-  (if (call $jt (call $jb (i64.lt_s (call $jm_hashCode_1__hO (call $TsUtil__s_getInstance_0) (local.get $this)) (call $jm_hashCode_1__hO (call $TsUtil__s_getInstance_0) (local.get $l_anyType)))))
+  (if (call $jt (call $jb (i64.lt_s (call $jm_hashCode_1__hO (call $TsUtil__s_getInstance_0) (local.get $this)) (call $jm_hashCode_1__hO__xAny (call $TsUtil__s_getInstance_0) (local.get $l_anyType)))))
     (then
       (return (i64.const -1))
     )
     (else
-      (if (call $jt (call $jb (i64.gt_s (call $jm_hashCode_1__hO (call $TsUtil__s_getInstance_0) (local.get $this)) (call $jm_hashCode_1__hO (call $TsUtil__s_getInstance_0) (local.get $l_anyType)))))
+      (if (call $jt (call $jb (i64.gt_s (call $jm_hashCode_1__hO (call $TsUtil__s_getInstance_0) (local.get $this)) (call $jm_hashCode_1__hO__xAny (call $TsUtil__s_getInstance_0) (local.get $l_anyType)))))
         (then
           (return (i64.const 1))
         )

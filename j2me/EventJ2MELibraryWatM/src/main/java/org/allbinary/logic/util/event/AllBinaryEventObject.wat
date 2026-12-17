@@ -77,7 +77,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryEventObject__m_setSource_1__pO (param $this i64) (param $p_source i64) (result i64)
+(func $AllBinaryEventObject__m_setSource_1__pO__xAny (param $this i64) (param $p_source i64) (result i64)
   (local $l_source i64)
   (local.set $l_source (local.get $p_source))
   (drop (call $AllBinaryEventObject__uset_source (local.get $this) (local.get $l_source)))

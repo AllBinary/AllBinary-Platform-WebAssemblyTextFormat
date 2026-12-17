@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BouncyCastleProvider__m_setParameter_2__pSO (param $this i64) (param $p_parameterName i64) (param $p_parameter i64) (result i64)
+(func $BouncyCastleProvider__m_setParameter_2__pSO__xString_Any (param $this i64) (param $p_parameterName i64) (param $p_parameter i64) (result i64)
   (local $l_parameterName i64)
   (local $l_parameter i64)
   (local.set $l_parameterName (local.get $p_parameterName))

@@ -140,7 +140,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $CellPositionFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $CellPositionFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -227,7 +227,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $CellPositionFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "columns: "))) (call $jm_getColumns_0 (local.get $this))) (call $jr_str (jlit " rows: "))) (call $jm_getRows_0 (local.get $this))) (call $jr_str (jlit " col: "))) (local.get $l_i_column)) (call $jr_str (jlit " row: "))) (local.get $l_i_row))) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $CellPositionFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "columns: "))) (call $jm_getColumns_0 (local.get $this))) (call $jr_str (jlit " rows: "))) (call $jm_getRows_0 (local.get $this))) (call $jr_str (jlit " col: "))) (local.get $l_i_column)) (call $jr_str (jlit " row: "))) (local.get $l_i_row))) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

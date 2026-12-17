@@ -80,7 +80,7 @@
   (local $l_preResourceImageUtil i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N71876 i32)
+  (local $jfirst_N71903 i32)
   (local.set $l_features (call $Features__s_getInstance_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -109,15 +109,15 @@
       )
       (local.set $l_size (call $jr_alen (local.get $l_imageArray)))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N71876 (i32.const 1))
+      (local.set $jfirst_N71903 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N71876))
+          (if (i32.eqz (local.get $jfirst_N71903))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N71876 (i32.const 0))
+          (local.set $jfirst_N71903 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b0)
@@ -135,7 +135,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_init_1__hA (local.get $l_choiceGroupFactory) (local.get $l_imageArray)))
+      (drop (call $jm_init_1__hA__xImageA (local.get $l_choiceGroupFactory) (local.get $l_imageArray)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -146,7 +146,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ChoiceGroupImageUtil__m_update_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $ChoiceGroupImageUtil__m_update_1__pO__xGL (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local $l_features i64)
   (local $l_choiceGroupFactory i64)
@@ -154,7 +154,7 @@
   (local $l_preResourceImageUtil i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N72379 i32)
+  (local $jfirst_N72406 i32)
   (local.set $l_gl (local.get $p_gl))
   (local.set $l_features (call $Features__s_getInstance_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -184,21 +184,21 @@
       )
       (local.set $l_size (call $jr_alen (local.get $l_imageArray)))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N72379 (i32.const 1))
+      (local.set $jfirst_N72406 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N72379))
+          (if (i32.eqz (local.get $jfirst_N72406))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N72379 (i32.const 0))
+          (local.set $jfirst_N72406 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_updateGL_2__hOO (local.get $l_preResourceImageUtil) (local.get $l_gl) (call $jr_aget (local.get $l_imageArray) (local.get $l_index))))
+          (drop (call $jm_updateGL_2__hOO__xGL_0 (local.get $l_preResourceImageUtil) (local.get $l_gl) (call $jr_aget (local.get $l_imageArray) (local.get $l_index))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -212,7 +212,7 @@
       )
     )
   )
-  (drop (call $jm_init_1__hA (local.get $l_choiceGroupFactory) (local.get $l_imageArray)))
+  (drop (call $jm_init_1__hA__xImageA (local.get $l_choiceGroupFactory) (local.get $l_imageArray)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -221,7 +221,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ChoiceGroupImageUtil__m_update_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $ChoiceGroupImageUtil__m_update_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_features i64)
   (local $l_choiceGroupFactory i64)
@@ -229,7 +229,7 @@
   (local $l_preResourceImageUtil i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N72885 i32)
+  (local $jfirst_N72912 i32)
   (local.set $l_graphics (local.get $p_graphics))
   (local.set $l_features (call $Features__s_getInstance_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -259,21 +259,21 @@
       )
       (local.set $l_size (call $jr_alen (local.get $l_imageArray)))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N72885 (i32.const 1))
+      (local.set $jfirst_N72912 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N72885))
+          (if (i32.eqz (local.get $jfirst_N72912))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N72885 (i32.const 0))
+          (local.set $jfirst_N72912 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_update_2__hOO (local.get $l_preResourceImageUtil) (local.get $l_graphics) (call $jr_aget (local.get $l_imageArray) (local.get $l_index))))
+          (drop (call $jm_update_2__hOO__xGraphics_0 (local.get $l_preResourceImageUtil) (local.get $l_graphics) (call $jr_aget (local.get $l_imageArray) (local.get $l_index))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -287,7 +287,7 @@
       )
     )
   )
-  (drop (call $jm_init_1__hA (local.get $l_choiceGroupFactory) (local.get $l_imageArray)))
+  (drop (call $jm_init_1__hA__xImageA (local.get $l_choiceGroupFactory) (local.get $l_imageArray)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

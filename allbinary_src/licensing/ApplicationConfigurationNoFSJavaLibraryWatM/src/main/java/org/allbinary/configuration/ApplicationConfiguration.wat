@@ -101,7 +101,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $ApplicationConfiguration__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ApplicationConfiguration__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -149,7 +149,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $ApplicationConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Read Configuration: ")) (call $jm_toString_0 (local.get $this))) (local.get $this) (call $jr_str (jlit "read"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $ApplicationConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Read Configuration: ")) (call $jm_toString_0 (local.get $this))) (local.get $this) (call $jr_str (jlit "read"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -162,7 +162,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ApplicationConfiguration__m_update_1__pO (param $this i64) (param $p_gameFeature i64) (result i64)
+(func $ApplicationConfiguration__m_update_1__pO__xFeature (param $this i64) (param $p_gameFeature i64) (result i64)
   (local $l_gameFeature i64)
   (local $l_features i64)
   (local.set $l_gameFeature (local.get $p_gameFeature))
@@ -174,7 +174,7 @@
           (return (i64.const 0))
         )
       )
-      (if (call $jt (call $jm_isFeature_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+      (if (call $jt (call $jm_isFeature_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
         (then
           (if (call $jt (call $jnot (call $jm_isFullscreen_0 (local.get $this))))
             (then

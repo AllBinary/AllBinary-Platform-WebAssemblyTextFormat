@@ -167,7 +167,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PlayerGameNotificationHud__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_font i64)
   (local $l_e i64)
@@ -176,7 +176,7 @@
   (local.set $l_graphics (local.get $p_graphics))
   (block $b0
     (loop $c1
-      (drop (call $GameNotificationHud__m_updateMeasurement_1__hO (local.get $this) (local.get $l_graphics)))
+      (drop (call $GameNotificationHud__m_updateMeasurement_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -224,7 +224,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_UPDATE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_UPDATE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -267,7 +267,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PlayerGameNotificationHud__m_add_4__pSOOO (param $this i64) (param $p_string i64) (param $p_seconds i64) (param $p_basicColor i64) (param $p_permanent i64) (result i64)
+(func $PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean (param $this i64) (param $p_string i64) (param $p_seconds i64) (param $p_basicColor i64) (param $p_permanent i64) (result i64)
   (local $l_string i64)
   (local $l_seconds i64)
   (local $l_basicColor i64)
@@ -281,7 +281,7 @@
       (if (call $jt (call $jb (i64.ne (call $PlayerGameNotificationHud__uget_lastString (local.get $this)) (local.get $l_string))))
         (then
           (drop (call $PlayerGameNotificationHud__uset_lastString (local.get $this) (local.get $l_string)))
-          (drop (call $jm_putF_3__hSOS (call $PlayerGameNotificationHud__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION (local.get $this))) (local.get $l_string))) (local.get $this) (call $jgetf_ADD (call $PlayerGameNotificationHud__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $PlayerGameNotificationHud__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION (local.get $this))) (local.get $l_string))) (local.get $this) (call $jgetf_ADD (call $PlayerGameNotificationHud__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -289,7 +289,7 @@
           )
         )
       )
-      (drop (call $jm_add_3__hSOO (call $PlayerGameNotificationHud__uget_permanentGameNotification (local.get $this)) (local.get $l_string) (local.get $l_seconds) (local.get $l_basicColor)))
+      (drop (call $jm_add_3__hSOO__xString_Integer_BasicColor (call $PlayerGameNotificationHud__uget_permanentGameNotification (local.get $this)) (local.get $l_string) (local.get $l_seconds) (local.get $l_basicColor)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -303,7 +303,7 @@
       )
     )
     (else
-      (drop (call $jm_add_3__hSOO (call $PlayerGameNotificationHud__uget_gameNotification (local.get $this)) (local.get $l_string) (local.get $l_seconds) (local.get $l_basicColor)))
+      (drop (call $jm_add_3__hSOO__xString_Integer_BasicColor (call $PlayerGameNotificationHud__uget_gameNotification (local.get $this)) (local.get $l_string) (local.get $l_seconds) (local.get $l_basicColor)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -412,7 +412,7 @@
     )
   )
   (drop (call $jsetf_delay (call $PlayerGameNotificationHud__uget_timeDelayHelper (local.get $this)) (local.get $l_iTime)))
-  (drop (call $jm_setBasicColorP_1__hO (local.get $this) (call $jm_removeAt_1__hI (call $jgetf_colorList (call $PlayerGameNotificationHud__uget_gameNotification (local.get $this))) (i64.const 0))))
+  (drop (call $jm_setBasicColorP_1__hO__xBasicColor (local.get $this) (call $jm_removeAt_1__hI (call $jgetf_colorList (call $PlayerGameNotificationHud__uget_gameNotification (local.get $this))) (i64.const 0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -478,7 +478,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setBasicColorP_1__hO (local.get $this) (call $jr_aget (call $jgetf_objectArray (call $jgetf_colorList (call $PlayerGameNotificationHud__uget_permanentGameNotification (local.get $this)))) (local.get $l_index))))
+  (drop (call $jm_setBasicColorP_1__hO__xBasicColor (local.get $this) (call $jr_aget (call $jgetf_objectArray (call $jgetf_colorList (call $PlayerGameNotificationHud__uget_permanentGameNotification (local.get $this)))) (local.get $l_index))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -509,16 +509,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PlayerGameNotificationHud__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $PlayerGameNotificationHud__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_process_1__hO (call $PlayerGameNotificationHud__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_process_1__hO__xGraphics (call $PlayerGameNotificationHud__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $GameNotificationHud__m_paintString_2__hOS (local.get $this) (local.get $l_graphics) (call $PlayerGameNotificationHud__uget_string (local.get $this))))
+  (drop (call $GameNotificationHud__m_paintString_2__hOS__xGraphics_String (local.get $this) (local.get $l_graphics) (call $PlayerGameNotificationHud__uget_string (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

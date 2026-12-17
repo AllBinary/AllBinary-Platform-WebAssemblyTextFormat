@@ -66,7 +66,7 @@
   (local $l_e i64)
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $EndLevelTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_START (call $EndLevelTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $EndLevelTouchButtonsBuilder__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $EndLevelTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_START (call $EndLevelTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $EndLevelTouchButtonsBuilder__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -96,7 +96,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addList_1__hO (local.get $this) (local.get $l_list)))
+      (drop (call $jm_addList_1__hO__xBasicArrayList (local.get $this) (local.get $l_list)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -109,7 +109,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $EndLevelTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $EndLevelTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $EndLevelTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $EndLevelTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $EndLevelTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $EndLevelTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

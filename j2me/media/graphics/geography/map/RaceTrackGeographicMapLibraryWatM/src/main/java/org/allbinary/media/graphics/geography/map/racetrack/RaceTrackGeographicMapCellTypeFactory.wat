@@ -123,7 +123,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO (param $this i64) (param $p_cellType i64) (result i64)
+(func $RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (param $this i64) (param $p_cellType i64) (result i64)
   (local $l_cellType i64)
   (local.set $l_cellType (local.get $p_cellType))
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_cellType) (call $RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE (local.get $this))))) (then (call $jt (call $jb (i64.ne (local.get $l_cellType) (call $RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE (local.get $this)))))) (else (i32.const 0)))))

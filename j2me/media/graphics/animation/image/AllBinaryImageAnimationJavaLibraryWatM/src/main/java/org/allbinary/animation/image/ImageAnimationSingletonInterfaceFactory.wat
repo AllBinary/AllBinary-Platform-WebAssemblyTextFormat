@@ -38,7 +38,7 @@
   (local.set $l_animationInterface (local.get $p_animationInterface))
   (local.set $l_width (local.get $p_width))
   (local.set $l_height (local.get $p_height))
-  (drop (call $SingletonAnimationInterfaceFactory__init_1 (local.get $this) (call $ImageAnimation__new_2 (call $jm_getInstanceWH_3__hIIO (call $AnimationFrameToImageUtil__s_getInstance_0) (local.get $l_width) (local.get $l_height) (local.get $l_animationInterface)) (call $AnimationBehavior__s_getInstance_0))))
+  (drop (call $SingletonAnimationInterfaceFactory__init_1 (local.get $this) (call $ImageAnimation__new_2 (call $jm_getInstanceWH_3__hIIO__xint_int_Animation (call $AnimationFrameToImageUtil__s_getInstance_0) (local.get $l_width) (local.get $l_height) (local.get $l_animationInterface)) (call $AnimationBehavior__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

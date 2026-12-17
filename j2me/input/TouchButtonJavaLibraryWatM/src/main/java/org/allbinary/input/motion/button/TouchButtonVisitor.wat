@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $TouchButtonVisitor__m_process_2__pOS (param $this i64) (param $p_touchButtonInput i64) (param $p_string i64) (result i64)
+(func $TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String (param $this i64) (param $p_touchButtonInput i64) (param $p_string i64) (result i64)
   (local $l_touchButtonInput i64)
   (local $l_string i64)
   (local.set $l_touchButtonInput (local.get $p_touchButtonInput))

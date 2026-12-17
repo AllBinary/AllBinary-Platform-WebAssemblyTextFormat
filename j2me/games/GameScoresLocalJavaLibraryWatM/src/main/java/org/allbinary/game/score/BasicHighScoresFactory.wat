@@ -83,18 +83,18 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicHighScoresFactory__m_fetchHighScores_2__pOO (param $this i64) (param $p_gameInfo i64) (param $p_highScoresResultsListener i64) (result i64)
+(func $BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (param $this i64) (param $p_gameInfo i64) (param $p_highScoresResultsListener i64) (result i64)
   (local $l_gameInfo i64)
   (local $l_highScoresResultsListener i64)
   (local.set $l_gameInfo (local.get $p_gameInfo))
   (local.set $l_highScoresResultsListener (local.get $p_highScoresResultsListener))
-  (drop (call $jm_putF_3__hSOS (call $BasicHighScoresFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Getting Local HighScores")) (local.get $this) (call $BasicHighScoresFactory__uget_FETCH (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $BasicHighScoresFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Getting Local HighScores")) (local.get $this) (call $BasicHighScoresFactory__uget_FETCH (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_fetchHighScoresPreload_3__hOOZ (local.get $this) (local.get $l_gameInfo) (local.get $l_highScoresResultsListener) (i64.const 1)))
+  (drop (call $jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean (local.get $this) (local.get $l_gameInfo) (local.get $l_highScoresResultsListener) (i64.const 1)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -103,7 +103,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ (param $this i64) (param $p_gameInfo i64) (param $p_highScoresResultsListener i64) (param $p_preload i64) (result i64)
+(func $BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean (param $this i64) (param $p_gameInfo i64) (param $p_highScoresResultsListener i64) (param $p_preload i64) (result i64)
   (local $l_gameInfo i64)
   (local $l_highScoresResultsListener i64)
   (local $l_preload i64)
@@ -113,7 +113,7 @@
   (local.set $l_preload (local.get $p_preload))
   (block $b0
     (loop $c1
-      (drop (call $jr_aset (call $BasicHighScoresFactory__uget_highScoresArray (local.get $this)) (i64.const 0) (call $RecordStoreHighScores__s_getInstance_6__hOOSSSO (call $BasicHighScoresFactory__uget_abeClientInformation (local.get $this)) (local.get $l_gameInfo) (call $BasicHighScoresFactory__uget_TOP (local.get $this)) (call $BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES (local.get $this)) (call $BasicHighScoresFactory__uget_SCORES (local.get $this)) (call $ScoreComparator__new_1 (i64.const 1)))))
+      (drop (call $jr_aset (call $BasicHighScoresFactory__uget_highScoresArray (local.get $this)) (i64.const 0) (call $RecordStoreHighScores__s_getInstance_6__hOOSSSO__x0_GameInfo_String_String_String_ScoreComparator (call $BasicHighScoresFactory__uget_abeClientInformation (local.get $this)) (local.get $l_gameInfo) (call $BasicHighScoresFactory__uget_TOP (local.get $this)) (call $BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES (local.get $this)) (call $BasicHighScoresFactory__uget_SCORES (local.get $this)) (call $ScoreComparator__new_1 (i64.const 1)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -131,7 +131,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $BasicHighScoresFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $BasicHighScoresFactory__uget_commonStrings (local.get $this))) (local.get $this) (call $BasicHighScoresFactory__uget_FETCH (local.get $this)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $BasicHighScoresFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $BasicHighScoresFactory__uget_commonStrings (local.get $this))) (local.get $this) (call $BasicHighScoresFactory__uget_FETCH (local.get $this)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

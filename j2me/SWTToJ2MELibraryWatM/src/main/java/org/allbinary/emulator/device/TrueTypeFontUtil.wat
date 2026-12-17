@@ -106,7 +106,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (param $this i64) (param $p_gl i64) (param $p_filename i64) (param $p_cellSize i64) (param $p_basicColor i64) (result i64)
+(func $TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor (param $this i64) (param $p_gl i64) (param $p_filename i64) (param $p_cellSize i64) (param $p_basicColor i64) (result i64)
   (local $l_gl i64)
   (local $l_filename i64)
   (local $l_cellSize i64)
@@ -153,7 +153,7 @@
                   (br $b0)
                 )
               )
-              (drop (call $TrueTypeFontUtil__uset_fontImage (local.get $this) (call $jm_encapsulate_1__hO (call $TrueTypeFontUtil__uget_preResourceImageUtil (local.get $this)) (local.get $l_image))))
+              (drop (call $TrueTypeFontUtil__uset_fontImage (local.get $this) (call $jm_encapsulate_1__hO__xImage (call $TrueTypeFontUtil__uget_preResourceImageUtil (local.get $this)) (local.get $l_image))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -176,7 +176,7 @@
                       (br $b0)
                     )
                   )
-                  (drop (call $TrueTypeFontUtil__uset_fontImage (local.get $this) (call $jm_encapsulate_1__hO (call $TrueTypeFontUtil__uget_preResourceImageUtil (local.get $this)) (local.get $l_image))))
+                  (drop (call $TrueTypeFontUtil__uset_fontImage (local.get $this) (call $jm_encapsulate_1__hO__xImage (call $TrueTypeFontUtil__uget_preResourceImageUtil (local.get $this)) (local.get $l_image))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b0)
@@ -197,7 +197,7 @@
                       (br $b0)
                     )
                   )
-                  (drop (call $TrueTypeFontUtil__uset_fontImage (local.get $this) (call $jm_encapsulate_1__hO (call $TrueTypeFontUtil__uget_preResourceImageUtil (local.get $this)) (local.get $l_image))))
+                  (drop (call $TrueTypeFontUtil__uset_fontImage (local.get $this) (call $jm_encapsulate_1__hO__xImage (call $TrueTypeFontUtil__uget_preResourceImageUtil (local.get $this)) (local.get $l_image))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b0)
@@ -225,7 +225,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -255,10 +255,10 @@
   (local $l_pixels i64)
   (local $l_imageData i64)
   (local $l_index i64)
-  (local $jfirst_N81788 i32)
+  (local $jfirst_N81920 i32)
   (local $l_row i64)
-  (local $jfirst_N81903 i32)
-  (local.set $l_image (call $jm_getFontBitmap_3__hNUU (local.get $this) (i64.const 0) (call $TrueTypeFontUtil__uget_cellSize (local.get $this)) (call $jgetf_WHITE (call $BasicColorFactory__s_getInstance_0))))
+  (local $jfirst_N82035 i32)
+  (local.set $l_image (call $jm_getFontBitmap_3__hNUU__x0_INT_0 (local.get $this) (i64.const 0) (call $TrueTypeFontUtil__uget_cellSize (local.get $this)) (call $jgetf_WHITE (call $BasicColorFactory__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -288,7 +288,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_getRGB_7__hAIIIIII (local.get $l_image) (local.get $l_pixels) (i64.const 0) (local.get $l_width) (i64.const 0) (i64.const 0) (local.get $l_width) (local.get $l_height)))
+  (drop (call $jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int (local.get $l_image) (local.get $l_pixels) (i64.const 0) (local.get $l_width) (i64.const 0) (i64.const 0) (local.get $l_width) (local.get $l_height)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -301,15 +301,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N81788 (i32.const 1))
+  (local.set $jfirst_N81920 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N81788))
+      (if (i32.eqz (local.get $jfirst_N81920))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N81788 (i32.const 0))
+      (local.set $jfirst_N81920 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_pixels))))))
         (then
           (br $b0)
@@ -328,21 +328,21 @@
     )
   )
   (local.set $l_row (i64.const 0))
-  (local.set $jfirst_N81903 (i32.const 1))
+  (local.set $jfirst_N82035 (i32.const 1))
   (block $b2
     (loop $c3
-      (if (i32.eqz (local.get $jfirst_N81903))
+      (if (i32.eqz (local.get $jfirst_N82035))
         (then
           (local.set $l_row (call $ji (i64.add (local.get $l_row) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N81903 (i32.const 0))
+      (local.set $jfirst_N82035 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_row) (local.get $l_height)))))
         (then
           (br $b2)
         )
       )
-      (drop (call $jm_setPixels_5__hIIIAI (local.get $l_imageData) (i64.const 0) (local.get $l_row) (local.get $l_width) (local.get $l_pixels) (call $ji (i64.mul (local.get $l_row) (local.get $l_width)))))
+      (drop (call $jm_setPixels_5__hIIIAI__xint_int_int_intA_int (local.get $l_imageData) (i64.const 0) (local.get $l_row) (local.get $l_width) (local.get $l_pixels) (call $ji (i64.mul (local.get $l_row) (local.get $l_width)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b2)
@@ -375,7 +375,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TrueTypeFontUtil__m_getFontBitmap_3__pSIO (param $this i64) (param $p_filename i64) (param $p_cellSize i64) (param $p_basicColor i64) (result i64)
+(func $TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor (param $this i64) (param $p_filename i64) (param $p_cellSize i64) (param $p_basicColor i64) (result i64)
   (local $l_filename i64)
   (local $l_cellSize i64)
   (local $l_basicColor i64)
@@ -392,7 +392,7 @@
   (local $l_x i64)
   (local $l_y i64)
   (local $l_index i64)
-  (local $jfirst_N82923 i32)
+  (local $jfirst_N83055 i32)
   (local.set $l_filename (local.get $p_filename))
   (local.set $l_cellSize (local.get $p_cellSize))
   (local.set $l_basicColor (local.get $p_basicColor))
@@ -430,15 +430,15 @@
   (local.set $l_x (i64.const 0))
   (local.set $l_y (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N82923 (i32.const 1))
+  (local.set $jfirst_N83055 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N82923))
+      (if (i32.eqz (local.get $jfirst_N83055))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N82923 (i32.const 0))
+      (local.set $jfirst_N83055 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $TrueTypeFontUtil__uget_size (local.get $this))))))
         (then
           (br $b0)
@@ -512,7 +512,7 @@
       )
       (local.set $l_y (call $ji (i64.add (local.get $l_y) (local.get $l_cellSize))))
       (local.set $l_y (call $ji (i64.sub (local.get $l_y) (call $jishr (local.get $l_cellSize) (i64.const 2)))))
-      (drop (call $jm_drawChar_4__hUIII (local.get $l_graphics) (call $jr_aget (call $TrueTypeFontUtil__uget_characterArray (local.get $this)) (i64.const 0)) (local.get $l_x) (local.get $l_y) (i64.const 0)))
+      (drop (call $jm_drawChar_4__hUIII__x0_int_int_int (local.get $l_graphics) (call $jr_aget (call $TrueTypeFontUtil__uget_characterArray (local.get $this)) (i64.const 0)) (local.get $l_x) (local.get $l_y) (i64.const 0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -533,7 +533,7 @@
   (local $l_fontSize i64)
   (local $l_commonStrings i64)
   (local $l_index i64)
-  (local $jfirst_N84071 i32)
+  (local $jfirst_N84203 i32)
   (local $l_shortPatternIndex i64)
   (local $l_w i64)
   (local.set $l_filename (local.get $p_filename))
@@ -545,15 +545,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N84071 (i32.const 1))
+  (local.set $jfirst_N84203 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N84071))
+      (if (i32.eqz (local.get $jfirst_N84203))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N84071 (i32.const 0))
+      (local.set $jfirst_N84203 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $TrueTypeFontUtil__uget_size (local.get $this))))))
         (then
           (br $b0)

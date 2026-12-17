@@ -92,13 +92,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageModifierUtil__m_setBasicColorP_1__pO (param $this i64) (param $p_basicColor i64) (result i64)
+(func $ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor (param $this i64) (param $p_basicColor i64) (result i64)
   (local $l_basicColor i64)
   (local.set $l_basicColor (local.get $p_basicColor))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageModifierUtil__m_setColor_4__pOOIO (param $this i64) (param $p_unusedOriginalImage i64) (param $p_image i64) (param $p_imageIndex i64) (param $p_basicColor i64) (result i64)
+(func $ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (param $this i64) (param $p_unusedOriginalImage i64) (param $p_image i64) (param $p_imageIndex i64) (param $p_basicColor i64) (result i64)
   (local $l_unusedOriginalImage i64)
   (local $l_image i64)
   (local $l_imageIndex i64)
@@ -116,9 +116,9 @@
   (local $l_bx i64)
   (local $l_index3 i64)
   (local $l_index i64)
-  (local $jfirst_N74799 i32)
+  (local $jfirst_N74832 i32)
   (local $l_index2 i64)
-  (local $jfirst_N74807 i32)
+  (local $jfirst_N74840 i32)
   (local.set $l_unusedOriginalImage (local.get $p_unusedOriginalImage))
   (local.set $l_image (local.get $p_image))
   (local.set $l_imageIndex (local.get $p_imageIndex))
@@ -172,30 +172,30 @@
       (local.set $l_bx (i64.const 0))
       (local.set $l_index3 (i64.const 0))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N74799 (i32.const 1))
+      (local.set $jfirst_N74832 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N74799))
+          (if (i32.eqz (local.get $jfirst_N74832))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N74799 (i32.const 0))
+          (local.set $jfirst_N74832 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_width)))))
             (then
               (br $b0)
             )
           )
           (local.set $l_index2 (i64.const 0))
-          (local.set $jfirst_N74807 (i32.const 1))
+          (local.set $jfirst_N74840 (i32.const 1))
           (block $b2
             (loop $c3
-              (if (i32.eqz (local.get $jfirst_N74807))
+              (if (i32.eqz (local.get $jfirst_N74840))
                 (then
                   (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
                 )
               )
-              (local.set $jfirst_N74807 (i32.const 0))
+              (local.set $jfirst_N74840 (i32.const 0))
               (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (local.get $l_height)))))
                 (then
                   (br $b2)
@@ -259,7 +259,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageModifierUtil__m_changeColor_4__pOOIO (param $this i64) (param $p_unusedOriginalImage i64) (param $p_image i64) (param $p_imageIndex i64) (param $p_basicColor i64) (result i64)
+(func $ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (param $this i64) (param $p_unusedOriginalImage i64) (param $p_image i64) (param $p_imageIndex i64) (param $p_basicColor i64) (result i64)
   (local $l_unusedOriginalImage i64)
   (local $l_image i64)
   (local $l_imageIndex i64)
@@ -277,7 +277,7 @@
   (local $l_imageData i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N76794 i32)
+  (local $jfirst_N76827 i32)
   (local.set $l_unusedOriginalImage (local.get $p_unusedOriginalImage))
   (local.set $l_image (local.get $p_image))
   (local.set $l_imageIndex (local.get $p_imageIndex))
@@ -286,7 +286,7 @@
     (then
       (if (call $jt (call $jb (i64.ge_s (call $jm_getType_0 (local.get $l_image)) (call $OpenGLESImage__sget_TYPE))))
         (then
-          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (local.get $l_image)))
+          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (local.get $l_image)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -359,15 +359,15 @@
     (then
       (local.set $l_size (call $jr_alen (call $jgetf_data (local.get $l_imageData))))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N76794 (i32.const 1))
+      (local.set $jfirst_N76827 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N76794))
+          (if (i32.eqz (local.get $jfirst_N76827))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 4))))
             )
           )
-          (local.set $jfirst_N76794 (i32.const 0))
+          (local.set $jfirst_N76827 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b0)
@@ -423,7 +423,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageModifierUtil__m_setAlpha_4__pOOII (param $this i64) (param $p_unusedOriginalImage i64) (param $p_image i64) (param $p_imageIndex i64) (param $p_alphaInt i64) (result i64)
+(func $ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (param $this i64) (param $p_unusedOriginalImage i64) (param $p_image i64) (param $p_imageIndex i64) (param $p_alphaInt i64) (result i64)
   (local $l_unusedOriginalImage i64)
   (local $l_image i64)
   (local $l_imageIndex i64)
@@ -437,7 +437,7 @@
     (then
       (if (call $jt (call $jb (i64.ge_s (call $jm_getType_0 (local.get $l_image)) (call $OpenGLESImage__sget_TYPE))))
         (then
-          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (local.get $l_image)))
+          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (local.get $l_image)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -455,7 +455,7 @@
       )
     )
   )
-  (drop (call $jm_setAlphaSWT_2__hOI (local.get $this) (local.get $l_image) (local.get $l_alphaInt)))
+  (drop (call $jm_setAlphaSWT_2__hOI__xImage_int (local.get $this) (local.get $l_image) (local.get $l_alphaInt)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -464,7 +464,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageModifierUtil__m_setAlphaSWT_2__pOI (param $this i64) (param $p_image i64) (param $p_alphaInt i64) (result i64)
+(func $ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int (param $this i64) (param $p_image i64) (param $p_alphaInt i64) (result i64)
   (local $l_image i64)
   (local $l_alphaInt i64)
   (local $l_alpha i64)
@@ -503,13 +503,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageModifierUtil__m_getImageArray_1__pA (param $this i64) (param $p_originalImageArray i64) (result i64)
+(func $ImageModifierUtil__m_getImageArray_1__pA__xImageA (param $this i64) (param $p_originalImageArray i64) (result i64)
   (local $l_originalImageArray i64)
   (local $l_newImageArray i64)
   (local $l_size i64)
   (local $l_originalImage i64)
   (local $l_index i64)
-  (local $jfirst_N78557 i32)
+  (local $jfirst_N78590 i32)
   (local $l_image i64)
   (local $l_e i64)
   (local $l_commonStrings i64)
@@ -525,15 +525,15 @@
       (local.set $l_size (call $jr_alen (local.get $l_newImageArray)))
       (local.set $l_originalImage (i64.const 0))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N78557 (i32.const 1))
+      (local.set $jfirst_N78590 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N78557))
+          (if (i32.eqz (local.get $jfirst_N78590))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N78557 (i32.const 0))
+          (local.set $jfirst_N78590 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -545,7 +545,7 @@
               (br $b2)
             )
           )
-          (local.set $l_image (call $jm_createImage_1__hO (call $ImageModifierUtil__uget_imageCopyUtil (local.get $this)) (local.get $l_originalImage)))
+          (local.set $l_image (call $jm_createImage_1__hO__xImage (call $ImageModifierUtil__uget_imageCopyUtil (local.get $this)) (local.get $l_originalImage)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -576,7 +576,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "getImageArray")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "getImageArray")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -593,7 +593,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageModifierUtil__m_handleImage_3__pAIO (param $this i64) (param $p_imageArray i64) (param $p_index i64) (param $p_image i64) (result i64)
+(func $ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (param $this i64) (param $p_imageArray i64) (param $p_index i64) (param $p_image i64) (result i64)
   (local $l_imageArray i64)
   (local $l_index i64)
   (local $l_image i64)

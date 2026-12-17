@@ -72,10 +72,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PopupCommandFormInputProcessor__m_processMotionInput_1__pO (param $this i64) (param $p_motionGestureEvent i64) (result i64)
+(func $PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (param $this i64) (param $p_motionGestureEvent i64) (result i64)
   (local $l_motionGestureEvent i64)
   (local.set $l_motionGestureEvent (local.get $p_motionGestureEvent))
-  (drop (call $CommandFormInputProcessor__m_processMotionInput_1__hO (local.get $this) (local.get $l_motionGestureEvent)))
+  (drop (call $CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent (local.get $this) (local.get $l_motionGestureEvent)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

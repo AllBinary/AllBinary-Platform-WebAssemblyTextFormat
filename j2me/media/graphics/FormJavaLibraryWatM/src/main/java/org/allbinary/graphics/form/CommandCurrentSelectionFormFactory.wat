@@ -81,7 +81,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_init_2__hOO (local.get $l_scrollSelectionForm) (local.get $l_rectangle) (local.get $l_formType)))
+      (drop (call $jm_init_2__hOO__xRectangle_FormType (local.get $l_scrollSelectionForm) (local.get $l_rectangle) (local.get $l_formType)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

@@ -68,12 +68,12 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LayerPlacer__m_processList_1__pO (param $this i64) (param $p_list i64) (result i64)
+(func $LayerPlacer__m_processList_1__pO__xBasicArrayList (param $this i64) (param $p_list i64) (result i64)
   (local $l_list i64)
   (local $l_size i64)
   (local $l_layerPlacementInterface i64)
   (local $l_index i64)
-  (local $jfirst_N70008 i32)
+  (local $jfirst_N70066 i32)
   (local.set $l_list (local.get $p_list))
   (local.set $l_size (call $jm_size_0 (local.get $l_list)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -83,15 +83,15 @@
   )
   (local.set $l_layerPlacementInterface (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N70008 (i32.const 1))
+  (local.set $jfirst_N70066 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N70008))
+      (if (i32.eqz (local.get $jfirst_N70066))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70008 (i32.const 0))
+      (local.set $jfirst_N70066 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -103,7 +103,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_process_1__hO (local.get $this) (local.get $l_layerPlacementInterface)))
+      (drop (call $jm_process_1__hO__xLayerPlacementInterface (local.get $this) (local.get $l_layerPlacementInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -118,7 +118,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LayerPlacer__m_process_1__pO (param $this i64) (param $p_layerPlacementInterface i64) (result i64)
+(func $LayerPlacer__m_process_1__pO__xLayerPlacementInterface (param $this i64) (param $p_layerPlacementInterface i64) (result i64)
   (local $l_layerPlacementInterface i64)
   (local $l_relativePoint i64)
   (local $l_layerInterfaceFactory i64)
@@ -131,7 +131,7 @@
   (local $l_z i64)
   (local $l_layerInterface i64)
   (local.set $l_layerPlacementInterface (local.get $p_layerPlacementInterface))
-  (local.set $l_relativePoint (call $jm_getPoint_1__hO (local.get $this) (local.get $l_layerPlacementInterface)))
+  (local.set $l_relativePoint (call $jm_getPoint_1__hO__xLayerPlacementInterface (local.get $this) (local.get $l_layerPlacementInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -163,14 +163,14 @@
   (local.set $l_layerInterface (i64.const 0))
   (block $b0
     (loop $c1
-      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO (call $LayerPlacer__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
-      (local.set $l_point (call $jm_nextElement_1__hO (call $LayerPlacer__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))
+      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO__xEnumeration (call $LayerPlacer__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
+      (local.set $l_point (call $jm_nextElement_1__hO__xEnumeration (call $LayerPlacer__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_layerHashtable (call $jm_get_1__hO (local.get $l_hashtable) (local.get $l_point)))
+      (local.set $l_layerHashtable (call $jm_get_1__hO__xGPoint (local.get $l_hashtable) (local.get $l_point)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -194,13 +194,13 @@
           (br $b0)
         )
       )
-      (local.set $l_layerInterface (call $jm_getNexInstance_4__hOIII (local.get $l_layerInterfaceFactory) (local.get $l_layerHashtable) (local.get $l_x) (local.get $l_y) (local.get $l_z)))
+      (local.set $l_layerInterface (call $jm_getNexInstance_4__hOIII__xABHashtable_int_int_int (local.get $l_layerInterfaceFactory) (local.get $l_layerHashtable) (local.get $l_x) (local.get $l_y) (local.get $l_z)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_visit_1__hO (call $LayerPlacer__uget_layerInterfaceVisitor (local.get $this)) (local.get $l_layerInterface)))
+      (drop (call $jm_visit_1__hO__xAllBinaryLayer (call $LayerPlacer__uget_layerInterfaceVisitor (local.get $this)) (local.get $l_layerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -215,7 +215,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LayerPlacer__m_getPoint_1__pO (param $this i64) (param $p_layerPlacementInterface i64) (result i64)
+(func $LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface (param $this i64) (param $p_layerPlacementInterface i64) (result i64)
   (local $l_layerPlacementInterface i64)
   (local $l_pointFactory i64)
   (local $l_layerPlacementType i64)

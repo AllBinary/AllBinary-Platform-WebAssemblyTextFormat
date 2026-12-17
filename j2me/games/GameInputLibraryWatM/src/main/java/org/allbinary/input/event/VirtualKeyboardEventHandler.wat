@@ -87,14 +87,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $VirtualKeyboardEventHandler__m_process_2__pOO (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
+(func $VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventObject i64)
   (local $l_eventListenerInterface i64)
   (local $l_virtualKeyboardEventListenerInterface i64)
   (local.set $l_eventObject (local.get $p_eventObject))
   (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
   (local.set $l_virtualKeyboardEventListenerInterface (local.get $l_eventListenerInterface))
-  (drop (call $jm_onVirtualKeyboardEvent_1__hO (local.get $l_virtualKeyboardEventListenerInterface) (local.get $l_eventObject)))
+  (drop (call $jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent (local.get $l_virtualKeyboardEventListenerInterface) (local.get $l_eventObject)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -125,7 +125,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $VirtualKeyboardEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $VirtualKeyboardEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "open")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $VirtualKeyboardEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $VirtualKeyboardEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "open")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -163,7 +163,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $VirtualKeyboardEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $VirtualKeyboardEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE (call $VirtualKeyboardEventHandler__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $VirtualKeyboardEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $VirtualKeyboardEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE (call $VirtualKeyboardEventHandler__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

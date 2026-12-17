@@ -72,11 +72,11 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (param $this i64) (param $p_baseRaceTrackGeographicMap i64) (result i64)
+(func $AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap (param $this i64) (param $p_baseRaceTrackGeographicMap i64) (result i64)
   (local $l_baseRaceTrackGeographicMap i64)
   (local $l_hashtable i64)
   (local.set $l_baseRaceTrackGeographicMap (local.get $p_baseRaceTrackGeographicMap))
-  (local.set $l_hashtable (call $jm_createFakeRTSLayerHashtable_1__hO (call $RTSLayerUtil__s_getInstance_0) (local.get $l_baseRaceTrackGeographicMap)))
+  (local.set $l_hashtable (call $jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap (call $RTSLayerUtil__s_getInstance_0) (local.get $l_baseRaceTrackGeographicMap)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

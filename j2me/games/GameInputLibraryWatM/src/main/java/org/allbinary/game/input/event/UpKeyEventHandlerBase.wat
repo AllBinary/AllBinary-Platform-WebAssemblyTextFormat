@@ -88,12 +88,12 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $UpKeyEventHandlerBase__m_addListener_1__pO (param $this i64) (param $p_playerGameInput i64) (result i64)
+(func $UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput (param $this i64) (param $p_playerGameInput i64) (result i64)
   (local $l_playerGameInput i64)
   (local.set $l_playerGameInput (local.get $p_playerGameInput))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $UpKeyEventHandlerBase__uget_list (local.get $this)) (local.get $l_playerGameInput))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xPlayerGameInput (call $UpKeyEventHandlerBase__uget_list (local.get $this)) (local.get $l_playerGameInput))))
     (then
-      (drop (call $jm_add_1__hO (call $UpKeyEventHandlerBase__uget_list (local.get $this)) (local.get $l_playerGameInput)))
+      (drop (call $jm_add_1__hO__xPlayerGameInput (call $UpKeyEventHandlerBase__uget_list (local.get $this)) (local.get $l_playerGameInput)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -120,16 +120,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO (param $this i64) (param $p_eventListenerInterface i64) (result i64)
+(func $UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (param $this i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventListenerInterface i64)
   (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
-  (drop (call $jm_remove_1__hO (call $UpKeyEventHandlerBase__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
+  (drop (call $jm_remove_1__hO__xEventListenerInterface (call $UpKeyEventHandlerBase__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $BasicEventHandler__m_removeListenerSingleThreaded_1__hO (local.get $this) (local.get $l_eventListenerInterface)))
+  (drop (call $BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface (local.get $this) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -138,16 +138,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UpKeyEventHandlerBase__m_removeListener_1__pO (param $this i64) (param $p_eventListenerInterface i64) (result i64)
+(func $UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface (param $this i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventListenerInterface i64)
   (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
-  (drop (call $jm_remove_1__hO (call $UpKeyEventHandlerBase__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
+  (drop (call $jm_remove_1__hO__xEventListenerInterface (call $UpKeyEventHandlerBase__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $BasicEventHandler__m_removeListener_1__hO (local.get $this) (local.get $l_eventListenerInterface)))
+  (drop (call $BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (local.get $this) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -156,7 +156,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local $l_index i64)
   (local $jfirst_N68218 i32)
@@ -182,7 +182,7 @@
               (br $b2)
             )
           )
-          (drop (call $jm_onUpKeyEvent_1__hO (local.get $l_playerGameInput) (local.get $l_eventObject)))
+          (drop (call $jm_onUpKeyEvent_1__hO__xInteger (local.get $l_playerGameInput) (local.get $l_eventObject)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -194,7 +194,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $UpKeyEventHandlerBase__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $UpKeyEventHandlerBase__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $UpKeyEventHandlerBase__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $UpKeyEventHandlerBase__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -226,7 +226,7 @@
               (br $b6)
             )
           )
-          (drop (call $jm_processForInteger_2__hOO (local.get $this) (local.get $l_eventObject) (local.get $l_eventListenerInterface)))
+          (drop (call $jm_processForInteger_2__hOO__xInteger_EventListenerInterface (local.get $this) (local.get $l_eventObject) (local.get $l_eventListenerInterface)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b6)
@@ -238,7 +238,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $UpKeyEventHandlerBase__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $UpKeyEventHandlerBase__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $UpKeyEventHandlerBase__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $UpKeyEventHandlerBase__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b4)
@@ -261,14 +261,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UpKeyEventHandlerBase__m_processForInteger_2__pOO (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
+(func $UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventObject i64)
   (local $l_eventListenerInterface i64)
   (local $l_upKeyEventListenerInterface i64)
   (local.set $l_eventObject (local.get $p_eventObject))
   (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
   (local.set $l_upKeyEventListenerInterface (local.get $l_eventListenerInterface))
-  (drop (call $jm_onUpKeyEvent_1__hO (local.get $l_upKeyEventListenerInterface) (local.get $l_eventObject)))
+  (drop (call $jm_onUpKeyEvent_1__hO__xInteger (local.get $l_upKeyEventListenerInterface) (local.get $l_eventObject)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -348,7 +348,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $UpKeyEventHandlerBase__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $UpKeyEventHandlerBase__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_TOSTRING (call $UpKeyEventHandlerBase__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $UpKeyEventHandlerBase__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $UpKeyEventHandlerBase__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_TOSTRING (call $UpKeyEventHandlerBase__uget_commonStrings (local.get $this))) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)

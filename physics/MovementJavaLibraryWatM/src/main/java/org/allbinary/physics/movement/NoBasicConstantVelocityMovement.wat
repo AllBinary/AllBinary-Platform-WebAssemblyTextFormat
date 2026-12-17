@@ -55,7 +55,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NoBasicConstantVelocityMovement__m_process_1__pO (param $this i64) (param $p_layer i64) (result i64)
+(func $NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (param $this i64) (param $p_layer i64) (result i64)
   (local $l_layer i64)
   (local.set $l_layer (local.get $p_layer))
   (return (i64.const 0))

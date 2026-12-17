@@ -51,7 +51,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryOrientationSensor__m_setListener_1__pO (param $this i64) (param $p_completeMotionGestureInputEventListenerInterface i64) (result i64)
+(func $AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface (param $this i64) (param $p_completeMotionGestureInputEventListenerInterface i64) (result i64)
   (local $l_completeMotionGestureInputEventListenerInterface i64)
   (local.set $l_completeMotionGestureInputEventListenerInterface (local.get $p_completeMotionGestureInputEventListenerInterface))
   (drop (call $AllBinaryOrientationSensor__uset_listener (local.get $this) (local.get $l_completeMotionGestureInputEventListenerInterface)))

@@ -201,7 +201,7 @@
   )
   (drop (call $UnitWaypointBehavior2__uset_closeRange (local.get $this) (local.get $l_weaponRange)))
   (drop (call $UnitWaypointBehavior2__uset_sensorRange (local.get $this) (call $ji (i64.mul (local.get $l_weaponRange) (i64.const 4)))))
-  (drop (call $jm_initRange_3__hUII (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (call $UnitWaypointBehavior2__uget_closeRange (local.get $this)) (call $UnitWaypointBehavior2__uget_sensorRange (local.get $this))))
+  (drop (call $jm_initRange_3__hUII__x0_int_int (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (call $UnitWaypointBehavior2__uget_closeRange (local.get $this)) (call $UnitWaypointBehavior2__uget_sensorRange (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -227,7 +227,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_processTick_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
   (if (call $jt (call $jm_isRunning_0 (call $UnitWaypointBehavior2__uget_waypointPathRunnable (local.get $this))))
@@ -252,7 +252,7 @@
             (else
               (if (call $jt (call $UnitWaypointBehavior2__uget_waitingOnWaypointPath (local.get $this)))
                 (then
-                  (drop (call $jm_setWaypointPath_1__hO (local.get $this) (call $jm_getTargetLayer_0 (call $UnitWaypointBehavior2__uget_waypointPathRunnable (local.get $this)))))
+                  (drop (call $jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer (local.get $this) (call $jm_getTargetLayer_0 (call $UnitWaypointBehavior2__uget_waypointPathRunnable (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -325,11 +325,11 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_onEnemyMovement_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_anotherTargetDistance i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
-  (local.set $l_anotherTargetDistance (call $jm_getDistance_2__hUO (call $UnitWaypointBehavior2__uget_layerDistanceUtil (local.get $this)) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_layerInterface)))
+  (local.set $l_anotherTargetDistance (call $jm_getDistance_2__hUO__x0_AdvancedRTSGameLayer (call $UnitWaypointBehavior2__uget_layerDistanceUtil (local.get $this)) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_layerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -345,7 +345,7 @@
       )
     )
     (else
-      (drop (call $jm_processPossibleTarget_2__hOI (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
+      (drop (call $jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -356,7 +356,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_processPossibleTarget_2__pOI (param $this i64) (param $p_layerInterface i64) (param $p_anotherTargetDistance i64) (result i64)
+(func $UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int (param $this i64) (param $p_layerInterface i64) (param $p_anotherTargetDistance i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_anotherTargetDistance i64)
   (local $l_isShorterThanCurrentTargetDistance i64)
@@ -375,21 +375,21 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_processPossibleTarget_6__hUOOIZZ (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance) (local.get $l_isShorterThanCurrentTargetDistance) (local.get $l_isCurrentTargetDestroyed)))
+  (drop (call $jm_processPossibleTarget_6__hUOOIZZ__x0_0_AdvancedRTSGameLayer_int_boolean_boolean (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance) (local.get $l_isShorterThanCurrentTargetDistance) (local.get $l_isCurrentTargetDestroyed)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jm_isWaypointListEmptyOrOnlyTargets_0 (local.get $this))) (then (call $jt (call $jm_isInSensorRange_2__hOI (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))) (else (i32.const 0))))) (then (call $jt (call $jb (if (result i32) (call $jt (local.get $l_isShorterThanCurrentTargetDistance)) (then (i32.const 1)) (else (call $jt (local.get $l_isCurrentTargetDestroyed))))))) (else (i32.const 0)))))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jm_isWaypointListEmptyOrOnlyTargets_0 (local.get $this))) (then (call $jt (call $jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))) (else (i32.const 0))))) (then (call $jt (call $jb (if (result i32) (call $jt (local.get $l_isShorterThanCurrentTargetDistance)) (then (i32.const 1)) (else (call $jt (local.get $l_isCurrentTargetDestroyed))))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_processSetTarget_4__hUOOI (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
+      (drop (call $jm_processSetTarget_4__hUOOI__x0_0_AdvancedRTSGameLayer_int (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_setTarget_2__hOI (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
+      (drop (call $jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -397,15 +397,15 @@
       )
     )
     (else
-      (if (call $jt (call $jb (if (result i32) (call $jt (call $jm_isCloseRange_2__hOI (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance))) (then (call $jt (call $jb (if (result i32) (call $jt (local.get $l_isShorterThanCurrentTargetDistance)) (then (i32.const 1)) (else (call $jt (local.get $l_isCurrentTargetDestroyed))))))) (else (i32.const 0)))))
+      (if (call $jt (call $jb (if (result i32) (call $jt (call $jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance))) (then (call $jt (call $jb (if (result i32) (call $jt (local.get $l_isShorterThanCurrentTargetDistance)) (then (i32.const 1)) (else (call $jt (local.get $l_isCurrentTargetDestroyed))))))) (else (i32.const 0)))))
         (then
-          (drop (call $jm_processPossibleTargetCloser_4__hUOOI (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
+          (drop (call $jm_processPossibleTargetCloser_4__hUOOI__x0_0_AdvancedRTSGameLayer_int (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_setTarget_2__hOI (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
+          (drop (call $jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -440,7 +440,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_teleportTo_1__hO (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_geographicMapCellPosition)))
+          (drop (call $jm_teleportTo_1__hO__xGeographicMapCellPosition (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_geographicMapCellPosition)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -453,7 +453,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_setTarget_2__pOI (param $this i64) (param $p_layerInterface i64) (param $p_anotherTargetDistance i64) (result i64)
+(func $UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int (param $this i64) (param $p_layerInterface i64) (param $p_anotherTargetDistance i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_anotherTargetDistance i64)
   (local $l_geographicMapCellPosition i64)
@@ -462,13 +462,13 @@
   (local $l_list i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (local.set $l_anotherTargetDistance (local.get $p_anotherTargetDistance))
-  (drop (call $jm_setTarget_4__hUOOI (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
+  (drop (call $jm_setTarget_4__hUOOI__x0_0_AdvancedRTSGameLayer_int (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_TARGET (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_GREEN (call $BasicColorFactory__s_getInstance_0))))
+  (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_TARGET (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_GREEN (call $BasicColorFactory__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -486,7 +486,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCurrentTargetLayerInterface_1__hO (local.get $this) (local.get $l_layerInterface)))
+  (drop (call $jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer (local.get $this) (local.get $l_layerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -504,7 +504,7 @@
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $jb (if (result i32) (call $jt (call $jnot (call $jm_isCloseRange_2__hOI (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))) (then (call $jt (call $jm_canInsertWaypoint_2__hIU (local.get $this) (i64.const 0) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this))))) (else (i32.const 0)))))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jnot (call $jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int (local.get $this) (local.get $l_layerInterface) (local.get $l_anotherTargetDistance)))) (then (call $jt (call $jm_canInsertWaypoint_2__hIU__xint_0 (local.get $this) (i64.const 0) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this))))) (else (i32.const 0)))))
     (then
       (local.set $l_geographicMapCellPosition (call $jm_getCurrentGeographicMapCellPosition_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -519,13 +519,13 @@
           (return (i64.const 0))
         )
       )
-      (local.set $l_list (call $jm_getPathsListFromCacheOnly_1__hO (local.get $l_waypoint) (local.get $l_geographicMapCellPosition)))
+      (local.set $l_list (call $jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition (local.get $l_waypoint) (local.get $l_geographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_setWaypointPathsList_1__hO (local.get $this) (local.get $l_list)))
+      (drop (call $jm_setWaypointPathsList_1__hO__xBasicArrayList (local.get $this) (local.get $l_list)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -564,7 +564,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_KILL (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_ORANGE (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
+          (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_KILL (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_ORANGE (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -587,7 +587,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_insertWaypoint_2__hIU (local.get $this) (i64.const 0) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this))))
+          (drop (call $jm_insertWaypoint_2__hIU__xint_0 (local.get $this) (i64.const 0) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -606,7 +606,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO (param $this i64) (param $p_geographicMapCellPositionBasicArrayList i64) (result i64)
+(func $UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList (param $this i64) (param $p_geographicMapCellPositionBasicArrayList i64) (result i64)
   (local $l_geographicMapCellPositionBasicArrayList i64)
   (local.set $l_geographicMapCellPositionBasicArrayList (local.get $p_geographicMapCellPositionBasicArrayList))
   (drop (call $jm_setCurrentPathGeographicMapCellPosition_1__hU (local.get $this) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))
@@ -616,7 +616,7 @@
     )
   )
   (drop (call $UnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition (local.get $this) (call $SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION)))
-  (drop (call $UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO (local.get $this) (local.get $l_geographicMapCellPositionBasicArrayList)))
+  (drop (call $UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList (local.get $this) (local.get $l_geographicMapCellPositionBasicArrayList)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -645,7 +645,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_processWaypoint_4__hUOOI (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_targetLayer) (local.get $l_size)))
+      (drop (call $jm_processWaypoint_4__hUOOI__x0_0_AdvancedRTSGameLayer_int (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_targetLayer) (local.get $l_size)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -653,13 +653,13 @@
       )
       (if (call $jt (call $jm_isDestroyed_0 (local.get $l_targetLayer)))
         (then
-          (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_WAYPOINT_DESTROYED_SHORT (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_YELLOW (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
+          (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_WAYPOINT_DESTROYED_SHORT (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_YELLOW (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_removeWaypoint_2__hOS (local.get $this) (local.get $l_targetLayer) (call $jgetf_WAYPOINT_DESTROYED (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this)))))
+          (drop (call $jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String (local.get $this) (local.get $l_targetLayer) (call $jgetf_WAYPOINT_DESTROYED (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -681,9 +681,9 @@
                   (return (i64.const 0))
                 )
               )
-              (if (call $jt (call $jm_visitIfAtMidPoint_1__hO (local.get $this) (local.get $l_geographicMapCellPosition)))
+              (if (call $jt (call $jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition (local.get $this) (local.get $l_geographicMapCellPosition)))
                 (then
-                  (drop (call $jm_processWaypointTrackedVisit_2__hUO (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_geographicMapCellPosition)))
+                  (drop (call $jm_processWaypointTrackedVisit_2__hUO__x0_GeographicMapCellPosition (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_geographicMapCellPosition)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -700,13 +700,13 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_ALL_VISITED_SHORT (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_GREEN (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
+                  (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_ALL_VISITED_SHORT (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_GREEN (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_removeWaypoint_2__hOS (local.get $this) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this)) (call $jgetf_ALL_VISITED (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this)))))
+                  (drop (call $jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String (local.get $this) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this)) (call $jgetf_ALL_VISITED (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -718,13 +718,13 @@
             (else
               (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this)) (i64.const 0)))) (then (i32.const 1)) (else (call $jt (call $UnitWaypointBehavior2__uget_waypointOverridesAttacking (local.get $this)))))))
                 (then
-                  (local.set $l_list (call $jm_getPathsListFromCacheOnly_1__hO (call $jm_getWaypoint_0 (call $jm_getWaypointBehavior_0 (local.get $l_targetLayer))) (local.get $l_geographicMapCellPosition)))
+                  (local.set $l_list (call $jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition (call $jm_getWaypoint_0 (call $jm_getWaypointBehavior_0 (local.get $l_targetLayer))) (local.get $l_geographicMapCellPosition)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_setWaypointPathsList_1__hO (local.get $this) (local.get $l_list)))
+                  (drop (call $jm_setWaypointPathsList_1__hO__xBasicArrayList (local.get $this) (local.get $l_list)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -733,13 +733,13 @@
                   (if (call $jt (call $jb (i64.eq (call $UnitWaypointBehavior2__uget_waypointPathsListP (local.get $this)) (i64.const 0))))
                     (then
                       (drop (call $UnitWaypointBehavior2__uset_waitingOnWaypointPath (local.get $this) (i64.const 1)))
-                      (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_THINKING (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_GREEN (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
+                      (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_THINKING (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_GREEN (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (return (i64.const 0))
                         )
                       )
-                      (drop (call $jm_runWaypointPathTask_1__hO (local.get $this) (local.get $l_targetLayer)))
+                      (drop (call $jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer (local.get $this) (local.get $l_targetLayer)))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (return (i64.const 0))
@@ -748,7 +748,7 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_setWaypointPath_1__hO (local.get $this) (local.get $l_targetLayer)))
+                  (drop (call $jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer (local.get $this) (local.get $l_targetLayer)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -774,7 +774,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_WANDERING (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_RED (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
+      (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_WANDERING (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_RED (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -821,7 +821,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_geographicMapCellPosition i64)
   (local $l_unitLayer i64)
   (local $l_point i64)
@@ -890,7 +890,7 @@
       )
       (if (call $jt (local.get $l_beyondMidPoint))
         (then
-          (return (call $jm_visit_1__hO (call $UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP (local.get $this)) (local.get $l_geographicMapCellPosition)))
+          (return (call $jm_visit_1__hO__xGeographicMapCellPosition (call $UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP (local.get $this)) (local.get $l_geographicMapCellPosition)))
         )
       )
     )
@@ -901,7 +901,7 @@
 )
 (func $UnitWaypointBehavior2__m_processTargetList_0 (param $this i64) (result i64)
   (local $l_index i64)
-  (local $jfirst_N88514 i32)
+  (local $jfirst_N88529 i32)
   (local $l_layerInterface i64)
   (drop (call $UnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface (local.get $this) (call $CollidableDestroyableDamageableLayer__s_getNullInstance_0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -910,15 +910,15 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $jm_getPossibleTargetList_0 (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N88514 (i32.const 1))
+  (local.set $jfirst_N88529 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N88514))
+      (if (i32.eqz (local.get $jfirst_N88529))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N88514 (i32.const 0))
+      (local.set $jfirst_N88529 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -932,7 +932,7 @@
       )
       (if (call $jt (call $jm_isDestroyed_0 (local.get $l_layerInterface)))
         (then
-          (drop (call $jm_remove_1__hO (call $jm_getPossibleTargetList_0 (local.get $this)) (local.get $l_layerInterface)))
+          (drop (call $jm_remove_1__hO__xAdvancedRTSGameLayer (call $jm_getPossibleTargetList_0 (local.get $this)) (local.get $l_layerInterface)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -940,7 +940,7 @@
           )
         )
         (else
-          (drop (call $jm_onEnemyMovement_1__hO (local.get $this) (local.get $l_layerInterface)))
+          (drop (call $jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer (local.get $this) (local.get $l_layerInterface)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -957,13 +957,13 @@
   (if (call $jt (call $jb (i64.ne (call $UnitWaypointBehavior2__uget_targetWithoutCachedPathLayerInterface (local.get $this)) (call $CollidableDestroyableDamageableLayer__s_getNullInstance_0))))
     (then
       (drop (call $UnitWaypointBehavior2__uset_waitingOnTargetPath (local.get $this) (i64.const 1)))
-      (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_THINKING_ABOUT_TARGET (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_GREEN (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
+      (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_THINKING_ABOUT_TARGET (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_GREEN (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_runWaypointPathTask_1__hO (local.get $this) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this))))
+      (drop (call $jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer (local.get $this) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -984,7 +984,7 @@
   (local $l_dx i64)
   (local $l_dy i64)
   (local $l_point i64)
-  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this)) (call $CollidableDestroyableDamageableLayer__s_getNullInstance_0)))) (then (call $jt (call $jb (if (result i32) (call $jt (call $jm_isInSensorRange_2__hUI (local.get $this) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this)) (call $jm_getCurrentTargetDistance_0 (local.get $this)))) (then (i32.const 1)) (else (call $jt (call $jm_isTrackingWaypoint_0 (local.get $this)))))))) (else (i32.const 0)))))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this)) (call $CollidableDestroyableDamageableLayer__s_getNullInstance_0)))) (then (call $jt (call $jb (if (result i32) (call $jt (call $jm_isInSensorRange_2__hUI__x0_int (local.get $this) (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this)) (call $jm_getCurrentTargetDistance_0 (local.get $this)))) (then (i32.const 1)) (else (call $jt (call $jm_isTrackingWaypoint_0 (local.get $this)))))))) (else (i32.const 0)))))
     (then
       (if (call $jt (call $jm_isDestroyed_0 (call $UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (local.get $this))))
         (then
@@ -994,7 +994,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_KILL (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_ORANGE (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
+          (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_KILL (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_ORANGE (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -1037,7 +1037,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_processTargeting_3__hUII (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_dx) (local.get $l_dy)))
+          (drop (call $jm_processTargeting_3__hUII__x0_int_int (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_dx) (local.get $l_dy)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -1045,7 +1045,7 @@
           )
         )
         (else
-          (drop (call $jm_processTargetingNonWayPoint_3__hUII (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_dx) (local.get $l_dy)))
+          (drop (call $jm_processTargetingNonWayPoint_3__hUII__x0_int_int (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_dx) (local.get $l_dy)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -1085,7 +1085,7 @@
         (else
           (if (call $jt (call $jgetf_showMoreCaptionStates (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))))
             (then
-              (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_STOP (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_YELLOW (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
+              (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_STOP (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_YELLOW (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -1144,13 +1144,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_setWaypointPath_1__pO (param $this i64) (param $p_waypointLayer i64) (result i64)
+(func $UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer (param $this i64) (param $p_waypointLayer i64) (result i64)
   (local $l_waypointLayer i64)
   (local $l_MAX i64)
   (local.set $l_waypointLayer (local.get $p_waypointLayer))
   (if (call $jt (call $jb (i64.ne (call $jm_size_0 (call $UnitWaypointBehavior2__uget_waypointPathsListP (local.get $this))) (i64.const 0))))
     (then
-      (drop (call $jm_setCurrentTargetLayerInterface_1__hO (local.get $this) (local.get $l_waypointLayer)))
+      (drop (call $jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer (local.get $this) (local.get $l_waypointLayer)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1177,13 +1177,13 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_update_2__hSU (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_ALREADY_THERE_SHORT (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_YELLOW (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
+      (drop (call $jm_update_2__hSU__xString_0 (call $jm_getCaptionAnimationHelper_0 (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $jgetf_ALREADY_THERE_SHORT (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this))) (call $jgetf_YELLOW (call $UnitWaypointBehavior2__uget_basicColorFactory (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_removeWaypoint_2__hOS (local.get $this) (local.get $l_waypointLayer) (call $jgetf_ALREADY_THERE (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this)))))
+      (drop (call $jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String (local.get $this) (local.get $l_waypointLayer) (call $jgetf_ALREADY_THERE (call $UnitWaypointBehavior2__uget_unitWaypointStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1194,7 +1194,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_runWaypointPathTask_1__pO (param $this i64) (param $p_waypointLayer i64) (result i64)
+(func $UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer (param $this i64) (param $p_waypointLayer i64) (result i64)
   (local $l_waypointLayer i64)
   (local.set $l_waypointLayer (local.get $p_waypointLayer))
   (drop (call $jm_setWaypointPathsList_1__hO (local.get $this) (call $UnitWaypointBehavior2__sget_runningWaypointPathList)))
@@ -1225,7 +1225,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setTargetLayer_1__hO (call $UnitWaypointBehavior2__uget_waypointPathRunnable (local.get $this)) (local.get $l_waypointLayer)))
+  (drop (call $jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer (call $UnitWaypointBehavior2__uget_waypointPathRunnable (local.get $this)) (local.get $l_waypointLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1240,18 +1240,18 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_removeWaypoint_2__pOS (param $this i64) (param $p_waypointLayer i64) (param $p_reason i64) (result i64)
+(func $UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String (param $this i64) (param $p_waypointLayer i64) (param $p_reason i64) (result i64)
   (local $l_waypointLayer i64)
   (local $l_reason i64)
   (local.set $l_waypointLayer (local.get $p_waypointLayer))
   (local.set $l_reason (local.get $p_reason))
-  (drop (call $jm_removeWaypoint_4__hUOOS (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_waypointLayer) (local.get $l_reason)))
+  (drop (call $jm_removeWaypoint_4__hUOOS__x0_0_RTSLayer_String (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $this) (local.get $l_waypointLayer) (local.get $l_reason)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_remove_1__hO (call $UnitWaypointBehavior2__uget_targetList (local.get $this)) (local.get $l_waypointLayer)))
+  (drop (call $jm_remove_1__hO__xRTSLayer (call $UnitWaypointBehavior2__uget_targetList (local.get $this)) (local.get $l_waypointLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1321,7 +1321,7 @@
 (func $UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 (param $this i64) (result i64)
   (local $l_list i64)
   (local $l_index i64)
-  (local $jfirst_N91934 i32)
+  (local $jfirst_N91949 i32)
   (local $l_layerInterface i64)
   (local.set $l_list (call $UnitWaypointBehavior2__uget_targetList (local.get $this)))
   (if (call $jt (call $jb (i64.eq (call $jm_size_0 (local.get $l_list)) (i64.const 0))))
@@ -1330,15 +1330,15 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (local.get $l_list)) (i64.const 1))))
-  (local.set $jfirst_N91934 (i32.const 1))
+  (local.set $jfirst_N91949 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N91934))
+      (if (i32.eqz (local.get $jfirst_N91949))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N91934 (i32.const 0))
+      (local.set $jfirst_N91949 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -1365,7 +1365,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_isCloseRange_2__pOI (param $this i64) (param $p_layerInterface i64) (param $p_targetDistance i64) (result i64)
+(func $UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int (param $this i64) (param $p_layerInterface i64) (param $p_targetDistance i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_targetDistance i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
@@ -1374,7 +1374,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_isInSensorRange_2__pOI (param $this i64) (param $p_layerInterface i64) (param $p_targetDistance i64) (result i64)
+(func $UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int (param $this i64) (param $p_layerInterface i64) (param $p_targetDistance i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_targetDistance i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
@@ -1441,7 +1441,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_addWaypointFromUser_1__pO (param $this i64) (param $p_advancedRTSGameLayer i64) (result i64)
+(func $UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer (param $this i64) (param $p_advancedRTSGameLayer i64) (result i64)
   (local $l_advancedRTSGameLayer i64)
   (local.set $l_advancedRTSGameLayer (local.get $p_advancedRTSGameLayer))
   (if (call $jt (call $jm_isDestroyed_0 (local.get $l_advancedRTSGameLayer)))
@@ -1454,7 +1454,7 @@
       )
     )
   )
-  (drop (call $jm_addWaypointFromUser_2__hUO (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_advancedRTSGameLayer)))
+  (drop (call $jm_addWaypointFromUser_2__hUO__x0_AdvancedRTSGameLayer (call $jgetf_waypoint2LogHelperP (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this))) (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_advancedRTSGameLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1466,7 +1466,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_add_1__hO (call $UnitWaypointBehavior2__uget_targetList (local.get $this)) (local.get $l_advancedRTSGameLayer)))
+  (drop (call $jm_add_1__hO__xAdvancedRTSGameLayer (call $UnitWaypointBehavior2__uget_targetList (local.get $this)) (local.get $l_advancedRTSGameLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1481,20 +1481,20 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_addBuildingChase_2__pOO (param $this i64) (param $p_allbinaryLayer i64) (param $p_cellPosition i64) (result i64)
+(func $UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (param $this i64) (param $p_allbinaryLayer i64) (param $p_cellPosition i64) (result i64)
   (local $l_allbinaryLayer i64)
   (local $l_cellPosition i64)
   (local.set $l_allbinaryLayer (local.get $p_allbinaryLayer))
   (local.set $l_cellPosition (local.get $p_cellPosition))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $jm_getList_0 (call $UnitWaypointBehavior2__uget_buildingSteeringVisitor (local.get $this))) (local.get $l_allbinaryLayer))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xAllBinaryLayer (call $jm_getList_0 (call $UnitWaypointBehavior2__uget_buildingSteeringVisitor (local.get $this))) (local.get $l_allbinaryLayer))))
     (then
-      (drop (call $jm_add_1__hO (call $jm_getList_0 (call $UnitWaypointBehavior2__uget_buildingSteeringVisitor (local.get $this))) (local.get $l_allbinaryLayer)))
+      (drop (call $jm_add_1__hO__xAllBinaryLayer (call $jm_getList_0 (call $UnitWaypointBehavior2__uget_buildingSteeringVisitor (local.get $this))) (local.get $l_allbinaryLayer)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_add_1__hO (call $jm_getPositionList_0 (call $UnitWaypointBehavior2__uget_buildingSteeringVisitor (local.get $this))) (local.get $l_cellPosition)))
+      (drop (call $jm_add_1__hO__xGeographicMapCellPosition (call $jm_getPositionList_0 (call $UnitWaypointBehavior2__uget_buildingSteeringVisitor (local.get $this))) (local.get $l_cellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1515,16 +1515,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_buildingChase_2__pOO (param $this i64) (param $p_allbinaryLayer i64) (param $p_cellPosition i64) (result i64)
+(func $UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (param $this i64) (param $p_allbinaryLayer i64) (param $p_cellPosition i64) (result i64)
   (local $l_allbinaryLayer i64)
   (local $l_cellPosition i64)
   (local.set $l_allbinaryLayer (local.get $p_allbinaryLayer))
   (local.set $l_cellPosition (local.get $p_cellPosition))
-  (return (call $jm_buildingChase_2__hOO (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_allbinaryLayer) (local.get $l_cellPosition)))
+  (return (call $jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition (call $UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (local.get $this)) (local.get $l_allbinaryLayer) (local.get $l_cellPosition)))
   (return (i64.const 0))
   (i64.const 0)
 )
-;; jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+;; jclass BuildingSteeringVisitor extends SteeringVisitor
 ;; jfield BuildingSteeringVisitor jouter positionList
 ;; jouter BuildingSteeringVisitor UnitWaypointBehavior2
 (global $BuildingSteeringVisitor__sinit (mut i64) (i64.const 0))
@@ -1535,7 +1535,7 @@
     )
   )
   (global.set $BuildingSteeringVisitor__sinit (i64.const 1))
-  (drop (call $UnitWaypointBehavior__clinit))
+  (drop (call $SteeringVisitor__clinit))
   (return (i64.const 0))
   (i64.const 0)
 )
@@ -1551,7 +1551,7 @@
 )
 (func $BuildingSteeringVisitor__init_1 (param $this i64) (param $p_jouter i64) (result i64)
   (drop (call $BuildingSteeringVisitor__uset_jouter (local.get $this) (local.get $p_jouter)))
-  (drop (call $UnitWaypointBehavior__init_0 (local.get $this)))
+  (drop (call $SteeringVisitor__init_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1573,7 +1573,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_visit_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+(func $BuildingSteeringVisitor__m_visit_1__pO__xAny (param $this i64) (param $p_anyType i64) (result i64)
   (local $l_anyType i64)
   (local $l_logUtil i64)
   (local $l_allbinaryLayer i64)
@@ -1604,7 +1604,7 @@
               (br $b0)
             )
           )
-          (local.set $l_clear (call $jm_buildingChase_2__hOO (local.get $this) (local.get $l_allbinaryLayer) (local.get $l_cellPosition)))
+          (local.set $l_clear (call $jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition (call $BuildingSteeringVisitor__uget_jouter (local.get $this)) (local.get $l_allbinaryLayer) (local.get $l_cellPosition)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -1618,7 +1618,7 @@
                   (br $b0)
                 )
               )
-              (drop (call $jm_clear_0 (call $UnitWaypointBehavior2__uget_positionList (local.get $this))))
+              (drop (call $jm_clear_0 (call $BuildingSteeringVisitor__uget_positionList (local.get $this))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -1643,7 +1643,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "visit")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "visit")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1660,8 +1660,8 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $UnitWaypointBehavior2__m_getPositionList_0 (param $this i64) (result i64)
-  (return (call $UnitWaypointBehavior2__uget_positionList (local.get $this)))
+(func $BuildingSteeringVisitor__m_getPositionList_0 (param $this i64) (result i64)
+  (return (call $BuildingSteeringVisitor__uget_positionList (local.get $this)))
   (return (i64.const 0))
   (i64.const 0)
 )

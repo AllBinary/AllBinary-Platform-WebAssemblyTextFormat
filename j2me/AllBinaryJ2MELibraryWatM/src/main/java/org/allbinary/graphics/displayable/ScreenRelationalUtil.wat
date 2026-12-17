@@ -59,7 +59,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ScreenRelationalUtil__m_getScaleImage_1__pO (param $this i64) (param $p_image i64) (result i64)
+(func $ScreenRelationalUtil__m_getScaleImage_1__pO__xImage (param $this i64) (param $p_image i64) (result i64)
   (local $l_image i64)
   (local.set $l_image (local.get $p_image))
   (return (call $jm_getScaleWH_2__hII (local.get $this) (call $jm_getWidth_0 (local.get $l_image)) (call $jm_getHeight_0 (local.get $l_image))))

@@ -82,7 +82,7 @@
   (drop (call $ImageCaptionIndexedAnimationFactory__initFields (local.get $this)))
   (if (call $jt (call $jb (i64.eq (local.get $l_animationBehaviorFactory) (call $AnimationBehaviorFactory__s_getInstance_0))))
     (then
-      (drop (call $ForcedLogUtil__s_log_2__hSO (call $jr_str (jlit "Using default AnimationBehaviorFactory with IndexedAnimationFactory")) (local.get $this)))
+      (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jr_str (jlit "Using default AnimationBehaviorFactory with IndexedAnimationFactory")) (local.get $this)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -125,7 +125,7 @@
   (local $l_movieIndexedAnimationInterface i64)
   (local $l_player i64)
   (local.set $l_instanceId (local.get $p_instanceId))
-  (local.set $l_scaledImage (call $jm_createImage_5__hOIIII (call $ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil (local.get $this)) (call $ImageCaptionIndexedAnimationFactory__uget_captionImage (local.get $this)) (call $jm_getWidth_0 (call $ImageCaptionIndexedAnimationFactory__uget_captionImage (local.get $this))) (call $jm_getHeight_0 (call $ImageCaptionIndexedAnimationFactory__uget_captionImage (local.get $this))) (call $jgetf_scaleWidth (call $ImageCaptionIndexedAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $ImageCaptionIndexedAnimationFactory__uget_scaleProperties (local.get $this)))))
+  (local.set $l_scaledImage (call $jm_createImage_5__hOIIII__x0_int_int_int_int (call $ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil (local.get $this)) (call $ImageCaptionIndexedAnimationFactory__uget_captionImage (local.get $this)) (call $jm_getWidth_0 (call $ImageCaptionIndexedAnimationFactory__uget_captionImage (local.get $this))) (call $jm_getHeight_0 (call $ImageCaptionIndexedAnimationFactory__uget_captionImage (local.get $this))) (call $jgetf_scaleWidth (call $ImageCaptionIndexedAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $ImageCaptionIndexedAnimationFactory__uget_scaleProperties (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -137,7 +137,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_sprite (call $jm_createImage_5__hOIIII (call $ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil (local.get $this)) (call $ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage (local.get $this)) (call $ImageCaptionIndexedAnimationFactory__uget_frameWidth (local.get $this)) (call $ImageCaptionIndexedAnimationFactory__uget_frameHeight (local.get $this)) (call $jgetf_scaleWidth (call $ImageCaptionIndexedAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $ImageCaptionIndexedAnimationFactory__uget_scaleProperties (local.get $this)))))
+  (local.set $l_sprite (call $jm_createImage_5__hOIIII__x0_int_int_int_int (call $ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil (local.get $this)) (call $ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage (local.get $this)) (call $ImageCaptionIndexedAnimationFactory__uget_frameWidth (local.get $this)) (call $ImageCaptionIndexedAnimationFactory__uget_frameHeight (local.get $this)) (call $jgetf_scaleWidth (call $ImageCaptionIndexedAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $ImageCaptionIndexedAnimationFactory__uget_scaleProperties (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -169,7 +169,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO (param $this i64) (param $p_scaleProperties i64) (result i64)
+(func $ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (param $this i64) (param $p_scaleProperties i64) (result i64)
   (local $l_scaleProperties i64)
   (local.set $l_scaleProperties (local.get $p_scaleProperties))
   (drop (call $ImageCaptionIndexedAnimationFactory__uset_scaleProperties (local.get $this) (local.get $l_scaleProperties)))

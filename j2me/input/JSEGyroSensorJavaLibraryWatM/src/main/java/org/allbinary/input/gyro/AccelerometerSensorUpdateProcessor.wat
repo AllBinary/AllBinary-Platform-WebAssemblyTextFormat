@@ -64,7 +64,7 @@
   )
   (if (call $jt (call $jm_isFeature_1__hU (call $Features__s_getInstance_0) (call $jgetf_ORIENTATION_SENSORS (local.get $l_sensorFeatureFactory))))
     (then
-      (drop (call $jm_setCompleteMotionGestureInputEventListener_1__hO (call $AccelerometerSensorFactory__s_getInstance_0) (call $SingleKeyPressGameKeyFromMotionGestureEventListener__new_0)))
+      (drop (call $jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener (call $AccelerometerSensorFactory__s_getInstance_0) (call $SingleKeyPressGameKeyFromMotionGestureEventListener__new_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -74,7 +74,7 @@
     (else
       (if (call $jt (call $jm_isFeature_1__hU (call $Features__s_getInstance_0) (call $jgetf_SIMULATED_ORIENTATION_SENSORS (local.get $l_sensorFeatureFactory))))
         (then
-          (drop (call $jm_setCompleteMotionGestureInputEventListener_1__hO (call $AccelerometerSensorFactory__s_getInstance_0) (call $SingleKeyPressGameKeyFromMotionGestureEventListener__new_0)))
+          (drop (call $jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener (call $AccelerometerSensorFactory__s_getInstance_0) (call $SingleKeyPressGameKeyFromMotionGestureEventListener__new_0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))

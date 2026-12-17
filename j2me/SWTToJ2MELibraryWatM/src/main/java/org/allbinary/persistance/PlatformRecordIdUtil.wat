@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PlatformRecordIdUtil__m_getRecordId_2__pOS (param $this i64) (param $p_abeClientInformation i64) (param $p_baseRecordId i64) (result i64)
+(func $PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String (param $this i64) (param $p_abeClientInformation i64) (param $p_baseRecordId i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_baseRecordId i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))

@@ -105,9 +105,9 @@
   (local $l_mapArray i64)
   (local $l_startIndex2 i64)
   (local $l_index i64)
-  (local $jfirst_N77438 i32)
+  (local $jfirst_N77453 i32)
   (local $l_index2 i64)
-  (local $jfirst_N77446 i32)
+  (local $jfirst_N77461 i32)
   (local.set $l_mapArray (call $jm_getMapArray_0 (call $jm_getRaceTrackData_0 (call $CustomMapGenerator__uget_raceTrackGeographicMap (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -121,36 +121,36 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (local.get $l_mapArray)) (i64.const 1))))
-  (local.set $jfirst_N77438 (i32.const 1))
+  (local.set $jfirst_N77453 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N77438))
+      (if (i32.eqz (local.get $jfirst_N77453))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N77438 (i32.const 0))
+      (local.set $jfirst_N77453 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
         )
       )
       (local.set $l_index2 (local.get $l_startIndex2))
-      (local.set $jfirst_N77446 (i32.const 1))
+      (local.set $jfirst_N77461 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N77446))
+          (if (i32.eqz (local.get $jfirst_N77461))
             (then
               (local.set $l_index2 (call $ji (i64.sub (local.get $l_index2) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N77446 (i32.const 0))
+          (local.set $jfirst_N77461 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index2) (i64.const 0)))))
             (then
               (br $b2)
             )
           )
-          (drop (call $jr_aset (call $jr_aget (call $CustomMapGenerator__uget_customMapArray (local.get $this)) (local.get $l_index)) (local.get $l_index2) (call $jm_getCustomType_3__hIIU (local.get $this) (local.get $l_index2) (local.get $l_index) (call $jr_aget (call $jr_aget (local.get $l_mapArray) (local.get $l_index)) (local.get $l_index2)))))
+          (drop (call $jr_aset (call $jr_aget (call $CustomMapGenerator__uget_customMapArray (local.get $this)) (local.get $l_index)) (local.get $l_index2) (call $jm_getCustomType_3__hIIU__xint_int_0 (local.get $this) (local.get $l_index2) (local.get $l_index) (call $jr_aget (call $jr_aget (local.get $l_mapArray) (local.get $l_index)) (local.get $l_index2)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -201,9 +201,9 @@
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $jm_isCellPositionWithDrop_1__hO (call $CustomMapGenerator__uget_dropCellPositionHistory (local.get $this)) (local.get $l_cellPosition)))
+  (if (call $jt (call $jm_isCellPositionWithDrop_1__hO__xCellPosition (call $CustomMapGenerator__uget_dropCellPositionHistory (local.get $this)) (local.get $l_cellPosition)))
     (then
-      (local.set $l_layer (call $jm_getLayerInterface_1__hO (call $CustomMapGenerator__uget_dropCellPositionHistory (local.get $this)) (local.get $l_cellPosition)))
+      (local.set $l_layer (call $jm_getLayerInterface_1__hO__xCellPosition (call $CustomMapGenerator__uget_dropCellPositionHistory (local.get $this)) (local.get $l_cellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

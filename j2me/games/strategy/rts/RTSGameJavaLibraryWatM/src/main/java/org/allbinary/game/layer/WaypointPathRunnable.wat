@@ -97,7 +97,7 @@
           )
         )
       )
-      (drop (call $jm_setWaypointPathsList_1__hU (local.get $l_waypointBehavior) (call $jm_getPathsListRunnable_1__hO (call $jm_getWaypoint_0 (call $jm_getWaypointBehavior_0 (call $WaypointPathRunnable__uget_targetPathFindingLayer (local.get $this)))) (local.get $l_geographicMapCellPosition))))
+      (drop (call $jm_setWaypointPathsList_1__hU (local.get $l_waypointBehavior) (call $jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition (call $jm_getWaypoint_0 (call $jm_getWaypointBehavior_0 (call $WaypointPathRunnable__uget_targetPathFindingLayer (local.get $this)))) (local.get $l_geographicMapCellPosition))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -127,7 +127,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $WaypointPathRunnable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $WaypointPathRunnable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

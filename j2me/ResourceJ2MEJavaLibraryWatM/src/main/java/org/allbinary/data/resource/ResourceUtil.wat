@@ -86,7 +86,7 @@
   (local $l_ext i64)
   (local.set $l_path (local.get $p_path))
   (local.set $l_ext (local.get $p_ext))
-  (drop (call $jm_putF_3__hSOS (call $ResourceUtil__uget_logUtil (local.get $this)) (call $jgetf_NOT_IMPLEMENTED (call $CommonStrings__s_getInstance_0)) (local.get $this) (call $jr_str (jlit "setLoadingPaths"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $ResourceUtil__uget_logUtil (local.get $this)) (call $jgetf_NOT_IMPLEMENTED (call $CommonStrings__s_getInstance_0)) (local.get $this) (call $jr_str (jlit "setLoadingPaths"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -371,7 +371,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ResourceUtil__m_addResource_2__pSO (param $this i64) (param $p_resource i64) (param $p_value i64) (result i64)
+(func $ResourceUtil__m_addResource_2__pSO__xString_Integer (param $this i64) (param $p_resource i64) (param $p_value i64) (result i64)
   (local $l_resource i64)
   (local $l_value i64)
   (local.set $l_resource (local.get $p_resource))

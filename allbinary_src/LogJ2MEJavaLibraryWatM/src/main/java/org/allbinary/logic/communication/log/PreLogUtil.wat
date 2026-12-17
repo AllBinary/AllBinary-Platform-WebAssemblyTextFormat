@@ -76,7 +76,7 @@
   (local.set $l_specialMessage (local.get $p_specialMessage))
   (local.set $l_anyType (local.get $p_anyType))
   (local.set $l_functionName (local.get $p_functionName))
-  (drop (call $PreLogUtil__s_putOE_4__hSOSU (local.get $l_specialMessage) (local.get $l_anyType) (local.get $l_functionName) (call $jgetf_NULL_OBJECT (call $NullUtil__s_getInstance_0))))
+  (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_Any_String_0 (local.get $l_specialMessage) (local.get $l_anyType) (local.get $l_functionName) (call $jgetf_NULL_OBJECT (call $NullUtil__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -113,7 +113,7 @@
       )
     )
   )
-  (local.set $l_message (call $jm_get_4__hSSSO (call $LogFormatUtil__s_getInstance_0) (local.get $l_className) (local.get $l_functionName) (local.get $l_specialMessage) (local.get $l_exception)))
+  (local.set $l_message (call $jm_get_4__hSSSO__xString_String_String_Any (call $LogFormatUtil__s_getInstance_0) (local.get $l_className) (local.get $l_functionName) (local.get $l_specialMessage) (local.get $l_exception)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -142,7 +142,7 @@
   (local.set $l_specialMessage (local.get $p_specialMessage))
   (local.set $l_className (local.get $p_className))
   (local.set $l_functionName (local.get $p_functionName))
-  (drop (call $PreLogUtil__s_putSE_4__hSSSU (local.get $l_specialMessage) (local.get $l_className) (local.get $l_functionName) (call $jgetf_NULL_OBJECT (call $NullUtil__s_getInstance_0))))
+  (drop (call $PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0 (local.get $l_specialMessage) (local.get $l_className) (local.get $l_functionName) (call $jgetf_NULL_OBJECT (call $NullUtil__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -162,7 +162,7 @@
   (local.set $l_className (local.get $p_className))
   (local.set $l_functionName (local.get $p_functionName))
   (local.set $l_exception (local.get $p_exception))
-  (local.set $l_message (call $jm_get_4__hSSSO (call $LogFormatUtil__s_getInstance_0) (local.get $l_className) (local.get $l_functionName) (local.get $l_specialMessage) (local.get $l_exception)))
+  (local.set $l_message (call $jm_get_4__hSSSO__xString_String_String_Any (call $LogFormatUtil__s_getInstance_0) (local.get $l_className) (local.get $l_functionName) (local.get $l_specialMessage) (local.get $l_exception)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

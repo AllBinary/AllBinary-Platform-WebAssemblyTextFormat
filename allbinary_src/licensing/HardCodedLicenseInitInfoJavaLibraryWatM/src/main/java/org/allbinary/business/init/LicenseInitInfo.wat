@@ -133,7 +133,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LicenseInitInfo__m_setServerList_1__pO (param $this i64) (param $p_servers i64) (result i64)
+(func $LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList (param $this i64) (param $p_servers i64) (result i64)
   (local $l_servers i64)
   (local.set $l_servers (local.get $p_servers))
   (if (call $jt (call $jb (i64.eq (call $DebugFactory__s_getInstance_0) (call $NoDebug__s_getInstance_0))))

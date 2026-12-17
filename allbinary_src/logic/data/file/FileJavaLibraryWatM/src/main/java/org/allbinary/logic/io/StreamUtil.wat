@@ -81,7 +81,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $StreamUtil__m_get_3__pOOA (param $this i64) (param $p_inputStream i64) (param $p_outputStream i64) (param $p_buffer i64) (result i64)
+(func $StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA (param $this i64) (param $p_inputStream i64) (param $p_outputStream i64) (param $p_buffer i64) (result i64)
   (local $l_inputStream i64)
   (local $l_outputStream i64)
   (local $l_buffer i64)
@@ -93,7 +93,7 @@
   (block $b0
     (loop $c1
       (br_if $b0 (i32.eqz (call $jt (i64.const 1))))
-      (local.set $l_len (call $jm_read_3__hAII (local.get $l_inputStream) (local.get $l_buffer) (i64.const 0) (call $jr_alen (local.get $l_buffer))))
+      (local.set $l_len (call $jm_read_3__hAII__xbyteA_int_int (local.get $l_inputStream) (local.get $l_buffer) (i64.const 0) (call $jr_alen (local.get $l_buffer))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -106,7 +106,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_write_3__hAII (local.get $l_outputStream) (local.get $l_buffer) (i64.const 0) (local.get $l_len)))
+      (drop (call $jm_write_3__hAII__xbyteA_int_int (local.get $l_outputStream) (local.get $l_buffer) (i64.const 0) (local.get $l_len)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -122,7 +122,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StreamUtil__m_getByteArray_3__pOOA (param $this i64) (param $p_inputStream i64) (param $p_outputStream2 i64) (param $p_byteArray i64) (result i64)
+(func $StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA (param $this i64) (param $p_inputStream i64) (param $p_outputStream2 i64) (param $p_byteArray i64) (result i64)
   (local $l_inputStream i64)
   (local $l_outputStream2 i64)
   (local $l_byteArray i64)
@@ -135,7 +135,7 @@
   (local.set $l_outputStream (local.get $l_outputStream2))
   (block $b0
     (loop $c1
-      (drop (call $jm_get_3__hOOA (local.get $this) (local.get $l_inputStream) (local.get $l_outputStream) (local.get $l_byteArray)))
+      (drop (call $jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (local.get $this) (local.get $l_inputStream) (local.get $l_outputStream) (local.get $l_byteArray)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -158,7 +158,7 @@
   )
   (local.set $jsave_N69233 (global.get $jexc))
   (global.set $jexc (i64.const 0))
-  (drop (call $jm_close_1__hO (local.get $this) (local.get $l_outputStream)))
+  (drop (call $jm_close_1__hO__xByteArrayOutputStream (local.get $this) (local.get $l_outputStream)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -177,7 +177,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StreamUtil__m_close_1__pO (param $this i64) (param $p_closeable i64) (result i64)
+(func $StreamUtil__m_close_1__pO__xCloseable (param $this i64) (param $p_closeable i64) (result i64)
   (local $l_closeable i64)
   (local $l_e i64)
   (local $l_commonStrings i64)
@@ -207,7 +207,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $StreamUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CLOSE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $StreamUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CLOSE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

@@ -152,7 +152,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicPlatormGeographicMapCellType__m_isType_1__pO (param $this i64) (param $p_type i64) (result i64)
+(func $BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType (param $this i64) (param $p_type i64) (result i64)
   (local $l_type i64)
   (local.set $l_type (local.get $p_type))
   (return (call $jm_hasType_1__hI (local.get $this) (call $jm_getType_0 (local.get $l_type))))

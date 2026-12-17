@@ -89,7 +89,7 @@
   (local $l_list i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N83136 i32)
+  (local $jfirst_N83214 i32)
   (local $l_anyType i64)
   (local $l_key i64)
   (local $l_e i64)
@@ -114,15 +114,15 @@
         )
       )
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N83136 (i32.const 1))
+      (local.set $jfirst_N83214 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N83136))
+          (if (i32.eqz (local.get $jfirst_N83214))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N83136 (i32.const 0))
+          (local.set $jfirst_N83214 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -134,7 +134,7 @@
               (br $b2)
             )
           )
-          (local.set $l_key (call $GameKeyEventUtil__s_getKey_1__hO (local.get $l_anyType)))
+          (local.set $l_key (call $GameKeyEventUtil__s_getKey_1__hO__xAny (local.get $l_anyType)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -210,7 +210,7 @@
                         (else
                           (if (call $jt (call $jb (i64.eq (local.get $l_key) (call $jm_getId_0 (call $jgetf_KEY_NUM1 (call $CheatGameInputProcessor__uget_gameKeyFactory (local.get $this)))))))
                             (then
-                              (drop (call $jm_special1_2__hOU (call $CheatGameInputProcessor__sget_inputProcessor) (local.get $l_gameLayerManager) (call $GameKeyEvent__sget_NONE)))
+                              (drop (call $jm_special1_2__hOU__xAllBinaryGameLayerManager_0 (call $CheatGameInputProcessor__sget_inputProcessor) (local.get $l_gameLayerManager) (call $GameKeyEvent__sget_NONE)))
                               (if (i64.ne (global.get $jexc) (i64.const 0))
                                 (then
                                   (br $b2)
@@ -221,7 +221,7 @@
                             (else
                               (if (call $jt (call $jb (i64.eq (local.get $l_key) (call $jm_getId_0 (call $jgetf_KEY_NUM3 (call $CheatGameInputProcessor__uget_gameKeyFactory (local.get $this)))))))
                                 (then
-                                  (drop (call $jm_special2_2__hOU (call $CheatGameInputProcessor__sget_inputProcessor) (local.get $l_gameLayerManager) (call $GameKeyEvent__sget_NONE)))
+                                  (drop (call $jm_special2_2__hOU__xAllBinaryGameLayerManager_0 (call $CheatGameInputProcessor__sget_inputProcessor) (local.get $l_gameLayerManager) (call $GameKeyEvent__sget_NONE)))
                                   (if (i64.ne (global.get $jexc) (i64.const 0))
                                     (then
                                       (br $b2)
@@ -258,7 +258,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $CheatGameInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $CheatGameInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UPDATE (call $CheatGameInputProcessor__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $CheatGameInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $CheatGameInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UPDATE (call $CheatGameInputProcessor__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

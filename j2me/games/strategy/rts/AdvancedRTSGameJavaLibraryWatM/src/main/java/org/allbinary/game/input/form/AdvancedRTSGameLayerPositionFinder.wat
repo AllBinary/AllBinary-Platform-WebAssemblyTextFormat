@@ -74,11 +74,11 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_geographicMapCellPosition i64)
   (local $l_layerInterface i64)
   (local.set $l_geographicMapCellPosition (local.get $p_geographicMapCellPosition))
-  (local.set $l_layerInterface (call $jm_getLayerInterface_1__hO (call $DropCellPositionHistory__s_getInstance_0) (local.get $l_geographicMapCellPosition)))
+  (local.set $l_layerInterface (call $jm_getLayerInterface_1__hO__xGeographicMapCellPosition (call $DropCellPositionHistory__s_getInstance_0) (local.get $l_geographicMapCellPosition)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -86,7 +86,7 @@
   )
   (if (call $jt (call $jb (i64.eq (local.get $l_layerInterface) (call $AllBinaryLayer__sget_NULL_ALLBINARY_LAYER))))
     (then
-      (local.set $l_layerInterface (call $jm_getLayerInterface_1__hO (call $WaypointCellPositionHistory__s_getInstance_0) (local.get $l_geographicMapCellPosition)))
+      (local.set $l_layerInterface (call $jm_getLayerInterface_1__hO__xGeographicMapCellPosition (call $WaypointCellPositionHistory__s_getInstance_0) (local.get $l_geographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

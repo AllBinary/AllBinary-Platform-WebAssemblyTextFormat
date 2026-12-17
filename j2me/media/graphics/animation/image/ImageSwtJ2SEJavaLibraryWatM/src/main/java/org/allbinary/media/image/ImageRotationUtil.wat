@@ -87,7 +87,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ImageRotationUtil__m_rotateImage_3__pOOI (param $this i64) (param $p_originalImage i64) (param $p_image i64) (param $p_totalAngle i64) (result i64)
+(func $ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int (param $this i64) (param $p_originalImage i64) (param $p_image i64) (param $p_totalAngle i64) (result i64)
   (local $l_originalImage i64)
   (local $l_image i64)
   (local $l_totalAngle i64)
@@ -105,7 +105,7 @@
     (then
       (if (call $jt (call $jb (i64.ge_s (call $jm_getType_0 (local.get $l_image)) (call $OpenGLESImage__sget_TYPE))))
         (then
-          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (local.get $l_image)))
+          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (local.get $l_image)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -115,7 +115,7 @@
           (return (i64.const 0))
         )
         (else
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_concat (call $jr_concat (call $jr_concat (call $jr_str (jlit "OpenGL but image is: ")) (call $jr_strOf (local.get $l_image))) (call $jr_str (jlit " type: "))) (call $jr_strOfLong (call $jm_getType_0 (local.get $l_image)))) (local.get $this) (call $jr_str (jlit "rotateImage"))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_concat (call $jr_concat (call $jr_concat (call $jr_str (jlit "OpenGL but image is: ")) (call $jr_strOf (local.get $l_image))) (call $jr_str (jlit " type: "))) (call $jr_strOfLong (call $jm_getType_0 (local.get $l_image)))) (local.get $this) (call $jr_str (jlit "rotateImage"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -148,7 +148,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_rotateImage_4__hOOOI (call $ImageRotationUtil__uget_imageSwtRotationUtil (local.get $this)) (local.get $l_originalSwtImage) (local.get $l_copySwtImage) (local.get $l_gc) (local.get $l_totalAngle)))
+      (drop (call $jm_rotateImage_4__hOOOI__xImage_Image_GC_int (call $ImageRotationUtil__uget_imageSwtRotationUtil (local.get $this)) (local.get $l_originalSwtImage) (local.get $l_copySwtImage) (local.get $l_gc) (local.get $l_totalAngle)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -156,7 +156,7 @@
       )
     )
     (else
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_concat (call $jr_str (jlit "No rotation for: ")) (call $jm_toString_0 (local.get $l_image))) (local.get $this) (call $jr_str (jlit "rotateImage"))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_concat (call $jr_str (jlit "No rotation for: ")) (call $jm_toString_0 (local.get $l_image))) (local.get $this) (call $jr_str (jlit "rotateImage"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -167,7 +167,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageRotationUtil__m_createRotatedImage_2__pOI (param $this i64) (param $p_originalImage i64) (param $p_rotationInDegrees i64) (result i64)
+(func $ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (param $this i64) (param $p_originalImage i64) (param $p_rotationInDegrees i64) (result i64)
   (local $l_originalImage i64)
   (local $l_rotationInDegrees i64)
   (local.set $l_originalImage (local.get $p_originalImage))

@@ -83,7 +83,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PopupMenuInputProcessor__m_init_1__pO (param $this i64) (param $p_rectangle i64) (result i64)
+(func $PopupMenuInputProcessor__m_init_1__pO__xRectangle (param $this i64) (param $p_rectangle i64) (result i64)
   (local $l_rectangle i64)
   (local.set $l_rectangle (local.get $p_rectangle))
   (drop (call $PopupMenuInputProcessor__uset_rectangle (local.get $this) (local.get $l_rectangle)))
@@ -122,7 +122,7 @@
   (local $l_key i64)
   (local $l_gameKeyEvent i64)
   (local $l_index i64)
-  (local $jfirst_N82819 i32)
+  (local $jfirst_N82909 i32)
   (local $l_e i64)
   (block $b0
     (loop $c1
@@ -147,15 +147,15 @@
       (local.set $l_key (i64.const 0))
       (local.set $l_gameKeyEvent (i64.const 0))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N82819 (i32.const 1))
+      (local.set $jfirst_N82909 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N82819))
+          (if (i32.eqz (local.get $jfirst_N82909))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N82819 (i32.const 0))
+          (local.set $jfirst_N82909 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -208,7 +208,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $PopupMenuInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PopupMenuInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $GameInputStrings__s_getInstance_0)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $PopupMenuInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PopupMenuInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $GameInputStrings__s_getInstance_0)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -242,7 +242,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_processMotionInput_1__hO (local.get $this) (local.get $l_motionGestureEvent)))
+      (drop (call $jm_processMotionInput_1__hO__xMotionGestureEvent (local.get $this) (local.get $l_motionGestureEvent)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -260,7 +260,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PopupMenuInputProcessor__m_processMotionInput_1__pO (param $this i64) (param $p_motionGestureEvent i64) (result i64)
+(func $PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (param $this i64) (param $p_motionGestureEvent i64) (result i64)
   (local $l_motionGestureEvent i64)
   (local $l_touchMotionGestureFactory i64)
   (local $l_motionGestureInput i64)
@@ -270,7 +270,7 @@
   (local.set $l_motionGestureEvent (local.get $p_motionGestureEvent))
   (if (call $jt (call $jb (i64.eq (local.get $l_motionGestureEvent) (i64.const 0))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $PopupMenuInputProcessor__uget_logUtil (local.get $this)) (call $jr_str (jlit "Exception: Bug")) (local.get $this) (call $jgetf_PROCESS_MOTION_INPUT (call $PopupMenuInputProcessor__uget_gameInputStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $PopupMenuInputProcessor__uget_logUtil (local.get $this)) (call $jr_str (jlit "Exception: Bug")) (local.get $this) (call $jgetf_PROCESS_MOTION_INPUT (call $PopupMenuInputProcessor__uget_gameInputStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

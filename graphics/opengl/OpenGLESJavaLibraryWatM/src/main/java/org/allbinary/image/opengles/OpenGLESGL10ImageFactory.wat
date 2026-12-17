@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $OpenGLESGL10ImageFactory__m_getInstance_3__pOOO (param $this i64) (param $p_image i64) (param $p_bitmapFactory i64) (param $p_textureFactory i64) (result i64)
+(func $OpenGLESGL10ImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory (param $this i64) (param $p_image i64) (param $p_bitmapFactory i64) (param $p_textureFactory i64) (result i64)
   (local $l_image i64)
   (local $l_bitmapFactory i64)
   (local $l_textureFactory i64)

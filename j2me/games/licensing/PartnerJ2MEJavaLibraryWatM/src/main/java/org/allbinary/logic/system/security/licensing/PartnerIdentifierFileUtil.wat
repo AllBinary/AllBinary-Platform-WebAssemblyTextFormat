@@ -121,7 +121,7 @@
           (br $b0)
         )
       )
-      (local.set $l_size (call $jm_read_1__hA (local.get $l_inputStreamReader) (local.get $l_chars)))
+      (local.set $l_size (call $jm_read_1__hA__xcharA (local.get $l_inputStreamReader) (local.get $l_chars)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -162,7 +162,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $PartnerIdentifierFileUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $PartnerIdentifierFileUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

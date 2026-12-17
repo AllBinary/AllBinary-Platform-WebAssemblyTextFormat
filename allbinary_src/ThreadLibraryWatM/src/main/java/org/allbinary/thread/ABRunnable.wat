@@ -61,7 +61,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ABRunnable__m_setThread_1__pO (param $this i64) (param $p_thread i64) (result i64)
+(func $ABRunnable__m_setThread_1__pO__xThread (param $this i64) (param $p_thread i64) (result i64)
   (local $l_thread i64)
   (local.set $l_thread (local.get $p_thread))
   (return (i64.const 0))

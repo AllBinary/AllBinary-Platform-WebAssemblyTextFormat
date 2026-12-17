@@ -81,19 +81,19 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ImageCache__m_addListener_1__pO (param $this i64) (param $p_renderer i64) (result i64)
+(func $ImageCache__m_addListener_1__pO__xAny (param $this i64) (param $p_renderer i64) (result i64)
   (local $l_renderer i64)
   (local.set $l_renderer (local.get $p_renderer))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCache__m_getIndex_1__pO (param $this i64) (param $p_key i64) (result i64)
+(func $ImageCache__m_getIndex_1__pO__xAny (param $this i64) (param $p_key i64) (result i64)
   (local $l_key i64)
   (local $l_gdResources i64)
   (local $l_resourceStringArray i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N75331 i32)
+  (local $jfirst_N75556 i32)
   (local.set $l_key (local.get $p_key))
   (local.set $l_gdResources (call $GDResources__s_getInstance_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -104,15 +104,15 @@
   (local.set $l_resourceStringArray (call $jgetf_resourceStringArray (local.get $l_gdResources)))
   (local.set $l_size (call $jr_alen (local.get $l_resourceStringArray)))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N75331 (i32.const 1))
+  (local.set $jfirst_N75556 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N75331))
+      (if (i32.eqz (local.get $jfirst_N75556))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75331 (i32.const 0))
+      (local.set $jfirst_N75556 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -129,7 +129,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $ImageCache__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "unable to find key: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_key)))) (local.get $this) (call $jgetf_RUN (call $ImageCache__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $ImageCache__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "unable to find key: "))) (call $jm_toString_1__hO__xAny (call $StringUtil__s_getInstance_0) (local.get $l_key)))) (local.get $this) (call $jgetf_RUN (call $ImageCache__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -207,7 +207,7 @@
               (drop (call $ImageCache__uset_nextIndex (local.get $this) (call $ji (i64.add (call $ImageCache__uget_nextIndex (local.get $this)) (i64.const 1)))))
             )
           )
-          (drop (call $jm_add_1__hO (call $jr_aget (call $ImageCache__uget_listOfList (local.get $this)) (local.get $l_foundIndex)) (local.get $l_image)))
+          (drop (call $jm_add_1__hO__xImage (call $jr_aget (call $ImageCache__uget_listOfList (local.get $this)) (local.get $l_foundIndex)) (local.get $l_image)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -221,14 +221,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCache__m_getWithKey_1__pO (param $this i64) (param $p_key i64) (result i64)
+(func $ImageCache__m_getWithKey_1__pO__xAny (param $this i64) (param $p_key i64) (result i64)
   (local $l_key i64)
   (local $l_image i64)
   (local $l_resourceUtil i64)
   (local $l_resourceInputStream i64)
   (local $l_e i64)
   (local.set $l_key (local.get $p_key))
-  (local.set $l_image (call $jm_getImage_1__hO (local.get $this) (local.get $l_key)))
+  (local.set $l_image (call $jm_getImage_1__hO__xAny (local.get $this) (local.get $l_key)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -242,7 +242,7 @@
           (return (i64.const 0))
         )
       )
-      (local.set $l_resourceInputStream (call $jm_getResourceAsStream_1__hO (local.get $l_resourceUtil) (local.get $l_key)))
+      (local.set $l_resourceInputStream (call $jm_getResourceAsStream_1__hO__xString (local.get $l_resourceUtil) (local.get $l_key)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -250,7 +250,7 @@
       )
       (if (call $jt (call $jb (i64.eq (local.get $l_resourceInputStream) (i64.const 0))))
         (then
-          (drop (call $jthrow (call $RuntimeException__new_1 (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Image resource is not available for key: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_key)))))))
+          (drop (call $jthrow (call $RuntimeException__new_1 (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Image resource is not available for key: "))) (call $jm_toString_1__hO__xAny (call $StringUtil__s_getInstance_0) (local.get $l_key)))))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -260,7 +260,7 @@
       )
       (block $b0
         (loop $c1
-          (local.set $l_image (call $jm_createImageFromInputStream_2__hOO (local.get $this) (local.get $l_key) (local.get $l_resourceInputStream)))
+          (local.set $l_image (call $jm_createImageFromInputStream_2__hOO__xAny_InputStream (local.get $this) (local.get $l_key) (local.get $l_resourceInputStream)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -272,19 +272,13 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $ImageCache__uget_logUtil (local.get $this)) (call $jr_str (jlit "Exception: Trying Again After GC")) (local.get $this) (call $jgetf_GET (call $ImageCache__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ImageCache__uget_logUtil (local.get $this)) (call $jr_str (jlit "Exception: Trying Again After GC")) (local.get $this) (call $jgetf_GET (call $ImageCache__uget_commonStrings (local.get $this))) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $ImageCache__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "InputStream: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_resourceInputStream)))) (local.get $this) (call $jgetf_GET (call $ImageCache__uget_commonStrings (local.get $this)))))
-          (if (i64.ne (global.get $jexc) (i64.const 0))
-            (then
-              (return (i64.const 0))
-            )
-          )
-          (drop (call $jm_gc_0 (call $ImageCache__uget_tsUtil (local.get $this))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $ImageCache__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "InputStream: "))) (call $jm_toString_1__hO__xInputStream (call $StringUtil__s_getInstance_0) (local.get $l_resourceInputStream)))) (local.get $this) (call $jgetf_GET (call $ImageCache__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -296,7 +290,13 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $ImageCache__uget_logUtil (local.get $this)) (call $Memory__s_getInfo_0) (local.get $this) (call $jgetf_GET (call $ImageCache__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_gc_0 (call $ImageCache__uget_tsUtil (local.get $this))))
+          (if (i64.ne (global.get $jexc) (i64.const 0))
+            (then
+              (return (i64.const 0))
+            )
+          )
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $ImageCache__uget_logUtil (local.get $this)) (call $Memory__s_getInfo_0) (local.get $this) (call $jgetf_GET (call $ImageCache__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -308,7 +308,7 @@
               (return (i64.const 0))
             )
           )
-          (local.set $l_image (call $jm_createImageFromInputStream_2__hOO (local.get $this) (local.get $l_key) (local.get $l_resourceInputStream)))
+          (local.set $l_image (call $jm_createImageFromInputStream_2__hOO__xAny_InputStream (local.get $this) (local.get $l_key) (local.get $l_resourceInputStream)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -333,7 +333,7 @@
           )
         )
       )
-      (drop (call $jm_put_2__hOO (call $ImageCache__uget_hashtable (local.get $this)) (local.get $l_key) (local.get $l_image)))
+      (drop (call $jm_put_2__hOO__xAny_Image (call $ImageCache__uget_hashtable (local.get $this)) (local.get $l_key) (local.get $l_image)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

@@ -82,7 +82,7 @@
   (i64.const 0)
 )
 (func $DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $DemoGameMidlet__uget_logUtil (local.get $this)) (call $jgetf_NOT_IMPLEMENTED (call $DemoGameMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CREATE (call $DemoGameMidlet__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $DemoGameMidlet__uget_logUtil (local.get $this)) (call $jgetf_NOT_IMPLEMENTED (call $DemoGameMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CREATE (call $DemoGameMidlet__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -92,7 +92,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DemoGameMidlet__m_createGameCanvasRunnable_1__pO (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
+(func $DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
   (local $l_allBinaryGameLayerManager i64)
   (local.set $l_allBinaryGameLayerManager (local.get $p_allBinaryGameLayerManager))
   (drop (call $jthrow (call $Exception__new_1 (call $jgetf_NOT_IMPLEMENTED (call $DemoGameMidlet__uget_commonStrings (local.get $this))))))
@@ -119,7 +119,7 @@
 )
 (func $DemoGameMidlet__m_setDemo_0 (param $this i64) (result i64)
   (local $l_progressCanvas i64)
-  (drop (call $jm_putF_3__hSOS (call $DemoGameMidlet__uget_logUtil (local.get $this)) (call $jgetf_START (call $DemoGameMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "setDemo"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $DemoGameMidlet__uget_logUtil (local.get $this)) (call $jgetf_START (call $DemoGameMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "setDemo"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -137,7 +137,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_runTask_1__hO (call $PrimaryThreadPool__s_getInstance_0) (call $DemoRunnable__new_1 (local.get $this))))
+  (drop (call $jm_runTask_1__hO__xDemoRunnable (call $PrimaryThreadPool__s_getInstance_0) (call $DemoRunnable__new_1 (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -151,7 +151,7 @@
   (local $l_progressCanvas i64)
   (local $l_hashtable i64)
   (local.set $l_CREATE_GAME (call $jr_str (jlit "createGame")))
-  (drop (call $jm_putF_3__hSOS (call $DemoGameMidlet__uget_logUtil (local.get $this)) (call $jgetf_START (call $DemoGameMidlet__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_CREATE_GAME)))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $DemoGameMidlet__uget_logUtil (local.get $this)) (call $jgetf_START (call $DemoGameMidlet__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_CREATE_GAME)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -181,13 +181,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_runTask_1__hO (call $PrimaryThreadPool__s_getInstance_0) (call $CreateGameRunnable__new_2 (local.get $this) (local.get $l_hashtable))))
+  (drop (call $jm_runTask_1__hO__xCreateGameRunnable (call $PrimaryThreadPool__s_getInstance_0) (call $CreateGameRunnable__new_2 (local.get $this) (local.get $l_hashtable))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $DemoGameMidlet__uget_logUtil (local.get $this)) (call $jgetf_END (call $DemoGameMidlet__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_CREATE_GAME)))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $DemoGameMidlet__uget_logUtil (local.get $this)) (call $jgetf_END (call $DemoGameMidlet__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_CREATE_GAME)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

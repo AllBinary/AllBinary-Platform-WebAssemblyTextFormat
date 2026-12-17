@@ -92,7 +92,7 @@
       )
       (if (call $jt (call $jm_isFile_1__hS (call $FileFactory__s_getInstance_0) (local.get $l_filePath)))
         (then
-          (drop (call $jm_putF_3__hSOS (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jr_str (jlit "Using Existing License File")) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jr_str (jlit "Using Existing License File")) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -114,7 +114,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -139,7 +139,7 @@
   (local $l_b i64)
   (local $l_index i64)
   (local $l_e i64)
-  (local $jsave_N71670 i64)
+  (local $jsave_N72461 i64)
   (local.set $l_fileOutputStream (call $LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM (local.get $this)))
   (block $b0
     (loop $c1
@@ -161,7 +161,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jr_str (jlit "Writing Default License File")) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jr_str (jlit "Writing Default License File")) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -208,7 +208,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Wrote Bytes: ")) (call $jr_strOfLong (local.get $l_index))) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Wrote Bytes: ")) (call $jr_strOfLong (local.get $l_index))) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -226,7 +226,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $LicenseServerInitFileUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $LicenseServerInitFileUtil__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -234,9 +234,9 @@
       )
     )
   )
-  (local.set $jsave_N71670 (global.get $jexc))
+  (local.set $jsave_N72461 (global.get $jexc))
   (global.set $jexc (i64.const 0))
-  (drop (call $jm_close_1__hO (call $StreamUtil__s_getInstance_0) (local.get $l_fileOutputStream)))
+  (drop (call $jm_close_1__hO__xOutputStream (call $StreamUtil__s_getInstance_0) (local.get $l_fileOutputStream)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -244,7 +244,7 @@
   )
   (if (i64.eq (global.get $jexc) (i64.const 0))
     (then
-      (global.set $jexc (local.get $jsave_N71670))
+      (global.set $jexc (local.get $jsave_N72461))
     )
   )
   (if (i64.ne (global.get $jexc) (i64.const 0))

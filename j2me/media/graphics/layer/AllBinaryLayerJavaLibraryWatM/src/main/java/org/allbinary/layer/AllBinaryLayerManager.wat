@@ -85,7 +85,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryLayerManager__m_setLayerProcessorArray_1__pA (param $this i64) (param $p_layerProcessorArray i64) (result i64)
+(func $AllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA (param $this i64) (param $p_layerProcessorArray i64) (result i64)
   (local $l_layerProcessorArray i64)
   (local.set $l_layerProcessorArray (local.get $p_layerProcessorArray))
   (drop (call $AllBinaryLayerManager__uset_basicLayerProcessorArray (local.get $this) (local.get $l_layerProcessorArray)))
@@ -95,19 +95,19 @@
 (func $AllBinaryLayerManager__m_log_0 (param $this i64) (result i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N70008 i32)
+  (local $jfirst_N70023 i32)
   (local $l_layerProcessorInterface i64)
   (local.set $l_size (call $jr_alen (call $AllBinaryLayerManager__uget_basicLayerProcessorArray (local.get $this))))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N70008 (i32.const 1))
+  (local.set $jfirst_N70023 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N70008))
+      (if (i32.eqz (local.get $jfirst_N70023))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70008 (i32.const 0))
+      (local.set $jfirst_N70023 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -128,18 +128,18 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryLayerManager__m_append_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (local.get $this) (local.get $l_layerInterface))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xAllBinaryLayer (local.get $this) (local.get $l_layerInterface))))
     (then
-      (drop (call $jm_appendProcessors_1__hO (local.get $this) (local.get $l_layerInterface)))
+      (drop (call $jm_appendProcessors_1__hO__xAllBinaryLayer (local.get $this) (local.get $l_layerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $LayerManager__m_append_1__hO (local.get $this) (local.get $l_layerInterface)))
+      (drop (call $LayerManager__m_append_1__hO__xAllBinaryLayer (local.get $this) (local.get $l_layerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -150,20 +150,20 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryLayerManager__m_appendAt_2__pOI (param $this i64) (param $p_layerInterface i64) (param $p_index i64) (result i64)
+(func $AllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int (param $this i64) (param $p_layerInterface i64) (param $p_index i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_index i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (local.set $l_index (local.get $p_index))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (local.get $this) (local.get $l_layerInterface))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xAllBinaryLayer (local.get $this) (local.get $l_layerInterface))))
     (then
-      (drop (call $jm_appendProcessors_1__hO (local.get $this) (local.get $l_layerInterface)))
+      (drop (call $jm_appendProcessors_1__hO__xAllBinaryLayer (local.get $this) (local.get $l_layerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $LayerManager__m_appendAt_2__hOI (local.get $this) (local.get $l_layerInterface) (local.get $l_index)))
+      (drop (call $LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int (local.get $this) (local.get $l_layerInterface) (local.get $l_index)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -174,13 +174,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryLayerManager__m_appendProcessors_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_layerProcessorInterface i64)
   (local $l_index i64)
-  (local $jfirst_N70619 i32)
+  (local $jfirst_N70634 i32)
   (local.set $l_layerInterface (local.get $p_layerInterface))
-  (drop (call $jm_setLayerInterface_1__hO (call $AllBinaryLayerManager__uget_createLayerManagerEvent (local.get $this)) (local.get $l_layerInterface)))
+  (drop (call $jm_setLayerInterface_1__hO__xAllBinaryLayer (call $AllBinaryLayerManager__uget_createLayerManagerEvent (local.get $this)) (local.get $l_layerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -194,10 +194,10 @@
   )
   (local.set $l_layerProcessorInterface (i64.const 0))
   (local.set $l_index (call $jr_alen (call $AllBinaryLayerManager__uget_basicLayerProcessorArray (local.get $this))))
-  (local.set $jfirst_N70619 (i32.const 1))
+  (local.set $jfirst_N70634 (i32.const 1))
   (block $b0
     (loop $c1
-      (local.set $jfirst_N70619 (i32.const 0))
+      (local.set $jfirst_N70634 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
         (then
           (br $b0)
@@ -209,9 +209,9 @@
           (br $b0)
         )
       )
-      (if (call $jt (call $jm_isProcessorLayer_1__hO (local.get $l_layerProcessorInterface) (local.get $l_layerInterface)))
+      (if (call $jt (call $jm_isProcessorLayer_1__hO__xAllBinaryLayer (local.get $l_layerProcessorInterface) (local.get $l_layerInterface)))
         (then
-          (drop (call $jm_append_1__hO (call $jm_getLayerManager_0 (local.get $l_layerProcessorInterface)) (local.get $l_layerInterface)))
+          (drop (call $jm_append_1__hO__xAllBinaryLayer (call $jm_getLayerManager_0 (local.get $l_layerProcessorInterface)) (local.get $l_layerInterface)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -228,13 +228,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryLayerManager__m_remove_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_layerProcessorInterface i64)
   (local $l_index i64)
-  (local $jfirst_N70987 i32)
+  (local $jfirst_N71002 i32)
   (local.set $l_layerInterface (local.get $p_layerInterface))
-  (drop (call $jm_setLayerInterface_1__hO (call $AllBinaryLayerManager__uget_deleteLayerManagerEvent (local.get $this)) (local.get $l_layerInterface)))
+  (drop (call $jm_setLayerInterface_1__hO__xAllBinaryLayer (call $AllBinaryLayerManager__uget_deleteLayerManagerEvent (local.get $this)) (local.get $l_layerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -248,10 +248,10 @@
   )
   (local.set $l_layerProcessorInterface (i64.const 0))
   (local.set $l_index (call $jr_alen (call $AllBinaryLayerManager__uget_basicLayerProcessorArray (local.get $this))))
-  (local.set $jfirst_N70987 (i32.const 1))
+  (local.set $jfirst_N71002 (i32.const 1))
   (block $b0
     (loop $c1
-      (local.set $jfirst_N70987 (i32.const 0))
+      (local.set $jfirst_N71002 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
         (then
           (br $b0)
@@ -263,7 +263,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_remove_1__hO (call $jm_getLayerManager_0 (local.get $l_layerProcessorInterface)) (local.get $l_layerInterface)))
+      (drop (call $jm_remove_1__hO__xAllBinaryLayer (call $jm_getLayerManager_0 (local.get $l_layerProcessorInterface)) (local.get $l_layerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -275,7 +275,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $LayerManager__m_remove_1__hO (local.get $this) (local.get $l_layerInterface)))
+  (drop (call $LayerManager__m_remove_1__hO__xAllBinaryLayer (local.get $this) (local.get $l_layerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -288,19 +288,19 @@
   (local $l_layerProcessorInterface i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N71317 i32)
+  (local $jfirst_N71332 i32)
   (local.set $l_layerProcessorInterface (i64.const 0))
   (local.set $l_size (call $jr_alen (call $AllBinaryLayerManager__uget_basicLayerProcessorArray (local.get $this))))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N71317 (i32.const 1))
+  (local.set $jfirst_N71332 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71317))
+      (if (i32.eqz (local.get $jfirst_N71332))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71317 (i32.const 0))
+      (local.set $jfirst_N71332 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -331,19 +331,19 @@
   (local $l_layerProcessorInterface i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N71574 i32)
+  (local $jfirst_N71589 i32)
   (local.set $l_layerProcessorInterface (i64.const 0))
   (local.set $l_size (call $jr_alen (call $AllBinaryLayerManager__uget_basicLayerProcessorArray (local.get $this))))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N71574 (i32.const 1))
+  (local.set $jfirst_N71589 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71574))
+      (if (i32.eqz (local.get $jfirst_N71589))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71574 (i32.const 0))
+      (local.set $jfirst_N71589 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)

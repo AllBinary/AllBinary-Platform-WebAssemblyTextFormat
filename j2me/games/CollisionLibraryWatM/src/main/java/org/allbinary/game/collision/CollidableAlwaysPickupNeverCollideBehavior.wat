@@ -55,7 +55,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (return (call $jgetf_PICKUP (call $CollisionTypeFactory__s_getInstance_0)))

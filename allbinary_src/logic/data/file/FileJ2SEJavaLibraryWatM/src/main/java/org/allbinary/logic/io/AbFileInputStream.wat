@@ -61,7 +61,7 @@
   (local $l_file i64)
   (drop (call $AbFileInputStream__clinit))
   (local.set $l_file (local.get $p_file))
-  (return (call $AbFileInputStream__new_1 (call $jm_getPath_0 (call $AbFileNativeUtil__s_get_1__hO (local.get $l_file)))))
+  (return (call $AbFileInputStream__new_1 (call $jm_getPath_0 (call $AbFileNativeUtil__s_get_1__hO__xAbFile (local.get $l_file)))))
   (return (i64.const 0))
   (i64.const 0)
 )

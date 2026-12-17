@@ -64,7 +64,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ColorChangeEvent__m_setBasicColorP_1__pO (param $this i64) (param $p_basicColor i64) (result i64)
+(func $ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor (param $this i64) (param $p_basicColor i64) (result i64)
   (local $l_basicColor i64)
   (local.set $l_basicColor (local.get $p_basicColor))
   (drop (call $ColorChangeEvent__uset_basicColor (local.get $this) (local.get $l_basicColor)))

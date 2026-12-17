@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (param $this i64) (param $p_hashtable i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
+(func $DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (param $this i64) (param $p_hashtable i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
   (local $l_hashtable i64)
   (local $l_ownerLayerInterface i64)
   (local $l_gameInput i64)
@@ -64,7 +64,7 @@
   (local.set $l_hashtable (local.get $p_hashtable))
   (local.set $l_ownerLayerInterface (local.get $p_ownerLayerInterface))
   (local.set $l_gameInput (local.get $p_gameInput))
-  (local.set $l_visitorCanBeNull (call $jm_get_1__hO (local.get $l_hashtable) (call $BasicAI__sget_AI_VISITOR)))
+  (local.set $l_visitorCanBeNull (call $jm_get_1__hO__xAny (local.get $l_hashtable) (call $BasicAI__sget_AI_VISITOR)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -92,7 +92,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_artificialIntelligenceInterface (call $jm_getInstance_3__hOOO (call $BasicRandomAIFactory__new_0) (local.get $l_hashtable2) (local.get $l_ownerLayerInterface) (local.get $l_gameInput)))
+  (local.set $l_artificialIntelligenceInterface (call $jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput (call $BasicRandomAIFactory__new_0) (local.get $l_hashtable2) (local.get $l_ownerLayerInterface) (local.get $l_gameInput)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

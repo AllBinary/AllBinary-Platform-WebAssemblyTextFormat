@@ -68,7 +68,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $Intermission__m_setListener_1__pO (param $this i64) (param $p_enableListener i64) (result i64)
+(func $Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface (param $this i64) (param $p_enableListener i64) (result i64)
   (local $l_enableListener i64)
   (local.set $l_enableListener (local.get $p_enableListener))
   (drop (call $Intermission__uset_intermissionEnableListener (local.get $this) (local.get $l_enableListener)))

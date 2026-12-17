@@ -117,7 +117,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PathFindingNodeCostInfo__m_compareTo_1__pO (param $this i64) (param $p_pathFindingNodeCostInfo i64) (result i64)
+(func $PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo (param $this i64) (param $p_pathFindingNodeCostInfo i64) (result i64)
   (local $l_pathFindingNodeCostInfo i64)
   (local.set $l_pathFindingNodeCostInfo (local.get $p_pathFindingNodeCostInfo))
   (if (call $jt (call $jb (i64.lt_s (call $PathFindingNodeCostInfo__uget_totalCostP (local.get $this)) (call $jgetf_totalCostP (local.get $l_pathFindingNodeCostInfo)))))

@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicRandomAIFactory__m_getInstance_3__pOOO (param $this i64) (param $p_hashtable i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
+(func $BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (param $this i64) (param $p_hashtable i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
   (local $l_hashtable i64)
   (local $l_ownerLayerInterface i64)
   (local $l_gameInput i64)
@@ -63,7 +63,7 @@
   (local.set $l_hashtable (local.get $p_hashtable))
   (local.set $l_ownerLayerInterface (local.get $p_ownerLayerInterface))
   (local.set $l_gameInput (local.get $p_gameInput))
-  (local.set $l_visitor (call $jm_get_1__hO (local.get $l_hashtable) (call $BasicAI__sget_AI_VISITOR)))
+  (local.set $l_visitor (call $jm_get_1__hO__xAny (local.get $l_hashtable) (call $BasicAI__sget_AI_VISITOR)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -79,7 +79,7 @@
       )
     )
   )
-  (local.set $l_inputProbability (call $jm_get_1__hO (local.get $l_hashtable) (call $InputProbability__sget_INPUT_PROBABILITY)))
+  (local.set $l_inputProbability (call $jm_get_1__hO__xAny (local.get $l_hashtable) (call $InputProbability__sget_INPUT_PROBABILITY)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

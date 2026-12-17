@@ -71,7 +71,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ImageArrayRotationAnimationInfo__m_setImageArray_1__pA (param $this i64) (param $p_imageArray i64) (result i64)
+(func $ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA (param $this i64) (param $p_imageArray i64) (result i64)
   (local $l_imageArray i64)
   (local.set $l_imageArray (local.get $p_imageArray))
   (drop (call $ImageArrayRotationAnimationInfo__uset_imageArray (local.get $this) (local.get $l_imageArray)))

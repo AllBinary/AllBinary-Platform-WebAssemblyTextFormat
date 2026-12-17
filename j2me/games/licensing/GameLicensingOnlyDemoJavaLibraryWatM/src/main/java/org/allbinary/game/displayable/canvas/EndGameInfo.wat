@@ -85,7 +85,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $EndGameInfo__m_update_2__pOO (param $this i64) (param $p_gameInfo i64) (param $p_myCanvas i64) (result i64)
+(func $EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas (param $this i64) (param $p_gameInfo i64) (param $p_myCanvas i64) (result i64)
   (local $l_gameInfo i64)
   (local $l_myCanvas i64)
   (local.set $l_gameInfo (local.get $p_gameInfo))

@@ -79,7 +79,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $OverlayPaintable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_UPDATE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OverlayPaintable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_UPDATE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -95,7 +95,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OverlayPaintable__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $OverlayPaintable__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (return (i64.const 0))

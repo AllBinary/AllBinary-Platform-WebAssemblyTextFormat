@@ -65,7 +65,7 @@
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $AppletUtil__s_isAppletLoader_1__hO (local.get $l_canvas)))
+  (if (call $jt (call $AppletUtil__s_isAppletLoader_1__hO__xMyCanvas (local.get $l_canvas)))
     (then
     )
     (else

@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO (param $this i64) (param $p_highScoresCanvas i64) (result i64)
+(func $HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas (param $this i64) (param $p_highScoresCanvas i64) (result i64)
   (local $l_highScoresCanvas i64)
   (local.set $l_highScoresCanvas (local.get $p_highScoresCanvas))
   (return (call $HighScoresCanvasLevelChangeInputProcessor__new_1 (local.get $l_highScoresCanvas)))

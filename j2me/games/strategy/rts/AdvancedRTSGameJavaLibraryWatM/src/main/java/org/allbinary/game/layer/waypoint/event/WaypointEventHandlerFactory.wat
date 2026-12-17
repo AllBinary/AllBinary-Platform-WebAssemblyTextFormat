@@ -84,18 +84,18 @@
 )
 (func $WaypointEventHandlerFactory__s_removeAll_0 (result i64)
   (local $l_index i64)
-  (local $jfirst_N67895 i32)
+  (local $jfirst_N69105 i32)
   (drop (call $WaypointEventHandlerFactory__clinit))
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $WaypointEventHandlerFactory__sget_eventHandlerArray)) (i64.const 1))))
-  (local.set $jfirst_N67895 (i32.const 1))
+  (local.set $jfirst_N69105 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N67895))
+      (if (i32.eqz (local.get $jfirst_N69105))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N67895 (i32.const 0))
+      (local.set $jfirst_N69105 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)

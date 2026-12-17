@@ -95,10 +95,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicPersitance__m_deleteRecoreStore_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
-  (drop (call $RecordStore__s_deleteRecordStore_1__hO (call $jm_getRecordId_1__hO (local.get $this) (local.get $l_abeClientInformation))))
+  (drop (call $RecordStore__s_deleteRecordStore_1__hO (call $jm_getRecordId_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -107,7 +107,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicPersitance__m_deleteAll_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_size i64)
   (local $l_index i64)
@@ -141,7 +141,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_delete_2__hOI (local.get $this) (local.get $l_abeClientInformation) (call $jm_intValue_0 (local.get $l_integer))))
+      (drop (call $jm_delete_2__hOI__xAbeClientInformationInterface_int (local.get $this) (local.get $l_abeClientInformation) (call $jm_intValue_0 (local.get $l_integer))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -162,7 +162,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicPersitance__m_delete_2__pOI (param $this i64) (param $p_abeClientInformation i64) (param $p_deleteId i64) (result i64)
+(func $BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int (param $this i64) (param $p_abeClientInformation i64) (param $p_deleteId i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_deleteId i64)
   (local $l_recordStore i64)
@@ -173,13 +173,13 @@
   (local.set $l_recordStore (call $NullRecordStore__sget_NULL_RECORD_STORE))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $BasicPersitance__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_DELETING_WITH_ID (call $BasicPersitance__uget_persistanceStrings (local.get $this)))) (local.get $l_deleteId))) (local.get $this) (call $jgetf_delete (call $BasicPersitance__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $BasicPersitance__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_DELETING_WITH_ID (call $BasicPersitance__uget_persistanceStrings (local.get $this)))) (local.get $l_deleteId))) (local.get $this) (call $jgetf_delete (call $BasicPersitance__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ (call $jm_getRecordId_1__hO (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
+      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ__x0_boolean (call $jm_getRecordId_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -209,7 +209,7 @@
   (global.set $jexc (i64.const 0))
   (if (call $jt (call $jb (i64.ne (local.get $l_recordStore) (i64.const 0))))
     (then
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jgetf_CLOSING_RECORDSTORE (call $BasicPersitance__uget_persistanceStrings (local.get $this))) (local.get $this) (call $jgetf_delete (call $BasicPersitance__uget_commonStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jgetf_CLOSING_RECORDSTORE (call $BasicPersitance__uget_persistanceStrings (local.get $this))) (local.get $this) (call $jgetf_delete (call $BasicPersitance__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -236,10 +236,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicPersitance__m_getRecordId_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
-  (return (call $jm_getRecordId_2__hOS (call $BasicPersitance__uget_platformRecordIdUtil (local.get $this)) (local.get $l_abeClientInformation) (call $BasicPersitance__uget_recordId (local.get $this))))
+  (return (call $jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (call $BasicPersitance__uget_platformRecordIdUtil (local.get $this)) (local.get $l_abeClientInformation) (call $BasicPersitance__uget_recordId (local.get $this))))
   (return (i64.const 0))
   (i64.const 0)
 )

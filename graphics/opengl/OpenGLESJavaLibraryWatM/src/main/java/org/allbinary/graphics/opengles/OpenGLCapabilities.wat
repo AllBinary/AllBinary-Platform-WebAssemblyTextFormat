@@ -228,7 +228,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLCapabilities__m_initCapabilities_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local $l_METHOD_NAME i64)
   (local $l_features i64)
@@ -327,7 +327,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_put_4__hSOSU (call $OpenGLCapabilities__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (local.get $l_METHOD_NAME) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OpenGLCapabilities__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (local.get $l_METHOD_NAME) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -437,7 +437,7 @@
       )
       (if (call $jt (call $OpenGLCapabilities__uget_possiblyAccelerated (local.get $this)))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "VBO:?"))) (call $jb (i64.eq (call $OpenGLCapabilities__uget_glInstanceVersion (local.get $this)) (call $OpenGLCapabilities__uget_VERSION_1_1 (local.get $this))))) (call $jr_str (jlit "||"))) (call $jm_isExtension_1__hU (local.get $this) (call $jgetf_OPENGL_VERTEX_BUFFER_OBJECT (local.get $l_openGLFeatureFactory))))) (local.get $this) (local.get $l_METHOD_NAME)))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "VBO:?"))) (call $jb (i64.eq (call $OpenGLCapabilities__uget_glInstanceVersion (local.get $this)) (call $OpenGLCapabilities__uget_VERSION_1_1 (local.get $this))))) (call $jr_str (jlit "||"))) (call $jm_isExtension_1__hU (local.get $this) (call $jgetf_OPENGL_VERTEX_BUFFER_OBJECT (local.get $l_openGLFeatureFactory))))) (local.get $this) (local.get $l_METHOD_NAME)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -447,7 +447,7 @@
             (then
               (if (call $jt (call $AndroidUtil__s_isAndroid_0))
                 (then
-                  (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "VBO implementation was detected, but disabled by default for Android")) (local.get $this) (local.get $l_METHOD_NAME)))
+                  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "VBO implementation was detected, but disabled by default for Android")) (local.get $this) (local.get $l_METHOD_NAME)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b0)
@@ -455,7 +455,7 @@
                   )
                 )
                 (else
-                  (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "VBO implementation was detected, but disabled for now")) (local.get $this) (local.get $l_METHOD_NAME)))
+                  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "VBO implementation was detected, but disabled for now")) (local.get $this) (local.get $l_METHOD_NAME)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b0)
@@ -477,7 +477,7 @@
         (then
           (if (call $jt (call $OpenGLCapabilities__uget_vertexBufferObjectSupport (local.get $this)))
             (then
-              (drop (call $jm_setImageFactory_1__hO (local.get $l_openGLImageSpecificFactory) (call $OpenGLESGL11VBOImageFactory__new_0)))
+              (drop (call $jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory (local.get $l_openGLImageSpecificFactory) (call $OpenGLESGL11VBOImageFactory__new_0)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -503,13 +503,13 @@
                   (br $b0)
                 )
               )
-              (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+              (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
                 )
               )
-              (drop (call $jm_setImageFactory_1__hO (local.get $l_openGLImageSpecificFactory) (call $OpenGLESGL10ImageFactory__new_0)))
+              (drop (call $jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory (local.get $l_openGLImageSpecificFactory) (call $OpenGLESGL10ImageFactory__new_0)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -531,13 +531,13 @@
               (br $b0)
             )
           )
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_setImageFactory_1__hO (local.get $l_openGLImageSpecificFactory) (call $OpenGLESGL10ImageFactory__new_0)))
+          (drop (call $jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory (local.get $l_openGLImageSpecificFactory) (call $OpenGLESGL10ImageFactory__new_0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -551,7 +551,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_glGetIntegerv_3__hIAI (local.get $l_gl) (call $GL10__sget_GL_MAX_TEXTURE_SIZE) (local.get $l_maxTextureSizeArray) (i64.const 0)))
+      (drop (call $jm_glGetIntegerv_3__hIAI__xint_intA_int (local.get $l_gl) (call $GL10__sget_GL_MAX_TEXTURE_SIZE) (local.get $l_maxTextureSizeArray) (i64.const 0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -576,7 +576,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $OpenGLCapabilities__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (local.get $l_METHOD_NAME) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OpenGLCapabilities__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (local.get $l_METHOD_NAME) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -592,7 +592,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLCapabilities__m_isExtension_1__pO (param $this i64) (param $p_gameFeature i64) (result i64)
+(func $OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature (param $this i64) (param $p_gameFeature i64) (result i64)
   (local $l_gameFeature i64)
   (local $l_index i64)
   (local.set $l_gameFeature (local.get $p_gameFeature))
@@ -731,7 +731,7 @@
   (local $l_list i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N79144 i32)
+  (local $jfirst_N80327 i32)
   (local $l_e i64)
   (local $l_commonStrings i64)
   (local.set $l_commonSeps (call $CommonSeps__s_getInstance_0))
@@ -868,7 +868,7 @@
           (br $b0)
         )
       )
-      (local.set $l_list (call $jm_getTokensFromString_2__hSO (local.get $l_tokenizer) (call $OpenGLCapabilities__uget_glExtensions (local.get $this)) (call $BasicArrayListD__new_0)))
+      (local.set $l_list (call $jm_getTokensFromString_2__hSO__xString_BasicArrayListD (local.get $l_tokenizer) (call $OpenGLCapabilities__uget_glExtensions (local.get $this)) (call $BasicArrayListD__new_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -881,15 +881,15 @@
         )
       )
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N79144 (i32.const 1))
+      (local.set $jfirst_N80327 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N79144))
+          (if (i32.eqz (local.get $jfirst_N80327))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N79144 (i32.const 0))
+          (local.set $jfirst_N80327 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -925,7 +925,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_TOSTRING (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_TOSTRING (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

@@ -61,7 +61,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicArrayListResetablePool__m_remove_1__pO (param $this i64) (param $p_key i64) (result i64)
+(func $BasicArrayListResetablePool__m_remove_1__pO__xAny (param $this i64) (param $p_key i64) (result i64)
   (local $l_key i64)
   (local $l_size i64)
   (local.set $l_key (local.get $p_key))
@@ -76,7 +76,7 @@
       (return (call $jm_removeAt_1__hI (call $BasicArrayListResetablePool__uget_buffers (local.get $this)) (call $ji (i64.sub (local.get $l_size) (i64.const 1)))))
     )
     (else
-      (return (call $jm_getInstance_1__hO (call $BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface (local.get $this)) (local.get $l_key)))
+      (return (call $jm_getInstance_1__hO__xAny (call $BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface (local.get $this)) (local.get $l_key)))
     )
   )
   (return (i64.const 0))

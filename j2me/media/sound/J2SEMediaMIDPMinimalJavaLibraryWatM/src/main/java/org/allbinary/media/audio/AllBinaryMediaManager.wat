@@ -173,9 +173,9 @@
   (local $l_commonString i64)
   (drop (call $AllBinaryMediaManager__clinit))
   (local.set $l_resource (local.get $p_resource))
-  (if (call $jt (call $jm_startsWith_1__hS (local.get $l_resource) (call $Manager__sget_TONE_DEVICE_LOCATOR)))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_resource) (i64.const 0)))) (then (call $jt (call $jb (i64.ne (call $Manager__sget_TONE_DEVICE_LOCATOR) (i64.const 0))))) (else (i32.const 0))))) (then (call $jt (call $jm_startsWith_1__hS (local.get $l_resource) (call $Manager__sget_TONE_DEVICE_LOCATOR)))) (else (i32.const 0)))))
     (then
-      (return (call $AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS (call $ByteArrayInputStream__new_1 (call $jgetf_NULL_BYTE_ARRAY (call $NullUtil__s_getInstance_0))) (call $jm_getName_0 (call $jgetf_MIME_AUDIO_TONE (call $AudioContentTypeDataFactory__s_getInstance_0)))))
+      (return (call $AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String (call $ByteArrayInputStream__new_1 (call $jgetf_NULL_BYTE_ARRAY (call $NullUtil__s_getInstance_0))) (call $jm_getName_0 (call $jgetf_MIME_AUDIO_TONE (call $AudioContentTypeDataFactory__s_getInstance_0)))))
     )
     (else
       (if (call $jt (call $jm_isFeature_1__hU (call $Features__s_getInstance_0) (call $jgetf_SOUND (call $GameFeatureFactory__s_getInstance_0))))
@@ -213,7 +213,7 @@
                   (return (i64.const 0))
                 )
               )
-              (drop (call $jm_put_4__hSSSU (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonString)) (call $AllBinaryMediaManager__sget_THIS) (call $AllBinaryMediaManager__uget_CREATE_PLAYER (i64.const 0)) (local.get $l_e)))
+              (drop (call $jm_put_4__hSSSU__xString_String_String_0 (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonString)) (call $AllBinaryMediaManager__sget_THIS) (call $AllBinaryMediaManager__uget_CREATE_PLAYER (i64.const 0)) (local.get $l_e)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))

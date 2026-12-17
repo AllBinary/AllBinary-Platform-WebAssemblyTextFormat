@@ -97,7 +97,7 @@
   (local $l_groupList i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N71357 i32)
+  (local $jfirst_N72567 i32)
   (local.set $l_groupList (i64.const 0))
   (local.set $l_size (call $jm_size_0 (call $GroupLayerManagerListener__uget_list (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -106,15 +106,15 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (local.get $l_size) (i64.const 1))))
-  (local.set $jfirst_N71357 (i32.const 1))
+  (local.set $jfirst_N72567 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71357))
+      (if (i32.eqz (local.get $jfirst_N72567))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71357 (i32.const 0))
+      (local.set $jfirst_N72567 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -141,7 +141,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO (param $this i64) (param $p_groupInterfaceCompositeInterface i64) (result i64)
+(func $GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface (param $this i64) (param $p_groupInterfaceCompositeInterface i64) (result i64)
   (local $l_groupInterfaceCompositeInterface i64)
   (local $l_groupInterfaceArray i64)
   (local.set $l_groupInterfaceCompositeInterface (local.get $p_groupInterfaceCompositeInterface))
@@ -155,7 +155,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupLayerManagerListener__m_getGroupSize_1__pO (param $this i64) (param $p_groupInterface i64) (result i64)
+(func $GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup (param $this i64) (param $p_groupInterface i64) (result i64)
   (local $l_groupInterface i64)
   (local $l_id i64)
   (local.set $l_groupInterface (local.get $p_groupInterface))
@@ -169,7 +169,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupLayerManagerListener__m_getList_1__pO (param $this i64) (param $p_groupInterface i64) (result i64)
+(func $GroupLayerManagerListener__m_getList_1__pO__xGroup (param $this i64) (param $p_groupInterface i64) (result i64)
   (local $l_groupInterface i64)
   (local $l_id i64)
   (local.set $l_groupInterface (local.get $p_groupInterface))
@@ -218,12 +218,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (param $this i64) (param $p_groupInterface i64) (result i64)
+(func $GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup (param $this i64) (param $p_groupInterface i64) (result i64)
   (local $l_groupInterface i64)
   (local $l_id i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N72390 i32)
+  (local $jfirst_N73600 i32)
   (local $l_groupSize i64)
   (local.set $l_groupInterface (local.get $p_groupInterface))
   (local.set $l_id (call $jm_getGroupId_0 (local.get $l_groupInterface)))
@@ -239,15 +239,15 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (local.get $l_size) (i64.const 1))))
-  (local.set $jfirst_N72390 (i32.const 1))
+  (local.set $jfirst_N73600 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N72390))
+      (if (i32.eqz (local.get $jfirst_N73600))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N72390 (i32.const 0))
+      (local.set $jfirst_N73600 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -263,7 +263,7 @@
           )
           (if (call $jt (call $jb (i64.ne (local.get $l_groupSize) (i64.const 0))))
             (then
-              (drop (call $jm_putF_3__hSOS (call $GroupLayerManagerListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Group Size: "))) (local.get $l_groupSize))) (local.get $this) (call $jr_str (jlit "areAllOtherGroupsEmpty"))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $GroupLayerManagerListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Group Size: "))) (local.get $l_groupSize))) (local.get $this) (call $jr_str (jlit "areAllOtherGroupsEmpty"))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -284,7 +284,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupLayerManagerListener__m_isIdInList_2__pIO (param $this i64) (param $p_id i64) (param $p_excludeGroupList i64) (result i64)
+(func $GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList (param $this i64) (param $p_id i64) (param $p_excludeGroupList i64) (result i64)
   (local $l_id i64)
   (local $l_excludeGroupList i64)
   (local $l_size i64)
@@ -292,10 +292,10 @@
   (local $l_groupInterface i64)
   (local $l_groupId i64)
   (local $l_index i64)
-  (local $jfirst_N72862 i32)
+  (local $jfirst_N74072 i32)
   (local $l_size2 i64)
   (local $l_index2 i64)
-  (local $jfirst_N72978 i32)
+  (local $jfirst_N74188 i32)
   (local.set $l_id (local.get $p_id))
   (local.set $l_excludeGroupList (local.get $p_excludeGroupList))
   (local.set $l_size (call $jm_size_0 (local.get $l_excludeGroupList)))
@@ -308,15 +308,15 @@
   (local.set $l_groupInterface (i64.const 0))
   (local.set $l_groupId (i64.const 0))
   (local.set $l_index (call $ji (i64.sub (local.get $l_size) (i64.const 1))))
-  (local.set $jfirst_N72862 (i32.const 1))
+  (local.set $jfirst_N74072 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N72862))
+      (if (i32.eqz (local.get $jfirst_N74072))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N72862 (i32.const 0))
+      (local.set $jfirst_N74072 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -330,15 +330,15 @@
       )
       (local.set $l_size2 (call $jr_alen (local.get $l_groupInterfaceArray)))
       (local.set $l_index2 (i64.const 0))
-      (local.set $jfirst_N72978 (i32.const 1))
+      (local.set $jfirst_N74188 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N72978))
+          (if (i32.eqz (local.get $jfirst_N74188))
             (then
               (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N72978 (i32.const 0))
+          (local.set $jfirst_N74188 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (local.get $l_size2)))))
             (then
               (br $b2)
@@ -377,12 +377,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI (param $this i64) (param $p_excludeGroupList i64) (param $p_maxSize i64) (result i64)
+(func $GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int (param $this i64) (param $p_excludeGroupList i64) (param $p_maxSize i64) (result i64)
   (local $l_excludeGroupList i64)
   (local $l_maxSize i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N73379 i32)
+  (local $jfirst_N74589 i32)
   (local $l_groupSize i64)
   (local.set $l_excludeGroupList (local.get $p_excludeGroupList))
   (local.set $l_maxSize (local.get $p_maxSize))
@@ -393,21 +393,21 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (local.get $l_size) (i64.const 1))))
-  (local.set $jfirst_N73379 (i32.const 1))
+  (local.set $jfirst_N74589 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N73379))
+      (if (i32.eqz (local.get $jfirst_N74589))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N73379 (i32.const 0))
+      (local.set $jfirst_N74589 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
         )
       )
-      (if (call $jt (call $jnot (call $jm_isIdInList_2__hIO (local.get $this) (local.get $l_index) (local.get $l_excludeGroupList))))
+      (if (call $jt (call $jnot (call $jm_isIdInList_2__hIO__xint_BasicArrayList (local.get $this) (local.get $l_index) (local.get $l_excludeGroupList))))
         (then
           (local.set $l_groupSize (call $jm_getGroupSizeById_1__hI (local.get $this) (local.get $l_index)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -438,7 +438,7 @@
   (block $b0
     (loop $c1
       (br_if $b0 (i32.eqz (call $jt (call $jb (i64.le_s (call $jm_size_0 (call $GroupLayerManagerListener__uget_list (local.get $this))) (call $ji (i64.add (local.get $l_total) (i64.const 1))))))))
-      (drop (call $jm_add_1__hO (call $GroupLayerManagerListener__uget_list (local.get $this)) (call $BasicArrayListD__new_0)))
+      (drop (call $jm_add_1__hO__xBasicArrayListD (call $GroupLayerManagerListener__uget_list (local.get $this)) (call $BasicArrayListD__new_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -453,10 +453,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupLayerManagerListener__m_onEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local.set $l_eventObject (local.get $p_eventObject))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -465,7 +465,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (param $this i64) (param $p_layerManagerEvent i64) (result i64)
+(func $GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent (param $this i64) (param $p_layerManagerEvent i64) (result i64)
   (local $l_layerManagerEvent i64)
   (local $l_layerInterface i64)
   (local $l_groupInterfaceArray i64)
@@ -473,7 +473,7 @@
   (local $l_id i64)
   (local $l_groupList i64)
   (local $l_index i64)
-  (local $jfirst_N74131 i32)
+  (local $jfirst_N75341 i32)
   (local.set $l_layerManagerEvent (local.get $p_layerManagerEvent))
   (local.set $l_layerInterface (call $jm_getLayerInterface_0 (local.get $l_layerManagerEvent)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -491,15 +491,15 @@
   (local.set $l_id (i64.const 0))
   (local.set $l_groupList (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N74131 (i32.const 1))
+  (local.set $jfirst_N75341 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N74131))
+      (if (i32.eqz (local.get $jfirst_N75341))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N74131 (i32.const 0))
+      (local.set $jfirst_N75341 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -519,7 +519,7 @@
       )
       (if (call $jt (call $jb (i64.eq (local.get $l_groupList) (i64.const 0))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $GroupLayerManagerListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "id: "))) (local.get $l_id))) (local.get $this) (call $jr_str (jlit "onCreateLayerManagerEvent"))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $GroupLayerManagerListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "id: "))) (local.get $l_id))) (local.get $this) (call $jr_str (jlit "onCreateLayerManagerEvent"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -527,9 +527,9 @@
           )
         )
       )
-      (if (call $jt (call $jnot (call $jm_contains_1__hO (local.get $l_groupList) (local.get $l_layerInterface))))
+      (if (call $jt (call $jnot (call $jm_contains_1__hO__xAllBinaryLayer (local.get $l_groupList) (local.get $l_layerInterface))))
         (then
-          (drop (call $jm_add_1__hO (local.get $l_groupList) (local.get $l_layerInterface)))
+          (drop (call $jm_add_1__hO__xAllBinaryLayer (local.get $l_groupList) (local.get $l_layerInterface)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -548,7 +548,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (param $this i64) (param $p_layerManagerEvent i64) (result i64)
+(func $GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent (param $this i64) (param $p_layerManagerEvent i64) (result i64)
   (local $l_layerManagerEvent i64)
   (local $l_layerInterface i64)
   (local $l_groupInterfaceArray i64)
@@ -556,7 +556,7 @@
   (local $l_id i64)
   (local $l_groupList i64)
   (local $l_index i64)
-  (local $jfirst_N74796 i32)
+  (local $jfirst_N76006 i32)
   (local.set $l_layerManagerEvent (local.get $p_layerManagerEvent))
   (local.set $l_layerInterface (call $jm_getLayerInterface_0 (local.get $l_layerManagerEvent)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -574,15 +574,15 @@
   (local.set $l_id (i64.const 0))
   (local.set $l_groupList (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N74796 (i32.const 1))
+  (local.set $jfirst_N76006 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N74796))
+      (if (i32.eqz (local.get $jfirst_N76006))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N74796 (i32.const 0))
+      (local.set $jfirst_N76006 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -600,7 +600,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_remove_1__hO (local.get $l_groupList) (local.get $l_layerInterface)))
+      (drop (call $jm_remove_1__hO__xAllBinaryLayer (local.get $l_groupList) (local.get $l_layerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -622,7 +622,7 @@
   (local $l_TOTAL_LABEL i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N75334 i32)
+  (local $jfirst_N76544 i32)
   (local $l_groupList i64)
   (local.set $l_stringBuffer (call $StringMaker__new_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -650,15 +650,15 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (local.get $l_size) (i64.const 1))))
-  (local.set $jfirst_N75334 (i32.const 1))
+  (local.set $jfirst_N76544 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N75334))
+      (if (i32.eqz (local.get $jfirst_N76544))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75334 (i32.const 0))
+      (local.set $jfirst_N76544 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -712,7 +712,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $GroupLayerManagerListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "log"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GroupLayerManagerListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "log"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -70,7 +70,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $InputPersistance__m_loadAll_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_recordStore i64)
   (local $l_recordEnum i64)
@@ -91,18 +91,18 @@
   (local $l_value i64)
   (local $l_gameActionInputIdAsString i64)
   (local $l_e i64)
-  (local $jsave_N72849 i64)
+  (local $jsave_N72892 i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
   (local.set $l_recordStore (call $NullRecordStore__sget_NULL_RECORD_STORE))
   (block $b0
     (loop $c1
-      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hUZ (call $jm_getRecordId_1__hO (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
+      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hUZ__x0_boolean (call $jm_getRecordId_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_recordEnum (call $jm_enumerateRecords_3__hUUZ (local.get $l_recordStore) (call $NullRecordFilter__sget_NULL_RECORD_FILTER) (call $NullRecordComparator__sget_NULL_RECORD_COMPARATOR) (i64.const 1)))
+      (local.set $l_recordEnum (call $jm_enumerateRecords_3__hUUZ__x0_0_boolean (local.get $l_recordStore) (call $NullRecordFilter__sget_NULL_RECORD_FILTER) (call $NullRecordComparator__sget_NULL_RECORD_COMPARATOR) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -161,13 +161,13 @@
               (br $b2)
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $InputPersistance__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_LOADING_ID (call $InputPersistance__uget_persistanceStrings (local.get $this)))) (local.get $l_id))) (local.get $this) (call $jgetf_LOAD_ALL (call $InputPersistance__uget_persistanceStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $InputPersistance__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_LOADING_ID (call $InputPersistance__uget_persistanceStrings (local.get $this)))) (local.get $l_id))) (local.get $this) (call $jgetf_LOAD_ALL (call $InputPersistance__uget_persistanceStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
             )
           )
-          (local.set $l_recordAsBytes (call $jm_getRecord_2__hOI (call $InputPersistance__uget_tsUtil (local.get $this)) (local.get $l_recordStore) (local.get $l_id)))
+          (local.set $l_recordAsBytes (call $jm_getRecord_2__hOI__xRecordStore_int (call $InputPersistance__uget_tsUtil (local.get $this)) (local.get $l_recordStore) (local.get $l_id)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -269,7 +269,7 @@
                               (br $b4)
                             )
                           )
-                          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_LOAD_ALL (call $InputPersistance__uget_persistanceStrings (local.get $this)))))
+                          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_LOAD_ALL (call $InputPersistance__uget_persistanceStrings (local.get $this)))))
                           (if (i64.ne (global.get $jexc) (i64.const 0))
                             (then
                               (br $b4)
@@ -309,7 +309,7 @@
                               (br $b4)
                             )
                           )
-                          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_LOAD_ALL (call $InputPersistance__uget_persistanceStrings (local.get $this)))))
+                          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_LOAD_ALL (call $InputPersistance__uget_persistanceStrings (local.get $this)))))
                           (if (i64.ne (global.get $jexc) (i64.const 0))
                             (then
                               (br $b4)
@@ -321,7 +321,7 @@
                     (else
                     )
                   )
-                  (drop (call $jm_put_2__hOO (local.get $l_hashtable) (local.get $l_input) (local.get $l_gameActionInput)))
+                  (drop (call $jm_put_2__hOO__xInput_Input (local.get $l_hashtable) (local.get $l_input) (local.get $l_gameActionInput)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b4)
@@ -333,7 +333,7 @@
                   (br $b2)
                 )
               )
-              (drop (call $jm_add_1__hO (call $InputPersistance__uget_valueList (local.get $this)) (local.get $l_hashtable)))
+              (drop (call $jm_add_1__hO__xABHashtable (call $InputPersistance__uget_valueList (local.get $this)) (local.get $l_hashtable)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
@@ -369,11 +369,11 @@
       )
     )
   )
-  (local.set $jsave_N72849 (global.get $jexc))
+  (local.set $jsave_N72892 (global.get $jexc))
   (global.set $jexc (i64.const 0))
   (if (call $jt (call $jb (i64.ne (local.get $l_recordStore) (i64.const 0))))
     (then
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jgetf_CLOSING_RECORDSTORE (call $InputPersistance__uget_persistanceStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD_ALL (call $InputPersistance__uget_persistanceStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jgetf_CLOSING_RECORDSTORE (call $InputPersistance__uget_persistanceStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD_ALL (call $InputPersistance__uget_persistanceStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -389,7 +389,7 @@
   )
   (if (i64.eq (global.get $jexc) (i64.const 0))
     (then
-      (global.set $jexc (local.get $jsave_N72849))
+      (global.set $jexc (local.get $jsave_N72892))
     )
   )
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -400,7 +400,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputPersistance__m_save_2__pOO (param $this i64) (param $p_abeClientInformation i64) (param $p_hashtable i64) (result i64)
+(func $InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable (param $this i64) (param $p_abeClientInformation i64) (param $p_hashtable i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_hashtable i64)
   (local $l_recordStore i64)
@@ -416,13 +416,13 @@
   (local $l_inputObjectArray i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N76155 i32)
+  (local $jfirst_N76198 i32)
   (local $l_index2 i64)
-  (local $jfirst_N76292 i32)
+  (local $jfirst_N76335 i32)
   (local $l_gameActionInputIdAsString i64)
   (local $l_inputIdAsString i64)
   (local $l_e i64)
-  (local $jsave_N75367 i64)
+  (local $jsave_N75410 i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
   (local.set $l_hashtable (local.get $p_hashtable))
   (local.set $l_recordStore (call $NullRecordStore__sget_NULL_RECORD_STORE))
@@ -434,13 +434,13 @@
           (br $b0)
         )
       )
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_SAVING (call $InputPersistance__uget_persistanceStrings (local.get $this)))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_hashtable)))) (local.get $this) (call $jgetf_SAVE (call $InputPersistance__uget_commonStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jgetf_SAVING (call $InputPersistance__uget_persistanceStrings (local.get $this)))) (call $jm_toString_1__hO__xABHashtable (call $StringUtil__s_getInstance_0) (local.get $l_hashtable)))) (local.get $this) (call $jgetf_SAVE (call $InputPersistance__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hUZ (call $jm_getRecordId_1__hO (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
+      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hUZ__x0_boolean (call $jm_getRecordId_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -474,7 +474,7 @@
           (br $b0)
         )
       )
-      (local.set $l_inputObjectArray (call $jm_getKeysAsArray_1__hO (call $InputPersistance__uget_hashtableUtil (local.get $this)) (local.get $l_hashtable)))
+      (local.set $l_inputObjectArray (call $jm_getKeysAsArray_1__hO__xABHashtable (call $InputPersistance__uget_hashtableUtil (local.get $this)) (local.get $l_hashtable)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -482,15 +482,15 @@
       )
       (local.set $l_size (call $jr_alen (local.get $l_inputObjectArray)))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N76155 (i32.const 1))
+      (local.set $jfirst_N76198 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N76155))
+          (if (i32.eqz (local.get $jfirst_N76198))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N76155 (i32.const 0))
+          (local.set $jfirst_N76198 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -502,22 +502,22 @@
               (br $b2)
             )
           )
-          (local.set $l_list (call $jm_get_1__hO (local.get $l_hashtable) (call $jr_aget (local.get $l_inputObjectArray) (local.get $l_index))))
+          (local.set $l_list (call $jm_get_1__hO__xAny (local.get $l_hashtable) (call $jr_aget (local.get $l_inputObjectArray) (local.get $l_index))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
             )
           )
           (local.set $l_index2 (i64.const 0))
-          (local.set $jfirst_N76292 (i32.const 1))
+          (local.set $jfirst_N76335 (i32.const 1))
           (block $b4
             (loop $c5
-              (if (i32.eqz (local.get $jfirst_N76292))
+              (if (i32.eqz (local.get $jfirst_N76335))
                 (then
                   (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
                 )
               )
-              (local.set $jfirst_N76292 (i32.const 0))
+              (local.set $jfirst_N76335 (i32.const 0))
               (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (call $jm_size_0 (local.get $l_list))))))
                 (then
                   (br $b4)
@@ -577,7 +577,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addRecord_3__hAII (local.get $l_recordStore) (local.get $l_savedGameBytes) (i64.const 0) (call $jr_alen (local.get $l_savedGameBytes))))
+      (drop (call $jm_addRecord_3__hAII__xbyteA_int_int (local.get $l_recordStore) (local.get $l_savedGameBytes) (i64.const 0) (call $jr_alen (local.get $l_savedGameBytes))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -597,11 +597,11 @@
       )
     )
   )
-  (local.set $jsave_N75367 (global.get $jexc))
+  (local.set $jsave_N75410 (global.get $jexc))
   (global.set $jexc (i64.const 0))
   (if (call $jt (call $jb (i64.ne (local.get $l_recordStore) (i64.const 0))))
     (then
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jgetf_CLOSING_RECORDSTORE (call $InputPersistance__uget_persistanceStrings (local.get $this))) (local.get $this) (call $jgetf_SAVE (call $InputPersistance__uget_commonStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jgetf_CLOSING_RECORDSTORE (call $InputPersistance__uget_persistanceStrings (local.get $this))) (local.get $this) (call $jgetf_SAVE (call $InputPersistance__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -617,7 +617,7 @@
   )
   (if (i64.eq (global.get $jexc) (i64.const 0))
     (then
-      (global.set $jexc (local.get $jsave_N75367))
+      (global.set $jexc (local.get $jsave_N75410))
     )
   )
   (if (i64.ne (global.get $jexc) (i64.const 0))

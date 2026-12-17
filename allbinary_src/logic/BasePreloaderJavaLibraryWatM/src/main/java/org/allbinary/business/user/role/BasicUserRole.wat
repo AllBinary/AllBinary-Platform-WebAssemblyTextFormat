@@ -123,7 +123,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicUserRole__m_equals_1__pO (param $this i64) (param $p_basicUserRole i64) (result i64)
+(func $BasicUserRole__m_equals_1__pO__xBasicUserRole (param $this i64) (param $p_basicUserRole i64) (result i64)
   (local $l_basicUserRole i64)
   (local.set $l_basicUserRole (local.get $p_basicUserRole))
   (if (call $jt (call $jb (i64.eq (call $jm_getRoleId_0 (local.get $this)) (call $jm_getRoleId_0 (local.get $l_basicUserRole)))))

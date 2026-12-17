@@ -113,10 +113,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $GameKeyEvent__m_init_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+(func $GameKeyEvent__m_init_1__pO__xAny (param $this i64) (param $p_anyType i64) (result i64)
   (local $l_anyType i64)
   (local.set $l_anyType (local.get $p_anyType))
-  (drop (call $jm_setSource_1__hO (local.get $this) (local.get $l_anyType)))
+  (drop (call $jm_setSource_1__hO__xAny (local.get $this) (local.get $l_anyType)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

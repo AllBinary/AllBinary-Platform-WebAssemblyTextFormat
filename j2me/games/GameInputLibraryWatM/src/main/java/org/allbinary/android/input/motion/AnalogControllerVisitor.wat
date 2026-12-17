@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AnalogControllerVisitor__m_process_2__pOO (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_analogLocationInputProcessor i64) (result i64)
+(func $AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_analogLocationInputProcessor i64) (result i64)
   (local $l_allbinaryLayerManager i64)
   (local $l_analogLocationInputProcessor i64)
   (local.set $l_allbinaryLayerManager (local.get $p_allbinaryLayerManager))

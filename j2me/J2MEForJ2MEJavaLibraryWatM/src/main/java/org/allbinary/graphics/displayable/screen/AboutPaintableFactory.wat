@@ -74,7 +74,7 @@
     )
   )
   (local.set $l_DEVELOPERS (call $jr_arrayWrap (array.new_fixed $I64Arr 2 (call $jr_str (jlit "Developed By:")) (call $jr_str (jlit "Travis Berthelot")))))
-  (drop (call $AboutPaintableFactory__uset_paintableArray (local.get $this) (call $jm_getPaintableArrayInstance_0 (call $AboutPaintable__s_getInstance_2__hAA (local.get $l_INFO) (local.get $l_DEVELOPERS)))))
+  (drop (call $AboutPaintableFactory__uset_paintableArray (local.get $this) (call $jm_getPaintableArrayInstance_0 (call $AboutPaintable__s_getInstance_2__hAA__xStringA_StringA (local.get $l_INFO) (local.get $l_DEVELOPERS)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

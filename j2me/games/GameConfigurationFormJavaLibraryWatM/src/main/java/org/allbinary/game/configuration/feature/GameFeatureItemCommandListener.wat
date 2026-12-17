@@ -65,7 +65,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $GameFeatureItemCommandListener__m_commandAction_2__pOO (param $this i64) (param $p_command i64) (param $p_item i64) (result i64)
+(func $GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem (param $this i64) (param $p_command i64) (param $p_item i64) (result i64)
   (local $l_command i64)
   (local $l_item i64)
   (local $l_itemLabel i64)
@@ -81,7 +81,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $GameFeatureItemCommandListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ITEM_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_itemLabel))) (local.get $this) (call $jgetf_COMMAND_ACTION (call $MidletStrings__s_getInstance_0))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameFeatureItemCommandListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ITEM_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_itemLabel))) (local.get $this) (call $jgetf_COMMAND_ACTION (call $MidletStrings__s_getInstance_0))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -89,7 +89,7 @@
       )
       (if (call $jt (call $jb (call $jisa (call $jclass (local.get $l_item)) (global.get $jcid_GameConfigurationGauge))))
         (then
-          (drop (call $jm_change_2__hOO (call $GameConfigurationUtil__s_getInstance_0) (call $GameFeatureItemCommandListener__uget_gameOptionsForm (local.get $this)) (local.get $l_item)))
+          (drop (call $jm_change_2__hOO__x0_GameConfigurationGauge (call $GameConfigurationUtil__s_getInstance_0) (call $GameFeatureItemCommandListener__uget_gameOptionsForm (local.get $this)) (local.get $l_item)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -109,7 +109,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $GameFeatureItemCommandListener__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_COMMAND_ACTION (call $MidletStrings__s_getInstance_0)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GameFeatureItemCommandListener__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_COMMAND_ACTION (call $MidletStrings__s_getInstance_0)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

@@ -73,10 +73,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PostGameCommandFactory__m_addCommands_1__pO (param $this i64) (param $p_canvas i64) (result i64)
+(func $PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas (param $this i64) (param $p_canvas i64) (result i64)
   (local $l_canvas i64)
   (local.set $l_canvas (local.get $p_canvas))
-  (drop (call $jm_addCommands_1__hO (call $MultiPlayerGameFeatureFactory__s_getInstance_0) (local.get $l_canvas)))
+  (drop (call $jm_addCommands_1__hO__xMyCanvas (call $MultiPlayerGameFeatureFactory__s_getInstance_0) (local.get $l_canvas)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

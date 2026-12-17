@@ -189,14 +189,14 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CurrentDisplayableFactory__m_setMyCanvas_1__pO (param $this i64) (param $p_displayable i64) (result i64)
+(func $CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas (param $this i64) (param $p_displayable i64) (result i64)
   (local $l_displayable i64)
   (local.set $l_displayable (local.get $p_displayable))
   (if (call $jt (call $jb (call $jisa (call $jclass (call $CurrentDisplayableFactory__uget_displayable (local.get $this))) (global.get $jcid_MyCanvas))))
     (then
-      (if (call $jt (call $jm_hasChild_1__hO (local.get $l_displayable) (call $CurrentDisplayableFactory__uget_displayable (local.get $this))))
+      (if (call $jt (call $jm_hasChild_1__hO__xMyCanvas (local.get $l_displayable) (call $CurrentDisplayableFactory__uget_displayable (local.get $this))))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Child Displayable is already set for: "))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (local.get $l_displayable)))) (local.get $this) (call $CurrentDisplayableFactory__uget_SET_DISPLAYABLE (local.get $this))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Child Displayable is already set for: "))) (call $jm_toString_1__hO__xMyCanvas (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (local.get $l_displayable)))) (local.get $this) (call $CurrentDisplayableFactory__uget_SET_DISPLAYABLE (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -207,7 +207,7 @@
       )
     )
   )
-  (drop (call $jm_setDisplayable_1__hO (local.get $this) (local.get $l_displayable)))
+  (drop (call $jm_setDisplayable_1__hO__xMyCanvas (local.get $this) (local.get $l_displayable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -216,11 +216,11 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CurrentDisplayableFactory__m_setDisplayable_1__pO (param $this i64) (param $p_displayable i64) (result i64)
+(func $CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable (param $this i64) (param $p_displayable i64) (result i64)
   (local $l_displayable i64)
   (local.set $l_displayable (local.get $p_displayable))
   (drop (call $CurrentDisplayableFactory__uset_displayable (local.get $this) (local.get $l_displayable)))
-  (drop (call $jm_setOpenGlReadydisplayable_1__hO (local.get $this) (local.get $l_displayable)))
+  (drop (call $jm_setOpenGlReadydisplayable_1__hO__xDisplayable (local.get $this) (local.get $l_displayable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -229,7 +229,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO (param $this i64) (param $p_openGlReadydisplayable i64) (result i64)
+(func $CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable (param $this i64) (param $p_openGlReadydisplayable i64) (result i64)
   (local $l_openGlReadydisplayable i64)
   (local.set $l_openGlReadydisplayable (local.get $p_openGlReadydisplayable))
   (drop (call $CurrentDisplayableFactory__uset_openGlReadydisplayable (local.get $this) (local.get $l_openGlReadydisplayable)))
@@ -247,10 +247,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CurrentDisplayableFactory__m_setRunnable_1__pO (param $this i64) (param $p_runnable i64) (result i64)
+(func $CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable (param $this i64) (param $p_runnable i64) (result i64)
   (local $l_runnable i64)
   (local.set $l_runnable (local.get $p_runnable))
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (local.get $l_runnable)))) (local.get $this) (call $CurrentDisplayableFactory__uget_SET_RUNNABLE (local.get $this))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hO__xGameRunnable (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (local.get $l_runnable)))) (local.get $this) (call $CurrentDisplayableFactory__uget_SET_RUNNABLE (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -267,7 +267,7 @@
       )
     )
     (else
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE (local.get $this))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (local.get $l_runnable)))) (local.get $this) (call $CurrentDisplayableFactory__uget_SET_RUNNABLE (local.get $this))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE (local.get $this))) (call $jm_toString_1__hO__xGameRunnable (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (local.get $l_runnable)))) (local.get $this) (call $CurrentDisplayableFactory__uget_SET_RUNNABLE (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -279,7 +279,7 @@
   (i64.const 0)
 )
 (func $CurrentDisplayableFactory__m_clearRunnable_0 (param $this i64) (result i64)
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hU (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $NullRunnable__s_getInstance_0)))) (local.get $this) (call $CurrentDisplayableFactory__uget_CLEAR_RUNNABLE (local.get $this))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hU (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $NullRunnable__s_getInstance_0)))) (local.get $this) (call $CurrentDisplayableFactory__uget_CLEAR_RUNNABLE (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -324,7 +324,7 @@
   )
   (if (call $jt (call $jb (if (result i32) (call $jt (call $SWTUtil__sget_isSWT)) (then (call $jt (call $jnot (call $jm_isDefault_1__hU (local.get $l_features) (call $jgetf_OPENGL (call $OpenGLFeatureFactory__s_getInstance_0)))))) (else (i32.const 0)))))
     (then
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hU (call $jm_append_1__hS (call $jm_append_1__hU (local.get $l_stringMaker) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $SWTUtil__sget_SWT)) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hU (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $NullRunnable__s_getInstance_0)))) (local.get $this) (call $jgetf_UPDATE (call $CurrentDisplayableFactory__uget_commonStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hU (call $jm_append_1__hS (call $jm_append_1__hU (local.get $l_stringMaker) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $SWTUtil__sget_SWT)) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hU (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $NullRunnable__s_getInstance_0)))) (local.get $this) (call $jgetf_UPDATE (call $CurrentDisplayableFactory__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -340,7 +340,7 @@
     (else
       (if (call $jt (call $J2MEUtil__s_isHTML_0))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hU (call $jm_append_1__hS (call $jm_append_1__hU (local.get $l_stringMaker) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $jgetf_HTML (call $GraphicsStrings__s_getInstance_0))) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $CurrentDisplayableFactory__uget_runnable (local.get $this))))) (local.get $this) (call $jgetf_UPDATE (call $CurrentDisplayableFactory__uget_commonStrings (local.get $this)))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hU (call $jm_append_1__hS (call $jm_append_1__hU (local.get $l_stringMaker) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $jgetf_HTML (call $GraphicsStrings__s_getInstance_0))) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $CurrentDisplayableFactory__uget_runnable (local.get $this))))) (local.get $this) (call $jgetf_UPDATE (call $CurrentDisplayableFactory__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -356,7 +356,7 @@
         (else
           (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (call $jisa (call $jclass (call $CurrentDisplayableFactory__uget_openGlReadydisplayable (local.get $this))) (global.get $jcid_DemoCanvas)))) (then (i32.const 1)) (else (call $jt (call $jb (call $jisa (call $jclass (call $CurrentDisplayableFactory__uget_openGlReadydisplayable (local.get $this))) (global.get $jcid_AllBinaryGameCanvas)))))))) (then (i32.const 1)) (else (call $jt (call $jm_isDefault_1__hU (local.get $l_features) (call $jgetf_OPENGL (call $OpenGLFeatureFactory__s_getInstance_0))))))))
             (then
-              (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hU (call $jm_append_1__hS (call $jm_append_1__hU (local.get $l_stringMaker) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $jm_toString_0 (call $jgetf_OPENGL (call $OpenGLFeatureFactory__s_getInstance_0)))) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $CurrentDisplayableFactory__uget_runnable (local.get $this))))) (local.get $this) (call $jgetf_UPDATE (call $CurrentDisplayableFactory__uget_commonStrings (local.get $this)))))
+              (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hU (call $jm_append_1__hS (call $jm_append_1__hU (local.get $l_stringMaker) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $jm_toString_0 (call $jgetf_OPENGL (call $OpenGLFeatureFactory__s_getInstance_0)))) (call $jgetf_SPACE (local.get $l_commonSeps))) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $CurrentDisplayableFactory__uget_runnable (local.get $this))))) (local.get $this) (call $jgetf_UPDATE (call $CurrentDisplayableFactory__uget_commonStrings (local.get $this)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -370,7 +370,7 @@
               )
             )
             (else
-              (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hU (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $NullRunnable__s_getInstance_0)))) (local.get $this) (call $jgetf_UPDATE (call $CurrentDisplayableFactory__uget_commonStrings (local.get $this)))))
+              (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hU (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $NullRunnable__s_getInstance_0)))) (local.get $this) (call $jgetf_UPDATE (call $CurrentDisplayableFactory__uget_commonStrings (local.get $this)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -401,10 +401,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CurrentDisplayableFactory__m_setUsedRunnable_1__pO (param $this i64) (param $p_usedRunnable i64) (result i64)
+(func $CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable (param $this i64) (param $p_usedRunnable i64) (result i64)
   (local $l_usedRunnable i64)
   (local.set $l_usedRunnable (local.get $p_usedRunnable))
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $CurrentDisplayableFactory__uget_runnable (local.get $this)))) (call $jgetf_COLON_SEP (call $CommonSeps__s_getInstance_0))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (local.get $l_usedRunnable)))) (local.get $this) (call $CurrentDisplayableFactory__uget_SET_USED_RUNNABLE (local.get $this))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $CurrentDisplayableFactory__uget_RUNNABLE (local.get $this))) (call $jm_toString_1__hO (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (call $CurrentDisplayableFactory__uget_runnable (local.get $this)))) (call $jgetf_COLON_SEP (call $CommonSeps__s_getInstance_0))) (call $jm_toString_1__hO__xGameRunnable (call $CurrentDisplayableFactory__uget_stringUtil (local.get $this)) (local.get $l_usedRunnable)))) (local.get $this) (call $CurrentDisplayableFactory__uget_SET_USED_RUNNABLE (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

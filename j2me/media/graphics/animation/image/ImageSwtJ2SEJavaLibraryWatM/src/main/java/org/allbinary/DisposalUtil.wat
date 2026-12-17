@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DisposalUtil__m_disposeImage_1__pO (param $this i64) (param $p_image i64) (result i64)
+(func $DisposalUtil__m_disposeImage_1__pO__xImage (param $this i64) (param $p_image i64) (result i64)
   (local $l_image i64)
   (local $l_mutableImage i64)
   (local.set $l_image (local.get $p_image))
@@ -92,7 +92,7 @@
   (if (call $jt (call $jm_isMutable_0 (local.get $l_image)))
     (then
       (local.set $l_mutableImage (local.get $l_image))
-      (drop (call $jm_disposeResource_1__hO (local.get $this) (call $jm_getImage_0 (local.get $l_mutableImage))))
+      (drop (call $jm_disposeResource_1__hO__xResource (local.get $this) (call $jm_getImage_0 (local.get $l_mutableImage))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -105,7 +105,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DisposalUtil__m_disposeResource_1__pO (param $this i64) (param $p_resource i64) (result i64)
+(func $DisposalUtil__m_disposeResource_1__pO__xResource (param $this i64) (param $p_resource i64) (result i64)
   (local $l_resource i64)
   (local.set $l_resource (local.get $p_resource))
   (if (call $jt (call $jnot (call $jm_isDisposed_0 (local.get $l_resource))))

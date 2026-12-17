@@ -75,7 +75,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_add_2__hIO (local.get $l_inputFactory) (call $jm_getId_0 (local.get $this)) (local.get $this)))
+  (drop (call $jm_add_2__hIO__xint_0 (local.get $l_inputFactory) (call $jm_getId_0 (local.get $this)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -97,7 +97,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $TouchButtonInput__m_update_1__pO (param $this i64) (param $p_inputToGameKeyMapping i64) (result i64)
+(func $TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping (param $this i64) (param $p_inputToGameKeyMapping i64) (result i64)
   (local $l_inputToGameKeyMapping i64)
   (local $l_gameKey i64)
   (local $l_e i64)
@@ -111,7 +111,7 @@
           (br $b0)
         )
       )
-      (drop (call $TouchButtonInput__uset_gameKeyEvent (local.get $this) (call $jm_getInstanceForInput_2__hOO (call $TouchButtonInput__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey))))
+      (drop (call $TouchButtonInput__uset_gameKeyEvent (local.get $this) (call $jm_getInstanceForInput_2__hOO__x0_GameKey (call $TouchButtonInput__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -129,7 +129,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $TouchButtonInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_UPDATE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $TouchButtonInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_UPDATE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

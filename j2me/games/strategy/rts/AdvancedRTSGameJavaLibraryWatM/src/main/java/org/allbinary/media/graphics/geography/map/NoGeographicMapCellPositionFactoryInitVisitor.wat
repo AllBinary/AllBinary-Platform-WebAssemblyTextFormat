@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO (param $this i64) (param $p_tiledLayer i64) (param $p_cellPosition i64) (result i64)
+(func $NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition (param $this i64) (param $p_tiledLayer i64) (param $p_cellPosition i64) (result i64)
   (local $l_tiledLayer i64)
   (local $l_cellPosition i64)
   (local.set $l_tiledLayer (local.get $p_tiledLayer))

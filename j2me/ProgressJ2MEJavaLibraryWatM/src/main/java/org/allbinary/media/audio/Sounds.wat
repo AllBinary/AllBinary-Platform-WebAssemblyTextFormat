@@ -86,9 +86,9 @@
   (local $l_indexString i64)
   (local $l_stringBuffer i64)
   (local $l_i i64)
-  (local $jfirst_N82500 i32)
+  (local $jfirst_N82586 i32)
   (local $l_soundInterface i64)
-  (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_START (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $Sounds__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_START (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $Sounds__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -133,15 +133,15 @@
     )
   )
   (local.set $l_i (i64.const 0))
-  (local.set $jfirst_N82500 (i32.const 1))
+  (local.set $jfirst_N82586 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N82500))
+      (if (i32.eqz (local.get $jfirst_N82586))
         (then
           (local.set $l_i (call $ji (i64.add (local.get $l_i) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N82500 (i32.const 0))
+      (local.set $jfirst_N82586 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_i) (call $jr_alen (local.get $l_soundInterfaceArray))))))
         (then
           (br $b0)
@@ -197,7 +197,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (call $Sounds__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $Sounds__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (call $Sounds__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -229,7 +229,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_END (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $Sounds__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_END (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $Sounds__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -243,8 +243,8 @@
   (local $l_progressCanvas i64)
   (local $l_player i64)
   (local $l_index i64)
-  (local $jfirst_N83457 i32)
-  (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_START (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_STOP_ALL (call $Sounds__uget_soundStrings (local.get $this)))))
+  (local $jfirst_N83543 i32)
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_START (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_STOP_ALL (call $Sounds__uget_soundStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -264,15 +264,15 @@
   )
   (local.set $l_player (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N83457 (i32.const 1))
+  (local.set $jfirst_N83543 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N83457))
+      (if (i32.eqz (local.get $jfirst_N83543))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N83457 (i32.const 0))
+      (local.set $jfirst_N83543 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_soundInterfaceArray))))))
         (then
           (br $b0)
@@ -318,8 +318,8 @@
   (local $l_progressCanvas i64)
   (local $l_player i64)
   (local $l_index i64)
-  (local $jfirst_N83962 i32)
-  (drop (call $jm_putF_3__hSOS (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_START (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE_ALL (call $Sounds__uget_soundStrings (local.get $this)))))
+  (local $jfirst_N84048 i32)
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $Sounds__uget_logUtil (local.get $this)) (call $jgetf_START (call $Sounds__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE_ALL (call $Sounds__uget_soundStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -339,15 +339,15 @@
   )
   (local.set $l_player (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N83962 (i32.const 1))
+  (local.set $jfirst_N84048 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N83962))
+      (if (i32.eqz (local.get $jfirst_N84048))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N83962 (i32.const 0))
+      (local.set $jfirst_N84048 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_soundInterfaceArray))))))
         (then
           (br $b0)

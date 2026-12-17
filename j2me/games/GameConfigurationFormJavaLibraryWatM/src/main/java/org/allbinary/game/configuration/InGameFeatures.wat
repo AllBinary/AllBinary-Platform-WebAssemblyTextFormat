@@ -71,7 +71,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_exclusiveOrientationSensorVector (call $jm_get_1__hO (call $jm_get_0 (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (call $jgetf_ORIENTATION_SENSOR_INPUT (local.get $l_orientationData))))
+  (local.set $l_exclusiveOrientationSensorVector (call $jm_get_1__hO__xAny (call $jm_get_0 (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (call $jgetf_ORIENTATION_SENSOR_INPUT (local.get $l_orientationData))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -85,7 +85,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_exclusiveOrientationSensorVector) (i64.const 0))))
     (then
-      (local.set $l_inGameExclusiveOrientationSensorVectorCanBeNull (call $jm_get_1__hO (call $jm_get_0 (local.get $l_inGameFeatureChoiceGroups)) (call $jgetf_ORIENTATION_SENSOR_INPUT (local.get $l_orientationData))))
+      (local.set $l_inGameExclusiveOrientationSensorVectorCanBeNull (call $jm_get_1__hO__xAny (call $jm_get_0 (local.get $l_inGameFeatureChoiceGroups)) (call $jgetf_ORIENTATION_SENSOR_INPUT (local.get $l_orientationData))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -154,7 +154,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_add_2__hSO (local.get $l_inGameFeatureChoiceGroups) (local.get $l_LABEL) (local.get $l_exclusiveScreenButtonsVector)))
+      (drop (call $jm_add_2__hSO__xString_BasicArrayList (local.get $l_inGameFeatureChoiceGroups) (local.get $l_LABEL) (local.get $l_exclusiveScreenButtonsVector)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -192,7 +192,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_add_2__hSO (call $InGameFeatureChoiceGroups__s_getExclusiveInstance_0) (call $jgetf_ORIENTATION_SENSOR_INPUT (local.get $l_orientationData)) (local.get $l_inGameExclusiveOrientationSensorVector)))
+  (drop (call $jm_add_2__hSO__xString_BasicArrayList (call $InGameFeatureChoiceGroups__s_getExclusiveInstance_0) (call $jgetf_ORIENTATION_SENSOR_INPUT (local.get $l_orientationData)) (local.get $l_inGameExclusiveOrientationSensorVector)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -222,7 +222,7 @@
       (return (i64.const 1))
     )
   )
-  (local.set $l_exclusiveOrientationSensorVector (call $jm_get_1__hO (call $jm_get_0 (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (call $jgetf_ORIENTATION_SENSOR_INPUT (call $OrientationData__s_getInstance_0))))
+  (local.set $l_exclusiveOrientationSensorVector (call $jm_get_1__hO__xAny (call $jm_get_0 (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (call $jgetf_ORIENTATION_SENSOR_INPUT (call $OrientationData__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

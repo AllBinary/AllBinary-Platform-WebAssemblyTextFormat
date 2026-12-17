@@ -102,7 +102,7 @@
       (return (i64.const 0))
     )
   )
-  (return (call $MultipleScrollSelectionHorizontalForm__s_createForm_7__hSAOUIUU (local.get $l_formLabel) (local.get $l_items) (local.get $l_menuRectangle) (call $jgetf_HORIZONTAL_FORM (call $FormTypeFactory__s_getInstance_0)) (i64.const 0) (call $jgetf_BLACK (local.get $l_basicColorFactory)) (call $jgetf_WHITE (local.get $l_basicColorFactory))))
+  (return (call $MultipleScrollSelectionHorizontalForm__s_createForm_7__hSAOUIUU__xString_ABCustomItemA_Rectangle_0_int_0_0 (local.get $l_formLabel) (local.get $l_items) (local.get $l_menuRectangle) (call $jgetf_HORIZONTAL_FORM (call $FormTypeFactory__s_getInstance_0)) (i64.const 0) (call $jgetf_BLACK (local.get $l_basicColorFactory)) (call $jgetf_WHITE (local.get $l_basicColorFactory))))
   (return (i64.const 0))
   (i64.const 0)
 )

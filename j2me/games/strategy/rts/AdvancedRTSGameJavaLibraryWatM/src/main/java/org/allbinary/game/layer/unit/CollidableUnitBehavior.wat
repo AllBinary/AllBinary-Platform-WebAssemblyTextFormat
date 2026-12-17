@@ -70,13 +70,13 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CollidableUnitBehavior__m_collideNone_2__pOO (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
+(func $CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
   (local $l_ownerLayer i64)
   (local $l_collidableInterfaceCompositeInterface i64)
   (local $l_rtsLayer i64)
   (local.set $l_ownerLayer (local.get $p_ownerLayer))
   (local.set $l_collidableInterfaceCompositeInterface (local.get $p_collidableInterfaceCompositeInterface))
-  (drop (call $jm_chase_2__hOO (local.get $this) (local.get $l_ownerLayer) (local.get $l_collidableInterfaceCompositeInterface)))
+  (drop (call $jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (local.get $this) (local.get $l_ownerLayer) (local.get $l_collidableInterfaceCompositeInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -85,7 +85,7 @@
   (local.set $l_rtsLayer (local.get $l_collidableInterfaceCompositeInterface))
   (if (call $jt (call $jb (i64.eq (call $jm_getType_0 (local.get $l_rtsLayer)) (call $UnitLayer__s_getStaticType_0))))
     (then
-      (drop (call $jm_collideUnit_2__hOO (local.get $this) (local.get $l_ownerLayer) (local.get $l_rtsLayer)))
+      (drop (call $jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer (local.get $this) (local.get $l_ownerLayer) (local.get $l_rtsLayer)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -96,7 +96,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CollidableUnitBehavior__m_steer_2__pOO (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
+(func $CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
   (local $l_ownerLayer i64)
   (local $l_collidableInterfaceCompositeInterface i64)
   (local $l_ownerUnitLayer i64)
@@ -133,7 +133,7 @@
     (else
       (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ge_s (local.get $l_angle) (i64.const 90)))) (then (i32.const 1)) (else (call $jt (call $jb (i64.le_s (local.get $l_angle) (i64.const 270))))))))
         (then
-          (drop (call $jm_add_1__hU (call $jm_getGameKeyEventList_0 (local.get $l_ownerUnitLayer)) (call $jm_getInstanceForKey_2__hOU (call $GameKeyEventFactory__s_getInstance_0) (local.get $l_ownerUnitLayer) (call $Canvas__sget_RIGHT))))
+          (drop (call $jm_add_1__hU (call $jm_getGameKeyEventList_0 (local.get $l_ownerUnitLayer)) (call $jm_getInstanceForKey_2__hOU__xUnitLayer_0 (call $GameKeyEventFactory__s_getInstance_0) (local.get $l_ownerUnitLayer) (call $Canvas__sget_RIGHT))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -153,7 +153,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CollidableUnitBehavior__m_chase_2__pOO (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
+(func $CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (param $this i64) (param $p_ownerLayer i64) (param $p_collidableInterfaceCompositeInterface i64) (result i64)
   (local $l_ownerLayer i64)
   (local $l_collidableInterfaceCompositeInterface i64)
   (local $l_rtsLayer i64)
@@ -164,9 +164,9 @@
   (local.set $l_rtsLayer (local.get $l_collidableInterfaceCompositeInterface))
   (if (call $jt (call $jb (i64.eq (call $jm_getType_0 (local.get $l_rtsLayer)) (call $UnitLayer__s_getStaticType_0))))
     (then
-      (if (call $jt (call $jnot (call $jm_contains_1__hO (call $jm_getList_0 (call $CollidableUnitBehavior__uget_simpleSteeringVisitor (local.get $this))) (local.get $l_collidableInterfaceCompositeInterface))))
+      (if (call $jt (call $jnot (call $jm_contains_1__hO__xCollidableCompositeLayer (call $jm_getList_0 (call $CollidableUnitBehavior__uget_simpleSteeringVisitor (local.get $this))) (local.get $l_collidableInterfaceCompositeInterface))))
         (then
-          (drop (call $jm_add_1__hO (call $jm_getList_0 (call $CollidableUnitBehavior__uget_simpleSteeringVisitor (local.get $this))) (local.get $l_collidableInterfaceCompositeInterface)))
+          (drop (call $jm_add_1__hO__xCollidableCompositeLayer (call $jm_getList_0 (call $CollidableUnitBehavior__uget_simpleSteeringVisitor (local.get $this))) (local.get $l_collidableInterfaceCompositeInterface)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -196,7 +196,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CollidableUnitBehavior__m_collideUnit_2__pOO (param $this i64) (param $p_ownerLayer i64) (param $p_unitLayer i64) (result i64)
+(func $CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer (param $this i64) (param $p_ownerLayer i64) (param $p_unitLayer i64) (result i64)
   (local $l_ownerLayer i64)
   (local $l_unitLayer i64)
   (local $l_ownerUnitLayer i64)
@@ -253,13 +253,13 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_getAllDXY_5__hOOIIO (call $CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (local.get $this)) (local.get $l_basicGeographicMap) (local.get $l_ownerLayer) (call $ji (i64.sub (i64.const 0) (local.get $l_diff))) (i64.const 0) (local.get $l_partialPositionList)))
+      (drop (call $jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList (call $CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (local.get $this)) (local.get $l_basicGeographicMap) (local.get $l_ownerLayer) (call $ji (i64.sub (i64.const 0) (local.get $l_diff))) (i64.const 0) (local.get $l_partialPositionList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (if (call $jt (call $jnot (call $jm_anyCellPositionWithDrop_1__hO (local.get $l_dropCellPositionHistory) (local.get $l_partialPositionList))))
+      (if (call $jt (call $jnot (call $jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (local.get $l_dropCellPositionHistory) (local.get $l_partialPositionList))))
         (then
           (local.set $l_x (call $ji (i64.sub (call $jm_getXP_0 (local.get $l_unitLayer)) (local.get $l_diff))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -273,13 +273,13 @@
               (return (i64.const 0))
             )
           )
-          (local.set $l_x (call $jm_keepOnMapX_3__hOII (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_x) (call $jm_getWidth_0 (local.get $l_ownerLayer))))
+          (local.set $l_x (call $jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_x) (call $jm_getWidth_0 (local.get $l_ownerLayer))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (local.set $l_y (call $jm_keepOnMapY_3__hOII (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_y) (call $jm_getHeight_0 (local.get $l_ownerLayer))))
+          (local.set $l_y (call $jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_y) (call $jm_getHeight_0 (local.get $l_ownerLayer))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -293,13 +293,13 @@
           )
         )
       )
-      (drop (call $jm_getAllDXY_5__hOOIIO (call $CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (local.get $this)) (local.get $l_basicGeographicMap) (local.get $l_unitLayer) (local.get $l_diff) (i64.const 0) (local.get $l_partialPositionList)))
+      (drop (call $jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList (call $CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (local.get $this)) (local.get $l_basicGeographicMap) (local.get $l_unitLayer) (local.get $l_diff) (i64.const 0) (local.get $l_partialPositionList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (if (call $jt (call $jnot (call $jm_anyCellPositionWithDrop_1__hO (local.get $l_dropCellPositionHistory) (local.get $l_partialPositionList))))
+      (if (call $jt (call $jnot (call $jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (local.get $l_dropCellPositionHistory) (local.get $l_partialPositionList))))
         (then
           (local.set $l_x (call $ji (i64.add (call $jm_getXP_0 (local.get $l_unitLayer)) (local.get $l_diff))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -313,13 +313,13 @@
               (return (i64.const 0))
             )
           )
-          (local.set $l_x (call $jm_keepOnMapX_3__hOII (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_x) (call $jm_getWidth_0 (local.get $l_unitLayer))))
+          (local.set $l_x (call $jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_x) (call $jm_getWidth_0 (local.get $l_unitLayer))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (local.set $l_y (call $jm_keepOnMapY_3__hOII (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_y) (call $jm_getHeight_0 (local.get $l_unitLayer))))
+          (local.set $l_y (call $jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_y) (call $jm_getHeight_0 (local.get $l_unitLayer))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -343,13 +343,13 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_getAllDXY_5__hOOIIO (call $CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (local.get $this)) (local.get $l_basicGeographicMap) (local.get $l_ownerLayer) (i64.const 0) (call $ji (i64.sub (i64.const 0) (local.get $l_diff))) (local.get $l_partialPositionList)))
+      (drop (call $jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList (call $CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (local.get $this)) (local.get $l_basicGeographicMap) (local.get $l_ownerLayer) (i64.const 0) (call $ji (i64.sub (i64.const 0) (local.get $l_diff))) (local.get $l_partialPositionList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (if (call $jt (call $jnot (call $jm_anyCellPositionWithDrop_1__hO (local.get $l_dropCellPositionHistory) (local.get $l_partialPositionList))))
+      (if (call $jt (call $jnot (call $jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (local.get $l_dropCellPositionHistory) (local.get $l_partialPositionList))))
         (then
           (local.set $l_x (call $jm_getXP_0 (local.get $l_ownerLayer)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -363,13 +363,13 @@
               (return (i64.const 0))
             )
           )
-          (local.set $l_x (call $jm_keepOnMapX_3__hOII (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_x) (call $jm_getWidth_0 (local.get $l_ownerLayer))))
+          (local.set $l_x (call $jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_x) (call $jm_getWidth_0 (local.get $l_ownerLayer))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (local.set $l_y (call $jm_keepOnMapY_3__hOII (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_y) (call $jm_getHeight_0 (local.get $l_ownerLayer))))
+          (local.set $l_y (call $jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_y) (call $jm_getHeight_0 (local.get $l_ownerLayer))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -383,13 +383,13 @@
           )
         )
       )
-      (drop (call $jm_getAllDXY_5__hOOIIO (call $CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (local.get $this)) (local.get $l_basicGeographicMap) (local.get $l_unitLayer) (i64.const 0) (local.get $l_diff) (local.get $l_partialPositionList)))
+      (drop (call $jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList (call $CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (local.get $this)) (local.get $l_basicGeographicMap) (local.get $l_unitLayer) (i64.const 0) (local.get $l_diff) (local.get $l_partialPositionList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (if (call $jt (call $jnot (call $jm_anyCellPositionWithDrop_1__hO (local.get $l_dropCellPositionHistory) (local.get $l_partialPositionList))))
+      (if (call $jt (call $jnot (call $jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (local.get $l_dropCellPositionHistory) (local.get $l_partialPositionList))))
         (then
           (local.set $l_x (call $jm_getXP_0 (local.get $l_unitLayer)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -403,13 +403,13 @@
               (return (i64.const 0))
             )
           )
-          (local.set $l_x (call $jm_keepOnMapX_3__hOII (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_x) (call $jm_getWidth_0 (local.get $l_unitLayer))))
+          (local.set $l_x (call $jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_x) (call $jm_getWidth_0 (local.get $l_unitLayer))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (local.set $l_y (call $jm_keepOnMapY_3__hOII (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_y) (call $jm_getHeight_0 (local.get $l_unitLayer))))
+          (local.set $l_y (call $jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int (local.get $l_tiledLayerUtil) (local.get $l_tiledLayer) (local.get $l_y) (call $jm_getHeight_0 (local.get $l_unitLayer))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -428,7 +428,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-;; jclass SimpleSteeringVisitor extends CollidableRTSBehavior
+;; jclass SimpleSteeringVisitor extends SteeringVisitor
 ;; jfield SimpleSteeringVisitor jouter
 ;; jouter SimpleSteeringVisitor CollidableUnitBehavior
 (global $SimpleSteeringVisitor__sinit (mut i64) (i64.const 0))
@@ -439,7 +439,7 @@
     )
   )
   (global.set $SimpleSteeringVisitor__sinit (i64.const 1))
-  (drop (call $CollidableRTSBehavior__clinit))
+  (drop (call $SteeringVisitor__clinit))
   (return (i64.const 0))
   (i64.const 0)
 )
@@ -449,7 +449,7 @@
 )
 (func $SimpleSteeringVisitor__init_1 (param $this i64) (param $p_jouter i64) (result i64)
   (drop (call $SimpleSteeringVisitor__uset_jouter (local.get $this) (local.get $p_jouter)))
-  (drop (call $CollidableRTSBehavior__init_0 (local.get $this)))
+  (drop (call $SteeringVisitor__init_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -471,7 +471,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CollidableUnitBehavior__m_visit_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+(func $SimpleSteeringVisitor__m_visit_1__pO__xAny (param $this i64) (param $p_anyType i64) (result i64)
   (local $l_anyType i64)
   (local $l_logUtil i64)
   (local $l_ownerLayer i64)
@@ -497,7 +497,7 @@
               (br $b0)
             )
           )
-          (local.set $l_clear (call $jm_steer_2__hOO (local.get $this) (local.get $l_ownerLayer) (local.get $l_allbinaryLayer)))
+          (local.set $l_clear (call $jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (call $SimpleSteeringVisitor__uget_jouter (local.get $this)) (local.get $l_ownerLayer) (local.get $l_allbinaryLayer)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -530,7 +530,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "visit")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "visit")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

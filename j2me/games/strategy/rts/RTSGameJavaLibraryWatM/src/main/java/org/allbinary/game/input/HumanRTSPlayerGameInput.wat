@@ -182,7 +182,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
   (local $l_allBinaryGameLayerManager i64)
   (local $l_geographicMapCompositeInterface i64)
   (local $l_geographicMapInterface i64)
@@ -203,7 +203,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (param $this i64) (param $p_layerManager i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_layerManager i64) (result i64)
   (local $l_layerManager i64)
   (local $l_motionGestureEvent i64)
   (local $l_motionGestureInput i64)
@@ -237,9 +237,9 @@
           (return (i64.const 0))
         )
       )
-      (if (call $jt (call $jm_isInForm_1__hO (call $jm_getCurrentScrollSelectionForm_0 (call $jm_getRtsPlayerLayerInterface_0 (local.get $this))) (local.get $l_point)))
+      (if (call $jt (call $jm_isInForm_1__hO__xGPoint (call $jm_getCurrentScrollSelectionForm_0 (call $jm_getRtsPlayerLayerInterface_0 (local.get $this))) (local.get $l_point)))
         (then
-          (drop (call $HumanRTSPlayerGameInput__uset_isDragging (local.get $this) (call $jm_processSticky_4__hOUOO (local.get $l_rtsFormInput) (call $jm_getSelectedRtsLayer_0 (local.get $this)) (call $jm_getRtsPlayerLayerInterface_0 (local.get $this)) (local.get $l_layerManager) (local.get $l_point))))
+          (drop (call $HumanRTSPlayerGameInput__uset_isDragging (local.get $this) (call $jm_processSticky_4__hOUOO__x0_0_AllBinaryLayerManager_GPoint (local.get $l_rtsFormInput) (call $jm_getSelectedRtsLayer_0 (local.get $this)) (call $jm_getRtsPlayerLayerInterface_0 (local.get $this)) (local.get $l_layerManager) (local.get $l_point))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -257,9 +257,9 @@
               (return (i64.const 0))
             )
           )
-          (if (call $jt (call $jm_isInForm_1__hO (call $jm_getCurrentScrollSelectionForm_0 (call $jm_getRtsPlayerLayerInterface_0 (local.get $this))) (local.get $l_point)))
+          (if (call $jt (call $jm_isInForm_1__hO__xGPoint (call $jm_getCurrentScrollSelectionForm_0 (call $jm_getRtsPlayerLayerInterface_0 (local.get $this))) (local.get $l_point)))
             (then
-              (drop (call $jm_processAtPoint_4__hOUOO (local.get $l_rtsFormInput) (call $jm_getSelectedRtsLayer_0 (local.get $this)) (call $jm_getRtsPlayerLayerInterface_0 (local.get $this)) (local.get $l_layerManager) (local.get $l_point)))
+              (drop (call $jm_processAtPoint_4__hOUOO__x0_0_AllBinaryLayerManager_GPoint (local.get $l_rtsFormInput) (call $jm_getSelectedRtsLayer_0 (local.get $this)) (call $jm_getRtsPlayerLayerInterface_0 (local.get $this)) (local.get $l_layerManager) (local.get $l_point)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -270,7 +270,7 @@
               (if (call $jt (call $jm_isStickyItemSelected_0 (local.get $l_rtsFormInput)))
                 (then
                   (local.set $l_previousRtsFormInput (local.get $l_rtsFormInput))
-                  (drop (call $jm_select_1__hO (local.get $this) (local.get $l_motionGestureEvent)))
+                  (drop (call $jm_select_1__hO__xMotionGestureEvent (local.get $this) (local.get $l_motionGestureEvent)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -282,7 +282,7 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_processAtPoint_4__hOUOO (local.get $l_previousRtsFormInput) (call $jm_getSelectedRtsLayer_0 (local.get $this)) (call $jm_getRtsPlayerLayerInterface_0 (local.get $this)) (local.get $l_layerManager) (local.get $l_point)))
+                  (drop (call $jm_processAtPoint_4__hOUOO__x0_0_AllBinaryLayerManager_GPoint (local.get $l_previousRtsFormInput) (call $jm_getSelectedRtsLayer_0 (local.get $this)) (call $jm_getRtsPlayerLayerInterface_0 (local.get $this)) (local.get $l_layerManager) (local.get $l_point)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -296,7 +296,7 @@
                   )
                 )
                 (else
-                  (drop (call $jm_select_1__hO (local.get $this) (local.get $l_motionGestureEvent)))
+                  (drop (call $jm_select_1__hO__xMotionGestureEvent (local.get $this) (local.get $l_motionGestureEvent)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -342,7 +342,7 @@
   (local $l_stringBuffer i64)
   (local $l_rtsLayer i64)
   (local $l_index i64)
-  (local $jfirst_N100889 i32)
+  (local $jfirst_N101017 i32)
   (local $l_viewPosition i64)
   (local $l_gameLayer i64)
   (local $l_lastRTSLayer i64)
@@ -452,7 +452,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $HumanRTSPlayerGameInput__uget_METHOD (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $HumanRTSPlayerGameInput__uget_METHOD (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -460,15 +460,15 @@
   )
   (local.set $l_rtsLayer (i64.const 0))
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (local.get $l_rtsLayerList)) (i64.const 1))))
-  (local.set $jfirst_N100889 (i32.const 1))
+  (local.set $jfirst_N101017 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N100889))
+      (if (i32.eqz (local.get $jfirst_N101017))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N100889 (i32.const 0))
+      (local.set $jfirst_N101017 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -534,7 +534,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $HumanRTSPlayerGameInput__uget_METHOD (local.get $this))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $HumanRTSPlayerGameInput__uget_METHOD (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -542,7 +542,7 @@
       )
       (if (call $jt (call $jm_isInside_6__hIIIIII (call $HumanRTSPlayerGameInput__uget_rectangleCollisionUtil (local.get $this)) (local.get $l_rectX1) (local.get $l_rectY1) (local.get $l_rectX2) (local.get $l_rectY2) (call $ji (i64.add (call $jm_getX_0 (local.get $l_viewPosition)) (call $jm_getHalfWidth_0 (local.get $l_rtsLayer)))) (call $ji (i64.add (call $jm_getY_0 (local.get $l_viewPosition)) (call $jm_getHalfHeight_0 (local.get $l_rtsLayer))))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $HumanRTSPlayerGameInput__uget_ADDING (local.get $this))) (call $jm_getName_0 (local.get $l_rtsLayer)))) (local.get $this) (call $HumanRTSPlayerGameInput__uget_METHOD (local.get $this))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $HumanRTSPlayerGameInput__uget_ADDING (local.get $this))) (call $jm_getName_0 (local.get $l_rtsLayer)))) (local.get $this) (call $HumanRTSPlayerGameInput__uget_METHOD (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -554,7 +554,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_addSelectedRTSLayer_1__hO (call $jm_getSelectedBuildingPlayerGameInput_0 (local.get $this)) (local.get $l_rtsLayer)))
+          (drop (call $jm_addSelectedRTSLayer_1__hO__xRTSLayer (call $jm_getSelectedBuildingPlayerGameInput_0 (local.get $this)) (local.get $l_rtsLayer)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -585,7 +585,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_setSelectedRtsLayer_1__hO (local.get $this) (local.get $l_lastRTSLayer)))
+          (drop (call $jm_setSelectedRtsLayer_1__hO__xRTSLayer (local.get $this) (local.get $l_lastRTSLayer)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -604,24 +604,24 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO (param $this i64) (param $p_layerManager i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_layerManager i64) (result i64)
   (local $l_layerManager i64)
   (local $l_index i64)
-  (local $jfirst_N102105 i32)
+  (local $jfirst_N102233 i32)
   (local $l_motionGestureEvent i64)
   (local $l_motionGestureInput i64)
   (local $l_point i64)
   (local.set $l_layerManager (local.get $p_layerManager))
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $jm_getMotionGestureInputList_0 (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N102105 (i32.const 1))
+  (local.set $jfirst_N102233 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N102105))
+      (if (i32.eqz (local.get $jfirst_N102233))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N102105 (i32.const 0))
+      (local.set $jfirst_N102233 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -688,13 +688,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_processMotionInput_1__pO (param $this i64) (param $p_layerManager i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_layerManager i64) (result i64)
   (local $l_layerManager i64)
   (local $l_endDrag i64)
   (local.set $l_layerManager (local.get $p_layerManager))
   (if (call $jt (call $jb (i64.gt_s (call $jm_size_0 (call $jm_getMotionGestureInputList_0 (local.get $this))) (i64.const 0))))
     (then
-      (local.set $l_endDrag (call $jm_processDraggingMotionInput_1__hO (local.get $this) (local.get $l_layerManager)))
+      (local.set $l_endDrag (call $jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager (local.get $this) (local.get $l_layerManager)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -702,7 +702,7 @@
       )
       (if (call $jt (call $jnot (call $HumanRTSPlayerGameInput__uget_isDragging (local.get $this))))
         (then
-          (drop (call $jm_processSelectionBoxMotionInput_1__hO (local.get $this) (local.get $l_layerManager)))
+          (drop (call $jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager (local.get $this) (local.get $l_layerManager)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -726,7 +726,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (param $this i64) (param $p_selectedRtsFormInput i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput (param $this i64) (param $p_selectedRtsFormInput i64) (result i64)
   (local $l_selectedRtsFormInput i64)
   (local $l_logUtil i64)
   (local.set $l_selectedRtsFormInput (local.get $p_selectedRtsFormInput))
@@ -736,13 +736,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_selectedRtsFormInput)))) (local.get $this) (call $jr_str (jlit "setSelectedRtsFormInput"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO__xRTSFormInput (call $StringUtil__s_getInstance_0) (local.get $l_selectedRtsFormInput)))) (local.get $this) (call $jr_str (jlit "setSelectedRtsFormInput"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO (local.get $this) (local.get $l_selectedRtsFormInput)))
+  (drop (call $RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput (local.get $this) (local.get $l_selectedRtsFormInput)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -757,7 +757,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (param $this i64) (param $p_rtsLayer i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer (param $this i64) (param $p_rtsLayer i64) (result i64)
   (local $l_rtsLayer i64)
   (local $l_scrollSelectionForm i64)
   (local.set $l_rtsLayer (local.get $p_rtsLayer))
@@ -769,7 +769,7 @@
   )
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_scrollSelectionForm) (call $ScrollSelectionForm__s_getNullScrollSelectionForm_0)))) (then (call $jt (call $jb (i64.eq (call $jr_aget (call $jm_getGroupInterface_0 (call $jm_getRtsPlayerLayerInterface_0 (local.get $this))) (i64.const 0)) (call $jr_aget (call $jm_getGroupInterface_0 (local.get $l_rtsLayer)) (i64.const 0)))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_updateForm_2__hOU (local.get $this) (local.get $l_scrollSelectionForm) (call $jm_getRTSFormInput_0 (local.get $l_rtsLayer))))
+      (drop (call $jm_updateForm_2__hOU__xScrollSelectionForm_0 (local.get $this) (local.get $l_scrollSelectionForm) (call $jm_getRTSFormInput_0 (local.get $l_rtsLayer))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -781,7 +781,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_setSelectedRtsLayer_1__hO (local.get $this) (local.get $l_rtsLayer)))
+      (drop (call $jm_setSelectedRtsLayer_1__hO__xRTSLayer (local.get $this) (local.get $l_rtsLayer)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -812,18 +812,18 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_updateForm_2__pOO (param $this i64) (param $p_scrollSelectionForm i64) (param $p_rtfFormInput i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput (param $this i64) (param $p_scrollSelectionForm i64) (param $p_rtfFormInput i64) (result i64)
   (local $l_scrollSelectionForm i64)
   (local $l_rtfFormInput i64)
   (local.set $l_scrollSelectionForm (local.get $p_scrollSelectionForm))
   (local.set $l_rtfFormInput (local.get $p_rtfFormInput))
-  (drop (call $jm_setCurrentScrollSelectionForm_1__hO (call $jm_getRtsPlayerLayerInterface_0 (local.get $this)) (local.get $l_scrollSelectionForm)))
+  (drop (call $jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm (call $jm_getRtsPlayerLayerInterface_0 (local.get $this)) (local.get $l_scrollSelectionForm)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setSelectedRtsFormInput_1__hO (local.get $this) (local.get $l_rtfFormInput)))
+  (drop (call $jm_setSelectedRtsFormInput_1__hO__xRTSFormInput (local.get $this) (local.get $l_rtfFormInput)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -832,7 +832,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (param $this i64) (param $p_rtSLayer i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition (param $this i64) (param $p_rtSLayer i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_rtSLayer i64)
   (local $l_geographicMapCellPosition i64)
   (local $l_gameCanvas i64)
@@ -879,7 +879,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_updateFormForLayer_1__hO (local.get $this) (local.get $l_rtsLayer)))
+      (drop (call $jm_updateFormForLayer_1__hO__xRTSLayer (local.get $this) (local.get $l_rtsLayer)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -889,7 +889,7 @@
         (then
           (if (call $jt (call $jm_isSelfUpgradeable_0 (local.get $l_rtsLayer)))
             (then
-              (drop (call $jm_updateCurrentTouchInputFactory_1__hO (local.get $l_gameCanvas) (call $RTSTouchButtonsBuilder__new_0)))
+              (drop (call $jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder (local.get $l_gameCanvas) (call $RTSTouchButtonsBuilder__new_0)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -897,7 +897,7 @@
               )
             )
             (else
-              (drop (call $jm_updateCurrentTouchInputFactory_1__hO (local.get $l_gameCanvas) (call $NoBuildingSelectedTouchButtonsBuilder__new_0)))
+              (drop (call $jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder (local.get $l_gameCanvas) (call $NoBuildingSelectedTouchButtonsBuilder__new_0)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -923,7 +923,7 @@
               )
             )
           )
-          (drop (call $jm_updateCurrentTouchInputFactory_1__hO (local.get $l_gameCanvas) (local.get $l_endLevelTouchButtonsBuilder)))
+          (drop (call $jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder (local.get $l_gameCanvas) (local.get $l_endLevelTouchButtonsBuilder)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -933,7 +933,7 @@
       )
     )
     (else
-      (drop (call $jm_putF_3__hSOS (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jr_str (jlit "Set Player Default Form")) (local.get $this) (call $jr_str (jlit "setSelectedRTSLayer"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $HumanRTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jr_str (jlit "Set Player Default Form")) (local.get $this) (call $jr_str (jlit "setSelectedRTSLayer"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -959,7 +959,7 @@
       )
       (if (call $jt (call $jb (i64.eq (call $jm_getGameState_0 (local.get $l_gameCanvas)) (call $jgetf_PLAYING_GAME_STATE (call $HumanRTSPlayerGameInput__uget_gameStateFactory (local.get $this))))))
         (then
-          (drop (call $jm_updateCurrentTouchInputFactory_1__hO (local.get $l_gameCanvas) (call $NoBuildingSelectedTouchButtonsBuilder__new_0)))
+          (drop (call $jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder (local.get $l_gameCanvas) (call $NoBuildingSelectedTouchButtonsBuilder__new_0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -983,7 +983,7 @@
               )
             )
           )
-          (drop (call $jm_updateCurrentTouchInputFactory_1__hO (local.get $l_gameCanvas) (local.get $l_endLevelNoBuildingSelectedTouchButtonsBuilder)))
+          (drop (call $jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder (local.get $l_gameCanvas) (local.get $l_endLevelNoBuildingSelectedTouchButtonsBuilder)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -993,13 +993,13 @@
       )
     )
   )
-  (drop (call $jm_setSelectedGeographicCellPosition_1__hO (call $jm_getSelectedRtsFormInput_0 (local.get $this)) (local.get $l_geographicMapCellPosition)))
+  (drop (call $jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition (call $jm_getSelectedRtsFormInput_0 (local.get $this)) (local.get $l_geographicMapCellPosition)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setSelectedRTSLayer_1__hO (call $jm_getSelectedBuildingPlayerGameInput_0 (local.get $this)) (local.get $l_rtSLayer)))
+  (drop (call $jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer (call $jm_getSelectedBuildingPlayerGameInput_0 (local.get $this)) (local.get $l_rtSLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1045,7 +1045,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_update_1__hO (call $HumanRTSPlayerGameInput__uget_multiSelectPaintable (local.get $this)) (local.get $l_list)))
+      (drop (call $jm_update_1__hO__xBasicArrayList (call $HumanRTSPlayerGameInput__uget_multiSelectPaintable (local.get $this)) (local.get $l_list)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1088,14 +1088,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_rectX1 i64)
   (local $l_rectY1 i64)
   (local $l_rectX2 i64)
   (local $l_rectY2 i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $RTSPlayerGameInput__m_paint_1__hO (local.get $this) (local.get $l_graphics)))
+  (drop (call $RTSPlayerGameInput__m_paint_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1166,10 +1166,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO (param $this i64) (param $p_motionGestureEvent i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (param $this i64) (param $p_motionGestureEvent i64) (result i64)
   (local $l_motionGestureEvent i64)
   (local.set $l_motionGestureEvent (local.get $p_motionGestureEvent))
-  (drop (call $jm_add_1__hO (call $jm_getMotionGestureInputList_0 (local.get $this)) (local.get $l_motionGestureEvent)))
+  (drop (call $jm_add_1__hO__xMotionGestureEvent (call $jm_getMotionGestureInputList_0 (local.get $this)) (local.get $l_motionGestureEvent)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1178,7 +1178,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO (param $this i64) (param $p_motionGestureEvent i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (param $this i64) (param $p_motionGestureEvent i64) (result i64)
   (local $l_motionGestureEvent i64)
   (local.set $l_motionGestureEvent (local.get $p_motionGestureEvent))
   (return (i64.const 0))
@@ -1189,7 +1189,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO (param $this i64) (param $p_selectedRtsLayer i64) (result i64)
+(func $HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer (param $this i64) (param $p_selectedRtsLayer i64) (result i64)
   (local $l_selectedRtsLayer i64)
   (local.set $l_selectedRtsLayer (local.get $p_selectedRtsLayer))
   (drop (call $HumanRTSPlayerGameInput__uset_selectedRtsLayer (local.get $this) (local.get $l_selectedRtsLayer)))

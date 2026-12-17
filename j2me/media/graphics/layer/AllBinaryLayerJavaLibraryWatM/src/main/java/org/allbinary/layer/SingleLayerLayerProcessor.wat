@@ -55,7 +55,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SingleLayerLayerProcessor__m_process_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_layerManager i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
@@ -65,7 +65,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_processAt_3__hOOI (local.get $this) (local.get $l_allBinaryLayerManager) (call $jm_getLayerAt_1__hI (local.get $l_layerManager) (i64.const 0)) (i64.const 0)))
+  (drop (call $jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int (local.get $this) (local.get $l_allBinaryLayerManager) (call $jm_getLayerAt_1__hI (local.get $l_layerManager) (i64.const 0)) (i64.const 0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

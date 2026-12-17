@@ -45,7 +45,7 @@
   (drop (call $CompoundRotationAnimationInterfaceFactory__initFields (local.get $this)))
   (if (call $jt (call $jb (i64.eq (local.get $l_animationBehaviorFactory) (call $AnimationBehaviorFactory__s_getInstance_0))))
     (then
-      (drop (call $ForcedLogUtil__s_log_2__hSO (call $jr_str (jlit "Using default AnimationBehaviorFactory with IndexedAnimationFactory")) (local.get $this)))
+      (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jr_str (jlit "Using default AnimationBehaviorFactory with IndexedAnimationFactory")) (local.get $this)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -76,7 +76,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA (param $this i64) (param $p_animationInterfaceArray i64) (result i64)
+(func $CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (param $this i64) (param $p_animationInterfaceArray i64) (result i64)
   (local $l_animationInterfaceArray i64)
   (local.set $l_animationInterfaceArray (local.get $p_animationInterfaceArray))
   (return (call $CompoundRotationAnimation__new_2 (local.get $l_animationInterfaceArray) (call $jm_getOrCreateInstance_0 (call $CompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory (local.get $this)))))

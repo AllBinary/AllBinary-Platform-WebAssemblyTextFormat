@@ -74,7 +74,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ScreenRepaintProcessorFactory__m_create_1__pO (param $this i64) (param $p_displayable i64) (result i64)
+(func $ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable (param $this i64) (param $p_displayable i64) (result i64)
   (local $l_displayable i64)
   (local.set $l_displayable (local.get $p_displayable))
   (if (call $jt (call $jnot (call $J2MEUtil__s_isJ2ME_0)))

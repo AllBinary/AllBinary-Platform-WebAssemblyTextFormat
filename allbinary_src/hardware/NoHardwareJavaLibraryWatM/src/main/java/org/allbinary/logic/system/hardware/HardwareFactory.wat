@@ -81,7 +81,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $HardwareFactory__m_getInstance_1__pO (param $this i64) (param $p_os i64) (result i64)
+(func $HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface (param $this i64) (param $p_os i64) (result i64)
   (local $l_os i64)
   (local $l_e i64)
   (local.set $l_os (local.get $p_os))

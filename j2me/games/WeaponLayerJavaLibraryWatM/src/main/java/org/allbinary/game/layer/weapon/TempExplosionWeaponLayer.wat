@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $TempExplosionWeaponLayer__m_processTick_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
   (if (call $jt (call $jm_isTime_1__hL (call $TempExplosionWeaponLayer__uget_timeDelayHelper (local.get $this)) (call $jgetf_startTime (call $GameTickTimeDelayHelperFactory__s_getInstance_0))))
@@ -86,7 +86,7 @@
       )
     )
   )
-  (drop (call $SimpleWeaponLayer__m_processTick_1__hO (local.get $this) (local.get $l_allBinaryLayerManager)))
+  (drop (call $SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager (local.get $this) (local.get $l_allBinaryLayerManager)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

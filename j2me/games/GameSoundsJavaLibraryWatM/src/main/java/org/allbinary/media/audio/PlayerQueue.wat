@@ -84,15 +84,15 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PlayerQueue__m_add_1__pO (param $this i64) (param $p_sound i64) (result i64)
+(func $PlayerQueue__m_add_1__pO__xSound (param $this i64) (param $p_sound i64) (result i64)
   (local $l_sound i64)
   (local $l_e i64)
   (local.set $l_sound (local.get $p_sound))
   (block $b0
     (loop $c1
-      (if (call $jt (call $jnot (call $jm_contains_1__hO (call $PlayerQueue__uget_list (local.get $this)) (local.get $l_sound))))
+      (if (call $jt (call $jnot (call $jm_contains_1__hO__xSound (call $PlayerQueue__uget_list (local.get $this)) (local.get $l_sound))))
         (then
-          (drop (call $jm_add_1__hO (call $PlayerQueue__uget_list (local.get $this)) (local.get $l_sound)))
+          (drop (call $jm_add_1__hO__xSound (call $PlayerQueue__uget_list (local.get $this)) (local.get $l_sound)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -106,7 +106,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jgetf_EXCEPTION (call $PlayerQueue__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $PlayerQueue__uget_commonStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jgetf_EXCEPTION (call $PlayerQueue__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $PlayerQueue__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -195,7 +195,7 @@
           )
         )
       )
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_EXCEPTION_LABEL (call $PlayerQueue__uget_commonStrings (local.get $this)))) (local.get $l_resource))) (local.get $this) (call $jgetf_PROCESS (call $PlayerQueue__uget_commonStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_EXCEPTION_LABEL (call $PlayerQueue__uget_commonStrings (local.get $this)))) (local.get $l_resource))) (local.get $this) (call $jgetf_PROCESS (call $PlayerQueue__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

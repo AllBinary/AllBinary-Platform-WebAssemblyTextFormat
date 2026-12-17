@@ -187,7 +187,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicGeographicMapCellPositionFactory__m_visit_1__pO (param $this i64) (param $p_geographicMapCelPositionFactoryInitVisitorInterface i64) (result i64)
+(func $BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface (param $this i64) (param $p_geographicMapCelPositionFactoryInitVisitorInterface i64) (result i64)
   (local $l_geographicMapCelPositionFactoryInitVisitorInterface i64)
   (local $l_tiledLayer i64)
   (local $l_columns i64)
@@ -252,7 +252,7 @@
                   (br $b4)
                 )
               )
-              (drop (call $jm_visit_2__hOO (local.get $l_geographicMapCelPositionFactoryInitVisitorInterface) (local.get $l_tiledLayer) (local.get $l_cellPosition)))
+              (drop (call $jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition (local.get $l_geographicMapCelPositionFactoryInitVisitorInterface) (local.get $l_tiledLayer) (local.get $l_cellPosition)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b4)
@@ -282,7 +282,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $BasicGeographicMapCellPositionFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_BRACKET_OPEN (local.get $l_commonSeps))) (local.get $l_rows)) (call $jgetf_BRACKET_CLOSE (local.get $l_commonSeps))) (call $jgetf_BRACKET_OPEN (local.get $l_commonSeps))) (local.get $l_columns)) (call $jgetf_BRACKET_CLOSE (local.get $l_commonSeps)))) (local.get $this) (call $jr_str (jlit "visit")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $BasicGeographicMapCellPositionFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_BRACKET_OPEN (local.get $l_commonSeps))) (local.get $l_rows)) (call $jgetf_BRACKET_CLOSE (local.get $l_commonSeps))) (call $jgetf_BRACKET_OPEN (local.get $l_commonSeps))) (local.get $l_columns)) (call $jgetf_BRACKET_CLOSE (local.get $l_commonSeps)))) (local.get $this) (call $jr_str (jlit "visit")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -313,7 +313,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicGeographicMapCellPositionFactory__m_getInstance_1__pO (param $this i64) (param $p_anotherMapGeographicMapCellPosition i64) (result i64)
+(func $BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition (param $this i64) (param $p_anotherMapGeographicMapCellPosition i64) (result i64)
   (local $l_anotherMapGeographicMapCellPosition i64)
   (local.set $l_anotherMapGeographicMapCellPosition (local.get $p_anotherMapGeographicMapCellPosition))
   (return (call $jm_getAt_2__hII (local.get $this) (call $jm_getColumn_0 (local.get $l_anotherMapGeographicMapCellPosition)) (call $jm_getRow_0 (local.get $l_anotherMapGeographicMapCellPosition))))
@@ -338,7 +338,7 @@
   )
   (if (call $jt (call $jb (i64.eq (local.get $l_cellPositionCanBeNull) (i64.const 0))))
     (then
-      (local.set $l_cellPositionCanBeNull (call $jm_getInstance_7__hOIIIIII (call $BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionFactoryInterface (local.get $this)) (call $BasicGeographicMapCellPositionFactory__uget_geographicMapInterface (local.get $this)) (local.get $l_i_column) (local.get $l_i_row) (call $BasicGeographicMapCellPositionFactory__uget_columns (local.get $this)) (call $BasicGeographicMapCellPositionFactory__uget_rows (local.get $this)) (local.get $l_width) (local.get $l_height)))
+      (local.set $l_cellPositionCanBeNull (call $jm_getInstance_7__hOIIIIII__x0_int_int_int_int_int_int (call $BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionFactoryInterface (local.get $this)) (call $BasicGeographicMapCellPositionFactory__uget_geographicMapInterface (local.get $this)) (local.get $l_i_column) (local.get $l_i_row) (call $BasicGeographicMapCellPositionFactory__uget_columns (local.get $this)) (call $BasicGeographicMapCellPositionFactory__uget_rows (local.get $this)) (local.get $l_width) (local.get $l_height)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

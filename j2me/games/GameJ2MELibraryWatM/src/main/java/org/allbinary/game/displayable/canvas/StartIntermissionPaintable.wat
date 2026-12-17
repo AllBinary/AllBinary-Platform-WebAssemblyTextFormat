@@ -116,7 +116,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setBasicColorP_1__hO (local.get $this) (local.get $l_basicColor)))
+  (drop (call $jm_setBasicColorP_1__hO__xBasicColor (local.get $this) (local.get $l_basicColor)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -151,7 +151,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $StartIntermissionPaintable__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_font i64)
   (local.set $l_graphics (local.get $p_graphics))
@@ -176,15 +176,15 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartIntermissionPaintable__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $StartIntermissionPaintable__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_existingFont i64)
   (local $l_displayInfo i64)
   (local $l_beginWidth i64)
   (local $l_index i64)
-  (local $jfirst_N83722 i32)
+  (local $jfirst_N83800 i32)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_process_1__hO (call $StartIntermissionPaintable__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_process_1__hO__xGraphics (call $StartIntermissionPaintable__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -196,7 +196,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setFont_2__hOO (call $StartIntermissionPaintable__uget_fontDebugFactory (local.get $this)) (call $StartIntermissionPaintable__uget_font (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_setFont_2__hOO__x0_Graphics (call $StartIntermissionPaintable__uget_fontDebugFactory (local.get $this)) (call $StartIntermissionPaintable__uget_font (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -208,7 +208,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setBasicColorP3_3__hOOI (call $StartIntermissionPaintable__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $StartIntermissionPaintable__uget_basicColor (local.get $this)) (call $StartIntermissionPaintable__uget_color (local.get $this))))
+  (drop (call $jm_setBasicColorP3_3__hOOI__xGraphics_0_int (call $StartIntermissionPaintable__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $StartIntermissionPaintable__uget_basicColor (local.get $this)) (call $StartIntermissionPaintable__uget_color (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -216,15 +216,15 @@
   )
   (local.set $l_beginWidth (i64.const 0))
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $StartIntermissionPaintable__uget_lineYOffsetArray (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N83722 (i32.const 1))
+  (local.set $jfirst_N83800 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N83722))
+      (if (i32.eqz (local.get $jfirst_N83800))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N83722 (i32.const 0))
+      (local.set $jfirst_N83800 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -259,7 +259,7 @@
     )
   )
   (drop (call $StartIntermissionPaintable__uset_hasChanged (local.get $this) (i64.const 0)))
-  (drop (call $jm_setFont_2__hOO (call $StartIntermissionPaintable__uget_fontDebugFactory (local.get $this)) (local.get $l_existingFont) (local.get $l_graphics)))
+  (drop (call $jm_setFont_2__hOO__xFont_Graphics (call $StartIntermissionPaintable__uget_fontDebugFactory (local.get $this)) (local.get $l_existingFont) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -271,7 +271,7 @@
 (func $StartIntermissionPaintable__m_update_0 (param $this i64) (result i64)
   (local $l_level i64)
   (local $l_index i64)
-  (local $jfirst_N84468 i32)
+  (local $jfirst_N84546 i32)
   (local.set $l_level (call $jm_getCurrentLevel_0 (call $jm_getGameInfo_0 (call $jm_getLayerManager_0 (call $StartIntermissionPaintable__uget_gameCanvas (local.get $this))))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -285,15 +285,15 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $StartIntermissionPaintable__uget_stringArray (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N84468 (i32.const 1))
+  (local.set $jfirst_N84546 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N84468))
+      (if (i32.eqz (local.get $jfirst_N84546))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N84468 (i32.const 0))
+      (local.set $jfirst_N84546 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 1)))))
         (then
           (br $b0)
@@ -314,7 +314,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartIntermissionPaintable__m_setBasicColorP_1__pO (param $this i64) (param $p_basicColor i64) (result i64)
+(func $StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor (param $this i64) (param $p_basicColor i64) (result i64)
   (local $l_basicColor i64)
   (local.set $l_basicColor (local.get $p_basicColor))
   (drop (call $StartIntermissionPaintable__uset_basicColor (local.get $this) (local.get $l_basicColor)))

@@ -61,7 +61,7 @@
   (local $l_size i64)
   (local $l_imageArray i64)
   (local $l_index i64)
-  (local $jfirst_N71234 i32)
+  (local $jfirst_N71261 i32)
   (drop (call $IndexedAnimationToImageArrayUtil__clinit))
   (local.set $l_width (local.get $p_width))
   (local.set $l_height (local.get $p_height))
@@ -79,15 +79,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N71234 (i32.const 1))
+  (local.set $jfirst_N71261 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71234))
+      (if (i32.eqz (local.get $jfirst_N71261))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71234 (i32.const 0))
+      (local.set $jfirst_N71261 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -99,7 +99,7 @@
           (br $b0)
         )
       )
-      (drop (call $jr_aset (local.get $l_imageArray) (local.get $l_index) (call $jm_getInstanceWH_3__hIIO (call $AnimationFrameToImageUtil__s_getInstance_0) (local.get $l_width) (local.get $l_height) (local.get $l_sequentialAnimationInterface))))
+      (drop (call $jr_aset (local.get $l_imageArray) (local.get $l_index) (call $jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation (call $AnimationFrameToImageUtil__s_getInstance_0) (local.get $l_width) (local.get $l_height) (local.get $l_sequentialAnimationInterface))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

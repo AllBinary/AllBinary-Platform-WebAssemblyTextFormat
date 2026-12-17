@@ -168,7 +168,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $CommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_command)) (local.get $this) (call $CommandFormInputProcessor__uget_PROCESS_COMMAND (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $CommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_command)) (local.get $this) (call $CommandFormInputProcessor__uget_PROCESS_COMMAND (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -196,7 +196,7 @@
       )
     )
     (else
-      (drop (call $jm_runTask_1__hO (call $PrimaryThreadPool__s_getInstance_0) (call $CommandRunnable__new_2 (local.get $this) (local.get $l_command))))
+      (drop (call $jm_runTask_1__hO__xCommandRunnable (call $PrimaryThreadPool__s_getInstance_0) (call $CommandRunnable__new_2 (local.get $this) (local.get $l_command))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -222,7 +222,7 @@
   (local $l_key i64)
   (local $l_gameKeyEvent i64)
   (local $l_index i64)
-  (local $jfirst_N83522 i32)
+  (local $jfirst_N83635 i32)
   (local $l_e i64)
   (block $b0
     (loop $c1
@@ -247,15 +247,15 @@
       (local.set $l_key (i64.const 0))
       (local.set $l_gameKeyEvent (i64.const 0))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N83522 (i32.const 1))
+      (local.set $jfirst_N83635 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N83522))
+          (if (i32.eqz (local.get $jfirst_N83635))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N83522 (i32.const 0))
+          (local.set $jfirst_N83635 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -308,7 +308,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $CommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $CommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $CommandFormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $CommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $CommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $CommandFormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -342,7 +342,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_processMotionInput_1__hO (local.get $this) (local.get $l_motionGestureEvent)))
+      (drop (call $jm_processMotionInput_1__hO__xMotionGestureEvent (local.get $this) (local.get $l_motionGestureEvent)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -360,7 +360,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CommandFormInputProcessor__m_processMotionInput_1__pO (param $this i64) (param $p_motionGestureEvent i64) (result i64)
+(func $CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (param $this i64) (param $p_motionGestureEvent i64) (result i64)
   (local $l_motionGestureEvent i64)
   (local $l_touchMotionGestureFactory i64)
   (local $l_motionGestureInput i64)
@@ -387,9 +387,9 @@
           (return (i64.const 0))
         )
       )
-      (if (call $jt (call $jm_isInForm_1__hO (call $CommandFormInputProcessor__uget_form (local.get $this)) (local.get $l_point)))
+      (if (call $jt (call $jm_isInForm_1__hO__xGPoint (call $CommandFormInputProcessor__uget_form (local.get $this)) (local.get $l_point)))
         (then
-          (local.set $l_index (call $jm_getSelectedIndexForPoint_1__hO (call $CommandFormInputProcessor__uget_form (local.get $this)) (local.get $l_point)))
+          (local.set $l_index (call $jm_getSelectedIndexForPoint_1__hO__xGPoint (call $CommandFormInputProcessor__uget_form (local.get $this)) (local.get $l_point)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -435,7 +435,7 @@
         (then
           (if (call $jt (call $jnot (call $jm_isTimeTNT_0 (call $CommandFormInputProcessor__uget_doubleClickTimeHelper (local.get $this)))))
             (then
-              (drop (call $jm_putF_3__hSOS (call $CommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jr_str (jlit "Double Press")) (local.get $this) (call $jgetf_PROCESS_MOTION_INPUT (call $CommandFormInputProcessor__uget_gameInputStrings (local.get $this)))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $CommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jr_str (jlit "Double Press")) (local.get $this) (call $jgetf_PROCESS_MOTION_INPUT (call $CommandFormInputProcessor__uget_gameInputStrings (local.get $this)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))

@@ -96,7 +96,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LockedFeatureNotificationUtil__m_fireWithColor_1__pO (param $this i64) (param $p_basicColor i64) (result i64)
+(func $LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor (param $this i64) (param $p_basicColor i64) (result i64)
   (local $l_basicColor i64)
   (local.set $l_basicColor (local.get $p_basicColor))
   (drop (call $jm_add_1__hU (call $PrimaryPlayerQueueFactory__s_getInstance_0) (call $ErrorSound__s_getInstance_0)))
@@ -105,7 +105,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setBasicColorP_1__hO (call $LockedFeatureNotificationUtil__uget_gameNotificationEvent (local.get $this)) (local.get $l_basicColor)))
+  (drop (call $jm_setBasicColorP_1__hO__xBasicColor (call $LockedFeatureNotificationUtil__uget_gameNotificationEvent (local.get $this)) (local.get $l_basicColor)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

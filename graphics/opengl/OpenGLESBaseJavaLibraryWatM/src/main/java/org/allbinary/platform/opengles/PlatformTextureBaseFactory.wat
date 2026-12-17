@@ -74,7 +74,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PlatformTextureBaseFactory__m_load_6__pOIIOIZ (param $this i64) (param $p_gl i64) (param $p_target i64) (param $p_level i64) (param $p_image i64) (param $p_border i64) (param $p_flip i64) (result i64)
+(func $PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean (param $this i64) (param $p_gl i64) (param $p_target i64) (param $p_level i64) (param $p_image i64) (param $p_border i64) (param $p_flip i64) (result i64)
   (local $l_gl i64)
   (local $l_target i64)
   (local $l_level i64)

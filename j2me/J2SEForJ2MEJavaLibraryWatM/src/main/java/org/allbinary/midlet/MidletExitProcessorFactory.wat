@@ -73,10 +73,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MidletExitProcessorFactory__m_getExitInstance_1__pO (param $this i64) (param $p_midlet i64) (result i64)
+(func $MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet (param $this i64) (param $p_midlet i64) (result i64)
   (local $l_midlet i64)
   (local.set $l_midlet (local.get $p_midlet))
-  (if (call $jt (call $jb (if (result i32) (call $jt (call $AppletUtil__s_isAppletLoader_1__hO (local.get $l_midlet))) (then (i32.const 1)) (else (call $jt (call $J2MEUtil__s_isJ2ME_0))))))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $AppletUtil__s_isAppletLoader_1__hO__xMIDlet (local.get $l_midlet))) (then (i32.const 1)) (else (call $jt (call $J2MEUtil__s_isJ2ME_0))))))
     (then
       (return (call $Processor__s_getInstance_0))
     )

@@ -66,7 +66,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA (param $this i64) (param $p_animationArray i64) (result i64)
+(func $CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (param $this i64) (param $p_animationArray i64) (result i64)
   (local $l_animationArray i64)
   (local.set $l_animationArray (local.get $p_animationArray))
   (return (call $CompoundIndexedAnimation__new_2 (local.get $l_animationArray) (call $jm_getOrCreateInstance_0 (call $CompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory (local.get $this)))))

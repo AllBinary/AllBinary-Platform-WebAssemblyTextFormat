@@ -92,30 +92,30 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $OpenGLImageCache__m_addListener_1__pO (param $this i64) (param $p_renderer i64) (result i64)
+(func $OpenGLImageCache__m_addListener_1__pO__xAny (param $this i64) (param $p_renderer i64) (result i64)
   (local $l_renderer i64)
   (local.set $l_renderer (local.get $p_renderer))
   (drop (call $OpenGLImageCache__uset_renderer (local.get $this) (local.get $l_renderer)))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLImageCache__m_update_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $OpenGLImageCache__m_update_1__pO__xGL10 (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local $l_index i64)
-  (local $jfirst_N77471 i32)
+  (local $jfirst_N77576 i32)
   (local $l_openGLESImage i64)
   (local.set $l_gl (local.get $p_gl))
   (drop (call $OpenGLImageCache__uset_gl (local.get $this) (local.get $l_gl)))
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $OpenGLImageCache__uget_list (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N77471 (i32.const 1))
+  (local.set $jfirst_N77576 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N77471))
+      (if (i32.eqz (local.get $jfirst_N77576))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N77471 (i32.const 0))
+      (local.set $jfirst_N77576 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -129,7 +129,7 @@
       )
       (if (call $jt (call $jb (i64.ne (local.get $l_openGLESImage) (call $OpenGLESImage__sget_NULL_OPENGL_IMAGE))))
         (then
-          (drop (call $jm_set_1__hO (local.get $l_openGLESImage) (local.get $l_gl)))
+          (drop (call $jm_set_1__hO__xGL10 (local.get $l_openGLESImage) (local.get $l_gl)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -175,7 +175,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_image (call $jm_encapsulate_1__hO (call $OpenGLImageCache__uget_preResourceImageUtil (local.get $this)) (local.get $l_image2)))
+  (local.set $l_image (call $jm_encapsulate_1__hO__xImage (call $OpenGLImageCache__uget_preResourceImageUtil (local.get $this)) (local.get $l_image2)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -183,7 +183,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_image) (call $NullImage__sget_NULL_IMAGE))))
     (then
-      (drop (call $jm_add_1__hO (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
+      (drop (call $jm_add_1__hO__xImage (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -195,20 +195,20 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLImageCache__m_createImageFromInputStream_2__pOO (param $this i64) (param $p_key i64) (param $p_inputStream i64) (result i64)
+(func $OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream (param $this i64) (param $p_key i64) (param $p_inputStream i64) (result i64)
   (local $l_key i64)
   (local $l_inputStream i64)
   (local $l_cachedImage i64)
   (local $l_image i64)
   (local.set $l_key (local.get $p_key))
   (local.set $l_inputStream (local.get $p_inputStream))
-  (local.set $l_cachedImage (call $jm_getWithKey_1__hO (call $OpenGLImageCache__uget_imageCache (local.get $this)) (local.get $l_key)))
+  (local.set $l_cachedImage (call $jm_getWithKey_1__hO__xAny (call $OpenGLImageCache__uget_imageCache (local.get $this)) (local.get $l_key)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (local.set $l_image (call $jm_encapsulate_1__hO (call $OpenGLImageCache__uget_preResourceImageUtil (local.get $this)) (local.get $l_cachedImage)))
+  (local.set $l_image (call $jm_encapsulate_1__hO__xImage (call $OpenGLImageCache__uget_preResourceImageUtil (local.get $this)) (local.get $l_cachedImage)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -216,7 +216,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_image) (call $NullImage__sget_NULL_IMAGE))))
     (then
-      (drop (call $jm_add_1__hO (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
+      (drop (call $jm_add_1__hO__xImage (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -233,13 +233,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLImageCache__m_init_1__pO (param $this i64) (param $p_image i64) (result i64)
+(func $OpenGLImageCache__m_init_1__pO__xImage (param $this i64) (param $p_image i64) (result i64)
   (local $l_image i64)
   (local $l_e i64)
   (local.set $l_image (local.get $p_image))
   (block $b0
     (loop $c1
-      (if (call $jt (call $jm_contains_1__hO (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
+      (if (call $jt (call $jm_contains_1__hO__xImage (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
         (then
           (drop (call $jthrow (call $RuntimeException__new_0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -249,13 +249,13 @@
           )
         )
       )
-      (drop (call $jm_add_1__hO (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
+      (drop (call $jm_add_1__hO__xImage (call $OpenGLImageCache__uget_list (local.get $this)) (local.get $l_image)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (call $OpenGLImageCache__uget_renderer (local.get $this)) (local.get $l_image)))
+      (drop (call $jm_add_1__hO__xImage (call $OpenGLImageCache__uget_renderer (local.get $this)) (local.get $l_image)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -267,7 +267,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $OpenGLImageCache__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLImageCache__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $OpenGLImageCache__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OpenGLImageCache__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLImageCache__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $OpenGLImageCache__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

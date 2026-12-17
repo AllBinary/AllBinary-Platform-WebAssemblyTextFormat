@@ -102,12 +102,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_geographicMapCellPosition i64)
   (local $l_raceTrackGeographicMapCellType i64)
   (local $l_raceTrackGeographicMapCellTypeFactory i64)
   (local.set $l_geographicMapCellPosition (local.get $p_geographicMapCellPosition))
-  (local.set $l_raceTrackGeographicMapCellType (call $jm_getCellTypeAt_1__hO (call $RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap (local.get $this)) (local.get $l_geographicMapCellPosition)))
+  (local.set $l_raceTrackGeographicMapCellType (call $jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (call $RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap (local.get $this)) (local.get $l_geographicMapCellPosition)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -123,7 +123,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RaceTrackDropCellPositionGenerator__m_update_2__pOO (param $this i64) (param $p_allBinaryGameLayerManager i64) (param $p_geographicMapInterface i64) (result i64)
+(func $RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (param $this i64) (param $p_allBinaryGameLayerManager i64) (param $p_geographicMapInterface i64) (result i64)
   (local $l_allBinaryGameLayerManager i64)
   (local $l_geographicMapInterface i64)
   (local $l_baseRaceTrackGeographicMap i64)
@@ -199,11 +199,11 @@
       (local.set $l_ahead (local.get $l_index))
       (block $b2
         (loop $c3
-          (br_if $b2 (i32.eqz (call $jt (call $jm_isDropAllowedAt_1__hO (local.get $this) (call $jm_get_1__hI (local.get $l_trackedList) (local.get $l_ahead))))))
+          (br_if $b2 (i32.eqz (call $jt (call $jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition (local.get $this) (call $jm_get_1__hI (local.get $l_trackedList) (local.get $l_ahead))))))
           (local.set $l_total (call $ji (i64.add (local.get $l_total) (i64.const 1))))
           (if (call $jt (call $jb (i64.gt_s (local.get $l_total) (call $RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY (local.get $this)))))
             (then
-              (drop (call $jm_add_1__hO (call $RaceTrackDropCellPositionGenerator__uget_list (local.get $this)) (local.get $l_geographicMapCellPosition)))
+              (drop (call $jm_add_1__hO__xGeographicMapCellPosition (call $RaceTrackDropCellPositionGenerator__uget_list (local.get $this)) (local.get $l_geographicMapCellPosition)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
@@ -251,7 +251,7 @@
           (br $b4)
         )
       )
-      (drop (call $jm_drop_2__hOI (local.get $this) (local.get $l_allBinaryGameLayerManager) (local.get $l_index)))
+      (drop (call $jm_drop_2__hOI__xAllBinaryGameLayerManager_int (local.get $this) (local.get $l_allBinaryGameLayerManager) (local.get $l_index)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b4)
@@ -266,7 +266,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RaceTrackDropCellPositionGenerator__m_processTick_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_index i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
@@ -278,7 +278,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_drop_2__hOI (local.get $this) (local.get $l_allBinaryLayerManager) (local.get $l_index)))
+      (drop (call $jm_drop_2__hOI__xAllBinaryLayerManager_int (local.get $this) (local.get $l_allBinaryLayerManager) (local.get $l_index)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -289,7 +289,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RaceTrackDropCellPositionGenerator__m_drop_2__pOI (param $this i64) (param $p_allBinaryLayerManager i64) (param $p_index i64) (result i64)
+(func $RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (param $this i64) (param $p_allBinaryLayerManager i64) (param $p_index i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_index i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))

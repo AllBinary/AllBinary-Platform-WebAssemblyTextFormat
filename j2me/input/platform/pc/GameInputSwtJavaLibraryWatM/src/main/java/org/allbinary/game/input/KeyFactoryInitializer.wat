@@ -62,7 +62,7 @@
   (i64.const 0)
 )
 (func $KeyFactoryInitializer__m_init_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $KeyFactoryInitializer__uget_logUtil (local.get $this)) (call $jgetf_START (call $KeyFactoryInitializer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $KeyFactoryInitializer__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $KeyFactoryInitializer__uget_logUtil (local.get $this)) (call $jgetf_START (call $KeyFactoryInitializer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_INIT (call $KeyFactoryInitializer__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

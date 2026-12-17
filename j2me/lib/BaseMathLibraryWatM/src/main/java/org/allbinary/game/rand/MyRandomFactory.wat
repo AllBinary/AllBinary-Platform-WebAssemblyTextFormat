@@ -129,10 +129,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MyRandomFactory__m_shuffle_1__pA (param $this i64) (param $p_intArray i64) (result i64)
+(func $MyRandomFactory__m_shuffle_1__pA__xintA (param $this i64) (param $p_intArray i64) (result i64)
   (local $l_intArray i64)
   (local.set $l_intArray (local.get $p_intArray))
-  (drop (call $jm_shuffleTotal_2__hAI (local.get $this) (local.get $l_intArray) (call $ji (i64.mul (call $jr_alen (local.get $l_intArray)) (i64.const 7)))))
+  (drop (call $jm_shuffleTotal_2__hAI__xintA_int (local.get $this) (local.get $l_intArray) (call $ji (i64.mul (call $jr_alen (local.get $l_intArray)) (i64.const 7)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -141,7 +141,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MyRandomFactory__m_shuffleTotal_2__pAI (param $this i64) (param $p_intArray i64) (param $p_shuffleTotal i64) (result i64)
+(func $MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int (param $this i64) (param $p_intArray i64) (param $p_shuffleTotal i64) (result i64)
   (local $l_intArray i64)
   (local $l_shuffleTotal i64)
   (local $l_size i64)
@@ -149,7 +149,7 @@
   (local $l_randomIndex2 i64)
   (local $l_value i64)
   (local $l_index i64)
-  (local $jfirst_N68052 i32)
+  (local $jfirst_N68038 i32)
   (local.set $l_intArray (local.get $p_intArray))
   (local.set $l_shuffleTotal (local.get $p_shuffleTotal))
   (local.set $l_size (call $jr_alen (local.get $l_intArray)))
@@ -157,15 +157,15 @@
   (local.set $l_randomIndex2 (i64.const 0))
   (local.set $l_value (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N68052 (i32.const 1))
+  (local.set $jfirst_N68038 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N68052))
+      (if (i32.eqz (local.get $jfirst_N68038))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N68052 (i32.const 0))
+      (local.set $jfirst_N68038 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_shuffleTotal)))))
         (then
           (br $b0)
@@ -210,12 +210,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MyRandomFactory__m_shuffle2_2__pAA (param $this i64) (param $p_intArray i64) (param $p_intArray2 i64) (result i64)
+(func $MyRandomFactory__m_shuffle2_2__pAA__xintA_intA (param $this i64) (param $p_intArray i64) (param $p_intArray2 i64) (result i64)
   (local $l_intArray i64)
   (local $l_intArray2 i64)
   (local.set $l_intArray (local.get $p_intArray))
   (local.set $l_intArray2 (local.get $p_intArray2))
-  (drop (call $jm_shuffle2Total_3__hAAI (local.get $this) (local.get $l_intArray) (local.get $l_intArray2) (call $ji (i64.mul (call $jr_alen (local.get $l_intArray)) (i64.const 7)))))
+  (drop (call $jm_shuffle2Total_3__hAAI__xintA_intA_int (local.get $this) (local.get $l_intArray) (local.get $l_intArray2) (call $ji (i64.mul (call $jr_alen (local.get $l_intArray)) (i64.const 7)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -224,7 +224,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MyRandomFactory__m_shuffle2Total_3__pAAI (param $this i64) (param $p_intArray i64) (param $p_intArray2 i64) (param $p_shuffleTotal i64) (result i64)
+(func $MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int (param $this i64) (param $p_intArray i64) (param $p_intArray2 i64) (param $p_shuffleTotal i64) (result i64)
   (local $l_intArray i64)
   (local $l_intArray2 i64)
   (local $l_shuffleTotal i64)
@@ -234,7 +234,7 @@
   (local $l_value i64)
   (local $l_value2 i64)
   (local $l_index i64)
-  (local $jfirst_N68697 i32)
+  (local $jfirst_N68683 i32)
   (local.set $l_intArray (local.get $p_intArray))
   (local.set $l_intArray2 (local.get $p_intArray2))
   (local.set $l_shuffleTotal (local.get $p_shuffleTotal))
@@ -244,15 +244,15 @@
   (local.set $l_value (i64.const 0))
   (local.set $l_value2 (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N68697 (i32.const 1))
+  (local.set $jfirst_N68683 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N68697))
+      (if (i32.eqz (local.get $jfirst_N68683))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N68697 (i32.const 0))
+      (local.set $jfirst_N68683 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_shuffleTotal)))))
         (then
           (br $b0)
@@ -322,17 +322,17 @@
   (local $l_commonSeps i64)
   (local $l_size2 i64)
   (local $l_index i64)
-  (local $jfirst_N69384 i32)
+  (local $jfirst_N69370 i32)
   (local $l_intArray i64)
   (local $l_intArray2 i64)
   (local $l_size i64)
-  (local $jfirst_N69775 i32)
-  (local $jfirst_N69962 i32)
-  (local $jfirst_N70196 i32)
+  (local $jfirst_N69761 i32)
+  (local $jfirst_N69948 i32)
+  (local $jfirst_N70182 i32)
   (local $l_found i64)
-  (local $jfirst_N70414 i32)
+  (local $jfirst_N70400 i32)
   (local $l_index2 i64)
-  (local $jfirst_N70443 i32)
+  (local $jfirst_N70429 i32)
   (drop (call $MyRandomFactory__clinit))
   (local.set $l_args (local.get $p_args))
   (local.set $l_randomFactory (call $MyRandomFactory__s_getInstance_0))
@@ -355,15 +355,15 @@
   )
   (local.set $l_size2 (i64.const 100))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N69384 (i32.const 1))
+  (local.set $jfirst_N69370 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N69384))
+      (if (i32.eqz (local.get $jfirst_N69370))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N69384 (i32.const 0))
+      (local.set $jfirst_N69370 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size2)))))
         (then
           (br $b0)
@@ -407,15 +407,15 @@
   )
   (local.set $l_size (call $jr_alen (local.get $l_intArray)))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N69775 (i32.const 1))
+  (local.set $jfirst_N69761 (i32.const 1))
   (block $b2
     (loop $c3
-      (if (i32.eqz (local.get $jfirst_N69775))
+      (if (i32.eqz (local.get $jfirst_N69761))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N69775 (i32.const 0))
+      (local.set $jfirst_N69761 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b2)
@@ -439,22 +439,22 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_shuffle2_2__hAA (local.get $l_randomFactory) (local.get $l_intArray) (local.get $l_intArray2)))
+  (drop (call $jm_shuffle2_2__hAA__xintA_intA (local.get $l_randomFactory) (local.get $l_intArray) (local.get $l_intArray2)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N69962 (i32.const 1))
+  (local.set $jfirst_N69948 (i32.const 1))
   (block $b4
     (loop $c5
-      (if (i32.eqz (local.get $jfirst_N69962))
+      (if (i32.eqz (local.get $jfirst_N69948))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N69962 (i32.const 0))
+      (local.set $jfirst_N69948 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b4)
@@ -485,15 +485,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N70196 (i32.const 1))
+  (local.set $jfirst_N70182 (i32.const 1))
   (block $b6
     (loop $c7
-      (if (i32.eqz (local.get $jfirst_N70196))
+      (if (i32.eqz (local.get $jfirst_N70182))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70196 (i32.const 0))
+      (local.set $jfirst_N70182 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b6)
@@ -519,15 +519,15 @@
   )
   (local.set $l_found (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N70414 (i32.const 1))
+  (local.set $jfirst_N70400 (i32.const 1))
   (block $b8
     (loop $c9
-      (if (i32.eqz (local.get $jfirst_N70414))
+      (if (i32.eqz (local.get $jfirst_N70400))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70414 (i32.const 0))
+      (local.set $jfirst_N70400 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b8)
@@ -535,15 +535,15 @@
       )
       (local.set $l_found (i64.const 0))
       (local.set $l_index2 (i64.const 0))
-      (local.set $jfirst_N70443 (i32.const 1))
+      (local.set $jfirst_N70429 (i32.const 1))
       (block $b10
         (loop $c11
-          (if (i32.eqz (local.get $jfirst_N70443))
+          (if (i32.eqz (local.get $jfirst_N70429))
             (then
               (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N70443 (i32.const 0))
+          (local.set $jfirst_N70429 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (local.get $l_size)))))
             (then
               (br $b10)

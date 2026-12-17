@@ -158,7 +158,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $InputFactory__m_add_2__pIO (param $this i64) (param $p_id i64) (param $p_input i64) (result i64)
+(func $InputFactory__m_add_2__pIO__xint_Input (param $this i64) (param $p_id i64) (param $p_input i64) (result i64)
   (local $l_id i64)
   (local $l_input i64)
   (local.set $l_id (local.get $p_id))
@@ -182,7 +182,7 @@
   )
   (if (call $jt (call $jb (i64.gt_s (local.get $l_id) (call $jr_alen (call $InputFactory__uget_inputIntegerArray (local.get $this))))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $InputFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Warning id: "))) (local.get $l_id))) (local.get $this) (call $jgetf_GET_INSTANCE (call $InputFactory__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $InputFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Warning id: "))) (local.get $l_id))) (local.get $this) (call $jgetf_GET_INSTANCE (call $InputFactory__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

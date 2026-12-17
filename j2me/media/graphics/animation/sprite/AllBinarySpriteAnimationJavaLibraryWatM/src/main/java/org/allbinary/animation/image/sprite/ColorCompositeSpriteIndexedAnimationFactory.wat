@@ -77,7 +77,7 @@
   (local $l_instanceId i64)
   (local $l_sprite i64)
   (local.set $l_instanceId (local.get $p_instanceId))
-  (local.set $l_sprite (call $jm_createImage_5__hUIIII (call $ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil (local.get $this)) (call $jm_getImage_0 (local.get $this)) (call $jgetf_width (call $ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_height (call $ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_scaleWidth (call $ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties (local.get $this)))))
+  (local.set $l_sprite (call $jm_createImage_5__hUIIII__x0_int_int_int_int (call $ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil (local.get $this)) (call $jm_getImage_0 (local.get $this)) (call $jgetf_width (call $ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_height (call $ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_scaleWidth (call $ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -87,7 +87,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO (param $this i64) (param $p_animationInterface i64) (result i64)
+(func $ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (param $this i64) (param $p_animationInterface i64) (result i64)
   (local $l_animationInterface i64)
   (local.set $l_animationInterface (local.get $p_animationInterface))
   (return (call $jm_getInstance_1__hI (local.get $this) (i64.const 0)))

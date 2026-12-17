@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII (param $this i64) (param $p_geographicMapInterface i64) (param $p_i_column i64) (param $p_i_row i64) (param $p_columns i64) (param $p_rows i64) (param $p_width i64) (param $p_height i64) (result i64)
+(func $SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int (param $this i64) (param $p_geographicMapInterface i64) (param $p_i_column i64) (param $p_i_row i64) (param $p_columns i64) (param $p_rows i64) (param $p_width i64) (param $p_height i64) (result i64)
   (local $l_geographicMapInterface i64)
   (local $l_i_column i64)
   (local $l_i_row i64)

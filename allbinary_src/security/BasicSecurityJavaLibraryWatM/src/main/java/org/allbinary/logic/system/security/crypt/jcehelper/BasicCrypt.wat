@@ -77,7 +77,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "AbCrypt(alg,key)")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "AbCrypt(alg,key)")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -107,20 +107,20 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicCrypt__m_encrypt_1__pA (param $this i64) (param $p_array i64) (result i64)
+(func $BasicCrypt__m_encrypt_1__pA__xbyteA (param $this i64) (param $p_array i64) (result i64)
   (local $l_array i64)
   (local $l_e i64)
   (local.set $l_array (local.get $p_array))
   (block $b0
     (loop $c1
-      (return (call $jm_mutilate_1__hA (local.get $this) (local.get $l_array)))
+      (return (call $jm_mutilate_1__hA__xbyteA (local.get $this) (local.get $l_array)))
       (br $b0)
       (br $c1)))
   (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jr_str (jlit "Encrypt Failed")) (local.get $this) (call $jr_str (jlit "encrypt")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jr_str (jlit "Encrypt Failed")) (local.get $this) (call $jr_str (jlit "encrypt")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -137,20 +137,20 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicCrypt__m_decrypt_1__pA (param $this i64) (param $p_array i64) (result i64)
+(func $BasicCrypt__m_decrypt_1__pA__xbyteA (param $this i64) (param $p_array i64) (result i64)
   (local $l_array i64)
   (local $l_e i64)
   (local.set $l_array (local.get $p_array))
   (block $b0
     (loop $c1
-      (return (call $jm_mutilate_1__hA (local.get $this) (local.get $l_array)))
+      (return (call $jm_mutilate_1__hA__xbyteA (local.get $this) (local.get $l_array)))
       (br $b0)
       (br $c1)))
   (if (if (result i32) (i64.ne (global.get $jexc) (i64.const 0)) (then (call $jr_catch (global.get $jcid_Exception))) (else (i32.const 0)))
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jr_str (jlit "decrypt Failed")) (local.get $this) (call $jr_str (jlit "decrypt")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jr_str (jlit "decrypt Failed")) (local.get $this) (call $jr_str (jlit "decrypt")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -167,7 +167,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicCrypt__m_mutilate_1__pA (param $this i64) (param $p_array i64) (result i64)
+(func $BasicCrypt__m_mutilate_1__pA__xbyteA (param $this i64) (param $p_array i64) (result i64)
   (local $l_array i64)
   (local $l_value i64)
   (local $l_index i64)
@@ -195,7 +195,7 @@
           (br $b0)
         )
       )
-      (local.set $l_array (call $jm_xor_2__hAI (call $BasicCrypt__uget_byteUtil (local.get $this)) (local.get $l_array) (local.get $l_value)))
+      (local.set $l_array (call $jm_xor_2__hAI__xbyteA_byte (call $BasicCrypt__uget_byteUtil (local.get $this)) (local.get $l_array) (local.get $l_value)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

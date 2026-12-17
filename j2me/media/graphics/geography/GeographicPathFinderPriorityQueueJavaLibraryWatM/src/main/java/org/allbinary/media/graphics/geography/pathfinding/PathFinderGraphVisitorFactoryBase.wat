@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO (param $this i64) (param $p_geographicMapInterface i64) (result i64)
+(func $PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap (param $this i64) (param $p_geographicMapInterface i64) (result i64)
   (local $l_geographicMapInterface i64)
   (local.set $l_geographicMapInterface (local.get $p_geographicMapInterface))
   (drop (call $jthrow (call $RuntimeException__new_0)))

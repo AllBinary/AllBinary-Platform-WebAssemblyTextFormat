@@ -111,7 +111,7 @@
     )
   )
   (drop (call $GameInputMappingCanvas__initFields (local.get $this)))
-  (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameInputMappingCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $GameInputMappingCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameInputMappingCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $GameInputMappingCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -141,7 +141,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $GameInputMappingCanvas__uset_colorFillPaintable (local.get $this) (call $jm_getInstance_2__hUZ (call $ColorFillPaintableFactory__s_getInstance_0) (call $jm_getBackgroundBasicColor_0 (local.get $l_allBinaryGameLayerManager)) (i64.const 0))))
+  (drop (call $GameInputMappingCanvas__uset_colorFillPaintable (local.get $this) (call $jm_getInstance_2__hUZ__x0_boolean (call $ColorFillPaintableFactory__s_getInstance_0) (call $jm_getBackgroundBasicColor_0 (local.get $l_allBinaryGameLayerManager)) (i64.const 0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -187,7 +187,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameInputMappingCanvas__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
   (drop (call $jm_removeAllCommands_0 (local.get $this)))
@@ -214,7 +214,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCommandListener_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_setCommandListener_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -289,13 +289,13 @@
   (local.set $l_repeated (local.get $p_repeated))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Raw Device Key Code: "))) (call $Integer__s_toHexString_1__hI (local.get $l_keyCode)))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $GameInputMappingCanvas__uget_gameInputStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Raw Device Key Code: "))) (call $Integer__s_toHexString_1__hI (local.get $l_keyCode)))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $GameInputMappingCanvas__uget_gameInputStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI (call $GameInputMappingCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
+      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI__x0_int (call $GameInputMappingCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -307,7 +307,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_processInputMapping_2__hOO (local.get $this) (local.get $l_gameKey) (local.get $l_input)))
+      (drop (call $jm_processInputMapping_2__hOO__xGameKey_Input (local.get $this) (local.get $l_gameKey) (local.get $l_input)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -319,7 +319,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $GameInputMappingCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $GameInputMappingCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -335,7 +335,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameInputMappingCanvas__m_processInputMapping_2__pOO (param $this i64) (param $p_gameKey i64) (param $p_input i64) (result i64)
+(func $GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input (param $this i64) (param $p_gameKey i64) (param $p_input i64) (result i64)
   (local $l_gameKey i64)
   (local $l_input i64)
   (local $l_stringBuffer i64)
@@ -353,7 +353,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO (call $GameInputMappingCanvas__uget_stringUtil (local.get $this)) (local.get $l_gameKey))))
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO__xGameKey (call $GameInputMappingCanvas__uget_stringUtil (local.get $this)) (local.get $l_gameKey))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -365,13 +365,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO (call $GameInputMappingCanvas__uget_stringUtil (local.get $this)) (local.get $l_input))))
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO__xInput (call $GameInputMappingCanvas__uget_stringUtil (local.get $this)) (local.get $l_input))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_PROCESS (call $GameInputMappingCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_PROCESS (call $GameInputMappingCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -379,7 +379,7 @@
   )
   (if (call $jt (call $jb (i64.ne (call $GameInputMappingCanvas__uget_selectedGameKey (local.get $this)) (call $GameInputMappingCanvas__uget_NONE (local.get $this)))))
     (then
-      (drop (call $jm_gameActionCrud_2__hOO (local.get $this) (local.get $l_gameKey) (local.get $l_input)))
+      (drop (call $jm_gameActionCrud_2__hOO__xGameKey_Input (local.get $this) (local.get $l_gameKey) (local.get $l_input)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -387,7 +387,7 @@
       )
     )
     (else
-      (drop (call $jm_setSelectedAction_1__hO (local.get $this) (local.get $l_gameKey)))
+      (drop (call $jm_setSelectedAction_1__hO__xGameKey (local.get $this) (local.get $l_gameKey)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -398,10 +398,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameInputMappingCanvas__m_setSelectedAction_1__pO (param $this i64) (param $p_gameKey i64) (result i64)
+(func $GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey (param $this i64) (param $p_gameKey i64) (result i64)
   (local $l_gameKey i64)
   (local.set $l_gameKey (local.get $p_gameKey))
-  (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Selected GameKey: "))) (call $jm_toString_1__hO (call $GameInputMappingCanvas__uget_stringUtil (local.get $this)) (local.get $l_gameKey)))) (local.get $this) (call $jr_str (jlit "setSelectedAction"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Selected GameKey: "))) (call $jm_toString_1__hO__xGameKey (call $GameInputMappingCanvas__uget_stringUtil (local.get $this)) (local.get $l_gameKey)))) (local.get $this) (call $jr_str (jlit "setSelectedAction"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -424,7 +424,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameInputMappingCanvas__m_gameActionCrud_2__pOO (param $this i64) (param $p_gameKey i64) (param $p_input i64) (result i64)
+(func $GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input (param $this i64) (param $p_gameKey i64) (param $p_input i64) (result i64)
   (local $l_gameKey i64)
   (local $l_input i64)
   (local $l_stringBuffer i64)
@@ -462,7 +462,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "gameActionCrud"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "gameActionCrud"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -476,7 +476,7 @@
           (return (i64.const 0))
         )
       )
-      (local.set $l_isInputAlreadyMappedToSelectedAction (call $jm_contains_1__hO (local.get $l_list) (local.get $l_input)))
+      (local.set $l_isInputAlreadyMappedToSelectedAction (call $jm_contains_1__hO__xInput (local.get $l_list) (local.get $l_input)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -484,7 +484,7 @@
       )
       (if (call $jt (local.get $l_isInputAlreadyMappedToSelectedAction))
         (then
-          (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Already Mapped Input: "))) (call $jm_toString_1__hO (call $GameInputMappingCanvas__uget_stringUtil (local.get $this)) (local.get $l_input)))) (local.get $this) (call $jr_str (jlit "gameActionCrud"))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Already Mapped Input: "))) (call $jm_toString_1__hO__xInput (call $GameInputMappingCanvas__uget_stringUtil (local.get $this)) (local.get $l_input)))) (local.get $this) (call $jr_str (jlit "gameActionCrud"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -505,7 +505,7 @@
           )
         )
         (else
-          (drop (call $jm_addNewMapping_2__hOO (local.get $this) (local.get $l_gameKey) (local.get $l_input)))
+          (drop (call $jm_addNewMapping_2__hOO__xGameKey_Input (local.get $this) (local.get $l_gameKey) (local.get $l_input)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -515,7 +515,7 @@
       )
     )
     (else
-      (if (call $jt (call $jm_isDelete_1__hO (call $GameInputMappingCanvas__uget_inputMapping (local.get $this)) (local.get $l_input)))
+      (if (call $jt (call $jm_isDelete_1__hO__xInput (call $GameInputMappingCanvas__uget_inputMapping (local.get $this)) (local.get $l_input)))
         (then
           (drop (call $jm_deleteCurrentMapping_0 (local.get $this)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -525,7 +525,7 @@
           )
         )
         (else
-          (drop (call $jm_setSelectedAction_1__hO (local.get $this) (local.get $l_gameKey)))
+          (drop (call $jm_setSelectedAction_1__hO__xGameKey (local.get $this) (local.get $l_gameKey)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -538,7 +538,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameInputMappingCanvas__m_addNewMapping_2__pOO (param $this i64) (param $p_gameKey i64) (param $p_input i64) (result i64)
+(func $GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input (param $this i64) (param $p_gameKey i64) (param $p_input i64) (result i64)
   (local $l_gameKey i64)
   (local $l_input i64)
   (local $l_METHOD_NAME i64)
@@ -547,19 +547,19 @@
   (local.set $l_gameKey (local.get $p_gameKey))
   (local.set $l_input (local.get $p_input))
   (local.set $l_METHOD_NAME (call $jr_str (jlit "addNewMapping")))
-  (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameInputMappingCanvas__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME)))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameInputMappingCanvas__uget_commonStrings (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (local.set $l_isInputAlreadyMapped (call $jm_isMapped_1__hO (call $jm_getInputMapping_0 (call $GameInputMappingCanvas__uget_inputMapping (local.get $this))) (local.get $l_input)))
+  (local.set $l_isInputAlreadyMapped (call $jm_isMapped_1__hO__xInput (call $jm_getInputMapping_0 (call $GameInputMappingCanvas__uget_inputMapping (local.get $this))) (local.get $l_input)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $jb (if (result i32) (call $jt (call $jnot (local.get $l_isInputAlreadyMapped))) (then (call $jt (call $jnot (call $jm_isSystemInput_1__hO (call $GameInputMappingCanvas__uget_inputMapping (local.get $this)) (local.get $l_input))))) (else (i32.const 0)))))
+  (if (call $jt (call $jb (if (result i32) (call $jt (call $jnot (local.get $l_isInputAlreadyMapped))) (then (call $jt (call $jnot (call $jm_isSystemInput_1__hO__xInput (call $GameInputMappingCanvas__uget_inputMapping (local.get $this)) (local.get $l_input))))) (else (i32.const 0)))))
     (then
       (local.set $l_stringBuffer (call $StringMaker__new_0))
       (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -591,13 +591,13 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_add_2__hOO (call $jm_getInputMapping_0 (call $GameInputMappingCanvas__uget_inputMapping (local.get $this))) (call $GameInputMappingCanvas__uget_selectedGameKey (local.get $this)) (local.get $l_input)))
+      (drop (call $jm_add_2__hOO__x0_Input (call $jm_getInputMapping_0 (call $GameInputMappingCanvas__uget_inputMapping (local.get $this))) (call $GameInputMappingCanvas__uget_selectedGameKey (local.get $this)) (local.get $l_input)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -612,13 +612,13 @@
       )
     )
     (else
-      (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Unable to add Mapping since one already exists or is MENU, HOME, or BACK key and setting selected action to what it is already mapped to")) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Unable to add Mapping since one already exists or is MENU, HOME, or BACK key and setting selected action to what it is already mapped to")) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_setSelectedAction_1__hO (local.get $this) (local.get $l_gameKey)))
+      (drop (call $jm_setSelectedAction_1__hO__xGameKey (local.get $this) (local.get $l_gameKey)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -678,7 +678,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -699,7 +699,7 @@
       )
     )
     (else
-      (drop (call $jm_putF_3__hSOS (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Can't Remove Last Key Mapping")) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInputMappingCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Can't Remove Last Key Mapping")) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -754,28 +754,28 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameInputMappingCanvas__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $GameInputMappingCanvas__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paint_1__hO (call $GameInputMappingCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $GameInputMappingCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $GameInputMappingCanvas__uget_helpPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $GameInputMappingCanvas__uget_helpPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $GameInputMappingCanvas__uget_paintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $GameInputMappingCanvas__uget_paintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $GameCommandCanvas__m_paint_1__hO (local.get $this) (local.get $l_graphics)))
+  (drop (call $GameCommandCanvas__m_paint_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

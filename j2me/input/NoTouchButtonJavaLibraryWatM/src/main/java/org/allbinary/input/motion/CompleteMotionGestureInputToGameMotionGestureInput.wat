@@ -81,7 +81,7 @@
   (i64.const 0)
 )
 (func $CompleteMotionGestureInputToGameMotionGestureInput__m_init_0 (param $this i64) (result i64)
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "No Touch Button = No Compound Motion Gestures")) (local.get $this) (call $jgetf_INIT (call $CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings (local.get $this)))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "No Touch Button = No Compound Motion Gestures")) (local.get $this) (call $jgetf_INIT (call $CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

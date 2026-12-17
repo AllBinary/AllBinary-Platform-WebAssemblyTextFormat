@@ -133,7 +133,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $HorizontalScreenPatrolAI__m_processAI_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_layerInterface i64)
   (local $l_currentOwnerLayerX i64)

@@ -82,15 +82,15 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
+(func $CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
   (local $l_allBinaryGameLayerManager i64)
   (local $l_geographicMapCompositeInterface i64)
   (local $l_geographicMapInterface i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N80912 i32)
+  (local $jfirst_N81676 i32)
   (local.set $l_allBinaryGameLayerManager (local.get $p_allBinaryGameLayerManager))
-  (drop (call $RTSFormInput__m_setAllBinaryGameLayerManager_1__hO (local.get $this) (local.get $l_allBinaryGameLayerManager)))
+  (drop (call $RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (local.get $this) (local.get $l_allBinaryGameLayerManager)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -105,21 +105,21 @@
   )
   (local.set $l_size (call $jr_alen (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this))))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N80912 (i32.const 1))
+  (local.set $jfirst_N81676 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N80912))
+      (if (i32.eqz (local.get $jfirst_N81676))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N80912 (i32.const 0))
+      (local.set $jfirst_N81676 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_setAllBinaryGameLayerManager_1__hO (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (local.get $l_index)) (local.get $l_allBinaryGameLayerManager)))
+      (drop (call $jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (local.get $l_index)) (local.get $l_allBinaryGameLayerManager)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -134,7 +134,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CompositeRTSFormInput__m_processAtPoint_4__pOOOO (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_point i64) (result i64)
+(func $CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_point i64) (result i64)
   (local $l_associatedRtsLayer i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_layerManager i64)
@@ -151,7 +151,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_index (call $jm_getSelectedIndexForPoint_1__hO (local.get $l_scrollSelectionForm) (local.get $l_point)))
+  (local.set $l_index (call $jm_getSelectedIndexForPoint_1__hO__xGPoint (local.get $l_scrollSelectionForm) (local.get $l_point)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -161,7 +161,7 @@
     (then
       (if (call $jt (call $jb (i64.le_s (call $jm_getSelectedStickyItemIndex_0 (local.get $this)) (call $jr_aget (call $CompositeRTSFormInput__uget_itemIndex (local.get $this)) (i64.const 0)))))
         (then
-          (drop (call $jm_processAtPoint_4__hOOOO (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_point)))
+          (drop (call $jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_point)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -173,7 +173,7 @@
     (else
       (if (call $jt (call $jb (i64.gt_s (local.get $l_index) (call $jr_aget (call $CompositeRTSFormInput__uget_itemIndex (local.get $this)) (i64.const 0)))))
         (then
-          (drop (call $jm_processAtPoint_4__hOOOO (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 1)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_point)))
+          (drop (call $jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 1)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_point)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -186,7 +186,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_item i64) (param $p_index i64) (result i64)
+(func $CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_item i64) (param $p_index i64) (result i64)
   (local $l_associatedRtsLayer i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_layerManager i64)
@@ -204,7 +204,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $CompositeRTSFormInput__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_concat (call $jr_concat (call $jgetf_INDEX_LABEL (call $CommonLabels__s_getInstance_0)) (call $jr_strOfLong (local.get $l_index))) (call $jr_str (jlit " > "))) (call $jr_strOfLong (call $jr_aget (call $CompositeRTSFormInput__uget_itemIndex (local.get $this)) (i64.const 0)))) (local.get $this) (call $jgetf_PROCESS (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $CompositeRTSFormInput__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_concat (call $jr_concat (call $jgetf_INDEX_LABEL (call $CommonLabels__s_getInstance_0)) (call $jr_strOfLong (local.get $l_index))) (call $jr_str (jlit " > "))) (call $jr_strOfLong (call $jr_aget (call $CompositeRTSFormInput__uget_itemIndex (local.get $this)) (i64.const 0)))) (local.get $this) (call $jgetf_PROCESS (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -214,7 +214,7 @@
     (then
       (if (call $jt (call $jb (i64.le_s (call $jm_getSelectedStickyItemIndex_0 (local.get $this)) (call $jr_aget (call $CompositeRTSFormInput__uget_itemIndex (local.get $this)) (i64.const 0)))))
         (then
-          (drop (call $jm_processGameSpecific_5__hOOOOI (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_item) (local.get $l_index)))
+          (drop (call $jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_item) (local.get $l_index)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -226,7 +226,7 @@
     (else
       (if (call $jt (call $jb (i64.gt_s (local.get $l_index) (call $jr_aget (call $CompositeRTSFormInput__uget_itemIndex (local.get $this)) (i64.const 0)))))
         (then
-          (drop (call $jm_processGameSpecific_5__hOOOOI (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 1)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_item) (local.get $l_index)))
+          (drop (call $jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 1)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_item) (local.get $l_index)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -239,7 +239,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CompositeRTSFormInput__m_processSticky_4__pOOOO (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_point i64) (result i64)
+(func $CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_point i64) (result i64)
   (local $l_associatedRtsLayer i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_layerManager i64)
@@ -248,11 +248,11 @@
   (local.set $l_rtsPlayerLayerInterface (local.get $p_rtsPlayerLayerInterface))
   (local.set $l_layerManager (local.get $p_layerManager))
   (local.set $l_point (local.get $p_point))
-  (return (call $jm_processSticky_4__hOOOO (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_point)))
+  (return (call $jm_processSticky_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_point)))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_item i64) (param $p_index i64) (result i64)
+(func $CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_item i64) (param $p_index i64) (result i64)
   (local $l_associatedRtsLayer i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_layerManager i64)
@@ -263,7 +263,7 @@
   (local.set $l_layerManager (local.get $p_layerManager))
   (local.set $l_item (local.get $p_item))
   (local.set $l_index (local.get $p_index))
-  (drop (call $jm_processStickyGameSpecific_5__hOOOOI (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_item) (local.get $l_index)))
+  (drop (call $jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_associatedRtsLayer) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_item) (local.get $l_index)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -299,10 +299,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CompositeRTSFormInput__m_setSelectedStickyItem_1__pO (param $this i64) (param $p_selectedStickyItem i64) (result i64)
+(func $CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem (param $this i64) (param $p_selectedStickyItem i64) (result i64)
   (local $l_selectedStickyItem i64)
   (local.set $l_selectedStickyItem (local.get $p_selectedStickyItem))
-  (drop (call $jm_setSelectedStickyItem_1__hO (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_selectedStickyItem)))
+  (drop (call $jm_setSelectedStickyItem_1__hO__xABCustomItem (call $jr_aget (call $CompositeRTSFormInput__uget_rtsFormInputArray (local.get $this)) (i64.const 0)) (local.get $l_selectedStickyItem)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

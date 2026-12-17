@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ResizableListenerHandler__m_setListener_1__pO (param $this i64) (param $p_resizableListenerInterface i64) (result i64)
+(func $ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface (param $this i64) (param $p_resizableListenerInterface i64) (result i64)
   (local $l_resizableListenerInterface i64)
   (local.set $l_resizableListenerInterface (local.get $p_resizableListenerInterface))
   (return (i64.const 0))

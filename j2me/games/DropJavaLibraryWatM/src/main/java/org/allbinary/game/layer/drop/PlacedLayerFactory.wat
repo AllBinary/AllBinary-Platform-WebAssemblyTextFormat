@@ -93,10 +93,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PlacedLayerFactory__m_add_1__pO (param $this i64) (param $p_layerInterfaceFactoryInterface i64) (result i64)
+(func $PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface (param $this i64) (param $p_layerInterfaceFactoryInterface i64) (result i64)
   (local $l_layerInterfaceFactoryInterface i64)
   (local.set $l_layerInterfaceFactoryInterface (local.get $p_layerInterfaceFactoryInterface))
-  (drop (call $jm_add_1__hO (call $PlacedLayerFactory__uget_list (local.get $this)) (local.get $l_layerInterfaceFactoryInterface)))
+  (drop (call $jm_add_1__hO__xAllBinaryLayerFactoryInterface (call $PlacedLayerFactory__uget_list (local.get $this)) (local.get $l_layerInterfaceFactoryInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

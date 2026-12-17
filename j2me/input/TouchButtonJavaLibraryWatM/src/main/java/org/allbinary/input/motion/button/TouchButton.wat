@@ -103,7 +103,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $TouchButton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Created: "))) (call $jm_toString_0 (local.get $this)))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $TouchButton__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $TouchButton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Created: "))) (call $jm_toString_0 (local.get $this)))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $TouchButton__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -125,10 +125,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $TouchButton__m_paintHint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $TouchButton__m_paintHint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paintXY_3__hOII (call $TouchButton__uget_hintAnimationInterface (local.get $this)) (local.get $l_graphics) (call $TouchButton__uget_animationX (local.get $this)) (call $TouchButton__uget_hintAnimationY (local.get $this))))
+  (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (call $TouchButton__uget_hintAnimationInterface (local.get $this)) (local.get $l_graphics) (call $TouchButton__uget_animationX (local.get $this)) (call $TouchButton__uget_hintAnimationY (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -137,10 +137,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TouchButton__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $TouchButton__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paintXY_3__hOII (call $TouchButton__uget_animationInterface (local.get $this)) (local.get $l_graphics) (call $TouchButton__uget_animationX (local.get $this)) (call $TouchButton__uget_animationY (local.get $this))))
+  (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (call $TouchButton__uget_animationInterface (local.get $this)) (local.get $l_graphics) (call $TouchButton__uget_animationX (local.get $this)) (call $TouchButton__uget_animationY (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -206,7 +206,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $TouchButton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $TouchButton__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "updateRectangle")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $TouchButton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $TouchButton__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "updateRectangle")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

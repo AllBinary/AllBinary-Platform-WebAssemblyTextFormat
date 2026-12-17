@@ -69,7 +69,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO (param $this i64) (param $p_allBinaryEventObjectFactoryInterface i64) (result i64)
+(func $AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface (param $this i64) (param $p_allBinaryEventObjectFactoryInterface i64) (result i64)
   (local $l_allBinaryEventObjectFactoryInterface i64)
   (local $l_size i64)
   (local $l_index i64)

@@ -112,7 +112,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicAI__m_processAI_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $BasicAI__m_processAI_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
   (drop (call $jthrow (call $Exception__new_1 (call $jgetf_NOT_IMPLEMENTED (call $BasicAI__uget_commonStrings (local.get $this))))))
@@ -129,7 +129,7 @@
   (local.set $l_key (local.get $p_key))
   (if (call $jt (call $jb (i64.ne (local.get $l_key) (i64.const -1))))
     (then
-      (drop (call $jm_add_1__hU (call $BasicAI__uget_gameInput (local.get $this)) (call $jm_getInstanceForKey_2__hOI (call $BasicAI__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_key))))
+      (drop (call $jm_add_1__hU (call $BasicAI__uget_gameInput (local.get $this)) (call $jm_getInstanceForKey_2__hOI__x0_int (call $BasicAI__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_key))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

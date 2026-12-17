@@ -94,7 +94,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ExceptionUtil__m_getStackTrace_1__pO (param $this i64) (param $p_e i64) (result i64)
+(func $ExceptionUtil__m_getStackTrace_1__pO__xThrowable (param $this i64) (param $p_e i64) (result i64)
   (local $l_e i64)
   (local $l_byteArrayOutputStream i64)
   (local $l_printStream i64)
@@ -114,7 +114,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_printStackTrace_1__hO (local.get $l_e) (local.get $l_printStream)))
+      (drop (call $jm_printStackTrace_1__hO__xPrintStream (local.get $l_e) (local.get $l_printStream)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

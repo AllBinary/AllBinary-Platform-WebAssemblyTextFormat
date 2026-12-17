@@ -66,7 +66,7 @@
 (func $TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI (param $this i64) (param $p_level i64) (result i64)
   (local $l_level i64)
   (local.set $l_level (local.get $p_level))
-  (drop (call $jm_initImageCache_2__hUI (local.get $this) (call $ImageCacheFactory__s_getInstance_0) (local.get $l_level)))
+  (drop (call $jm_initImageCache_2__hUI__x0_int (local.get $this) (call $ImageCacheFactory__s_getInstance_0) (local.get $l_level)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -75,7 +75,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (param $this i64) (param $p_imageCache i64) (param $p_level i64) (result i64)
+(func $TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (param $this i64) (param $p_imageCache i64) (param $p_level i64) (result i64)
   (local $l_imageCache i64)
   (local $l_level i64)
   (local.set $l_imageCache (local.get $p_imageCache))

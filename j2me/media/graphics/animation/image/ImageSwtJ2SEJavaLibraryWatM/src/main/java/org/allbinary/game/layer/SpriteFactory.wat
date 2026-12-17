@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $SpriteFactory__m_createSprite_3__pOII (param $this i64) (param $p_image i64) (param $p_frameWidth i64) (param $p_frameHeight i64) (result i64)
+(func $SpriteFactory__m_createSprite_3__pOII__xImage_int_int (param $this i64) (param $p_image i64) (param $p_frameWidth i64) (param $p_frameHeight i64) (result i64)
   (local $l_image i64)
   (local $l_frameWidth i64)
   (local $l_frameHeight i64)

@@ -143,7 +143,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $DirectionalAnalogLocationInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $DirectionalAnalogLocationInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -172,7 +172,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $DirectionalAnalogLocationInputProcessor__m_process_2__pOO (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_analogLocationInput i64) (result i64)
+(func $DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_analogLocationInput i64) (result i64)
   (local $l_allbinaryLayerManager i64)
   (local $l_analogLocationInput i64)
   (local $l_customGPoint i64)
@@ -219,7 +219,7 @@
       )
       (if (call $jt (call $jb (i64.lt_s (local.get $l_x) (i64.const 0))))
         (then
-          (drop (call $jm_processAnalog_3__hOOI (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent (local.get $this)) (local.get $l_x)))
+          (drop (call $jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent (local.get $this)) (local.get $l_x)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -229,7 +229,7 @@
         (else
           (if (call $jt (call $jb (i64.gt_s (local.get $l_x) (i64.const 0))))
             (then
-              (drop (call $jm_processAnalog_3__hOOI (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent (local.get $this)) (local.get $l_x)))
+              (drop (call $jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent (local.get $this)) (local.get $l_x)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -241,7 +241,7 @@
       )
       (if (call $jt (call $jb (i64.lt_s (local.get $l_y) (i64.const 0))))
         (then
-          (drop (call $jm_processAnalog_3__hOOI (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent (local.get $this)) (local.get $l_y)))
+          (drop (call $jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent (local.get $this)) (local.get $l_y)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -251,7 +251,7 @@
         (else
           (if (call $jt (call $jb (i64.gt_s (local.get $l_y) (i64.const 0))))
             (then
-              (drop (call $jm_processAnalog_3__hOOI (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent (local.get $this)) (local.get $l_y)))
+              (drop (call $jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent (local.get $this)) (local.get $l_y)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -263,7 +263,7 @@
       )
       (if (call $jt (call $jb (i64.gt_s (local.get $l_leftTrigger) (i64.const 0))))
         (then
-          (drop (call $jm_processAnalog_3__hOOI (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent (local.get $this)) (local.get $l_leftTrigger)))
+          (drop (call $jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent (local.get $this)) (local.get $l_leftTrigger)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -273,7 +273,7 @@
       )
       (if (call $jt (call $jb (i64.gt_s (local.get $l_rightTrigger) (i64.const 0))))
         (then
-          (drop (call $jm_processAnalog_3__hOOI (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent (local.get $this)) (local.get $l_rightTrigger)))
+          (drop (call $jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int (call $jr_aget (call $DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray (local.get $this)) (call $jm_getKey_0 (call $DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent (local.get $this)))) (local.get $l_allbinaryLayerManager) (call $DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent (local.get $this)) (local.get $l_rightTrigger)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -293,7 +293,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $DirectionalAnalogLocationInputProcessor__uget_logUtil (local.get $this)) (call $jr_str (jlit "Unable to process analog input")) (local.get $this) (call $jgetf_PROCESS (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $DirectionalAnalogLocationInputProcessor__uget_logUtil (local.get $this)) (call $jr_str (jlit "Unable to process analog input")) (local.get $this) (call $jgetf_PROCESS (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

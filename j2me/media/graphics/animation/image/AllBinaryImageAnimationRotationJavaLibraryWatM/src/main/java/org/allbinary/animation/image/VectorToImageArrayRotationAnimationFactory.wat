@@ -45,7 +45,7 @@
   (local.set $l_vectorInfo (local.get $p_vectorInfo))
   (local.set $l_basicColor (local.get $p_basicColor))
   (local.set $l_animationBehaviorFactory (local.get $p_animationBehaviorFactory))
-  (drop (call $BaseImageAnimationFactory__init_7 (local.get $this) (call $jm_getInstanceTranslate_3__hIIU (call $AnimationFrameToImageUtil__s_getInstance_0) (call $jm_getWidth_0 (local.get $l_vectorInfo)) (call $jm_getHeight_0 (local.get $l_vectorInfo)) (call $VectorAnimation__s_createVectorAnimation_3__hUOU (call $jm_getPoints_0 (local.get $l_vectorInfo)) (local.get $l_basicColor) (call $jm_getOrCreateInstance_0 (local.get $l_animationBehaviorFactory)))) (call $PrimitiveIntUtil__s_getArrayInstance_0) (i64.const 0) (i64.const 0) (i64.const 0) (i64.const 0) (local.get $l_animationBehaviorFactory)))
+  (drop (call $BaseImageAnimationFactory__init_7 (local.get $this) (call $jm_getInstanceTranslate_3__hIIU__xint_int_0 (call $AnimationFrameToImageUtil__s_getInstance_0) (call $jm_getWidth_0 (local.get $l_vectorInfo)) (call $jm_getHeight_0 (local.get $l_vectorInfo)) (call $VectorAnimation__s_createVectorAnimation_3__hUOU__x0_BasicColor_0 (call $jm_getPoints_0 (local.get $l_vectorInfo)) (local.get $l_basicColor) (call $jm_getOrCreateInstance_0 (local.get $l_animationBehaviorFactory)))) (call $PrimitiveIntUtil__s_getArrayInstance_0) (i64.const 0) (i64.const 0) (i64.const 0) (i64.const 0) (local.get $l_animationBehaviorFactory)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -88,7 +88,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $VectorToImageArrayRotationAnimationFactory__uset_imageArray (local.get $this) (call $jm_generate_3__hUII (call $ImageToRotationImageArrayUtil__s_getInstance_0) (call $jm_getImage_0 (local.get $this)) (call $jm_getAngleIncrement_0 (local.get $this)) (call $jgetf_TOTAL_ANGLE (local.get $l_angleFactory)))))
+  (drop (call $VectorToImageArrayRotationAnimationFactory__uset_imageArray (local.get $this) (call $jm_generate_3__hUII__x0_int_int (call $ImageToRotationImageArrayUtil__s_getInstance_0) (call $jm_getImage_0 (local.get $this)) (call $jm_getAngleIncrement_0 (local.get $this)) (call $jgetf_TOTAL_ANGLE (local.get $l_angleFactory)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -105,7 +105,7 @@
       (return (call $AdjustedImageArrayRotationAnimation__new_6 (call $VectorToImageArrayRotationAnimationFactory__uget_imageArray (local.get $this)) (call $AngleInfo__s_getInstance_1__hI (call $jr_i16 (call $jm_getAngleIncrement_0 (local.get $this)))) (call $jgetf_TOTAL_ANGLE (call $AngleFactory__s_getInstance_0)) (call $jgetf_dx (call $VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_dy (call $VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jm_getOrCreateInstance_0 (call $VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory (local.get $this)))))
     )
     (else
-      (return (call $AdjustedImageArrayRotationAnimation__s_createAnimation_4__hAUIU (call $VectorToImageArrayRotationAnimationFactory__uget_imageArray (local.get $this)) (call $AngleInfo__s_getInstance_1__hI (call $jr_i16 (call $VectorToImageArrayRotationAnimationFactory__uget_angleIncrement (local.get $this)))) (call $jgetf_TOTAL_ANGLE (call $AngleFactory__s_getInstance_0)) (call $jm_getOrCreateInstance_0 (call $VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory (local.get $this)))))
+      (return (call $AdjustedImageArrayRotationAnimation__s_createAnimation_4__hAUIU__x0_0_int_0 (call $VectorToImageArrayRotationAnimationFactory__uget_imageArray (local.get $this)) (call $AngleInfo__s_getInstance_1__hI (call $jr_i16 (call $VectorToImageArrayRotationAnimationFactory__uget_angleIncrement (local.get $this)))) (call $jgetf_TOTAL_ANGLE (call $AngleFactory__s_getInstance_0)) (call $jm_getOrCreateInstance_0 (call $VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory (local.get $this)))))
     )
   )
   (return (i64.const 0))
@@ -116,7 +116,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO (param $this i64) (param $p_scaleProperties i64) (result i64)
+(func $VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (param $this i64) (param $p_scaleProperties i64) (result i64)
   (local $l_scaleProperties i64)
   (local.set $l_scaleProperties (local.get $p_scaleProperties))
   (return (i64.const 0))

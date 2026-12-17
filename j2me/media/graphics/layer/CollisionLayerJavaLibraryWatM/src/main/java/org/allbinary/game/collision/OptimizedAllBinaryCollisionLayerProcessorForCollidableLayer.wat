@@ -55,7 +55,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI (param $this i64) (param $p_allBinaryLayerManager i64) (param $p_layerInterface i64) (param $p_startIndex i64) (result i64)
+(func $OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (param $this i64) (param $p_allBinaryLayerManager i64) (param $p_layerInterface i64) (param $p_startIndex i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_layerInterface i64)
   (local $l_startIndex i64)
@@ -66,7 +66,7 @@
   (local $l_collidableInterfaceCompositeInterface2 i64)
   (local $l_collidableBase2 i64)
   (local $l_index i64)
-  (local $jfirst_N70569 i32)
+  (local $jfirst_N70584 i32)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (local.set $l_startIndex (local.get $p_startIndex))
@@ -77,7 +77,7 @@
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $jm_isCollidable_1__hO (local.get $l_collidableBase) (local.get $l_collidableInterfaceCompositeInterface)))
+  (if (call $jt (call $jm_isCollidable_1__hO__xCollidableCompositeLayer (local.get $l_collidableBase) (local.get $l_collidableInterfaceCompositeInterface)))
     (then
       (local.set $l_layerManager (call $jm_getLayerManager_0 (local.get $this)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -94,15 +94,15 @@
       (local.set $l_collidableInterfaceCompositeInterface2 (i64.const 0))
       (local.set $l_collidableBase2 (i64.const 0))
       (local.set $l_index (call $ji (i64.add (local.get $l_startIndex) (i64.const 1))))
-      (local.set $jfirst_N70569 (i32.const 1))
+      (local.set $jfirst_N70584 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N70569))
+          (if (i32.eqz (local.get $jfirst_N70584))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N70569 (i32.const 0))
+          (local.set $jfirst_N70584 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b0)
@@ -120,15 +120,15 @@
               (br $b0)
             )
           )
-          (if (call $jt (call $jb (if (result i32) (call $jt (call $jm_isCollidable_1__hO (local.get $l_collidableBase2) (local.get $l_collidableInterfaceCompositeInterface))) (then (call $jt (call $jm_isCollision_2__hOO (local.get $l_collidableBase) (local.get $l_collidableInterfaceCompositeInterface) (local.get $l_collidableInterfaceCompositeInterface2)))) (else (i32.const 0)))))
+          (if (call $jt (call $jb (if (result i32) (call $jt (call $jm_isCollidable_1__hO__xCollidableCompositeLayer (local.get $l_collidableBase2) (local.get $l_collidableInterfaceCompositeInterface))) (then (call $jt (call $jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (local.get $l_collidableBase) (local.get $l_collidableInterfaceCompositeInterface) (local.get $l_collidableInterfaceCompositeInterface2)))) (else (i32.const 0)))))
             (then
-              (drop (call $jm_collide_2__hOO (local.get $l_collidableBase) (local.get $l_collidableInterfaceCompositeInterface) (local.get $l_collidableInterfaceCompositeInterface2)))
+              (drop (call $jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (local.get $l_collidableBase) (local.get $l_collidableInterfaceCompositeInterface) (local.get $l_collidableInterfaceCompositeInterface2)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
                 )
               )
-              (drop (call $jm_collide_2__hOO (local.get $l_collidableBase2) (local.get $l_collidableInterfaceCompositeInterface2) (local.get $l_collidableInterfaceCompositeInterface)))
+              (drop (call $jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (local.get $l_collidableBase2) (local.get $l_collidableInterfaceCompositeInterface2) (local.get $l_collidableInterfaceCompositeInterface)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -147,7 +147,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (if (call $jt (call $jm_implmentsCollidableInterface_0 (local.get $l_layerInterface)))

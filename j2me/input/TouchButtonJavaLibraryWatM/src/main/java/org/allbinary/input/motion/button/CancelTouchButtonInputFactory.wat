@@ -151,7 +151,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CancelTouchButtonInputFactory__m_getCancel_1__pO (param $this i64) (param $p_touchButtonInput i64) (result i64)
+(func $CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput (param $this i64) (param $p_touchButtonInput i64) (result i64)
   (local $l_touchButtonInput i64)
   (local.set $l_touchButtonInput (local.get $p_touchButtonInput))
   (return (call $jr_aget (call $CancelTouchButtonInputFactory__uget_cancelInputArray (local.get $this)) (call $jm_getSourceId_0 (local.get $l_touchButtonInput))))

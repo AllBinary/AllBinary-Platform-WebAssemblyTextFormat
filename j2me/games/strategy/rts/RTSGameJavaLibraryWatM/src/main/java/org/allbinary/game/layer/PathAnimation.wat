@@ -92,7 +92,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PathAnimation__m_setAllBinaryGameLayerManager_1__pO (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
+(func $PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
   (local $l_allBinaryGameLayerManager i64)
   (local.set $l_allBinaryGameLayerManager (local.get $p_allBinaryGameLayerManager))
   (drop (call $PathAnimation__uset_allBinaryGameLayerManagerP (local.get $this) (local.get $l_allBinaryGameLayerManager)))
@@ -103,7 +103,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PathAnimation__m_paintXY_3__pOII (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
+(func $PathAnimation__m_paintXY_3__pOII__xGraphics_int_int (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
   (local $l_graphics i64)
   (local $l_x i64)
   (local $l_y i64)
@@ -119,7 +119,7 @@
   (local $l_point i64)
   (local $l_start i64)
   (local $l_index i64)
-  (local $jfirst_N76923 i32)
+  (local $jfirst_N76938 i32)
   (local $l_e i64)
   (local.set $l_graphics (local.get $p_graphics))
   (local.set $l_x (local.get $p_x))
@@ -172,15 +172,15 @@
               (local.set $l_point (i64.const 0))
               (local.set $l_start (call $ji (i64.sub (local.get $l_size) (i64.const 2))))
               (local.set $l_index (i64.const 0))
-              (local.set $jfirst_N76923 (i32.const 1))
+              (local.set $jfirst_N76938 (i32.const 1))
               (block $b2
                 (loop $c3
-                  (if (i32.eqz (local.get $jfirst_N76923))
+                  (if (i32.eqz (local.get $jfirst_N76938))
                     (then
                       (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
                     )
                   )
-                  (local.set $jfirst_N76923 (i32.const 0))
+                  (local.set $jfirst_N76938 (i32.const 0))
                   (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $ji (i64.sub (local.get $l_size) (i64.const 1)))))))
                     (then
                       (br $b2)
@@ -194,7 +194,7 @@
                           (br $b2)
                         )
                       )
-                      (drop (call $jm_setBasicColorP3_3__hOUI (call $PathAnimation__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_getBasicColorP_0 (local.get $this)) (call $jm_getColor_0 (local.get $this))))
+                      (drop (call $jm_setBasicColorP3_3__hOUI__xGraphics_0_int (call $PathAnimation__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_getBasicColorP_0 (local.get $this)) (call $jm_getColor_0 (local.get $this))))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (br $b2)
@@ -202,7 +202,7 @@
                       )
                     )
                     (else
-                      (if (call $jt (call $jm_isVisited_1__hO (local.get $l_geographicMapCellHistory) (local.get $l_geographicMapCellPosition)))
+                      (if (call $jt (call $jm_isVisited_1__hO__xGeographicMapCellPosition (local.get $l_geographicMapCellHistory) (local.get $l_geographicMapCellPosition)))
                         (then
                           (drop (call $jm_setBasicColorP_1__hO (local.get $this) (call $PathAnimation__uget_endColor (local.get $this))))
                           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -210,7 +210,7 @@
                               (br $b2)
                             )
                           )
-                          (drop (call $jm_setBasicColorP3_3__hOUI (call $PathAnimation__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_getBasicColorP_0 (local.get $this)) (call $jm_getColor_0 (local.get $this))))
+                          (drop (call $jm_setBasicColorP3_3__hOUI__xGraphics_0_int (call $PathAnimation__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_getBasicColorP_0 (local.get $this)) (call $jm_getColor_0 (local.get $this))))
                           (if (i64.ne (global.get $jexc) (i64.const 0))
                             (then
                               (br $b2)
@@ -224,7 +224,7 @@
                               (br $b2)
                             )
                           )
-                          (drop (call $jm_setBasicColorP3_3__hOUI (call $PathAnimation__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_getBasicColorP_0 (local.get $this)) (call $jm_getColor_0 (local.get $this))))
+                          (drop (call $jm_setBasicColorP3_3__hOUI__xGraphics_0_int (call $PathAnimation__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_getBasicColorP_0 (local.get $this)) (call $jm_getColor_0 (local.get $this))))
                           (if (i64.ne (global.get $jexc) (i64.const 0))
                             (then
                               (br $b2)
@@ -258,7 +258,7 @@
                       (br $b2)
                     )
                   )
-                  (drop (call $jm_paint_4__hOOOO (call $PathAnimation__uget_linePathAnimation (local.get $this)) (local.get $l_graphics) (local.get $l_point) (local.get $l_nextPoint) (local.get $l_tiledLayer)))
+                  (drop (call $jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer (call $PathAnimation__uget_linePathAnimation (local.get $this)) (local.get $l_graphics) (local.get $l_point) (local.get $l_nextPoint) (local.get $l_tiledLayer)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b2)
@@ -280,7 +280,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_putF_3__hSOS (call $PathAnimation__uget_logUtil (local.get $this)) (call $jr_str (jlit "Cleared Target")) (local.get $this) (call $jgetf_PAINT (call $CanvasStrings__s_getInstance_0))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $PathAnimation__uget_logUtil (local.get $this)) (call $jr_str (jlit "Cleared Target")) (local.get $this) (call $jgetf_PAINT (call $CanvasStrings__s_getInstance_0))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

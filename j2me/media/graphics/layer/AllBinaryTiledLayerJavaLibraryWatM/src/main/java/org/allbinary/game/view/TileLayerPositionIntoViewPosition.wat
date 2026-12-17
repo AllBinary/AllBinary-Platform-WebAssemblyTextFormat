@@ -77,7 +77,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO (param $this i64) (param $p_tiledLayer i64) (result i64)
+(func $TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer (param $this i64) (param $p_tiledLayer i64) (result i64)
   (local $l_tiledLayer i64)
   (local.set $l_tiledLayer (local.get $p_tiledLayer))
   (drop (call $TileLayerPositionIntoViewPosition__uset_tiledLayer (local.get $this) (local.get $l_tiledLayer)))

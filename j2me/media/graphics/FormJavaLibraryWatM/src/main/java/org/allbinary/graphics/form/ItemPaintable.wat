@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ItemPaintable__m_paint_4__pOIII (param $this i64) (param $p_graphics i64) (param $p_currentIndex i64) (param $p_x i64) (param $p_y i64) (result i64)
+(func $ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int (param $this i64) (param $p_graphics i64) (param $p_currentIndex i64) (param $p_x i64) (param $p_y i64) (result i64)
   (local $l_graphics i64)
   (local $l_currentIndex i64)
   (local $l_x i64)

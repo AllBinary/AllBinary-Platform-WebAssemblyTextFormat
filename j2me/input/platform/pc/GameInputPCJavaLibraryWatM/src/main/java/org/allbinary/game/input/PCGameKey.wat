@@ -52,7 +52,7 @@
   )
   (if (call $jt (call $jb (i64.ge_s (local.get $l_id) (i64.const 0))))
     (then
-      (drop (call $jm_add_2__hIO (call $InputFactory__s_getInstance_0) (local.get $l_id) (local.get $this)))
+      (drop (call $jm_add_2__hIO__xint_0 (call $InputFactory__s_getInstance_0) (local.get $l_id) (local.get $this)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

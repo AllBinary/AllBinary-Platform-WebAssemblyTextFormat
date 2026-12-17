@@ -96,7 +96,7 @@
       (return (i64.const 0))
     )
   )
-  (return (call $jm_format_1__hO (call $TimeStampUtil__uget_simpleDataFormat (local.get $this)) (local.get $l_date)))
+  (return (call $jm_format_1__hO__xDate (call $TimeStampUtil__uget_simpleDataFormat (local.get $this)) (local.get $l_date)))
   (return (i64.const 0))
   (i64.const 0)
 )

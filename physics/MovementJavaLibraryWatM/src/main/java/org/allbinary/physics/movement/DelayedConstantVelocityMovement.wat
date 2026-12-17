@@ -66,7 +66,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $DelayedConstantVelocityMovement__m_init_3__pOII (param $this i64) (param $p_speedBasicDecimal i64) (param $p_angle i64) (param $p_otherAngle i64) (result i64)
+(func $DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int (param $this i64) (param $p_speedBasicDecimal i64) (param $p_angle i64) (param $p_otherAngle i64) (result i64)
   (local $l_speedBasicDecimal i64)
   (local $l_angle i64)
   (local $l_otherAngle i64)
@@ -76,12 +76,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DelayedConstantVelocityMovement__m_process_1__pO (param $this i64) (param $p_layer i64) (result i64)
+(func $DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (param $this i64) (param $p_layer i64) (result i64)
   (local $l_layer i64)
   (local.set $l_layer (local.get $p_layer))
   (if (call $jt (call $jm_isTime_1__hL (call $DelayedConstantVelocityMovement__uget_timeDelayHelper (local.get $this)) (call $jgetf_startTime (call $GameTickTimeDelayHelperFactory__s_getInstance_0))))
     (then
-      (drop (call $BasicConstantVelocityMovement__m_process_1__hO (local.get $this) (local.get $l_layer)))
+      (drop (call $BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer (local.get $this) (local.get $l_layer)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

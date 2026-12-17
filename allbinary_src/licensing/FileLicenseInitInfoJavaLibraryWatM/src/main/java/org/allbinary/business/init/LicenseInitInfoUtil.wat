@@ -117,7 +117,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LicenseInitInfoUtil__m_write_1__pO (param $this i64) (param $p_initData i64) (result i64)
+(func $LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (param $this i64) (param $p_initData i64) (result i64)
   (local $l_initData i64)
   (local $l_tsUtil i64)
   (local $l_dataOutputStream i64)
@@ -125,7 +125,7 @@
   (local $l_numberOfLicenseServers i64)
   (local $l_licenseServerCrypted i64)
   (local $l_index i64)
-  (local $jfirst_N71528 i32)
+  (local $jfirst_N71648 i32)
   (local $l_e i64)
   (local.set $l_initData (local.get $p_initData))
   (if (call $jt (call $jb (i64.eq (call $LicenseInitInfoUtil__uget_filePath (local.get $this)) (call $jgetf_EMPTY_STRING (call $LicenseInitInfoUtil__uget_stringUtil (local.get $this))))))
@@ -158,7 +158,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_writeUTF_1__hS (local.get $l_dataOutputStream) (call $DatabaseEncoder__s_encode_1__hA (local.get $l_licenseIdCrypted))))
+      (drop (call $jm_writeUTF_1__hS (local.get $l_dataOutputStream) (call $DatabaseEncoder__s_encode_1__hA__xbyteA (local.get $l_licenseIdCrypted))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -178,15 +178,15 @@
       )
       (local.set $l_licenseServerCrypted (i64.const 0))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N71528 (i32.const 1))
+      (local.set $jfirst_N71648 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N71528))
+          (if (i32.eqz (local.get $jfirst_N71648))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N71528 (i32.const 0))
+          (local.set $jfirst_N71648 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_numberOfLicenseServers)))))
             (then
               (br $b2)
@@ -198,7 +198,7 @@
               (br $b2)
             )
           )
-          (drop (call $jm_writeUTF_1__hS (local.get $l_dataOutputStream) (call $DatabaseEncoder__s_encode_1__hA (local.get $l_licenseServerCrypted))))
+          (drop (call $jm_writeUTF_1__hS (local.get $l_dataOutputStream) (call $DatabaseEncoder__s_encode_1__hA__xbyteA (local.get $l_licenseServerCrypted))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -216,7 +216,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Command Failed: ")) (call $LicenseInitInfoUtil__uget_INITFILENAME (local.get $this))) (local.get $this) (call $jr_str (jlit "write")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Command Failed: ")) (call $LicenseInitInfoUtil__uget_INITFILENAME (local.get $this))) (local.get $this) (call $jr_str (jlit "write")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -262,7 +262,7 @@
   (local $l_NEXT_FILE i64)
   (local $l_licenseServerDecoded i64)
   (local $l_index i64)
-  (local $jfirst_N72911 i32)
+  (local $jfirst_N73031 i32)
   (local $l_e i64)
   (local $l_e2 i64)
   (local.set $l_initializeCounter (local.get $p_initializeCounter))
@@ -279,7 +279,7 @@
   )
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "LicenseInitInfo File: ")) (call $LicenseInitInfoUtil__uget_INITFILENAME (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "LicenseInitInfo File: ")) (call $LicenseInitInfoUtil__uget_INITFILENAME (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -343,15 +343,15 @@
           )
           (local.set $l_licenseServerDecoded (i64.const 0))
           (local.set $l_index (i64.const 0))
-          (local.set $jfirst_N72911 (i32.const 1))
+          (local.set $jfirst_N73031 (i32.const 1))
           (block $b2
             (loop $c3
-              (if (i32.eqz (local.get $jfirst_N72911))
+              (if (i32.eqz (local.get $jfirst_N73031))
                 (then
                   (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
                 )
               )
-              (local.set $jfirst_N72911 (i32.const 0))
+              (local.set $jfirst_N73031 (i32.const 0))
               (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_numberOfLicenseServers)))))
                 (then
                   (br $b2)
@@ -369,13 +369,13 @@
                   (br $b2)
                 )
               )
-              (drop (call $jm_setServer_2__hUI (local.get $l_initInfo) (call $jm_decrypt_1__hS (call $WeakCrypt__new_1 (i64.const 3)) (local.get $l_licenseServerDecoded)) (local.get $l_index)))
+              (drop (call $jm_setServer_2__hUI__x0_int (local.get $l_initInfo) (call $jm_decrypt_1__hS (call $WeakCrypt__new_1 (i64.const 3)) (local.get $l_licenseServerDecoded)) (local.get $l_index)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
                 )
               )
-              (drop (call $jm_putF_3__hSOS (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (local.get $l_NEXT_FILE) (call $jm_getServer_1__hI (local.get $l_initInfo) (local.get $l_index))) (local.get $this) (local.get $l_METHOD_NAME)))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (local.get $l_NEXT_FILE) (call $jm_getServer_1__hI (local.get $l_initInfo) (local.get $l_index))) (local.get $this) (local.get $l_METHOD_NAME)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
@@ -406,7 +406,7 @@
       (global.set $jexc (i64.const 0))
       (block $b4
         (loop $c5
-          (drop (call $jm_put_4__hSOSU (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Command Failed: ")) (call $LicenseInitInfoUtil__uget_INITFILENAME (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Command Failed: ")) (call $LicenseInitInfoUtil__uget_INITFILENAME (local.get $this))) (local.get $this) (local.get $l_METHOD_NAME) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b4)
@@ -418,7 +418,7 @@
         (then
           (local.set $l_e2 (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "LicenseInitInfo Read Retry: ")) (call $LicenseInitInfoUtil__uget_INITFILENAME (local.get $this))) (local.get $this) (call $jr_str (jlit "readAgain()")) (local.get $l_e2)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $LicenseInitInfoUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "LicenseInitInfo Read Retry: ")) (call $LicenseInitInfoUtil__uget_INITFILENAME (local.get $this))) (local.get $this) (call $jr_str (jlit "readAgain()")) (local.get $l_e2)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))

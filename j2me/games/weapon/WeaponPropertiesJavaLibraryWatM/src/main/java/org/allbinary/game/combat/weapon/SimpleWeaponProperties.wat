@@ -55,7 +55,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SimpleWeaponProperties__m_set_1__pO (param $this i64) (param $p_simpleWeaponProperties i64) (result i64)
+(func $SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties (param $this i64) (param $p_simpleWeaponProperties i64) (result i64)
   (local $l_simpleWeaponProperties i64)
   (local.set $l_simpleWeaponProperties (local.get $p_simpleWeaponProperties))
   (drop (call $jm_setDamage_1__hI (local.get $this) (call $jm_getDamage_0 (local.get $l_simpleWeaponProperties))))

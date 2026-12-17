@@ -65,13 +65,13 @@
   )
   (block $b0
     (loop $c1
-      (local.set $l_audioInputStream (call $AudioSystem__s_getAudioInputStream_1__hO (local.get $l_inputStream)))
+      (local.set $l_audioInputStream (call $AudioSystem__s_getAudioInputStream_1__hO__xInputStream (local.get $l_inputStream)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_clip (call $jm_create_1__hO (local.get $this) (local.get $l_audioInputStream)))
+      (local.set $l_clip (call $jm_create_1__hO__xAudioInputStream (local.get $this) (local.get $l_audioInputStream)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -79,7 +79,7 @@
       )
       (if (call $jt (call $jb (i64.eq (local.get $l_clip) (i64.const 0))))
         (then
-          (drop (call $jm_put_4__hSOSO (call $PCClipWavPlayer__uget_logUtil (local.get $this)) (call $jr_str (jlit "Clip was null")) (local.get $this) (call $jgetf_CONSTRUCTOR (call $PCClipWavPlayer__uget_commonStrings (local.get $this))) (call $Exception__new_0)))
+          (drop (call $jm_put_4__hSOSO__xString_0_String_Exception (call $PCClipWavPlayer__uget_logUtil (local.get $this)) (call $jr_str (jlit "Clip was null")) (local.get $this) (call $jgetf_CONSTRUCTOR (call $PCClipWavPlayer__uget_commonStrings (local.get $this))) (call $Exception__new_0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -99,7 +99,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $PCClipWavPlayer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PCClipWavPlayer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $PCClipWavPlayer__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $PCClipWavPlayer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PCClipWavPlayer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $PCClipWavPlayer__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -131,7 +131,7 @@
   (i64.const 0)
 )
 (func $PCClipWavPlayer__m_close_0 (param $this i64) (result i64)
-  (drop (call $jm_runTask_1__hO (call $MusicThreadPool__s_getInstance_0) (call $PCClipWavPlayer_1__new_1 (local.get $this))))
+  (drop (call $jm_runTask_1__hO__xARunnable (call $MusicThreadPool__s_getInstance_0) (call $PCClipWavPlayer_1__new_1 (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -168,7 +168,7 @@
   (i64.const 0)
 )
 (func $PCClipWavPlayer__m_start_0 (param $this i64) (result i64)
-  (drop (call $jm_runTask_1__hO (call $MusicThreadPool__s_getInstance_0) (call $PCClipWavPlayer_2__new_1 (local.get $this))))
+  (drop (call $jm_runTask_1__hO__xARunnable (call $MusicThreadPool__s_getInstance_0) (call $PCClipWavPlayer_2__new_1 (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -205,7 +205,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PCClipWavPlayer__m_create_1__pO (param $this i64) (param $p_audioInputStream i64) (result i64)
+(func $PCClipWavPlayer__m_create_1__pO__xAudioInputStream (param $this i64) (param $p_audioInputStream i64) (result i64)
   (local $l_audioInputStream i64)
   (local $l_clip i64)
   (local.set $l_audioInputStream (local.get $p_audioInputStream))
@@ -221,7 +221,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_open_1__hO (local.get $l_clip) (local.get $l_audioInputStream)))
+  (drop (call $jm_open_1__hO__xAudioInputStream (local.get $l_clip) (local.get $l_audioInputStream)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -232,7 +232,7 @@
   (i64.const 0)
 )
 (func $PCClipWavPlayer__m_stop_0 (param $this i64) (result i64)
-  (drop (call $jm_runTask_1__hO (call $MusicThreadPool__s_getInstance_0) (call $PCClipWavPlayer_3__new_1 (local.get $this))))
+  (drop (call $jm_runTask_1__hO__xARunnable (call $MusicThreadPool__s_getInstance_0) (call $PCClipWavPlayer_3__new_1 (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -285,7 +285,7 @@
 )
 (func $PCClipWavPlayer__m_getVolume_0 (param $this i64) (result i64)
   (local $l_masterGainFloatControl i64)
-  (local.set $l_masterGainFloatControl (call $jm_getControl_1__hU (call $PCClipWavPlayer__uget_clip (local.get $this)) (call $jgetf_MASTER_GAIN (call $FloatControl__sget_Type))))
+  (local.set $l_masterGainFloatControl (call $jm_getControl_1__hU (call $PCClipWavPlayer__uget_clip (local.get $this)) (call $FloatControl_Type__sget_MASTER_GAIN)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -309,7 +309,7 @@
       )
     )
   )
-  (local.set $l_masterGainFloatControl (call $jm_getControl_1__hU (call $PCClipWavPlayer__uget_clip (local.get $this)) (call $jgetf_MASTER_GAIN (call $FloatControl__sget_Type))))
+  (local.set $l_masterGainFloatControl (call $jm_getControl_1__hU (call $PCClipWavPlayer__uget_clip (local.get $this)) (call $FloatControl_Type__sget_MASTER_GAIN)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -329,14 +329,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PCClipWavPlayer__m_update_1__pO (param $this i64) (param $p_event i64) (result i64)
+(func $PCClipWavPlayer__m_update_1__pO__xLineEvent (param $this i64) (param $p_event i64) (result i64)
   (local $l_event i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N85687 i32)
+  (local $jfirst_N85412 i32)
   (local $l_listener i64)
   (local.set $l_event (local.get $p_event))
-  (if (call $jt (call $jm_equals_1__hU (call $jm_getType_0 (local.get $l_event)) (call $jgetf_STOP (call $LineEvent__sget_Type))))
+  (if (call $jt (call $jm_equals_1__hU (call $jm_getType_0 (local.get $l_event)) (call $LineEvent_Type__sget_STOP)))
     (then
       (local.set $l_size (call $jm_size_0 (call $PCClipWavPlayer__uget_listenersList (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -345,15 +345,15 @@
         )
       )
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N85687 (i32.const 1))
+      (local.set $jfirst_N85412 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N85687))
+          (if (i32.eqz (local.get $jfirst_N85412))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N85687 (i32.const 0))
+          (local.set $jfirst_N85412 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b0)
@@ -365,7 +365,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_playerUpdate_3__hOSN (local.get $l_listener) (local.get $this) (call $PlayerListener__sget_END_OF_MEDIA) (i64.const 0)))
+          (drop (call $jm_playerUpdate_3__hOSN__x0_String_0 (local.get $l_listener) (local.get $this) (call $PlayerListener__sget_END_OF_MEDIA) (i64.const 0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -428,7 +428,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (call $PCClipWavPlayer_1__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS (call $PCClipWavPlayer_1__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (call $PCClipWavPlayer_1__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS (call $PCClipWavPlayer_1__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -490,7 +490,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (call $PCClipWavPlayer_2__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS (call $PCClipWavPlayer_2__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (call $PCClipWavPlayer_2__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS (call $PCClipWavPlayer_2__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -552,7 +552,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (call $PCClipWavPlayer_3__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS (call $PCClipWavPlayer_3__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (call $PCClipWavPlayer_3__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS (call $PCClipWavPlayer_3__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

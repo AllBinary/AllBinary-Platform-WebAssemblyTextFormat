@@ -116,7 +116,7 @@
   )
   (if (call $jt (call $jm_exists_0 (local.get $l_abFile)))
     (then
-      (drop (call $jm_putF_3__hSOS (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $BufferedWriterUtil__uget_REMOVING_OLD (local.get $this)) (local.get $l_path)) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $BufferedWriterUtil__uget_REMOVING_OLD (local.get $this)) (local.get $l_path)) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -152,7 +152,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringBuilder) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))) (call $jgetf_COLON_SEP (call $BufferedWriterUtil__uget_commonLabels (local.get $this)))) (local.get $l_name))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringBuilder) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))) (call $jgetf_COLON_SEP (call $BufferedWriterUtil__uget_commonLabels (local.get $this)))) (local.get $l_name))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -170,7 +170,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (local.get $l_stringBuilder) (call $jgetf_RESULT_ (call $BufferedWriterUtil__uget_commonLabels (local.get $this)))) (local.get $l_result))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (local.get $l_stringBuilder) (call $jgetf_RESULT_ (call $BufferedWriterUtil__uget_commonLabels (local.get $this)))) (local.get $l_result))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -180,7 +180,7 @@
       )
     )
   )
-  (drop (call $jm_write_2__hOS (local.get $this) (local.get $l_abFile) (local.get $l_data)))
+  (drop (call $jm_write_2__hOS__xAbFile_String (local.get $this) (local.get $l_abFile) (local.get $l_data)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -189,7 +189,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BufferedWriterUtil__m_overwrite_2__pOS (param $this i64) (param $p_abFile i64) (param $p_data i64) (result i64)
+(func $BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String (param $this i64) (param $p_abFile i64) (param $p_data i64) (result i64)
   (local $l_abFile i64)
   (local $l_data i64)
   (local $l_name i64)
@@ -200,7 +200,7 @@
   (local.set $l_data (local.get $p_data))
   (if (call $jt (call $jm_exists_0 (local.get $l_abFile)))
     (then
-      (drop (call $jm_putF_3__hSOS (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $BufferedWriterUtil__uget_REMOVING_OLD (local.get $this)) (call $jm_getPath_0 (local.get $l_abFile))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jr_concat (call $BufferedWriterUtil__uget_REMOVING_OLD (local.get $this)) (call $jm_getPath_0 (local.get $l_abFile))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -236,7 +236,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringBuilder) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))) (call $jgetf_COLON_SEP (call $BufferedWriterUtil__uget_commonLabels (local.get $this)))) (local.get $l_name))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringBuilder) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))) (call $jgetf_COLON_SEP (call $BufferedWriterUtil__uget_commonLabels (local.get $this)))) (local.get $l_name))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -254,7 +254,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (local.get $l_stringBuilder) (call $jgetf_RESULT_ (call $BufferedWriterUtil__uget_commonLabels (local.get $this)))) (local.get $l_result))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $BufferedWriterUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (local.get $l_stringBuilder) (call $jgetf_RESULT_ (call $BufferedWriterUtil__uget_commonLabels (local.get $this)))) (local.get $l_result))) (local.get $this) (call $jgetf_CREATE (call $BufferedWriterUtil__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -264,7 +264,7 @@
       )
     )
   )
-  (drop (call $jm_write_2__hOS (local.get $this) (local.get $l_abFile) (local.get $l_data)))
+  (drop (call $jm_write_2__hOS__xAbFile_String (local.get $this) (local.get $l_abFile) (local.get $l_data)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -273,13 +273,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BufferedWriterUtil__m_write_2__pOS (param $this i64) (param $p_abFile i64) (param $p_data i64) (result i64)
+(func $BufferedWriterUtil__m_write_2__pOS__xAbFile_String (param $this i64) (param $p_abFile i64) (param $p_data i64) (result i64)
   (local $l_abFile i64)
   (local $l_data i64)
   (local $l_fileOut i64)
   (local.set $l_abFile (local.get $p_abFile))
   (local.set $l_data (local.get $p_data))
-  (local.set $l_fileOut (call $BufferedWriter__new_1 (call $FileWriter__new_1 (call $AbFileNativeUtil__s_get_1__hO (local.get $l_abFile)))))
+  (local.set $l_fileOut (call $BufferedWriter__new_1 (call $FileWriter__new_1 (call $AbFileNativeUtil__s_get_1__hO__xAbFile (local.get $l_abFile)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

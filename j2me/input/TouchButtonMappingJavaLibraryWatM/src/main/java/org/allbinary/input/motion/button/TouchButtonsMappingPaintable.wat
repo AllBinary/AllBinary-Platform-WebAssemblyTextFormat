@@ -111,7 +111,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $TouchButtonsMappingPaintable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "updateRectangle")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $TouchButtonsMappingPaintable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "updateRectangle")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -134,9 +134,9 @@
   (local $l_cellPositionFactory i64)
   (local $l_commonButtons i64)
   (local $l_index i64)
-  (local $jfirst_N70377 i32)
+  (local $jfirst_N70404 i32)
   (local $l_rowIndex i64)
-  (local $jfirst_N70385 i32)
+  (local $jfirst_N70412 i32)
   (local.set $l_totalColumns (call $jm_getTotalColumns_0 (call $TouchButtonsMappingPaintable__uget_touchButtonLocationHelper (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -168,36 +168,36 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (local.get $l_totalColumns) (i64.const 1))))
-  (local.set $jfirst_N70377 (i32.const 1))
+  (local.set $jfirst_N70404 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N70377))
+      (if (i32.eqz (local.get $jfirst_N70404))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70377 (i32.const 0))
+      (local.set $jfirst_N70404 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
         )
       )
       (local.set $l_rowIndex (call $ji (i64.sub (local.get $l_totalRows) (i64.const 1))))
-      (local.set $jfirst_N70385 (i32.const 1))
+      (local.set $jfirst_N70412 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N70385))
+          (if (i32.eqz (local.get $jfirst_N70412))
             (then
               (local.set $l_rowIndex (call $ji (i64.sub (local.get $l_rowIndex) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N70385 (i32.const 0))
+          (local.set $jfirst_N70412 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_rowIndex) (i64.const 0)))))
             (then
               (br $b2)
             )
           )
-          (drop (call $jr_aset (call $jr_aget (call $TouchButtonsMappingPaintable__uget_paintableTable (local.get $this)) (local.get $l_index)) (local.get $l_rowIndex) (call $TouchButton__s_createButton_6__hUUUUII (call $jgetf_NONE (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonBlankResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jm_getInstanceColRow_2__hII (local.get $l_cellPositionFactory) (local.get $l_index) (local.get $l_rowIndex)) (call $jm_getColumnsRemainderHalf_0 (call $TouchButtonsMappingPaintable__uget_touchButtonLocationHelper (local.get $this))) (call $jm_getRowsRemainderHalf_0 (call $TouchButtonsMappingPaintable__uget_touchButtonLocationHelper (local.get $this))))))
+          (drop (call $jr_aset (call $jr_aget (call $TouchButtonsMappingPaintable__uget_paintableTable (local.get $this)) (local.get $l_index)) (local.get $l_rowIndex) (call $TouchButton__s_createButton_6__hUUUUII__x0_0_0_0_int_int (call $jgetf_NONE (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonBlankResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jm_getInstanceColRow_2__hII (local.get $l_cellPositionFactory) (local.get $l_index) (local.get $l_rowIndex)) (call $jm_getColumnsRemainderHalf_0 (call $TouchButtonsMappingPaintable__uget_touchButtonLocationHelper (local.get $this))) (call $jm_getRowsRemainderHalf_0 (call $TouchButtonsMappingPaintable__uget_touchButtonLocationHelper (local.get $this))))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -219,14 +219,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TouchButtonsMappingPaintable__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_totalColumns i64)
   (local $l_totalRows i64)
   (local $l_index i64)
-  (local $jfirst_N70882 i32)
+  (local $jfirst_N70909 i32)
   (local $l_rowIndex i64)
-  (local $jfirst_N70890 i32)
+  (local $jfirst_N70917 i32)
   (local.set $l_graphics (local.get $p_graphics))
   (local.set $l_totalColumns (call $jm_getTotalColumns_0 (call $TouchButtonsMappingPaintable__uget_touchButtonLocationHelper (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -241,36 +241,36 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (local.get $l_totalColumns) (i64.const 1))))
-  (local.set $jfirst_N70882 (i32.const 1))
+  (local.set $jfirst_N70909 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N70882))
+      (if (i32.eqz (local.get $jfirst_N70909))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70882 (i32.const 0))
+      (local.set $jfirst_N70909 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
         )
       )
       (local.set $l_rowIndex (call $ji (i64.sub (local.get $l_totalRows) (i64.const 1))))
-      (local.set $jfirst_N70890 (i32.const 1))
+      (local.set $jfirst_N70917 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N70890))
+          (if (i32.eqz (local.get $jfirst_N70917))
             (then
               (local.set $l_rowIndex (call $ji (i64.sub (local.get $l_rowIndex) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N70890 (i32.const 0))
+          (local.set $jfirst_N70917 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_rowIndex) (i64.const 0)))))
             (then
               (br $b2)
             )
           )
-          (drop (call $jm_paint_1__hO (call $jr_aget (call $jr_aget (call $TouchButtonsMappingPaintable__uget_paintableTable (local.get $this)) (local.get $l_index)) (local.get $l_rowIndex)) (local.get $l_graphics)))
+          (drop (call $jm_paint_1__hO__xGraphics (call $jr_aget (call $jr_aget (call $TouchButtonsMappingPaintable__uget_paintableTable (local.get $this)) (local.get $l_index)) (local.get $l_rowIndex)) (local.get $l_graphics)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)

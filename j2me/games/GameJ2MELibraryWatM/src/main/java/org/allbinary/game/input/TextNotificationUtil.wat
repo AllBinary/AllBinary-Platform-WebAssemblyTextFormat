@@ -156,7 +156,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_fireEvent_1__hO (call $TextNotificationUtil__uget_gameNotificationEventHandler (local.get $this)) (local.get $l_gameNotificationEvent)))
+  (drop (call $jm_fireEvent_1__hO__xGameNotificationEvent (call $TextNotificationUtil__uget_gameNotificationEventHandler (local.get $this)) (local.get $l_gameNotificationEvent)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

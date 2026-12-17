@@ -86,7 +86,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GravityUtil__m_process_2__pOI (param $this i64) (param $p_velocityProperties i64) (param $p_customGravity i64) (result i64)
+(func $GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int (param $this i64) (param $p_velocityProperties i64) (param $p_customGravity i64) (result i64)
   (local $l_velocityProperties i64)
   (local $l_customGravity i64)
   (local.set $l_velocityProperties (local.get $p_velocityProperties))

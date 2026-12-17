@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLESGraphicsCompositeFactory__m_set_1__pO (param $this i64) (param $p_openGLESGraphicsFactory i64) (result i64)
+(func $OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory (param $this i64) (param $p_openGLESGraphicsFactory i64) (result i64)
   (local $l_openGLESGraphicsFactory i64)
   (local.set $l_openGLESGraphicsFactory (local.get $p_openGLESGraphicsFactory))
   (drop (call $OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory (local.get $this) (local.get $l_openGLESGraphicsFactory)))

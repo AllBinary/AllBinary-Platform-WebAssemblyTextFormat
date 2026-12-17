@@ -55,7 +55,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NoCacheableFactory__m_getInstance_1__pO (param $this i64) (param $p_key i64) (result i64)
+(func $NoCacheableFactory__m_getInstance_1__pO__xAny (param $this i64) (param $p_key i64) (result i64)
   (local $l_key i64)
   (local.set $l_key (local.get $p_key))
   (drop (call $jthrow (call $Exception__new_1 (call $jr_str (jlit "This Factory Does Not")))))

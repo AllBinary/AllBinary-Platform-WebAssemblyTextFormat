@@ -116,7 +116,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $CommandForm__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $CommandForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $CommandForm__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $CommandForm__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $CommandForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $CommandForm__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -145,14 +145,14 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CommandForm__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $CommandForm__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
   (return (i64.const 0))
   (i64.const 0)
 )
 (func $CommandForm__m_open_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $CommandForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $CommandForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "open"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $CommandForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $CommandForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "open"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -162,7 +162,7 @@
   (i64.const 0)
 )
 (func $CommandForm__m_close_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $CommandForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $CommandForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE (call $CommandForm__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $CommandForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $CommandForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE (call $CommandForm__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -186,16 +186,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CommandForm__m_addCommand_1__pO (param $this i64) (param $p_command i64) (result i64)
+(func $CommandForm__m_addCommand_1__pO__xCommand (param $this i64) (param $p_command i64) (result i64)
   (local $l_command i64)
   (local.set $l_command (local.get $p_command))
-  (drop (call $jm_push_1__hO (call $CommandForm__uget_commandStack (local.get $this)) (local.get $l_command)))
+  (drop (call $jm_push_1__hO__xCommand (call $CommandForm__uget_commandStack (local.get $this)) (local.get $l_command)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $Form__m_addCommand_1__hO (local.get $this) (local.get $l_command)))
+  (drop (call $Form__m_addCommand_1__hO__xCommand (local.get $this) (local.get $l_command)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -207,7 +207,7 @@
 (func $CommandForm__m_removeAllCommands_0 (param $this i64) (result i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N77903 i32)
+  (local $jfirst_N78666 i32)
   (local.set $l_size (call $jm_size_0 (call $CommandForm__uget_commandStack (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -215,21 +215,21 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N77903 (i32.const 1))
+  (local.set $jfirst_N78666 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N77903))
+      (if (i32.eqz (local.get $jfirst_N78666))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N77903 (i32.const 0))
+      (local.set $jfirst_N78666 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
         )
       )
-      (drop (call $Form__m_removeCommand_1__hO (local.get $this) (call $jm_pop_0 (call $CommandForm__uget_commandStack (local.get $this)))))
+      (drop (call $Form__m_removeCommand_1__hO__xCommand (local.get $this) (call $jm_pop_0 (call $CommandForm__uget_commandStack (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

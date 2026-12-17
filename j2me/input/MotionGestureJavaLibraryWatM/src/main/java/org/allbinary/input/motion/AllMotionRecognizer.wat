@@ -142,7 +142,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_processPressedMotionEvent_3__hOII (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
+      (drop (call $jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -187,7 +187,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_processReleasedMotionEvent_3__hOII (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
+      (drop (call $jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -243,7 +243,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_processDraggedMotionEvent_3__hOII (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
+      (drop (call $jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -286,7 +286,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_processMovedMotionEvent_3__hOII (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
+      (drop (call $jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -325,7 +325,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_processScrolledMotionEvent_3__hOII (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
+  (drop (call $jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int (call $AllMotionRecognizer__uget_motionGestureRecognizer (local.get $this)) (local.get $l_point) (local.get $l_deviceId) (local.get $l_modifiers)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

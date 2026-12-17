@@ -80,7 +80,7 @@
 (func $StartIntermissionProcessor__m_process_0 (param $this i64) (result i64)
   (if (call $jt (call $jm_isElapsedTNT_1__hL (call $jm_getTimeDelayHelper_0 (call $jm_getStartIntermissionInterface_0 (call $StartIntermissionProcessor__uget_gameCanvas (local.get $this)))) (call $StartIntermissionProcessor__uget_WAIT (local.get $this))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $StartIntermissionProcessor__uget_logUtil (local.get $this)) (call $jr_str (jlit "Intermission End")) (local.get $this) (call $jgetf_PROCESS (call $StartIntermissionProcessor__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartIntermissionProcessor__uget_logUtil (local.get $this)) (call $jr_str (jlit "Intermission End")) (local.get $this) (call $jgetf_PROCESS (call $StartIntermissionProcessor__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

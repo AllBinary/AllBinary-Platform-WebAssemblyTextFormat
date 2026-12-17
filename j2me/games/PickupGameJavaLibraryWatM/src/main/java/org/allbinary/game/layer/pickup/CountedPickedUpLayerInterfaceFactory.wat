@@ -94,7 +94,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (param $this i64) (param $p_hashtable i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (result i64)
+(func $CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int (param $this i64) (param $p_hashtable i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (result i64)
   (local $l_hashtable i64)
   (local $l_x i64)
   (local $l_y i64)

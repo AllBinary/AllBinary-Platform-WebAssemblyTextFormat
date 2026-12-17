@@ -43,7 +43,7 @@
     )
   )
   (drop (call $LifeLayerCircularStaticPool__initFields (local.get $this)))
-  (drop (call $AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI (local.get $this) (local.get $l_allbinaryLayerFactoryInterface) (local.get $l_total)))
+  (drop (call $AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int (local.get $this) (local.get $l_allbinaryLayerFactoryInterface) (local.get $l_total)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -65,7 +65,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LifeLayerCircularStaticPool__m_visit_1__pO (param $this i64) (param $p_sourceLayerInterface i64) (result i64)
+(func $LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (param $this i64) (param $p_sourceLayerInterface i64) (result i64)
   (local $l_sourceLayerInterface i64)
   (local $l_lifeLayer i64)
   (local $l_lifeInterfaceCompositeInterface i64)
@@ -84,7 +84,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_visit_1__hO (local.get $l_lifeLayer) (local.get $l_lifeInterface)))
+  (drop (call $jm_visit_1__hO__xLife (local.get $l_lifeLayer) (local.get $l_lifeInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

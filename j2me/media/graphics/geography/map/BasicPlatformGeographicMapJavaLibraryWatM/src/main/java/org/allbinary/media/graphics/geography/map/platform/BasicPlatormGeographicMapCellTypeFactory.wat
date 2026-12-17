@@ -67,7 +67,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $BasicPlatormGeographicMapCellTypeFactory__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $BasicPlatormGeographicMapCellTypeFactory__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -102,14 +102,14 @@
   (local.set $l_basicPlatormGeographicMapCellType (i64.const 0))
   (block $b0
     (loop $c1
-      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO (call $BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
-      (local.set $l_key (call $jm_nextElement_1__hO (call $BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))
+      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO__xEnumeration (call $BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
+      (local.set $l_key (call $jm_nextElement_1__hO__xEnumeration (call $BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $BasicPlatormGeographicMapCellTypeFactory__uget_logUtil (local.get $this)) (local.get $l_key) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $BasicPlatormGeographicMapCellTypeFactory__uget_logUtil (local.get $this)) (local.get $l_key) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -194,7 +194,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO (param $this i64) (param $p_cellType i64) (result i64)
+(func $BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (param $this i64) (param $p_cellType i64) (result i64)
   (local $l_cellType i64)
   (local.set $l_cellType (local.get $p_cellType))
   (if (call $jt (call $jb (i64.eq (call $jm_getType_0 (local.get $l_cellType)) (i64.const 0))))

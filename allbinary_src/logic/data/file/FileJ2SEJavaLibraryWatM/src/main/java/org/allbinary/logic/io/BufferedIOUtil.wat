@@ -69,13 +69,13 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_tmpOut (call $BufferedWriter__new_1 (call $FileWriter__new_1 (call $AbFileNativeUtil__s_get_1__hO (local.get $l_backupFileBak)))))
+  (local.set $l_tmpOut (call $BufferedWriter__new_1 (call $FileWriter__new_1 (call $AbFileNativeUtil__s_get_1__hO__xAbFile (local.get $l_backupFileBak)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (local.set $l_tmpIn (call $BufferedReader__new_1 (call $FileReader__new_1 (call $AbFileNativeUtil__s_get_1__hO (local.get $l_backupFile)))))
+  (local.set $l_tmpIn (call $BufferedReader__new_1 (call $FileReader__new_1 (call $AbFileNativeUtil__s_get_1__hO__xAbFile (local.get $l_backupFile)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

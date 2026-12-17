@@ -122,7 +122,7 @@
   (i64.const 0)
 )
 (func $AllBinarySensor__m_shutdown_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $AllBinarySensor__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinarySensor__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "shutdown"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinarySensor__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinarySensor__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "shutdown"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -132,7 +132,7 @@
   (i64.const 0)
 )
 (func $AllBinarySensor__m_onSensorChange_0 (param $this i64) (result i64)
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_NOT_IMPLEMENTED (call $AllBinarySensor__uget_commonStrings (local.get $this))) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_NOT_IMPLEMENTED (call $AllBinarySensor__uget_commonStrings (local.get $this))) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -85,13 +85,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (local.get $l_logUtil) (call $jgetf_START (local.get $l_commonStrings)) (call $AllBinaryMediaManagerShutdown__uget_instance (i64.const 0)) (call $jr_str (jlit "shutdown"))))
+  (drop (call $jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String (local.get $l_logUtil) (call $jgetf_START (local.get $l_commonStrings)) (call $AllBinaryMediaManagerShutdown__uget_instance (i64.const 0)) (call $jr_str (jlit "shutdown"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $AllBinaryMediaManager__s_shutdown_1__hO (local.get $l_soundsFactoryInterface)))
+  (drop (call $AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface (local.get $l_soundsFactoryInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

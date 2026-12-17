@@ -104,7 +104,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameFeatureUtil__m_setDefault_1__pO (param $this i64) (param $p_choiceGroup i64) (result i64)
+(func $GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup (param $this i64) (param $p_choiceGroup i64) (result i64)
   (local $l_choiceGroup i64)
   (local $l_stringBuffer i64)
   (local $l_METHOD_NAME i64)
@@ -114,7 +114,7 @@
   (local $l_total i64)
   (local $l_features i64)
   (local $l_index i64)
-  (local $jfirst_N75207 i32)
+  (local $jfirst_N75258 i32)
   (local $l_isSelected i64)
   (local $l_selectedChoiceLabel i64)
   (local $l_gameFeature i64)
@@ -134,7 +134,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_total (call $jm_getSelectedFlags_1__hA (local.get $l_choiceGroup) (local.get $l_selectedArray_return)))
+  (local.set $l_total (call $jm_getSelectedFlags_1__hA__xbooleanA (local.get $l_choiceGroup) (local.get $l_selectedArray_return)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -152,7 +152,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -165,15 +165,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N75207 (i32.const 1))
+  (local.set $jfirst_N75258 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N75207))
+      (if (i32.eqz (local.get $jfirst_N75258))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75207 (i32.const 0))
+      (local.set $jfirst_N75258 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_selectedArray_return))))))
         (then
           (br $b0)
@@ -215,7 +215,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -233,9 +233,9 @@
           (br $b0)
         )
       )
-      (if (call $jt (call $jm_isDefault_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+      (if (call $jt (call $jm_isDefault_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
         (then
-          (drop (call $jm_add_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+          (drop (call $jm_add_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -249,7 +249,7 @@
           )
         )
         (else
-          (drop (call $jm_remove_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+          (drop (call $jm_remove_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -272,7 +272,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameFeatureUtil__m_updateMultiple_1__pO (param $this i64) (param $p_choiceGroup i64) (result i64)
+(func $GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup (param $this i64) (param $p_choiceGroup i64) (result i64)
   (local $l_choiceGroup i64)
   (local $l_stringBuffer i64)
   (local $l_METHOD_NAME i64)
@@ -282,7 +282,7 @@
   (local $l_total i64)
   (local $l_features i64)
   (local $l_index i64)
-  (local $jfirst_N76309 i32)
+  (local $jfirst_N76360 i32)
   (local $l_isSelected i64)
   (local $l_selectedChoiceLabel i64)
   (local $l_gameFeature i64)
@@ -302,7 +302,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_total (call $jm_getSelectedFlags_1__hA (local.get $l_choiceGroup) (local.get $l_selectedArray_return)))
+  (local.set $l_total (call $jm_getSelectedFlags_1__hA__xbooleanA (local.get $l_choiceGroup) (local.get $l_selectedArray_return)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -320,7 +320,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -333,15 +333,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N76309 (i32.const 1))
+  (local.set $jfirst_N76360 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N76309))
+      (if (i32.eqz (local.get $jfirst_N76360))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N76309 (i32.const 0))
+      (local.set $jfirst_N76360 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_selectedArray_return))))))
         (then
           (br $b0)
@@ -383,7 +383,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -401,9 +401,9 @@
           (br $b0)
         )
       )
-      (if (call $jt (call $jb (if (result i32) (call $jt (call $jnot (local.get $l_isSelected))) (then (call $jt (call $jm_isFeature_1__hO (local.get $l_features) (local.get $l_gameFeature)))) (else (i32.const 0)))))
+      (if (call $jt (call $jb (if (result i32) (call $jt (call $jnot (local.get $l_isSelected))) (then (call $jt (call $jm_isFeature_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))) (else (i32.const 0)))))
         (then
-          (drop (call $jm_remove_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+          (drop (call $jm_remove_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -411,9 +411,9 @@
           )
         )
         (else
-          (if (call $jt (call $jb (if (result i32) (call $jt (local.get $l_isSelected)) (then (call $jt (call $jnot (call $jm_isFeature_1__hO (local.get $l_features) (local.get $l_gameFeature))))) (else (i32.const 0)))))
+          (if (call $jt (call $jb (if (result i32) (call $jt (local.get $l_isSelected)) (then (call $jt (call $jnot (call $jm_isFeature_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature))))) (else (i32.const 0)))))
             (then
-              (drop (call $jm_add_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+              (drop (call $jm_add_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -432,7 +432,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (param $this i64) (param $p_choiceGroup i64) (result i64)
+(func $GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup (param $this i64) (param $p_choiceGroup i64) (result i64)
   (local $l_choiceGroup i64)
   (local $l_stringBuffer i64)
   (local $l_METHOD_NAME i64)
@@ -441,7 +441,7 @@
   (local $l_selectedArray_return i64)
   (local $l_total i64)
   (local $l_index i64)
-  (local $jfirst_N77365 i32)
+  (local $jfirst_N77416 i32)
   (local $l_isSelected i64)
   (local $l_selectedChoiceLabel i64)
   (local.set $l_choiceGroup (local.get $p_choiceGroup))
@@ -460,7 +460,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_total (call $jm_getSelectedFlags_1__hA (local.get $l_choiceGroup) (local.get $l_selectedArray_return)))
+  (local.set $l_total (call $jm_getSelectedFlags_1__hA__xbooleanA (local.get $l_choiceGroup) (local.get $l_selectedArray_return)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -478,22 +478,22 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N77365 (i32.const 1))
+  (local.set $jfirst_N77416 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N77365))
+      (if (i32.eqz (local.get $jfirst_N77416))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N77365 (i32.const 0))
+      (local.set $jfirst_N77416 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_selectedArray_return))))))
         (then
           (br $b0)
@@ -535,7 +535,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -580,8 +580,8 @@
   (local.set $l_name (i64.const 0))
   (block $b0
     (loop $c1
-      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO (call $GameFeatureUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
-      (local.set $l_name (call $jm_nextElement_1__hO (call $GameFeatureUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))
+      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO__xEnumeration (call $GameFeatureUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
+      (local.set $l_name (call $jm_nextElement_1__hO__xEnumeration (call $GameFeatureUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -611,9 +611,9 @@
   (local $l_anyType i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N78590 i32)
+  (local $jfirst_N78641 i32)
   (local.set $l_selectedChoiceLabel (local.get $p_selectedChoiceLabel))
-  (drop (call $jm_putF_3__hSOS (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ITEM_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_selectedChoiceLabel))) (local.get $this) (call $jr_str (jlit "updateExclusive"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameFeatureUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ITEM_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_selectedChoiceLabel))) (local.get $this) (call $jr_str (jlit "updateExclusive"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -631,7 +631,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_objectArray (call $jm_getKeysAsArray_1__hO (call $HashtableUtil__s_getInstance_0) (local.get $l_hashtable)))
+  (local.set $l_objectArray (call $jm_getKeysAsArray_1__hO__xABHashtable (call $HashtableUtil__s_getInstance_0) (local.get $l_hashtable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -641,15 +641,15 @@
   (local.set $l_anyType (i64.const 0))
   (local.set $l_size (call $jr_alen (local.get $l_objectArray)))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N78590 (i32.const 1))
+  (local.set $jfirst_N78641 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N78590))
+      (if (i32.eqz (local.get $jfirst_N78641))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N78590 (i32.const 0))
+      (local.set $jfirst_N78641 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -661,13 +661,13 @@
           (br $b0)
         )
       )
-      (local.set $l_basicArrayList (call $jm_get_1__hO (local.get $l_hashtable) (local.get $l_anyType)))
+      (local.set $l_basicArrayList (call $jm_get_1__hO__xAny (local.get $l_hashtable) (local.get $l_anyType)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_updateExclusiveList_2__hOO (local.get $this) (local.get $l_gameFeature) (local.get $l_basicArrayList)))
+      (drop (call $jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList (local.get $this) (local.get $l_gameFeature) (local.get $l_basicArrayList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -682,17 +682,17 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameFeatureUtil__m_updateExclusiveList_2__pOO (param $this i64) (param $p_gameFeature i64) (param $p_list i64) (result i64)
+(func $GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList (param $this i64) (param $p_gameFeature i64) (param $p_list i64) (result i64)
   (local $l_gameFeature i64)
   (local $l_list i64)
   (local $l_features i64)
   (local $l_addIndex i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N79033 i32)
+  (local $jfirst_N79084 i32)
   (local.set $l_gameFeature (local.get $p_gameFeature))
   (local.set $l_list (local.get $p_list))
-  (if (call $jt (call $jm_contains_1__hO (local.get $l_list) (local.get $l_gameFeature)))
+  (if (call $jt (call $jm_contains_1__hO__xFeature (local.get $l_list) (local.get $l_gameFeature)))
     (then
       (local.set $l_features (call $Features__s_getInstance_0))
       (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -700,7 +700,7 @@
           (return (i64.const 0))
         )
       )
-      (local.set $l_addIndex (call $jm_indexOf_1__hO (local.get $l_list) (local.get $l_gameFeature)))
+      (local.set $l_addIndex (call $jm_indexOf_1__hO__xFeature (local.get $l_list) (local.get $l_gameFeature)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -713,15 +713,15 @@
         )
       )
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N79033 (i32.const 1))
+      (local.set $jfirst_N79084 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N79033))
+          (if (i32.eqz (local.get $jfirst_N79084))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N79033 (i32.const 0))
+          (local.set $jfirst_N79084 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b0)
@@ -729,7 +729,7 @@
           )
           (if (call $jt (call $jb (i64.ne (local.get $l_addIndex) (local.get $l_index))))
             (then
-              (drop (call $jm_remove_1__hO (local.get $l_features) (call $jr_aget (call $jgetf_objectArray (local.get $l_list)) (local.get $l_index))))
+              (drop (call $jm_remove_1__hO__xFeature (local.get $l_features) (call $jr_aget (call $jgetf_objectArray (local.get $l_list)) (local.get $l_index))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -737,7 +737,7 @@
               )
             )
             (else
-              (drop (call $jm_add_1__hO (local.get $l_features) (call $jr_aget (call $jgetf_objectArray (local.get $l_list)) (local.get $l_index))))
+              (drop (call $jm_add_1__hO__xFeature (local.get $l_features) (call $jr_aget (call $jgetf_objectArray (local.get $l_list)) (local.get $l_index))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)

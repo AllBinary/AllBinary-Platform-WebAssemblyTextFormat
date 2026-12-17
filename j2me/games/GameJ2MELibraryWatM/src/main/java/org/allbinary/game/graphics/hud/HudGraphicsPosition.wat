@@ -69,7 +69,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setPoint_1__hO (local.get $this) (local.get $l_point)))
+  (drop (call $jm_setPoint_1__hO__xGPoint (local.get $this) (local.get $l_point)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -108,7 +108,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HudGraphicsPosition__m_setPoint_1__pO (param $this i64) (param $p_point i64) (result i64)
+(func $HudGraphicsPosition__m_setPoint_1__pO__xGPoint (param $this i64) (param $p_point i64) (result i64)
   (local $l_point i64)
   (local.set $l_point (local.get $p_point))
   (drop (call $HudGraphicsPosition__uset_point (local.get $this) (local.get $l_point)))

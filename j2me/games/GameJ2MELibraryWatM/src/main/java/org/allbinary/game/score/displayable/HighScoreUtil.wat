@@ -112,7 +112,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $HighScoreUtil__m_setHighScoresArray_1__pA (param $this i64) (param $p_highScoresArray i64) (result i64)
+(func $HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA (param $this i64) (param $p_highScoresArray i64) (result i64)
   (local $l_highScoresArray i64)
   (local.set $l_highScoresArray (local.get $p_highScoresArray))
   (drop (call $HighScoreUtil__uset_highScoresArray (local.get $this) (local.get $l_highScoresArray)))
@@ -129,7 +129,7 @@
 (func $HighScoreUtil__m_update_1__pS (param $this i64) (param $p_name i64) (result i64)
   (local $l_name i64)
   (local.set $l_name (local.get $p_name))
-  (drop (call $jm_save_3__hOOS (call $HighScoreNamePersistanceSingleton__s_getInstance_0) (call $HighScoreUtil__uget_abeClientInformation (local.get $this)) (call $HighScoreUtil__uget_gameInfo (local.get $this)) (local.get $l_name)))
+  (drop (call $jm_save_3__hOOS__x0_0_String (call $HighScoreNamePersistanceSingleton__s_getInstance_0) (call $HighScoreUtil__uget_abeClientInformation (local.get $this)) (call $HighScoreUtil__uget_gameInfo (local.get $this)) (local.get $l_name)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -149,8 +149,8 @@
   (local $l_highScores i64)
   (local $l_highScoresAsString i64)
   (local $l_index i64)
-  (local $jfirst_N80081 i32)
-  (drop (call $jm_putF_3__hSOS (call $HighScoreUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $HighScoreUtil__uget_commonStrings (local.get $this)))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (call $HighScoreUtil__uget_highScore (local.get $this))))) (local.get $this) (call $jr_str (jlit "saveHighScore"))))
+  (local $jfirst_N80167 i32)
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoreUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $HighScoreUtil__uget_commonStrings (local.get $this)))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (call $HighScoreUtil__uget_highScore (local.get $this))))) (local.get $this) (call $jr_str (jlit "saveHighScore"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -159,7 +159,7 @@
   (local.set $l_size (call $jr_alen (call $HighScoreUtil__uget_highScoresArray (local.get $this))))
   (if (call $jt (call $jb (if (result i32) (call $jt (call $HighScoreUtil__uget_firstTime (local.get $this))) (then (call $jt (call $jb (i64.eq (local.get $l_size) (i64.const 0))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $HighScoreUtil__uget_logUtil (local.get $this)) (call $jr_str (jlit "Games canvas did not give us any HighScores")) (local.get $this) (call $jr_str (jlit "saveHighScore"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoreUtil__uget_logUtil (local.get $this)) (call $jr_str (jlit "Games canvas did not give us any HighScores")) (local.get $this) (call $jr_str (jlit "saveHighScore"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -177,15 +177,15 @@
   (local.set $l_highScores (i64.const 0))
   (local.set $l_highScoresAsString (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N80081 (i32.const 1))
+  (local.set $jfirst_N80167 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N80081))
+      (if (i32.eqz (local.get $jfirst_N80167))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N80081 (i32.const 0))
+      (local.set $jfirst_N80167 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -209,7 +209,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $HighScoreUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Added/Adding Score: "))) (local.get $l_highScoresAsString))) (local.get $this) (call $jr_str (jlit "saveHighScore"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoreUtil__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Added/Adding Score: "))) (local.get $l_highScoresAsString))) (local.get $this) (call $jr_str (jlit "saveHighScore"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -230,7 +230,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoreUtil__m_submit_1__pO (param $this i64) (param $p_myCanvas i64) (result i64)
+(func $HighScoreUtil__m_submit_1__pO__xMyCanvas (param $this i64) (param $p_myCanvas i64) (result i64)
   (local $l_myCanvas i64)
   (local $l_commandListener i64)
   (local.set $l_myCanvas (local.get $p_myCanvas))
@@ -240,7 +240,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_commandAction_2__hOO (local.get $l_commandListener) (call $HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND) (local.get $l_myCanvas)))
+  (drop (call $jm_commandAction_2__hOO__x0_MyCanvas (local.get $l_commandListener) (call $HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND) (local.get $l_myCanvas)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

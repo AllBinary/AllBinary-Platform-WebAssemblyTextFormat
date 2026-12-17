@@ -74,7 +74,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII (param $this i64) (param $p_pickedUpLayerInterfaceFactoryInterface i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (result i64)
+(func $PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int (param $this i64) (param $p_pickedUpLayerInterfaceFactoryInterface i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (result i64)
   (local $l_pickedUpLayerInterfaceFactoryInterface i64)
   (local $l_x i64)
   (local $l_y i64)
@@ -96,7 +96,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_init_2__hOU (local.get $l_pickupLayer) (local.get $l_pickedUpLayerInterfaceFactoryInterface) (call $jm_getAnimationInterface_0 (local.get $l_pickedUpLayerInterfaceFactoryInterface))))
+  (drop (call $jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_0 (local.get $l_pickupLayer) (local.get $l_pickedUpLayerInterfaceFactoryInterface) (call $jm_getAnimationInterface_0 (local.get $l_pickedUpLayerInterfaceFactoryInterface))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

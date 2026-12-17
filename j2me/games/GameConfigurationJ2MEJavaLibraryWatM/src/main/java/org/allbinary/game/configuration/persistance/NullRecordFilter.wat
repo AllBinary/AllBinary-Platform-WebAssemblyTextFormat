@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NullRecordFilter__m_matches_1__pA (param $this i64) (param $p_candidate i64) (result i64)
+(func $NullRecordFilter__m_matches_1__pA__xbyteA (param $this i64) (param $p_candidate i64) (result i64)
   (local $l_candidate i64)
   (local.set $l_candidate (local.get $p_candidate))
   (return (i64.const 1))

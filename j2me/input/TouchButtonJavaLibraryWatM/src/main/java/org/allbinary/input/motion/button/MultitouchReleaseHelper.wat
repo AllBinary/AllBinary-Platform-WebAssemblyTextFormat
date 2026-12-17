@@ -57,7 +57,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $MultitouchReleaseHelper__m_release_2__pOI (param $this i64) (param $p_touchButtonInput i64) (param $p_deviceId i64) (result i64)
+(func $MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int (param $this i64) (param $p_touchButtonInput i64) (param $p_deviceId i64) (result i64)
   (local $l_touchButtonInput i64)
   (local $l_deviceId i64)
   (local $l_cancelTouchButtonInput i64)
@@ -67,7 +67,7 @@
   (local $jfirst_N67291 i32)
   (local.set $l_touchButtonInput (local.get $p_touchButtonInput))
   (local.set $l_deviceId (local.get $p_deviceId))
-  (local.set $l_cancelTouchButtonInput (call $jm_getCancel_1__hO (call $CancelTouchButtonInputFactory__s_getInstance_0) (local.get $l_touchButtonInput)))
+  (local.set $l_cancelTouchButtonInput (call $jm_getCancel_1__hO__xTouchButtonInput (call $CancelTouchButtonInputFactory__s_getInstance_0) (local.get $l_touchButtonInput)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -104,13 +104,13 @@
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $jgetf_upGameKeyEventHandler (call $MultitouchReleaseHelper__uget_touchButtonRecognizer (local.get $this))) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $jgetf_upGameKeyEventHandler (call $MultitouchReleaseHelper__uget_touchButtonRecognizer (local.get $this))) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $jm_getInstanceForDevice_1__hI (call $jgetf_upGameKeyEventHandler (call $MultitouchReleaseHelper__uget_touchButtonRecognizer (local.get $this))) (local.get $l_deviceId)) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $jm_getInstanceForDevice_1__hI (call $jgetf_upGameKeyEventHandler (call $MultitouchReleaseHelper__uget_touchButtonRecognizer (local.get $this))) (local.get $l_deviceId)) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)

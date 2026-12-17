@@ -74,7 +74,7 @@
   (local $l_e i64)
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $BasicNeededTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_START (call $BasicNeededTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $BasicNeededTouchButtonsBuilder__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $BasicNeededTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_START (call $BasicNeededTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $BasicNeededTouchButtonsBuilder__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -134,25 +134,25 @@
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_UP)))
+      (drop (call $jm_add_1__hO__xTouchButton (local.get $l_list) (local.get $l_UP)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_DOWN)))
+      (drop (call $jm_add_1__hO__xTouchButton (local.get $l_list) (local.get $l_DOWN)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_LEFT)))
+      (drop (call $jm_add_1__hO__xTouchButton (local.get $l_list) (local.get $l_LEFT)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_RIGHT)))
+      (drop (call $jm_add_1__hO__xTouchButton (local.get $l_list) (local.get $l_RIGHT)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -165,7 +165,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $BasicNeededTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $BasicNeededTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_GET_LIST (call $BasicNeededTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $BasicNeededTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $BasicNeededTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_GET_LIST (call $BasicNeededTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

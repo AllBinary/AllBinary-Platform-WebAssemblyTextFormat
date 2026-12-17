@@ -88,7 +88,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LicenseUtil__m_shouldWait_1__pO (param $this i64) (param $p_commandListener i64) (result i64)
+(func $LicenseUtil__m_shouldWait_1__pO__xCommandListener (param $this i64) (param $p_commandListener i64) (result i64)
   (local $l_commandListener i64)
   (local.set $l_commandListener (local.get $p_commandListener))
   (return (call $jm_isRunning_0 (local.get $this)))

@@ -77,7 +77,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameAdStateFactory__m_getInstanceForApp_1__pO (param $this i64) (param $p_softwareInformation i64) (result i64)
+(func $GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation (param $this i64) (param $p_softwareInformation i64) (result i64)
   (local $l_softwareInformation i64)
   (local.set $l_softwareInformation (local.get $p_softwareInformation))
   (drop (call $GameAdStateFactory__uset_gameAdState (local.get $this) (call $jr_aget (call $GameAdStateFactory__uget_gameAdStateArray (local.get $this)) (i64.const 0))))

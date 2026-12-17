@@ -145,7 +145,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageArraySpecialAnimation__m_paintXY_3__pOII (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
+(func $ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
   (local $l_graphics i64)
   (local $l_x i64)
   (local $l_y i64)
@@ -159,7 +159,7 @@
     )
   )
   (local.set $l_y (i64.const 5))
-  (drop (call $ImageArrayAnimation__m_paintXY_3__hOII (local.get $this) (local.get $l_graphics) (local.get $l_x) (local.get $l_y)))
+  (drop (call $ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int (local.get $this) (local.get $l_graphics) (local.get $l_x) (local.get $l_y)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

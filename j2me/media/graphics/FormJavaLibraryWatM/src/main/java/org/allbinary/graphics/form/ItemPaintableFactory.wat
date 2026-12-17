@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ItemPaintableFactory__m_getInstanceItemPaintable_1__pO (param $this i64) (param $p_paintableForm i64) (result i64)
+(func $ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm (param $this i64) (param $p_paintableForm i64) (result i64)
   (local $l_paintableForm i64)
   (local.set $l_paintableForm (local.get $p_paintableForm))
   (return (call $ItemPaintableFactory__sget_instance))

@@ -81,12 +81,12 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $GeographicMapCellPositionEventHandler__m_addListener_1__pO (param $this i64) (param $p_miniMapLayer i64) (result i64)
+(func $GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer (param $this i64) (param $p_miniMapLayer i64) (result i64)
   (local $l_miniMapLayer i64)
   (local.set $l_miniMapLayer (local.get $p_miniMapLayer))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $GeographicMapCellPositionEventHandler__uget_list (local.get $this)) (local.get $l_miniMapLayer))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xMiniMapLayer (call $GeographicMapCellPositionEventHandler__uget_list (local.get $this)) (local.get $l_miniMapLayer))))
     (then
-      (drop (call $jm_add_1__hO (call $GeographicMapCellPositionEventHandler__uget_list (local.get $this)) (local.get $l_miniMapLayer)))
+      (drop (call $jm_add_1__hO__xMiniMapLayer (call $GeographicMapCellPositionEventHandler__uget_list (local.get $this)) (local.get $l_miniMapLayer)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -113,16 +113,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GeographicMapCellPositionEventHandler__m_removeListener_1__pO (param $this i64) (param $p_eventListenerInterface i64) (result i64)
+(func $GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface (param $this i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventListenerInterface i64)
   (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
-  (drop (call $jm_remove_1__hO (call $GeographicMapCellPositionEventHandler__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
+  (drop (call $jm_remove_1__hO__xEventListenerInterface (call $GeographicMapCellPositionEventHandler__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $BasicEventHandler__m_removeListener_1__hO (local.get $this) (local.get $l_eventListenerInterface)))
+  (drop (call $BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (local.get $this) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -131,18 +131,18 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GeographicMapCellPositionEventHandler__m_fireEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local $l_index i64)
-  (local $jfirst_N70512 i32)
+  (local $jfirst_N70527 i32)
   (local $l_miniMapLayer i64)
   (local $l_e i64)
   (local.set $l_eventObject (local.get $p_eventObject))
   (local.set $l_index (call $jm_size_0 (call $GeographicMapCellPositionEventHandler__uget_list (local.get $this))))
-  (local.set $jfirst_N70512 (i32.const 1))
+  (local.set $jfirst_N70527 (i32.const 1))
   (block $b0
     (loop $c1
-      (local.set $jfirst_N70512 (i32.const 0))
+      (local.set $jfirst_N70527 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
         (then
           (br $b0)
@@ -156,7 +156,7 @@
               (br $b2)
             )
           )
-          (drop (call $jm_onGeographicMapCellPositionEvent_1__hO (local.get $l_miniMapLayer) (local.get $l_eventObject)))
+          (drop (call $jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent (local.get $l_miniMapLayer) (local.get $l_eventObject)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -168,7 +168,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $GeographicMapCellPositionEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GeographicMapCellPositionEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GeographicMapCellPositionEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GeographicMapCellPositionEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -187,7 +187,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $BasicEventHandler__m_fireEvent_1__hO (local.get $this) (local.get $l_eventObject)))
+  (drop (call $BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject (local.get $this) (local.get $l_eventObject)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -196,24 +196,24 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local $l_list i64)
   (local $l_index i64)
-  (local $jfirst_N70951 i32)
+  (local $jfirst_N70966 i32)
   (local $l_miniMapLayer i64)
   (local $l_e i64)
   (local $l_eventListenerInterface i64)
   (local $l_geographicMapCellPositionEventListenerInterface i64)
   (local $l_size i64)
-  (local $jfirst_N71359 i32)
+  (local $jfirst_N71374 i32)
   (local.set $l_eventObject (local.get $p_eventObject))
   (local.set $l_list (call $GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList (local.get $this)))
   (local.set $l_index (call $jm_size_0 (call $GeographicMapCellPositionEventHandler__uget_list (local.get $this))))
-  (local.set $jfirst_N70951 (i32.const 1))
+  (local.set $jfirst_N70966 (i32.const 1))
   (block $b0
     (loop $c1
-      (local.set $jfirst_N70951 (i32.const 0))
+      (local.set $jfirst_N70966 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
         (then
           (br $b0)
@@ -227,7 +227,7 @@
               (br $b2)
             )
           )
-          (drop (call $jm_onRemoveGeographicMapCellPositionEvent_1__hO (local.get $l_miniMapLayer) (local.get $l_eventObject)))
+          (drop (call $jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent (local.get $l_miniMapLayer) (local.get $l_eventObject)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -239,7 +239,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $GeographicMapCellPositionEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GeographicMapCellPositionEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GeographicMapCellPositionEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GeographicMapCellPositionEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -267,15 +267,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N71359 (i32.const 1))
+  (local.set $jfirst_N71374 (i32.const 1))
   (block $b4
     (loop $c5
-      (if (i32.eqz (local.get $jfirst_N71359))
+      (if (i32.eqz (local.get $jfirst_N71374))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71359 (i32.const 0))
+      (local.set $jfirst_N71374 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b4)
@@ -290,7 +290,7 @@
             )
           )
           (local.set $l_geographicMapCellPositionEventListenerInterface (local.get $l_eventListenerInterface))
-          (drop (call $jm_onRemoveGeographicMapCellPositionEvent_1__hO (local.get $l_geographicMapCellPositionEventListenerInterface) (local.get $l_eventObject)))
+          (drop (call $jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent (local.get $l_geographicMapCellPositionEventListenerInterface) (local.get $l_eventObject)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b6)
@@ -302,7 +302,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $GeographicMapCellPositionEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GeographicMapCellPositionEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GeographicMapCellPositionEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GeographicMapCellPositionEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b4)
@@ -324,14 +324,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GeographicMapCellPositionEventHandler__m_process_2__pOO (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
+(func $GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventObject i64)
   (local $l_eventListenerInterface i64)
   (local $l_geographicMapCellPositionEventListenerInterface i64)
   (local.set $l_eventObject (local.get $p_eventObject))
   (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
   (local.set $l_geographicMapCellPositionEventListenerInterface (local.get $l_eventListenerInterface))
-  (drop (call $jm_onGeographicMapCellPositionEvent_1__hO (local.get $l_geographicMapCellPositionEventListenerInterface) (local.get $l_eventObject)))
+  (drop (call $jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent (local.get $l_geographicMapCellPositionEventListenerInterface) (local.get $l_eventObject)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -86,11 +86,11 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLImageSpecificFactory__m_setImageFactory_1__pO (param $this i64) (param $p_imageFactory i64) (result i64)
+(func $OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory (param $this i64) (param $p_imageFactory i64) (result i64)
   (local $l_imageFactory i64)
   (local.set $l_imageFactory (local.get $p_imageFactory))
   (drop (call $OpenGLImageSpecificFactory__uset_imageFactory (local.get $this) (local.get $l_imageFactory)))
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Selected Image Factory: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (call $OpenGLImageSpecificFactory__uget_imageFactory (local.get $this))))) (local.get $this) (call $jr_str (jlit "setImageFactory"))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Selected Image Factory: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (call $OpenGLImageSpecificFactory__uget_imageFactory (local.get $this))))) (local.get $this) (call $jr_str (jlit "setImageFactory"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

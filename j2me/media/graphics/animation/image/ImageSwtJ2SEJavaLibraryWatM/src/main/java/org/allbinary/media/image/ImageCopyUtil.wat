@@ -141,14 +141,14 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ImageCopyUtil__m_createImageForRotation_1__pO (param $this i64) (param $p_originalImage i64) (result i64)
+(func $ImageCopyUtil__m_createImageForRotation_1__pO__xImage (param $this i64) (param $p_originalImage i64) (result i64)
   (local $l_originalImage i64)
   (local $l_image i64)
   (local.set $l_originalImage (local.get $p_originalImage))
   (if (call $jt (call $jm_isFeature_1__hU (call $ImageCopyUtil__uget_features (local.get $this)) (call $jgetf_OPENGL (call $ImageCopyUtil__uget_openGLFeatureFactory (local.get $this)))))
     (then
       (local.set $l_image (local.get $l_originalImage))
-      (local.set $l_image (call $SwtOpenGLESImageBridge__s_addImage_2__hOO (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
+      (local.set $l_image (call $SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -157,13 +157,13 @@
       (return (local.get $l_image))
     )
     (else
-      (return (call $jm_createImage_1__hO (local.get $this) (local.get $l_originalImage)))
+      (return (call $jm_createImage_1__hO__xImage (local.get $this) (local.get $l_originalImage)))
     )
   )
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCopyUtil__m_createImage_1__pO (param $this i64) (param $p_originalImage i64) (result i64)
+(func $ImageCopyUtil__m_createImage_1__pO__xImage (param $this i64) (param $p_originalImage i64) (result i64)
   (local $l_originalImage i64)
   (local $l_originalImage2 i64)
   (local $l_openGLESImage i64)
@@ -173,7 +173,7 @@
   (local.set $l_originalImage (local.get $p_originalImage))
   (if (call $jt (call $jnot (call $jm_isFeature_1__hU (call $ImageCopyUtil__uget_features (local.get $this)) (call $jgetf_POST_IMAGE_LOADING_MODIFICATION (call $ImageCopyUtil__uget_gameFeatureFactory (local.get $this))))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -187,13 +187,13 @@
     (then
       (if (call $jt (call $jb (i64.ge_s (call $jm_getType_0 (local.get $l_originalImage)) (call $OpenGLESImage__sget_TYPE))))
         (then
-          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (local.get $l_originalImage)))
+          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (local.get $l_originalImage)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (local.set $l_originalImage2 (call $SwtOpenGLESImageBridge__s_getBitmapImage_1__hO (local.get $l_openGLESImage)))
+          (local.set $l_originalImage2 (call $SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage (local.get $l_openGLESImage)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -224,7 +224,7 @@
       )
     )
   )
-  (local.set $l_image (call $SwtOpenGLESImageBridge__s_addImage_2__hOO (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
+  (local.set $l_image (call $SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -234,7 +234,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCopyUtil__m_createImageWH_4__pOIIZ (param $this i64) (param $p_originalImage i64) (param $p_width i64) (param $p_height i64) (param $p_mutable i64) (result i64)
+(func $ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean (param $this i64) (param $p_originalImage i64) (param $p_width i64) (param $p_height i64) (param $p_mutable i64) (result i64)
   (local $l_originalImage i64)
   (local $l_width i64)
   (local $l_height i64)
@@ -253,7 +253,7 @@
   (local.set $l_originalImage2 (local.get $l_originalImage))
   (if (call $jt (call $jnot (call $jm_isFeature_1__hU (call $ImageCopyUtil__uget_features (local.get $this)) (call $jgetf_POST_IMAGE_LOADING_MODIFICATION (call $ImageCopyUtil__uget_gameFeatureFactory (local.get $this))))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -264,20 +264,20 @@
   )
   (if (call $jt (call $jm_isFeature_1__hU (call $ImageCopyUtil__uget_features (local.get $this)) (call $jgetf_OPENGL (call $ImageCopyUtil__uget_openGLFeatureFactory (local.get $this)))))
     (then
-      (if (call $jt (call $SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO (call $ImageCopyUtil__uget_openGLESImageExclusionUtil (local.get $this)) (local.get $l_originalImage)))
+      (if (call $jt (call $SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO__x0_Image (call $ImageCopyUtil__uget_openGLESImageExclusionUtil (local.get $this)) (local.get $l_originalImage)))
         (then
-          (return (call $jm_createImage2_4__hOIIZ (local.get $this) (local.get $l_originalImage) (local.get $l_width) (local.get $l_height) (local.get $l_mutable)))
+          (return (call $jm_createImage2_4__hOIIZ__xImage_int_int_boolean (local.get $this) (local.get $l_originalImage) (local.get $l_width) (local.get $l_height) (local.get $l_mutable)))
         )
       )
       (if (call $jt (call $jb (i64.ge_s (call $jm_getType_0 (local.get $l_originalImage)) (call $OpenGLESImage__sget_TYPE))))
         (then
-          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (local.get $l_originalImage)))
+          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (local.get $l_originalImage)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (local.set $l_originalImage2 (call $SwtOpenGLESImageBridge__s_getBitmapImage_1__hO (local.get $l_openGLESImage)))
+          (local.set $l_originalImage2 (call $SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage (local.get $l_openGLESImage)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -305,7 +305,7 @@
               (return (i64.const 0))
             )
           )
-          (local.set $l_image (call $SwtMutableImage__new_1 (call $SwtDeviceComponent__s_createImage_1__hO (local.get $l_imageData))))
+          (local.set $l_image (call $SwtMutableImage__new_1 (call $SwtDeviceComponent__s_createImage_1__hO__xImageData (local.get $l_imageData))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -340,7 +340,7 @@
                   (return (i64.const 0))
                 )
               )
-              (local.set $l_image (call $SwtImmutableImage__new_2 (call $jm_getName_0 (local.get $l_originalImage)) (call $SwtDeviceComponent__s_createImage_1__hO (local.get $l_imageData))))
+              (local.set $l_image (call $SwtImmutableImage__new_2 (call $jm_getName_0 (local.get $l_originalImage)) (call $SwtDeviceComponent__s_createImage_1__hO__xImageData (local.get $l_imageData))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -348,7 +348,7 @@
               )
             )
             (else
-              (drop (call $jm_putF_3__hSOS (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_UNABLE (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_UNABLE (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -374,7 +374,7 @@
       )
     )
   )
-  (local.set $l_image (call $SwtOpenGLESImageBridge__s_addImage_2__hOO (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
+  (local.set $l_image (call $SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -384,7 +384,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCopyUtil__m_createImage2_4__pOIIZ (param $this i64) (param $p_originalImage i64) (param $p_width i64) (param $p_height i64) (param $p_mutable i64) (result i64)
+(func $ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean (param $this i64) (param $p_originalImage i64) (param $p_width i64) (param $p_height i64) (param $p_mutable i64) (result i64)
   (local $l_originalImage i64)
   (local $l_width i64)
   (local $l_height i64)
@@ -408,7 +408,7 @@
   (local.set $l_originalImage2 (local.get $l_originalImage))
   (if (call $jt (call $jnot (call $jm_isFeature_1__hU (call $ImageCopyUtil__uget_features (local.get $this)) (call $jgetf_POST_IMAGE_LOADING_MODIFICATION (call $ImageCopyUtil__uget_gameFeatureFactory (local.get $this))))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -428,7 +428,7 @@
       )
       (if (call $jt (call $jb (i64.ge_s (call $jm_getType_0 (local.get $l_originalImage)) (call $OpenGLESImage__sget_TYPE))))
         (then
-          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (local.get $l_originalImage)))
+          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (local.get $l_originalImage)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -459,7 +459,7 @@
               (drop (call $jsetf_scaleY2 (local.get $l_openGLESImageProperties) (call $jd2f (call $jd (f64.add (call $jf (call $jgetf_scaleY2 (local.get $l_openGLESImageProperties))) (call $jf (call $jd2f (call $jd (f64.div (call $jf (call $jd (f64.const 1.0))) (call $jf (call $jd2f (call $jl2d (local.get $l_openGLHeight)))))))))))))
             )
           )
-          (local.set $l_image (call $SwtOpenGLESImageBridge__s_asImage_1__hO (local.get $l_openGLESImage)))
+          (local.set $l_image (call $SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage (local.get $l_openGLESImage)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -468,7 +468,7 @@
         )
         (else
           (local.set $l_image (local.get $l_originalImage))
-          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU (call $SwtOpenGLESImageBridge__s_addImage_2__hOO (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image))))
+          (local.set $l_openGLESImage (call $SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU (call $SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -543,7 +543,7 @@
               )
             )
           )
-          (local.set $l_image (call $SwtOpenGLESImageBridge__s_asImage_1__hO (local.get $l_openGLESImage)))
+          (local.set $l_image (call $SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage (local.get $l_openGLESImage)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -570,7 +570,7 @@
                   (return (i64.const 0))
                 )
               )
-              (local.set $l_image (call $SwtMutableImage__new_1 (call $SwtDeviceComponent__s_createImage_1__hO (local.get $l_imageData))))
+              (local.set $l_image (call $SwtMutableImage__new_1 (call $SwtDeviceComponent__s_createImage_1__hO__xImageData (local.get $l_imageData))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -603,7 +603,7 @@
                   (return (i64.const 0))
                 )
               )
-              (local.set $l_image (call $SwtImmutableImage__new_2 (call $jm_getName_0 (local.get $l_originalImage)) (call $SwtDeviceComponent__s_createImage_1__hO (local.get $l_imageData))))
+              (local.set $l_image (call $SwtImmutableImage__new_2 (call $jm_getName_0 (local.get $l_originalImage)) (call $SwtDeviceComponent__s_createImage_1__hO__xImageData (local.get $l_imageData))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -621,7 +621,7 @@
           )
         )
       )
-      (local.set $l_image (call $SwtOpenGLESImageBridge__s_addImage_2__hOO (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
+      (local.set $l_image (call $SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image (call $ImageCopyUtil__uget_openGLUtil (local.get $this)) (local.get $l_image)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -633,7 +633,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCopyUtil__m_createImageScale_3__pODZ (param $this i64) (param $p_originalImage i64) (param $p_canvasScale i64) (param $p_resize i64) (result i64)
+(func $ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (param $this i64) (param $p_originalImage i64) (param $p_canvasScale i64) (param $p_resize i64) (result i64)
   (local $l_originalImage i64)
   (local $l_canvasScale i64)
   (local $l_resize i64)
@@ -649,21 +649,21 @@
   (local $l_width i64)
   (local $l_height i64)
   (local $l_i i64)
-  (local $jfirst_N91542 i32)
+  (local $jfirst_N91669 i32)
   (local $l_index i64)
-  (local $jfirst_N91692 i32)
+  (local $jfirst_N91819 i32)
   (local $l_index2 i64)
-  (local $jfirst_N91700 i32)
+  (local $jfirst_N91827 i32)
   (local $l_originalImmutableImage i64)
-  (local $jfirst_N90388 i32)
-  (local $jfirst_N90538 i32)
-  (local $jfirst_N90546 i32)
+  (local $jfirst_N90515 i32)
+  (local $jfirst_N90665 i32)
+  (local $jfirst_N90673 i32)
   (local.set $l_originalImage (local.get $p_originalImage))
   (local.set $l_canvasScale (local.get $p_canvasScale))
   (local.set $l_resize (local.get $p_resize))
   (if (call $jt (call $jnot (call $jm_isFeature_1__hU (call $ImageCopyUtil__uget_features (local.get $this)) (call $jgetf_POST_IMAGE_LOADING_MODIFICATION (call $ImageCopyUtil__uget_gameFeatureFactory (local.get $this))))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -698,7 +698,7 @@
       )
     )
   )
-  (local.set $l_image (call $jm_createImageWH_4__hOIIZ (local.get $this) (local.get $l_originalImage) (local.get $l_newWidth) (local.get $l_newHeight) (i64.const 1)))
+  (local.set $l_image (call $jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (local.get $this) (local.get $l_originalImage) (local.get $l_newWidth) (local.get $l_newHeight) (i64.const 1)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -750,21 +750,21 @@
         )
       )
       (local.set $l_i (i64.const 0))
-      (local.set $jfirst_N91542 (i32.const 1))
+      (local.set $jfirst_N91669 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N91542))
+          (if (i32.eqz (local.get $jfirst_N91669))
             (then
               (local.set $l_i (call $ji (i64.add (local.get $l_i) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N91542 (i32.const 0))
+          (local.set $jfirst_N91669 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_i) (local.get $l_height)))))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_getPixels_5__hIIIAI (local.get $l_originalImageData) (i64.const 0) (local.get $l_i) (local.get $l_width) (local.get $l_originalPixelArray) (call $ji (i64.mul (local.get $l_i) (local.get $l_width)))))
+          (drop (call $jm_getPixels_5__hIIIAI__xint_int_int_intA_int (local.get $l_originalImageData) (i64.const 0) (local.get $l_i) (local.get $l_width) (local.get $l_originalPixelArray) (call $ji (i64.mul (local.get $l_i) (local.get $l_width)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -777,30 +777,30 @@
         )
       )
       (local.set $l_index (local.get $l_halfWidthDelta))
-      (local.set $jfirst_N91692 (i32.const 1))
+      (local.set $jfirst_N91819 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N91692))
+          (if (i32.eqz (local.get $jfirst_N91819))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N91692 (i32.const 0))
+          (local.set $jfirst_N91819 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_width)))))
             (then
               (br $b2)
             )
           )
           (local.set $l_index2 (local.get $l_halfHeightDelta))
-          (local.set $jfirst_N91700 (i32.const 1))
+          (local.set $jfirst_N91827 (i32.const 1))
           (block $b4
             (loop $c5
-              (if (i32.eqz (local.get $jfirst_N91700))
+              (if (i32.eqz (local.get $jfirst_N91827))
                 (then
                   (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
                 )
               )
-              (local.set $jfirst_N91700 (i32.const 0))
+              (local.set $jfirst_N91827 (i32.const 0))
               (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (local.get $l_height)))))
                 (then
                   (br $b4)
@@ -824,7 +824,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_setPixels_5__hIIIAI (call $jm_getImageData_0 (call $jm_getImage_0 (local.get $l_mutableImage2))) (i64.const 0) (i64.const 0) (call $jm_getWidth_0 (local.get $l_image)) (local.get $l_newPixelArray) (i64.const 0)))
+      (drop (call $jm_setPixels_5__hIIIAI__xint_int_int_intA_int (call $jm_getImageData_0 (call $jm_getImage_0 (local.get $l_mutableImage2))) (i64.const 0) (i64.const 0) (call $jm_getWidth_0 (local.get $l_image)) (local.get $l_newPixelArray) (i64.const 0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -877,21 +877,21 @@
         )
       )
       (local.set $l_i (i64.const 0))
-      (local.set $jfirst_N90388 (i32.const 1))
+      (local.set $jfirst_N90515 (i32.const 1))
       (block $b6
         (loop $c7
-          (if (i32.eqz (local.get $jfirst_N90388))
+          (if (i32.eqz (local.get $jfirst_N90515))
             (then
               (local.set $l_i (call $ji (i64.add (local.get $l_i) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N90388 (i32.const 0))
+          (local.set $jfirst_N90515 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_i) (local.get $l_height)))))
             (then
               (br $b6)
             )
           )
-          (drop (call $jm_getPixels_5__hIIIAI (local.get $l_originalImageData) (i64.const 0) (local.get $l_i) (local.get $l_width) (local.get $l_originalPixelArray) (call $ji (i64.mul (local.get $l_i) (local.get $l_width)))))
+          (drop (call $jm_getPixels_5__hIIIAI__xint_int_int_intA_int (local.get $l_originalImageData) (i64.const 0) (local.get $l_i) (local.get $l_width) (local.get $l_originalPixelArray) (call $ji (i64.mul (local.get $l_i) (local.get $l_width)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b6)
@@ -904,30 +904,30 @@
         )
       )
       (local.set $l_index (local.get $l_halfWidthDelta))
-      (local.set $jfirst_N90538 (i32.const 1))
+      (local.set $jfirst_N90665 (i32.const 1))
       (block $b8
         (loop $c9
-          (if (i32.eqz (local.get $jfirst_N90538))
+          (if (i32.eqz (local.get $jfirst_N90665))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N90538 (i32.const 0))
+          (local.set $jfirst_N90665 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_width)))))
             (then
               (br $b8)
             )
           )
           (local.set $l_index2 (local.get $l_halfHeightDelta))
-          (local.set $jfirst_N90546 (i32.const 1))
+          (local.set $jfirst_N90673 (i32.const 1))
           (block $b10
             (loop $c11
-              (if (i32.eqz (local.get $jfirst_N90546))
+              (if (i32.eqz (local.get $jfirst_N90673))
                 (then
                   (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
                 )
               )
-              (local.set $jfirst_N90546 (i32.const 0))
+              (local.set $jfirst_N90673 (i32.const 0))
               (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (local.get $l_height)))))
                 (then
                   (br $b10)
@@ -951,7 +951,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_setPixels_5__hIIIAI (call $jm_getImageData_0 (call $jm_getImage_0 (local.get $l_originalImmutableImage))) (i64.const 0) (i64.const 0) (call $jm_getWidth_0 (local.get $l_image)) (local.get $l_newPixelArray) (i64.const 0)))
+      (drop (call $jm_setPixels_5__hIIIAI__xint_int_int_intA_int (call $jm_getImageData_0 (call $jm_getImage_0 (local.get $l_originalImmutableImage))) (i64.const 0) (i64.const 0) (call $jm_getWidth_0 (local.get $l_image)) (local.get $l_newPixelArray) (i64.const 0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

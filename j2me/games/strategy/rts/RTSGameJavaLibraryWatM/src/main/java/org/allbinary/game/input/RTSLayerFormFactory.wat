@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $RTSLayerFormFactory__m_getInstance_1__pO (param $this i64) (param $p_rtsLayer i64) (result i64)
+(func $RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer (param $this i64) (param $p_rtsLayer i64) (result i64)
   (local $l_rtsLayer i64)
   (local.set $l_rtsLayer (local.get $p_rtsLayer))
   (drop (call $jthrow (call $RuntimeException__new_0)))

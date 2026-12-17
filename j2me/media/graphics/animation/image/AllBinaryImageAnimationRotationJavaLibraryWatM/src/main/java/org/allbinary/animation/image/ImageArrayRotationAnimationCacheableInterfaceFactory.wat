@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO (param $this i64) (param $p_key i64) (result i64)
+(func $ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny (param $this i64) (param $p_key i64) (result i64)
   (local $l_key i64)
   (local.set $l_key (local.get $p_key))
   (return (call $ImageArrayRotationAnimationCacheable__new_2 (local.get $l_key) (call $AnimationBehavior__s_getInstance_0)))

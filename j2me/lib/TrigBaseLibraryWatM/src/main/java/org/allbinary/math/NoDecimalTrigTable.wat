@@ -6899,7 +6899,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "screenX: "))) (local.get $l_screenX)) (call $jr_str (jlit " screenY: "))) (local.get $l_screenY)) (call $jr_str (jlit " targetX: "))) (local.get $l_targetX)) (call $jr_str (jlit " targetY: "))) (local.get $l_targetY))) (local.get $this) (local.get $l_METHOD_NAME)))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "screenX: "))) (local.get $l_screenX)) (call $jr_str (jlit " screenY: "))) (local.get $l_screenY)) (call $jr_str (jlit " targetX: "))) (local.get $l_targetX)) (call $jr_str (jlit " targetY: "))) (local.get $l_targetY))) (local.get $this) (local.get $l_METHOD_NAME)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -7025,7 +7025,7 @@
               (br $b2)
             )
           )
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_appendshort_1__hI (call $jm_append_1__hS (call $jm_appendshort_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringMaker) (call $jgetf_INDEX_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_index)) (call $jr_str (jlit " index2: "))) (local.get $l_index2)) (call $jgetf_DX_LABEL (call $PositionStrings__s_getInstance_0))) (call $jr_aget (local.get $l_dx) (local.get $l_index))) (call $jgetf_DY_LABEL (call $PositionStrings__s_getInstance_0))) (call $jr_aget (local.get $l_dy) (local.get $l_index2))) (local.get $l_TARGET_ANGLE)) (local.get $l_angleOfTarget)) (call $jgetf_EQUALS (call $CommonSeps__s_getInstance_0))) (call $jm_getValue_0 (local.get $l_angle)))) (local.get $this) (local.get $l_METHOD_NAME)))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_appendshort_1__hI (call $jm_append_1__hS (call $jm_appendshort_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringMaker) (call $jgetf_INDEX_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_index)) (call $jr_str (jlit " index2: "))) (local.get $l_index2)) (call $jgetf_DX_LABEL (call $PositionStrings__s_getInstance_0))) (call $jr_aget (local.get $l_dx) (local.get $l_index))) (call $jgetf_DY_LABEL (call $PositionStrings__s_getInstance_0))) (call $jr_aget (local.get $l_dy) (local.get $l_index2))) (local.get $l_TARGET_ANGLE)) (local.get $l_angleOfTarget)) (call $jgetf_EQUALS (call $CommonSeps__s_getInstance_0))) (call $jm_getValue_0 (local.get $l_angle)))) (local.get $this) (local.get $l_METHOD_NAME)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)

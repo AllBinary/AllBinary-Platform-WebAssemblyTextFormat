@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $SWTProcessor__m_process_1__pO (param $this i64) (param $p_display i64) (result i64)
+(func $SWTProcessor__m_process_1__pO__xEclipseDisplay (param $this i64) (param $p_display i64) (result i64)
   (local $l_display i64)
   (local.set $l_display (local.get $p_display))
   (drop (call $jm_sleep_0 (local.get $l_display)))

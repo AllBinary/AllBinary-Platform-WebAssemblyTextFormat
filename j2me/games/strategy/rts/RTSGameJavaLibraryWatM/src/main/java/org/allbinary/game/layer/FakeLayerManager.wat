@@ -74,7 +74,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $FakeLayerManager__m_setGeographicMapInterface_1__pA (param $this i64) (param $p_geographicMapInterfaceArray i64) (result i64)
+(func $FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA (param $this i64) (param $p_geographicMapInterfaceArray i64) (result i64)
   (local $l_geographicMapInterfaceArray i64)
   (local.set $l_geographicMapInterfaceArray (local.get $p_geographicMapInterfaceArray))
   (drop (call $FakeLayerManager__uset_geographicMapInterfaceArray (local.get $this) (local.get $l_geographicMapInterfaceArray)))

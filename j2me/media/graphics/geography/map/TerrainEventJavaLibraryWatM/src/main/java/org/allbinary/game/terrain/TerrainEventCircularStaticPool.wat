@@ -81,7 +81,7 @@
   (i64.const 0)
 )
 (func $TerrainEventCircularStaticPool__m_init_0 (param $this i64) (result i64)
-  (drop (call $jm_initAllBinaryEventCircularPool_1__hO (call $TerrainEventCircularStaticPool__uget_EVENT_POOL (local.get $this)) (call $TerrainEventFactory__new_0)))
+  (drop (call $jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory (call $TerrainEventCircularStaticPool__uget_EVENT_POOL (local.get $this)) (call $TerrainEventFactory__new_0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -90,7 +90,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TerrainEventCircularStaticPool__m_getNext_1__pO (param $this i64) (param $p_basicTerrainInfo i64) (result i64)
+(func $TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo (param $this i64) (param $p_basicTerrainInfo i64) (result i64)
   (local $l_basicTerrainInfo i64)
   (local $l_trackingEvent i64)
   (local.set $l_basicTerrainInfo (local.get $p_basicTerrainInfo))
@@ -100,7 +100,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setBasicTerrainInfoForCircularStaticPool_1__hO (local.get $l_trackingEvent) (local.get $l_basicTerrainInfo)))
+  (drop (call $jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo (local.get $l_trackingEvent) (local.get $l_basicTerrainInfo)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

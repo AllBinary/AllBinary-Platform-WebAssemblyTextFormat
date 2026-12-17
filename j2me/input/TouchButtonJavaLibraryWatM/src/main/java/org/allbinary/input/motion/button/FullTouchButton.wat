@@ -149,7 +149,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $FullTouchButton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $FullTouchButton__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "updateRectangle")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $FullTouchButton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $FullTouchButton__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "updateRectangle")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

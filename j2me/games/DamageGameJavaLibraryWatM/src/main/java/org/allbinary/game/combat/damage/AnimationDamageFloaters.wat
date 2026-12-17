@@ -44,7 +44,7 @@
   (local $l_dx i64)
   (local $l_dy i64)
   (local $l_index i64)
-  (local $jfirst_N71420 i32)
+  (local $jfirst_N71435 i32)
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (local.set $l_animationInterfaceArray (local.get $p_animationInterfaceArray))
   (local.set $l_dx (local.get $p_dx))
@@ -58,15 +58,15 @@
   (drop (call $AnimationDamageFloaters__initFields (local.get $this)))
   (drop (call $AnimationDamageFloaters__uset_animationInterfaceArray (local.get $this) (local.get $l_animationInterfaceArray)))
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $AnimationDamageFloaters__uget_animationInterfaceArray (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N71420 (i32.const 1))
+  (local.set $jfirst_N71435 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71420))
+      (if (i32.eqz (local.get $jfirst_N71435))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71420 (i32.const 0))
+      (local.set $jfirst_N71435 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -134,13 +134,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AnimationDamageFloaters__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $AnimationDamageFloaters__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_viewPosition i64)
   (local $l_x i64)
   (local $l_y i64)
   (local $l_index i64)
-  (local $jfirst_N72148 i32)
+  (local $jfirst_N72163 i32)
   (local $l_animationInterface i64)
   (local $l_delta i64)
   (local $l_e i64)
@@ -168,15 +168,15 @@
         )
       )
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N72148 (i32.const 1))
+      (local.set $jfirst_N72163 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N72148))
+          (if (i32.eqz (local.get $jfirst_N72163))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N72148 (i32.const 0))
+          (local.set $jfirst_N72163 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (call $AnimationDamageFloaters__uget_animationInterfaceArray (local.get $this)))))))
             (then
               (br $b2)
@@ -196,7 +196,7 @@
                   (br $b2)
                 )
               )
-              (drop (call $jm_paintXY_3__hOII (local.get $l_animationInterface) (local.get $l_graphics) (call $ji (i64.add (local.get $l_x) (call $AnimationDamageFloaters__uget_dx (local.get $this)))) (call $ji (i64.add (call $ji (i64.sub (local.get $l_y) (local.get $l_delta))) (call $AnimationDamageFloaters__uget_dy (local.get $this))))))
+              (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (local.get $l_animationInterface) (local.get $l_graphics) (call $ji (i64.add (local.get $l_x) (call $AnimationDamageFloaters__uget_dx (local.get $this)))) (call $ji (i64.add (call $ji (i64.sub (local.get $l_y) (local.get $l_delta))) (call $AnimationDamageFloaters__uget_dy (local.get $this))))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
@@ -234,7 +234,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $AnimationDamageFloaters__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_PAINT (local.get $l_canvasStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AnimationDamageFloaters__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_PAINT (local.get $l_canvasStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

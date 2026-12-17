@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO (param $this i64) (param $p_geographicMapInterfaceArray i64) (param $p_geographicMapCellTypeArray i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (param $this i64) (param $p_geographicMapInterfaceArray i64) (param $p_geographicMapCellTypeArray i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_geographicMapInterfaceArray i64)
   (local $l_geographicMapCellTypeArray i64)
   (local $l_geographicMapCellPosition i64)
@@ -77,7 +77,7 @@
           (br $b0)
         )
       )
-      (local.set $l_cellType (call $jm_getCellTypeAt_1__hO (call $jr_aget (local.get $l_geographicMapInterfaceArray) (local.get $l_index)) (local.get $l_geographicMapCellPosition)))
+      (local.set $l_cellType (call $jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (call $jr_aget (local.get $l_geographicMapInterfaceArray) (local.get $l_index)) (local.get $l_geographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

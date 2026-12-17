@@ -382,7 +382,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_reason))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_reason))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -396,7 +396,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_FULL_WIDTH (local.get $this))) (local.get $l_aFullWidth)) (call $DisplayInfoSingleton__uget_FULL_HEIGHT (local.get $this))) (local.get $l_aFullHeight)) (call $jm_toString_0 (local.get $this)))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_FULL_WIDTH (local.get $this))) (local.get $l_aFullWidth)) (call $DisplayInfoSingleton__uget_FULL_HEIGHT (local.get $this))) (local.get $l_aFullHeight)) (call $jm_toString_0 (local.get $this)))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -438,7 +438,7 @@
                   (return (i64.const 0))
                 )
               )
-              (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendfloat_1__hD (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_PORTRAIT (local.get $this))) (call $DisplayInfoSingleton__uget_displayRatio (local.get $this)))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendfloat_1__hD (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_PORTRAIT (local.get $this))) (call $DisplayInfoSingleton__uget_displayRatio (local.get $this)))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -475,7 +475,7 @@
                   (return (i64.const 0))
                 )
               )
-              (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendfloat_1__hD (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_LANDSCAPE (local.get $this))) (call $DisplayInfoSingleton__uget_displayRatio (local.get $this)))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendfloat_1__hD (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_LANDSCAPE (local.get $this))) (call $DisplayInfoSingleton__uget_displayRatio (local.get $this)))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -510,7 +510,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_LAST_WIDTH (local.get $this))) (local.get $l_aLastWidth)) (call $DisplayInfoSingleton__uget_LAST_HEIGHT (local.get $this))) (local.get $l_aLastHeight))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_LAST_WIDTH (local.get $this))) (local.get $l_aLastWidth)) (call $DisplayInfoSingleton__uget_LAST_HEIGHT (local.get $this))) (local.get $l_aLastHeight))) (local.get $this) (call $DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -612,7 +612,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_REASON (local.get $this))) (local.get $l_reason))) (local.get $this) (call $DisplayInfoSingleton__uget_FIRE_METHOD_NAME (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_REASON (local.get $this))) (local.get $l_reason))) (local.get $this) (call $DisplayInfoSingleton__uget_FIRE_METHOD_NAME (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -624,7 +624,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hOOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toStringAppend_1__hO (local.get $this) (local.get $l_stringMaker)) (local.get $this) (call $DisplayInfoSingleton__uget_FIRE_METHOD_NAME (local.get $this))))
+  (drop (call $jm_putF_3__hOOS__x0_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toStringAppend_1__hO__xStringMaker (local.get $this) (local.get $l_stringMaker)) (local.get $this) (call $DisplayInfoSingleton__uget_FIRE_METHOD_NAME (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -665,7 +665,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (call $DisplayInfoSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $DisplayInfoSingleton__uget_FIRE_METHOD_NAME (local.get $this)) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (call $DisplayInfoSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $DisplayInfoSingleton__uget_FIRE_METHOD_NAME (local.get $this)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -722,7 +722,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (call $DisplayInfoSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $DisplayInfoSingleton__uget_FIRE_METHOD_NAME (local.get $this)) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (call $DisplayInfoSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $DisplayInfoSingleton__uget_FIRE_METHOD_NAME (local.get $this)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -738,7 +738,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DisplayInfoSingleton__m_update_2__pOS (param $this i64) (param $p_displayable i64) (param $p_reason i64) (result i64)
+(func $DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String (param $this i64) (param $p_displayable i64) (param $p_reason i64) (result i64)
   (local $l_displayable i64)
   (local $l_reason i64)
   (local $l_aLastWidth i64)
@@ -771,7 +771,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_reason)) (call $DisplayInfoSingleton__uget_LAST_WIDTH (local.get $this))) (local.get $l_aLastWidth)) (call $DisplayInfoSingleton__uget_LAST_HEIGHT (local.get $this))) (local.get $l_aLastHeight)) (call $jgetf_SPACE (call $DisplayInfoSingleton__uget_commonSeps (local.get $this)))) (call $jm_toString_0 (local.get $this)))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_reason)) (call $DisplayInfoSingleton__uget_LAST_WIDTH (local.get $this))) (local.get $l_aLastWidth)) (call $DisplayInfoSingleton__uget_LAST_HEIGHT (local.get $this))) (local.get $l_aLastHeight)) (call $jgetf_SPACE (call $DisplayInfoSingleton__uget_commonSeps (local.get $this)))) (call $jm_toString_0 (local.get $this)))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -799,7 +799,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_UPDATE_FROM_ORIENTATION_CHANGE (local.get $this)))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_UPDATE_FROM_ORIENTATION_CHANGE (local.get $this)))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -841,7 +841,7 @@
                           (return (i64.const 0))
                         )
                       )
-                      (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendfloat_1__hD (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_PORTRAIT (local.get $this))) (call $DisplayInfoSingleton__uget_displayRatio (local.get $this)))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
+                      (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendfloat_1__hD (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_PORTRAIT (local.get $this))) (call $DisplayInfoSingleton__uget_displayRatio (local.get $this)))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (return (i64.const 0))
@@ -878,7 +878,7 @@
                           (return (i64.const 0))
                         )
                       )
-                      (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendfloat_1__hD (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_LANDSCAPE (local.get $this))) (call $DisplayInfoSingleton__uget_displayRatio (local.get $this)))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
+                      (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendfloat_1__hD (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_LANDSCAPE (local.get $this))) (call $DisplayInfoSingleton__uget_displayRatio (local.get $this)))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (return (i64.const 0))
@@ -913,7 +913,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_UPDATE_FROM_ORIENTATION_CHANGE (local.get $this))) (call $DisplayInfoSingleton__uget_LAST_WIDTH (local.get $this))) (local.get $l_aLastWidth)) (call $DisplayInfoSingleton__uget_LAST_HEIGHT (local.get $this))) (local.get $l_aLastHeight))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $DisplayInfoSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $DisplayInfoSingleton__uget_UPDATE_FROM_ORIENTATION_CHANGE (local.get $this))) (call $DisplayInfoSingleton__uget_LAST_WIDTH (local.get $this))) (local.get $l_aLastWidth)) (call $DisplayInfoSingleton__uget_LAST_HEIGHT (local.get $this))) (local.get $l_aLastHeight))) (local.get $this) (call $jgetf_UPDATE (call $DisplayInfoSingleton__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -996,11 +996,11 @@
       (return (i64.const 0))
     )
   )
-  (return (call $jm_toStringAppend_1__hO (local.get $this) (local.get $l_stringBuffer)))
+  (return (call $jm_toStringAppend_1__hO__xStringMaker (local.get $this) (local.get $l_stringBuffer)))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DisplayInfoSingleton__m_toStringAppend_1__pO (param $this i64) (param $p_stringBuffer i64) (result i64)
+(func $DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker (param $this i64) (param $p_stringBuffer i64) (result i64)
   (local $l_stringBuffer i64)
   (local.set $l_stringBuffer (local.get $p_stringBuffer))
   (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $DisplayInfoSingleton__uget_DISPLAY_INFO (local.get $this))))
@@ -1245,7 +1245,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DisplayInfoSingleton__m_setScalableListener_1__pO (param $this i64) (param $p_scalableListener i64) (result i64)
+(func $DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable (param $this i64) (param $p_scalableListener i64) (result i64)
   (local $l_scalableListener i64)
   (local.set $l_scalableListener (local.get $p_scalableListener))
   (drop (call $DisplayInfoSingleton__uset_scalableListener (local.get $this) (local.get $l_scalableListener)))

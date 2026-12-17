@@ -79,7 +79,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_add_2__hSO (call $GameFeatureChoiceGroups__s_getMultipleInstance_0) (call $jr_str (jlit "OpenGL (Complete Restart)")) (local.get $l_openGLMultipleList)))
+      (drop (call $jm_add_2__hSO__xString_BasicArrayList (call $GameFeatureChoiceGroups__s_getMultipleInstance_0) (call $jr_str (jlit "OpenGL (Complete Restart)")) (local.get $l_openGLMultipleList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -103,7 +103,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_add_2__hSO (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0) (call $jr_str (jlit "OpenGL Version Selector")) (local.get $l_openGLVersionSelectorMultipleList)))
+      (drop (call $jm_add_2__hSO__xString_BasicArrayList (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0) (call $jr_str (jlit "OpenGL Version Selector")) (local.get $l_openGLVersionSelectorMultipleList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -127,7 +127,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_add_2__hSO (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0) (call $jr_str (jlit "OpenGL Image Color RGBA")) (local.get $l_openGLImageColorMultipleList)))
+      (drop (call $jm_add_2__hSO__xString_BasicArrayList (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0) (call $jr_str (jlit "OpenGL Image Color RGBA")) (local.get $l_openGLImageColorMultipleList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

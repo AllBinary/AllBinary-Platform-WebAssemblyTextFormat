@@ -59,7 +59,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $StringLocationPaintable__m_paintXY_3__pOII (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
+(func $StringLocationPaintable__m_paintXY_3__pOII__xGraphics_int_int (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
   (local $l_graphics i64)
   (local $l_x i64)
   (local $l_y i64)

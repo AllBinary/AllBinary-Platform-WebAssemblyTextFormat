@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PreGameLockablePaintable__m_paint_4__pOIII (param $this i64) (param $p_graphics i64) (param $p_currentIndex i64) (param $p_x i64) (param $p_y i64) (result i64)
+(func $PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int (param $this i64) (param $p_graphics i64) (param $p_currentIndex i64) (param $p_x i64) (param $p_y i64) (result i64)
   (local $l_graphics i64)
   (local $l_currentIndex i64)
   (local $l_x i64)
@@ -78,7 +78,7 @@
   (local.set $l_y (local.get $p_y))
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jm_isLocked_0 (call $LockedUtil__s_getInstance_0))) (then (call $jt (call $jb (i64.ge_s (call $jm_getSelectedIndex_0 (call $jm_getPaintableForm_0 (local.get $this))) (call $jm_getLockedIndex_0 (local.get $this)))))) (else (i32.const 0)))))
     (then
-      (drop (call $jm_paintXY_3__hOII (call $jm_getAnimation_0 (local.get $this)) (local.get $l_graphics) (call $ji (i64.sub (call $jm_getDx_0 (call $jm_getPaintableForm_0 (local.get $this))) (call $PreGameLockablePaintable__uget_halfWidth (local.get $this)))) (call $ji (i64.add (call $jm_getDy_0 (call $jm_getPaintableForm_0 (local.get $this))) (i64.const 34)))))
+      (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (call $jm_getAnimation_0 (local.get $this)) (local.get $l_graphics) (call $ji (i64.sub (call $jm_getDx_0 (call $jm_getPaintableForm_0 (local.get $this))) (call $PreGameLockablePaintable__uget_halfWidth (local.get $this)))) (call $ji (i64.add (call $jm_getDy_0 (call $jm_getPaintableForm_0 (local.get $this))) (i64.const 34)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

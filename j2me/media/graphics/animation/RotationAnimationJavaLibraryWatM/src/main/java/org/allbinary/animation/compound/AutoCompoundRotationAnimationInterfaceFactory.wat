@@ -66,7 +66,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA (param $this i64) (param $p_animationInterfaceArray i64) (result i64)
+(func $AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (param $this i64) (param $p_animationInterfaceArray i64) (result i64)
   (local $l_animationInterfaceArray i64)
   (local.set $l_animationInterfaceArray (local.get $p_animationInterfaceArray))
   (return (call $AutoCompoundRotationAnimation__new_2 (local.get $l_animationInterfaceArray) (call $jm_getOrCreateInstance_0 (call $AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory (local.get $this)))))

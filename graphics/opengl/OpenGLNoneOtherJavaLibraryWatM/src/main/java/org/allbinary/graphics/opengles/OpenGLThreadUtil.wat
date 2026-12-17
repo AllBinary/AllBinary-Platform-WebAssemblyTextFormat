@@ -59,7 +59,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLThreadUtil__m_set_1__pO (param $this i64) (param $p_glSurfaceView i64) (result i64)
+(func $OpenGLThreadUtil__m_set_1__pO__xAny (param $this i64) (param $p_glSurfaceView i64) (result i64)
   (local $l_glSurfaceView i64)
   (local.set $l_glSurfaceView (local.get $p_glSurfaceView))
   (return (i64.const 0))

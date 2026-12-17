@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO (param $this i64) (param $p_image i64) (result i64)
+(func $OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage (param $this i64) (param $p_image i64) (result i64)
   (local $l_image i64)
   (local.set $l_image (local.get $p_image))
   (return (i64.const 0))

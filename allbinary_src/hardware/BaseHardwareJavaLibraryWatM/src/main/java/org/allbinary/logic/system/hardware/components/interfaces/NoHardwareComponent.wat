@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $NoHardwareComponent__m_compareTo_1__pO (param $this i64) (param $p_componentInterface i64) (result i64)
+(func $NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface (param $this i64) (param $p_componentInterface i64) (result i64)
   (local $l_componentInterface i64)
   (local.set $l_componentInterface (local.get $p_componentInterface))
   (if (call $jt (call $jb (i64.eq (local.get $this) (local.get $l_componentInterface))))

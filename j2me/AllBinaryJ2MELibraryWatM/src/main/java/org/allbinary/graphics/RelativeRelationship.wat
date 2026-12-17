@@ -112,7 +112,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RelativeRelationship__m_setTypesAllowedList_1__pO (param $this i64) (param $p_typesAllowedList i64) (result i64)
+(func $RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList (param $this i64) (param $p_typesAllowedList i64) (result i64)
   (local $l_typesAllowedList i64)
   (local.set $l_typesAllowedList (local.get $p_typesAllowedList))
   (drop (call $RelativeRelationship__uset_typesAllowedList (local.get $this) (local.get $l_typesAllowedList)))

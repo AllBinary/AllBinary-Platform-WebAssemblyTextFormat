@@ -182,7 +182,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $InputMappingHelpPaintable__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_font i64)
   (local $l_updateMyFontProperties i64)
@@ -287,7 +287,7 @@
           (br $b0)
         )
       )
-      (local.set $l_keyMappings (call $jm_get_1__hO (local.get $this) (local.get $l_list)))
+      (local.set $l_keyMappings (call $jm_get_1__hO__xBasicArrayList (local.get $this) (local.get $l_list)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -443,7 +443,7 @@
     )
   )
   (drop (call $InputMappingHelpPaintable__uset_updateMyFontProperties (local.get $this) (local.get $l_updateMyFontProperties)))
-  (drop (call $HelpPaintable__m_updateMeasurement_1__hO (local.get $this) (local.get $l_graphics)))
+  (drop (call $HelpPaintable__m_updateMeasurement_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -452,7 +452,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputMappingHelpPaintable__m_update_2__pOO (param $this i64) (param $p_selectedGameKey i64) (param $p_selectedInput i64) (result i64)
+(func $InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input (param $this i64) (param $p_selectedGameKey i64) (param $p_selectedInput i64) (result i64)
   (local $l_selectedGameKey i64)
   (local $l_selectedInput i64)
   (local $l_stringMaker i64)
@@ -479,7 +479,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $InputMappingHelpPaintable__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jr_str (jlit "selected GameKey: "))) (call $jm_toString_1__hO (call $InputMappingHelpPaintable__uget_stringUtil (local.get $this)) (local.get $l_selectedGameKey))) (call $jr_str (jlit " Input: "))) (call $jm_toString_1__hO (call $InputMappingHelpPaintable__uget_stringUtil (local.get $this)) (local.get $l_selectedInput)))) (local.get $this) (call $jgetf_UPDATE (call $InputMappingHelpPaintable__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $InputMappingHelpPaintable__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jr_str (jlit "selected GameKey: "))) (call $jm_toString_1__hO__xGameKey (call $InputMappingHelpPaintable__uget_stringUtil (local.get $this)) (local.get $l_selectedGameKey))) (call $jr_str (jlit " Input: "))) (call $jm_toString_1__hO__xInput (call $InputMappingHelpPaintable__uget_stringUtil (local.get $this)) (local.get $l_selectedInput)))) (local.get $this) (call $jgetf_UPDATE (call $InputMappingHelpPaintable__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -546,7 +546,7 @@
           (br $b0)
         )
       )
-      (local.set $l_list (call $jm_getMappedInput_1__hO (call $jm_getInputMapping_0 (local.get $l_gameKeyMapping)) (local.get $l_gameKey)))
+      (local.set $l_list (call $jm_getMappedInput_1__hO__xGameKey (call $jm_getInputMapping_0 (local.get $l_gameKeyMapping)) (local.get $l_gameKey)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -599,7 +599,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $InputMappingHelpPaintable__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "Found: selected GameKey: "))) (call $jm_toString_1__hO (call $InputMappingHelpPaintable__uget_stringUtil (local.get $this)) (local.get $l_selectedGameKey)))) (local.get $this) (call $jgetf_UPDATE (call $InputMappingHelpPaintable__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $InputMappingHelpPaintable__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "Found: selected GameKey: "))) (call $jm_toString_1__hO__xGameKey (call $InputMappingHelpPaintable__uget_stringUtil (local.get $this)) (local.get $l_selectedGameKey)))) (local.get $this) (call $jgetf_UPDATE (call $InputMappingHelpPaintable__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -611,7 +611,7 @@
               (br $b0)
             )
           )
-          (local.set $l_indexOfSelectedInput (call $jm_indexOf_1__hO (local.get $l_list) (local.get $l_selectedInput)))
+          (local.set $l_indexOfSelectedInput (call $jm_indexOf_1__hO__xInput (local.get $l_list) (local.get $l_selectedInput)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -625,7 +625,7 @@
                   (br $b0)
                 )
               )
-              (drop (call $jm_putF_3__hSOS (call $InputMappingHelpPaintable__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "Found: selected Input: "))) (call $jm_toString_1__hO (call $InputMappingHelpPaintable__uget_stringUtil (local.get $this)) (local.get $l_selectedInput)))) (local.get $this) (call $jgetf_UPDATE (call $InputMappingHelpPaintable__uget_commonStrings (local.get $this)))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $InputMappingHelpPaintable__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "Found: selected Input: "))) (call $jm_toString_1__hO__xInput (call $InputMappingHelpPaintable__uget_stringUtil (local.get $this)) (local.get $l_selectedInput)))) (local.get $this) (call $jgetf_UPDATE (call $InputMappingHelpPaintable__uget_commonStrings (local.get $this)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -670,7 +670,7 @@
   (drop (call $InputMappingHelpPaintable__uset_keyMappingArray (local.get $this) (local.get $l_keyMappingArray)))
   (drop (call $InputMappingHelpPaintable__uset_actionBasicColor (local.get $this) (local.get $l_actionBasicColor)))
   (drop (call $InputMappingHelpPaintable__uset_inputBasicColorArray (local.get $this) (local.get $l_inputBasicColorArray)))
-  (drop (call $HelpPaintable__m_setInputInfoP_1__hA (local.get $this) (local.get $l_keyInfo)))
+  (drop (call $HelpPaintable__m_setInputInfoP_1__hA__xStringA (local.get $this) (local.get $l_keyInfo)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -680,7 +680,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputMappingHelpPaintable__m_get_1__pO (param $this i64) (param $p_keyList i64) (result i64)
+(func $InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList (param $this i64) (param $p_keyList i64) (result i64)
   (local $l_keyList i64)
   (local $l_stringBuffer i64)
   (local $l_key i64)
@@ -772,7 +772,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputMappingHelpPaintable__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $InputMappingHelpPaintable__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_halfWidth i64)
   (local $l_inputInfo i64)
@@ -790,7 +790,7 @@
   (local $l_index2 i64)
   (local $jfirst_N79208 i32)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_process_1__hO (call $InputMappingHelpPaintable__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_process_1__hO__xGraphics (call $InputMappingHelpPaintable__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -808,7 +808,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_drawString_4__hUUIU (local.get $l_graphics) (call $InputMappingHelpPaintable__uget_title (local.get $this)) (call $ji (i64.sub (local.get $l_halfWidth) (call $InputMappingHelpPaintable__uget_titleBeginWidth (local.get $this)))) (call $jgetf_charHeight (call $InputMappingHelpPaintable__uget_updateMyFontProperties (local.get $this))) (call $InputMappingHelpPaintable__uget_anchor (local.get $this))))
+  (drop (call $jm_drawString_4__hUUIU__x0_0_int_0 (local.get $l_graphics) (call $InputMappingHelpPaintable__uget_title (local.get $this)) (call $ji (i64.sub (local.get $l_halfWidth) (call $InputMappingHelpPaintable__uget_titleBeginWidth (local.get $this)))) (call $jgetf_charHeight (call $InputMappingHelpPaintable__uget_updateMyFontProperties (local.get $this))) (call $InputMappingHelpPaintable__uget_anchor (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -871,7 +871,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_drawString_4__hSIIU (local.get $l_graphics) (local.get $l_actionString) (call $ji (i64.add (call $ji (i64.sub (local.get $l_halfWidth) (local.get $l_beginWidth))) (local.get $l_deltaX))) (local.get $l_y) (call $InputMappingHelpPaintable__uget_anchor (local.get $this))))
+      (drop (call $jm_drawString_4__hSIIU__xString_int_int_0 (local.get $l_graphics) (local.get $l_actionString) (call $ji (i64.add (call $ji (i64.sub (local.get $l_halfWidth) (local.get $l_beginWidth))) (local.get $l_deltaX))) (local.get $l_y) (call $InputMappingHelpPaintable__uget_anchor (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -910,7 +910,7 @@
               (br $b2)
             )
           )
-          (drop (call $jm_drawString_4__hSIIU (local.get $l_graphics) (call $jm_getName_0 (local.get $l_input)) (call $ji (i64.add (call $ji (i64.sub (local.get $l_halfWidth) (local.get $l_beginWidth))) (local.get $l_deltaX))) (local.get $l_y) (call $InputMappingHelpPaintable__uget_anchor (local.get $this))))
+          (drop (call $jm_drawString_4__hSIIU__xString_int_int_0 (local.get $l_graphics) (call $jm_getName_0 (local.get $l_input)) (call $ji (i64.add (call $ji (i64.sub (local.get $l_halfWidth) (local.get $l_beginWidth))) (local.get $l_deltaX))) (local.get $l_y) (call $InputMappingHelpPaintable__uget_anchor (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -934,7 +934,7 @@
               (br $b2)
             )
           )
-          (drop (call $jm_drawString_4__hSIIU (local.get $l_graphics) (local.get $l_sep) (call $ji (i64.add (call $ji (i64.sub (local.get $l_halfWidth) (local.get $l_beginWidth))) (local.get $l_deltaX))) (local.get $l_y) (call $InputMappingHelpPaintable__uget_anchor (local.get $this))))
+          (drop (call $jm_drawString_4__hSIIU__xString_int_int_0 (local.get $l_graphics) (local.get $l_sep) (call $ji (i64.add (call $ji (i64.sub (local.get $l_halfWidth) (local.get $l_beginWidth))) (local.get $l_deltaX))) (local.get $l_y) (call $InputMappingHelpPaintable__uget_anchor (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)

@@ -87,7 +87,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $ImageMiniMapLayer__uset_image (local.get $this) (call $PaintableToImageUtil__s_getImage_3__hUII (call $ImageMiniMapLayer__uget_allBinaryTiledLayer (local.get $this)) (local.get $l_aWidth) (local.get $l_aHeight))))
+  (drop (call $ImageMiniMapLayer__uset_image (local.get $this) (call $PaintableToImageUtil__s_getImage_3__hUII__x0_int_int (call $ImageMiniMapLayer__uget_allBinaryTiledLayer (local.get $this)) (local.get $l_aWidth) (local.get $l_aHeight))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -96,16 +96,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageMiniMapLayer__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $ImageMiniMapLayer__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_drawImage_4__hOUUI (local.get $l_graphics) (call $ImageMiniMapLayer__uget_image (local.get $this)) (call $ImageMiniMapLayer__uget_x (local.get $this)) (call $ImageMiniMapLayer__uget_y (local.get $this)) (call $ImageMiniMapLayer__uget_anchor (local.get $this))))
+  (drop (call $jm_drawImage_4__hOUUI__x0_0_0_int (local.get $l_graphics) (call $ImageMiniMapLayer__uget_image (local.get $this)) (call $ImageMiniMapLayer__uget_x (local.get $this)) (call $ImageMiniMapLayer__uget_y (local.get $this)) (call $ImageMiniMapLayer__uget_anchor (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paintDots_1__hO (local.get $this) (local.get $l_graphics)))
+  (drop (call $jm_paintDots_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

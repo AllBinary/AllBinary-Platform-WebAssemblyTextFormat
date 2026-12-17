@@ -87,7 +87,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $VectorMirrorGenerator__m_getInstance_2__pAI (param $this i64) (param $p_points i64) (param $p_width i64) (result i64)
+(func $VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int (param $this i64) (param $p_points i64) (param $p_width i64) (result i64)
   (local $l_points i64)
   (local $l_width i64)
   (local $l_pointFactory i64)
@@ -179,7 +179,7 @@
               (br $b2)
             )
           )
-          (drop (call $jm_add_1__hO (local.get $l_pointsBasicArrayList) (local.get $l_pointBasicArrayList)))
+          (drop (call $jm_add_1__hO__xBasicArrayList (local.get $l_pointsBasicArrayList) (local.get $l_pointBasicArrayList)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -206,7 +206,7 @@
               (br $b6)
             )
           )
-          (drop (call $jm_add_1__hU (local.get $l_pointsBasicArrayList) (call $jm_getInstance_2__hOI (local.get $this) (call $jr_aget (call $jgetf_objectArray (local.get $l_pointsBasicArrayList)) (local.get $l_index)) (local.get $l_width))))
+          (drop (call $jm_add_1__hU (local.get $l_pointsBasicArrayList) (call $jm_getInstance_2__hOI__xBasicArrayList_int (local.get $this) (call $jr_aget (call $jgetf_objectArray (local.get $l_pointsBasicArrayList)) (local.get $l_index)) (local.get $l_width))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b6)
@@ -218,7 +218,7 @@
           (br $b0)
         )
       )
-      (local.set $l_newPoints (call $jm_toAnimationArrayFromListOfPointList_1__hO (call $VectorMirrorGenerator__uget_vectorAnimationUtil (local.get $this)) (local.get $l_pointsBasicArrayList)))
+      (local.set $l_newPoints (call $jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList (call $VectorMirrorGenerator__uget_vectorAnimationUtil (local.get $this)) (local.get $l_pointsBasicArrayList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -237,7 +237,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $VectorMirrorGenerator__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $VectorMirrorGenerator__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -254,7 +254,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $VectorMirrorGenerator__m_getInstance_2__pOI (param $this i64) (param $p_pointBasicArrayList i64) (param $p_width i64) (result i64)
+(func $VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int (param $this i64) (param $p_pointBasicArrayList i64) (param $p_width i64) (result i64)
   (local $l_pointBasicArrayList i64)
   (local $l_width i64)
   (local $l_graphicsPipe i64)

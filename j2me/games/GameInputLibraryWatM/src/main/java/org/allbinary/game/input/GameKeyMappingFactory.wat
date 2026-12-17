@@ -249,7 +249,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameKeyMappingFactory__m_setGameKey_1__pO (param $this i64) (param $p_gameKey i64) (result i64)
+(func $GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey (param $this i64) (param $p_gameKey i64) (result i64)
   (local $l_gameKey i64)
   (local.set $l_gameKey (local.get $p_gameKey))
   (drop (call $jr_aset (call $GameKeyMappingFactory__uget_intKeyToGameKey (local.get $this)) (call $jm_getId_0 (local.get $l_gameKey)) (local.get $l_gameKey)))

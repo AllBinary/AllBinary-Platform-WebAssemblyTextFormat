@@ -131,7 +131,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GroupFactory__m_init_2__pIA (param $this i64) (param $p_groups i64) (param $p_nameArray i64) (result i64)
+(func $GroupFactory__m_init_2__pIA__xshort_StringA (param $this i64) (param $p_groups i64) (param $p_nameArray i64) (result i64)
   (local $l_groups i64)
   (local $l_nameArray i64)
   (local $l_stringMaker i64)
@@ -196,7 +196,7 @@
           )
         )
       )
-      (drop (call $jm_add_1__hO (call $GroupFactory__uget_list (local.get $this)) (call $Group__new_2 (local.get $l_name) (call $jr_i16 (call $ji (i64.add (local.get $l_size) (i64.const 3)))))))
+      (drop (call $jm_add_1__hO__xGroup (call $GroupFactory__uget_list (local.get $this)) (call $Group__new_2 (local.get $l_name) (call $jr_i16 (call $ji (i64.add (local.get $l_size) (i64.const 3)))))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

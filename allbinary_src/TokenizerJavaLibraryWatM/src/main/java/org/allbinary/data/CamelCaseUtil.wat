@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CamelCaseUtil__m_getAsCamelCase_2__pSO (param $this i64) (param $p_string i64) (param $p_stringBuilder i64) (result i64)
+(func $CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker (param $this i64) (param $p_string i64) (param $p_stringBuilder i64) (result i64)
   (local $l_string i64)
   (local $l_stringBuilder i64)
   (local $l_stringValidationUtil i64)
@@ -89,7 +89,7 @@
   (local $l_size i64)
   (local $l_word i64)
   (local $l_i i64)
-  (local $jfirst_N68086 i32)
+  (local $jfirst_N69269 i32)
   (local.set $l_string (local.get $p_string))
   (local.set $l_stringBuilder (local.get $p_stringBuilder))
   (local.set $l_stringValidationUtil (call $StringValidationUtil__s_getInstance_0))
@@ -116,7 +116,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_getTokensFromString_2__hSO (local.get $l_tokenizer) (local.get $l_string) (local.get $l_list)))
+  (drop (call $jm_getTokensFromString_2__hSO__xString_BasicArrayList (local.get $l_tokenizer) (local.get $l_string) (local.get $l_list)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -130,15 +130,15 @@
   )
   (local.set $l_word (i64.const 0))
   (local.set $l_i (i64.const 0))
-  (local.set $jfirst_N68086 (i32.const 1))
+  (local.set $jfirst_N69269 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N68086))
+      (if (i32.eqz (local.get $jfirst_N69269))
         (then
           (local.set $l_i (call $ji (i64.add (local.get $l_i) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N68086 (i32.const 0))
+      (local.set $jfirst_N69269 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_i) (local.get $l_size)))))
         (then
           (br $b0)

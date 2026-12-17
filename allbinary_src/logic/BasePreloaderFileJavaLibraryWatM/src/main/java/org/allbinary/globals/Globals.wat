@@ -81,7 +81,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $Globals__m_init_2__pOS (param $this i64) (param $p_classLoader i64) (param $p_pathString i64) (result i64)
+(func $Globals__m_init_2__pOS__xClassLoader_String (param $this i64) (param $p_classLoader i64) (param $p_pathString i64) (result i64)
   (local $l_classLoader i64)
   (local $l_pathString i64)
   (local $l_commonStrings i64)
@@ -108,13 +108,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $URLGLOBALS__s_init_1__hO (local.get $l_appUrlGlobals)))
+  (drop (call $URLGLOBALS__s_init_1__hO__xAppUrlGlobals (local.get $l_appUrlGlobals)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $WebappClassLoaderInfo__s_setLoader_1__hO (local.get $l_classLoader)))
+  (drop (call $WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader (local.get $l_classLoader)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -150,7 +150,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $Globals__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $Globals__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -206,7 +206,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $Globals__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $Globals__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -232,7 +232,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $Globals__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $Globals__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

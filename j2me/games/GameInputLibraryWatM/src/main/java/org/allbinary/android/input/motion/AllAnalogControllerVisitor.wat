@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AllAnalogControllerVisitor__m_process_2__pOO (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_analogLocationInputProcessor i64) (result i64)
+(func $AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_analogLocationInputProcessor i64) (result i64)
   (local $l_allbinaryLayerManager i64)
   (local $l_analogLocationInputProcessor i64)
   (local $l_analogLocationInputList i64)
@@ -91,7 +91,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_process_2__hOO (local.get $l_analogLocationInputProcessor) (local.get $l_allbinaryLayerManager) (local.get $l_analogLocationInput)))
+      (drop (call $jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput (local.get $l_analogLocationInputProcessor) (local.get $l_allbinaryLayerManager) (local.get $l_analogLocationInput)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

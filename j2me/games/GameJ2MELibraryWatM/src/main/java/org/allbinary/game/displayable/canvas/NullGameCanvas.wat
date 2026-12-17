@@ -89,7 +89,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSSSU (call $LogUtil__s_getInstance_0) (call $jgetf_EXCEPTION (call $CommonStrings__s_getInstance_0)) (call $jr_str (jlit "NullGameCanvas")) (call $jgetf_GET_INSTANCE (call $CommonStrings__s_getInstance_0)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSSSU__xString_String_String_0 (call $LogUtil__s_getInstance_0) (call $jgetf_EXCEPTION (call $CommonStrings__s_getInstance_0)) (call $jr_str (jlit "NullGameCanvas")) (call $jgetf_GET_INSTANCE (call $CommonStrings__s_getInstance_0)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -223,7 +223,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $NullGameCanvas__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $NullGameCanvas__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
   (drop (call $jm_removeAllCommands_0 (local.get $this)))
@@ -232,7 +232,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCommandListener_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_setCommandListener_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -247,7 +247,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $NullGameCanvas__m_draw_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $NullGameCanvas__m_draw_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (return (i64.const 0))
@@ -257,13 +257,13 @@
   (local $l_e i64)
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $NullGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START_RUNNABLE (call $NullGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $NullGameCanvas__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $NullGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START_RUNNABLE (call $NullGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $NullGameCanvas__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $NullGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $NullGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $NullGameCanvas__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $NullGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $NullGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $NullGameCanvas__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -275,7 +275,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $NullGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $NullGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $NullGameCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $NullGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $NullGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $NullGameCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

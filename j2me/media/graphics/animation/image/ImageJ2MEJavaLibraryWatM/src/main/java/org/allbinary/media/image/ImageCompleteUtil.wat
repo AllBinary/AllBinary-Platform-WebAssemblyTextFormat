@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCompleteUtil__m_waitForImage_2__pOS (param $this i64) (param $p_image i64) (param $p_name i64) (result i64)
+(func $ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String (param $this i64) (param $p_image i64) (param $p_name i64) (result i64)
   (local $l_image i64)
   (local $l_name i64)
   (local.set $l_image (local.get $p_image))

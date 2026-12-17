@@ -57,7 +57,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SelectedRTSLayersPlayerDowngradeGameInputProcessor__m_processEvent_2__pOO (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_gameKeyEvent i64) (result i64)
+(func $SelectedRTSLayersPlayerDowngradeGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_gameKeyEvent i64) (result i64)
   (local $l_allbinaryLayerManager i64)
   (local $l_gameKeyEvent i64)
   (local.set $l_allbinaryLayerManager (local.get $p_allbinaryLayerManager))

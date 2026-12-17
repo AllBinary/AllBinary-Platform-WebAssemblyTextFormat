@@ -147,7 +147,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_MESSAGE)) (local.get $l_speed))) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_MESSAGE)) (local.get $l_speed))) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -180,7 +180,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setSpeed_1__hO (local.get $this) (call $BasicDecimal__new_1 (local.get $l_speed))))
+  (drop (call $jm_setSpeed_1__hO__xBasicDecimal (local.get $this) (call $BasicDecimal__new_1 (local.get $l_speed))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -254,7 +254,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $WeaponProperties__m_setSpeed_1__pO (param $this i64) (param $p_speed i64) (result i64)
+(func $WeaponProperties__m_setSpeed_1__pO__xBasicDecimal (param $this i64) (param $p_speed i64) (result i64)
   (local $l_speed i64)
   (local.set $l_speed (local.get $p_speed))
   (drop (call $WeaponProperties__uset_speed (local.get $this) (local.get $l_speed)))

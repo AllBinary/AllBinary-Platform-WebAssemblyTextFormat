@@ -86,7 +86,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PrimaryWaypointHelper__m_setWaypointLayer_1__pO (param $this i64) (param $p_waypointLayer i64) (result i64)
+(func $PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer (param $this i64) (param $p_waypointLayer i64) (result i64)
   (local $l_waypointLayer i64)
   (local.set $l_waypointLayer (local.get $p_waypointLayer))
   (drop (call $PrimaryWaypointHelper__uset_waypointLayer (local.get $this) (local.get $l_waypointLayer)))

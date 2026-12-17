@@ -116,7 +116,7 @@
   (local.set $l_keyCode (local.get $p_keyCode))
   (local.set $l_deviceId (local.get $p_deviceId))
   (local.set $l_repeated (local.get $p_repeated))
-  (drop (call $jm_putF_3__hSOS (call $CustomTextBox__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $CustomTextBox__uget_commonStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jr_str (jlit "onEvent"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $CustomTextBox__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $CustomTextBox__uget_commonStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jr_str (jlit "onEvent"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -177,7 +177,7 @@
   (local.set $l_deviceId (local.get $p_deviceId))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOU (call $CustomTextBox__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hU (call $StringMaker__new_0) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_KEY_PRESSED (call $CustomTextBox__uget_gameInputStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOU__xString_0_0 (call $CustomTextBox__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_KEY_PRESSED (call $CustomTextBox__uget_gameInputStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -195,7 +195,7 @@
           (br $b0)
         )
       )
-      (if (call $jt (call $jm_isSubmission_1__hO (local.get $l_platformKeyFactory) (local.get $l_input)))
+      (if (call $jt (call $jm_isSubmission_1__hO__xInput (local.get $l_platformKeyFactory) (local.get $l_input)))
         (then
           (drop (call $jm_submit_0 (local.get $this)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -219,7 +219,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOUU (call $CustomTextBox__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $CustomTextBox__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_KEY_PRESSED (call $CustomTextBox__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOUU__xString_0_0_0 (call $CustomTextBox__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $CustomTextBox__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_KEY_PRESSED (call $CustomTextBox__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -243,7 +243,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CustomTextBox__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $CustomTextBox__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (drop (call $jm_setColor_1__hU (local.get $l_graphics) (call $CustomTextBox__uget_backgroundColor (local.get $this))))
@@ -266,7 +266,7 @@
   )
   (if (call $jt (call $jnot (call $J2MEUtil__s_isJ2ME_0)))
     (then
-      (drop (call $jm_drawString_4__hUIII (local.get $l_graphics) (call $jm_getTitle_0 (local.get $this)) (i64.const 8) (i64.const 1) (i64.const 0)))
+      (drop (call $jm_drawString_4__hUIII__x0_int_int_int (local.get $l_graphics) (call $jm_getTitle_0 (local.get $this)) (i64.const 8) (i64.const 1) (i64.const 0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -274,13 +274,13 @@
       )
     )
   )
-  (drop (call $jm_paintXY_3__hOII (local.get $this) (local.get $l_graphics) (i64.const 8) (call $ji (i64.add (call $jm_getHeight_0 (call $jm_getFont_0 (local.get $l_graphics))) (i64.const 2)))))
+  (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (local.get $this) (local.get $l_graphics) (i64.const 8) (call $ji (i64.add (call $jm_getHeight_0 (call $jm_getFont_0 (local.get $l_graphics))) (i64.const 2)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $GameCommandCanvas__m_paint_1__hO (local.get $this) (local.get $l_graphics)))
+  (drop (call $GameCommandCanvas__m_paint_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -289,14 +289,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CustomTextBox__m_paintXY_3__pOII (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
+(func $CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
   (local $l_graphics i64)
   (local $l_x i64)
   (local $l_y i64)
   (local.set $l_graphics (local.get $p_graphics))
   (local.set $l_x (local.get $p_x))
   (local.set $l_y (local.get $p_y))
-  (drop (call $jm_paintXY_3__hOII (call $CustomTextBox__uget_textFieldItem (local.get $this)) (local.get $l_graphics) (local.get $l_x) (local.get $l_y)))
+  (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (call $CustomTextBox__uget_textFieldItem (local.get $this)) (local.get $l_graphics) (local.get $l_x) (local.get $l_y)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

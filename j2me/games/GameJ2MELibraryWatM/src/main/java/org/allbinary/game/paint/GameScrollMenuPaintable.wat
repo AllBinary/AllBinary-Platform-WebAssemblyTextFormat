@@ -47,7 +47,7 @@
     )
   )
   (drop (call $GameScrollMenuPaintable__initFields (local.get $this)))
-  (drop (call $jm_setColor_1__hO (local.get $this) (local.get $l_basicColor)))
+  (drop (call $jm_setColor_1__hO__xBasicColor (local.get $this) (local.get $l_basicColor)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -87,13 +87,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameScrollMenuPaintable__m_onEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local.set $l_eventObject (local.get $p_eventObject))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameScrollMenuPaintable__m_setColor_1__pO (param $this i64) (param $p_basicColor i64) (result i64)
+(func $GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor (param $this i64) (param $p_basicColor i64) (result i64)
   (local $l_basicColor i64)
   (local $l_mainGameDemoStatePaintable i64)
   (local $l_formPaintable i64)
@@ -101,7 +101,7 @@
   (local $l_item i64)
   (local $l_stringComponent i64)
   (local $l_index i64)
-  (local $jfirst_N74560 i32)
+  (local $jfirst_N74595 i32)
   (local.set $l_basicColor (local.get $p_basicColor))
   (local.set $l_mainGameDemoStatePaintable (call $jm_getMainDemoStatePaintable_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -121,13 +121,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setBasicColorP_1__hO (call $jm_getOwnershipPaintableInterface_0 (local.get $l_mainGameDemoStatePaintable)) (local.get $l_basicColor)))
+  (drop (call $jm_setBasicColorP_1__hO__xBasicColor (call $jm_getOwnershipPaintableInterface_0 (local.get $l_mainGameDemoStatePaintable)) (local.get $l_basicColor)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setButtonBasicColor_1__hO (local.get $l_scrollSelectionForm) (local.get $l_basicColor)))
+  (drop (call $jm_setButtonBasicColor_1__hO__xBasicColor (local.get $l_scrollSelectionForm) (local.get $l_basicColor)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -136,15 +136,15 @@
   (local.set $l_item (i64.const 0))
   (local.set $l_stringComponent (i64.const 0))
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (local.get $l_scrollSelectionForm)) (i64.const 1))))
-  (local.set $jfirst_N74560 (i32.const 1))
+  (local.set $jfirst_N74595 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N74560))
+      (if (i32.eqz (local.get $jfirst_N74595))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N74560 (i32.const 0))
+      (local.set $jfirst_N74595 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -164,7 +164,7 @@
       )
       (if (call $jt (call $jb (i64.ne (local.get $l_stringComponent) (i64.const 0))))
         (then
-          (drop (call $jm_setForegroundBasicColor_1__hO (local.get $l_stringComponent) (local.get $l_basicColor)))
+          (drop (call $jm_setForegroundBasicColor_1__hO__xBasicColor (local.get $l_stringComponent) (local.get $l_basicColor)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)

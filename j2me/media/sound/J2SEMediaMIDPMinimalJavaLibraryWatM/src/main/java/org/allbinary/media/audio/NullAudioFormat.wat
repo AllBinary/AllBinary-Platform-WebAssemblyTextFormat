@@ -36,7 +36,7 @@
   )
   (global.set $NullAudioFormat__sinit (i64.const 1))
   (drop (call $Object__clinit))
-  (global.set $NullAudioFormat__sv_NULL_AUDIO_FORMAT (call $AudioFormat__new_7 (call $jgetf_PCM_UNSIGNED (call $AudioFormat__sget_Encoding)) (call $jd (f64.const 0.0)) (i64.const 0) (i64.const 0) (i64.const 0) (call $jd (f64.const 0.0)) (i64.const 0)))
+  (global.set $NullAudioFormat__sv_NULL_AUDIO_FORMAT (call $AudioFormat__new_7 (call $AudioFormat_Encoding__sget_PCM_UNSIGNED) (call $jd (f64.const 0.0)) (i64.const 0) (i64.const 0) (i64.const 0) (call $jd (f64.const 0.0)) (i64.const 0)))
   (return (i64.const 0))
   (i64.const 0)
 )

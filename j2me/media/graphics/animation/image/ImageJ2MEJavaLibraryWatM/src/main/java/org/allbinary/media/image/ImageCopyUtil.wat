@@ -117,20 +117,20 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ImageCopyUtil__m_createImageForRotation_1__pO (param $this i64) (param $p_originalImage i64) (result i64)
+(func $ImageCopyUtil__m_createImageForRotation_1__pO__xImage (param $this i64) (param $p_originalImage i64) (result i64)
   (local $l_originalImage i64)
   (local.set $l_originalImage (local.get $p_originalImage))
-  (return (call $jm_createImage_1__hO (local.get $this) (local.get $l_originalImage)))
+  (return (call $jm_createImage_1__hO__xImage (local.get $this) (local.get $l_originalImage)))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCopyUtil__m_createImage_1__pO (param $this i64) (param $p_originalImage i64) (result i64)
+(func $ImageCopyUtil__m_createImage_1__pO__xImage (param $this i64) (param $p_originalImage i64) (result i64)
   (local $l_originalImage i64)
   (local $l_image i64)
   (local.set $l_originalImage (local.get $p_originalImage))
   (if (call $jt (call $jnot (call $jm_isFeature_1__hU (call $ImageCopyUtil__uget_features (local.get $this)) (call $jgetf_POST_IMAGE_LOADING_MODIFICATION (call $ImageCopyUtil__uget_gameFeatureFactory (local.get $this))))))
     (then
-      (drop (call $jm_put_4__hSOSO (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this))) (call $Exception__new_0)))
+      (drop (call $jm_put_4__hSOSO__xString_0_String_Exception (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this))) (call $Exception__new_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -147,7 +147,7 @@
   )
   (if (call $jt (call $jm_isMutable_0 (local.get $l_image)))
     (then
-      (drop (call $jm_drawImage_4__hOIII (call $jm_getGraphics_0 (local.get $l_image)) (local.get $l_originalImage) (i64.const 0) (i64.const 0) (call $ImageCopyUtil__uget_anchor (local.get $this))))
+      (drop (call $jm_drawImage_4__hOIII__xImage_int_int_int (call $jm_getGraphics_0 (local.get $l_image)) (local.get $l_originalImage) (i64.const 0) (i64.const 0) (call $ImageCopyUtil__uget_anchor (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -167,7 +167,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageCopyUtil__m_createImageScale_3__pODZ (param $this i64) (param $p_originalImage i64) (param $p_canvasScale i64) (param $p_resize i64) (result i64)
+(func $ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (param $this i64) (param $p_originalImage i64) (param $p_canvasScale i64) (param $p_resize i64) (result i64)
   (local $l_originalImage i64)
   (local $l_canvasScale i64)
   (local $l_resize i64)
@@ -182,7 +182,7 @@
   (local.set $l_resize (local.get $p_resize))
   (if (call $jt (call $jnot (call $jm_isFeature_1__hU (call $ImageCopyUtil__uget_features (local.get $this)) (call $jgetf_POST_IMAGE_LOADING_MODIFICATION (call $ImageCopyUtil__uget_gameFeatureFactory (local.get $this))))))
     (then
-      (drop (call $jm_put_4__hSOSO (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this))) (call $Exception__new_0)))
+      (drop (call $jm_put_4__hSOSO__xString_0_String_Exception (call $ImageCopyUtil__uget_logUtil (local.get $this)) (call $ImageCopyUtil__uget_NO_COPY (local.get $this)) (local.get $this) (call $jgetf_CONSTRUCTOR (call $ImageCopyUtil__uget_commonStrings (local.get $this))) (call $Exception__new_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -243,7 +243,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_drawImage_4__hOIII (local.get $l_graphics) (local.get $l_originalImage) (local.get $l_halfWidthDelta) (local.get $l_halfHeightDelta) (call $ImageCopyUtil__uget_anchor (local.get $this))))
+      (drop (call $jm_drawImage_4__hOIII__xImage_int_int_int (local.get $l_graphics) (local.get $l_originalImage) (local.get $l_halfWidthDelta) (local.get $l_halfHeightDelta) (call $ImageCopyUtil__uget_anchor (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

@@ -77,7 +77,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_init_2__hOO (local.get $l_scrollSelectionForm) (local.get $l_rectangle) (local.get $l_formType)))
+  (drop (call $jm_init_2__hOO__xRectangle_FormType (local.get $l_scrollSelectionForm) (local.get $l_rectangle) (local.get $l_formType)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -135,7 +135,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (drop (call $jm_setColor_1__hI (local.get $l_graphics) (call $MultipleScrollSelectionHorizontalForm__uget_backgroundColor (local.get $this))))
@@ -144,7 +144,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_fillRect_4__hUUII (local.get $l_graphics) (call $MultipleScrollSelectionHorizontalForm__uget_x (local.get $this)) (call $MultipleScrollSelectionHorizontalForm__uget_y (local.get $this)) (call $jm_getWidth_0 (call $MultipleScrollSelectionHorizontalForm__uget_rectangle (local.get $this))) (call $jm_getHeight_0 (call $MultipleScrollSelectionHorizontalForm__uget_rectangle (local.get $this)))))
+  (drop (call $jm_fillRect_4__hUUII__x0_0_int_int (local.get $l_graphics) (call $MultipleScrollSelectionHorizontalForm__uget_x (local.get $this)) (call $MultipleScrollSelectionHorizontalForm__uget_y (local.get $this)) (call $jm_getWidth_0 (call $MultipleScrollSelectionHorizontalForm__uget_rectangle (local.get $this))) (call $jm_getHeight_0 (call $MultipleScrollSelectionHorizontalForm__uget_rectangle (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -153,13 +153,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipleScrollSelectionHorizontalForm__m_init_2__pOO (param $this i64) (param $p_rectangle i64) (param $p_formType i64) (result i64)
+(func $MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType (param $this i64) (param $p_rectangle i64) (param $p_formType i64) (result i64)
   (local $l_rectangle i64)
   (local $l_formType i64)
   (local $l_formTypeFactory i64)
   (local.set $l_rectangle (local.get $p_rectangle))
   (local.set $l_formType (local.get $p_formType))
-  (drop (call $ScrollSelectionForm__m_init_2__hOO (local.get $this) (local.get $l_rectangle) (local.get $l_formType)))
+  (drop (call $ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType (local.get $this) (local.get $l_rectangle) (local.get $l_formType)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -210,7 +210,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_font i64)
   (local.set $l_graphics (local.get $p_graphics))
@@ -235,7 +235,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (param $this i64) (param $p_graphics i64) (param $p_index i64) (param $p_item i64) (param $p_dx i64) (param $p_dy i64) (result i64)
+(func $MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (param $this i64) (param $p_graphics i64) (param $p_index i64) (param $p_item i64) (param $p_dx i64) (param $p_dy i64) (result i64)
   (local $l_graphics i64)
   (local $l_index i64)
   (local $l_item i64)
@@ -247,13 +247,13 @@
   (local.set $l_item (local.get $p_item))
   (local.set $l_dx (local.get $p_dx))
   (local.set $l_dy (local.get $p_dy))
-  (local.set $l_dx2 (call $ji (i64.add (call $jm_paintItem_5__hOIOII (local.get $this) (local.get $l_graphics) (local.get $l_index) (local.get $l_item) (local.get $l_dx) (local.get $l_dy)) (call $MultipleScrollSelectionHorizontalForm__uget_border (local.get $this)))))
+  (local.set $l_dx2 (call $ji (i64.add (call $jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int (local.get $this) (local.get $l_graphics) (local.get $l_index) (local.get $l_item) (local.get $l_dx) (local.get $l_dy)) (call $MultipleScrollSelectionHorizontalForm__uget_border (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_4__hOIII (call $MultipleScrollSelectionHorizontalForm__uget_paintable (local.get $this)) (local.get $l_graphics) (local.get $l_index) (local.get $l_dx) (local.get $l_dy)))
+  (drop (call $jm_paint_4__hOIII__xGraphics_int_int_int (call $MultipleScrollSelectionHorizontalForm__uget_paintable (local.get $this)) (local.get $l_graphics) (local.get $l_index) (local.get $l_dx) (local.get $l_dy)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -264,7 +264,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII (param $this i64) (param $p_graphics i64) (param $p_index i64) (param $p_item i64) (param $p_dx i64) (param $p_dy i64) (result i64)
+(func $MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int (param $this i64) (param $p_graphics i64) (param $p_index i64) (param $p_item i64) (param $p_dx i64) (param $p_dy i64) (result i64)
   (local $l_graphics i64)
   (local $l_index i64)
   (local $l_item i64)
@@ -275,13 +275,13 @@
   (local.set $l_item (local.get $p_item))
   (local.set $l_dx (local.get $p_dx))
   (local.set $l_dy (local.get $p_dy))
-  (drop (call $jm_paintItem_5__hOIOII (local.get $this) (local.get $l_graphics) (local.get $l_index) (local.get $l_item) (local.get $l_dx) (local.get $l_dy)))
+  (drop (call $jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int (local.get $this) (local.get $l_graphics) (local.get $l_index) (local.get $l_item) (local.get $l_dx) (local.get $l_dy)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_4__hOIII (call $MultipleScrollSelectionHorizontalForm__uget_paintable (local.get $this)) (local.get $l_graphics) (local.get $l_index) (local.get $l_dx) (local.get $l_dy)))
+  (drop (call $jm_paint_4__hOIII__xGraphics_int_int_int (call $MultipleScrollSelectionHorizontalForm__uget_paintable (local.get $this)) (local.get $l_graphics) (local.get $l_index) (local.get $l_dx) (local.get $l_dy)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -296,7 +296,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipleScrollSelectionHorizontalForm__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_start i64)
   (local $l_size i64)
@@ -304,12 +304,12 @@
   (local $l_dy i64)
   (local $l_item i64)
   (local $l_index i64)
-  (local $jfirst_N77537 i32)
+  (local $jfirst_N77557 i32)
   (local $l_e i64)
   (local.set $l_graphics (local.get $p_graphics))
   (block $b0
     (loop $c1
-      (drop (call $jm_process_1__hO (call $MultipleScrollSelectionHorizontalForm__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+      (drop (call $jm_process_1__hO__xGraphics (call $MultipleScrollSelectionHorizontalForm__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -329,13 +329,13 @@
       )
       (local.set $l_dx (call $MultipleScrollSelectionHorizontalForm__uget_x (local.get $this)))
       (local.set $l_dy (call $MultipleScrollSelectionHorizontalForm__uget_y (local.get $this)))
-      (drop (call $jm_paint_1__hO (call $MultipleScrollSelectionHorizontalForm__uget_rectPaintable (local.get $this)) (local.get $l_graphics)))
+      (drop (call $jm_paint_1__hO__xGraphics (call $MultipleScrollSelectionHorizontalForm__uget_rectPaintable (local.get $this)) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_drawString_4__hUUUI (local.get $l_graphics) (call $jm_getTitle_0 (local.get $this)) (call $MultipleScrollSelectionHorizontalForm__uget_x (local.get $this)) (call $ji (i64.sub (call $MultipleScrollSelectionHorizontalForm__uget_y (local.get $this)) (call $MultipleScrollSelectionHorizontalForm__uget_fontHeight (local.get $this)))) (i64.const 0)))
+      (drop (call $jm_drawString_4__hUUUI__x0_0_0_int (local.get $l_graphics) (call $jm_getTitle_0 (local.get $this)) (call $MultipleScrollSelectionHorizontalForm__uget_x (local.get $this)) (call $ji (i64.sub (call $MultipleScrollSelectionHorizontalForm__uget_y (local.get $this)) (call $MultipleScrollSelectionHorizontalForm__uget_fontHeight (local.get $this)))) (i64.const 0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -343,15 +343,15 @@
       )
       (local.set $l_item (i64.const 0))
       (local.set $l_index (local.get $l_start))
-      (local.set $jfirst_N77537 (i32.const 1))
+      (local.set $jfirst_N77557 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N77537))
+          (if (i32.eqz (local.get $jfirst_N77557))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N77537 (i32.const 0))
+          (local.set $jfirst_N77557 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -370,7 +370,7 @@
                 )
                 (else
                   (drop (call $MultipleScrollSelectionHorizontalForm__uset_logged (local.get $this) (i64.const 1)))
-                  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "painting beyond maxx: "))) (call $jm_getMaxX_0 (call $MultipleScrollSelectionHorizontalForm__uget_rectangle (local.get $this))))) (local.get $this) (call $jgetf_PAINT (call $MultipleScrollSelectionHorizontalForm__uget_canvasStrings (local.get $this)))))
+                  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "painting beyond maxx: "))) (call $jm_getMaxX_0 (call $MultipleScrollSelectionHorizontalForm__uget_rectangle (local.get $this))))) (local.get $this) (call $jgetf_PAINT (call $MultipleScrollSelectionHorizontalForm__uget_canvasStrings (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b2)
@@ -380,7 +380,7 @@
               )
             )
           )
-          (local.set $l_dx (call $jm_paint_5__hOIOII (call $MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable (local.get $this)) (local.get $l_graphics) (local.get $l_index) (local.get $l_item) (local.get $l_dx) (local.get $l_dy)))
+          (local.set $l_dx (call $jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (call $MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable (local.get $this)) (local.get $l_graphics) (local.get $l_index) (local.get $l_item) (local.get $l_dx) (local.get $l_dy)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -398,7 +398,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jgetf_EXCEPTION (call $MultipleScrollSelectionHorizontalForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PAINT (call $MultipleScrollSelectionHorizontalForm__uget_canvasStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jgetf_EXCEPTION (call $MultipleScrollSelectionHorizontalForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PAINT (call $MultipleScrollSelectionHorizontalForm__uget_canvasStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

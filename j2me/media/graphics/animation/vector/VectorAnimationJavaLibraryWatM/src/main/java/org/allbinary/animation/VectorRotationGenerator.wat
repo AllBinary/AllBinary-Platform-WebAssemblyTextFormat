@@ -93,14 +93,14 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $VectorRotationGenerator__m_getInstance_1__pO (param $this i64) (param $p_vectorRotationInfo i64) (result i64)
+(func $VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo (param $this i64) (param $p_vectorRotationInfo i64) (result i64)
   (local $l_vectorRotationInfo i64)
   (local.set $l_vectorRotationInfo (local.get $p_vectorRotationInfo))
-  (return (call $jm_getInstanceFrames_4__hIIUI (local.get $this) (call $jm_getWidth_0 (local.get $l_vectorRotationInfo)) (call $jm_getHeight_0 (local.get $l_vectorRotationInfo)) (call $jm_getPoints_0 (local.get $l_vectorRotationInfo)) (call $jm_getTotalFrames_0 (local.get $l_vectorRotationInfo))))
+  (return (call $jm_getInstanceFrames_4__hIIUI__xint_int_0_int (local.get $this) (call $jm_getWidth_0 (local.get $l_vectorRotationInfo)) (call $jm_getHeight_0 (local.get $l_vectorRotationInfo)) (call $jm_getPoints_0 (local.get $l_vectorRotationInfo)) (call $jm_getTotalFrames_0 (local.get $l_vectorRotationInfo))))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (param $this i64) (param $p_width i64) (param $p_height i64) (param $p_points i64) (param $p_frames i64) (result i64)
+(func $VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int (param $this i64) (param $p_width i64) (param $p_height i64) (param $p_points i64) (param $p_frames i64) (result i64)
   (local $l_width i64)
   (local $l_height i64)
   (local $l_points i64)
@@ -174,7 +174,7 @@
       (block $b4
         (loop $c5
           (br_if $b4 (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_totalAngle))))))
-          (drop (call $jm_add_1__hO (local.get $l_pointsBasicArrayList) (call $jm_getListAtAngle_4__hIIOU (local.get $this) (local.get $l_width) (local.get $l_height) (local.get $l_pointBasicArrayList) (call $jm_getAt_1__hI (call $VectorRotationGenerator__uget_angleFactory (local.get $this)) (local.get $l_index)))))
+          (drop (call $jm_add_1__hO (local.get $l_pointsBasicArrayList) (call $jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_0 (local.get $this) (local.get $l_width) (local.get $l_height) (local.get $l_pointBasicArrayList) (call $jm_getAt_1__hI (call $VectorRotationGenerator__uget_angleFactory (local.get $this)) (local.get $l_index)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b4)
@@ -187,7 +187,7 @@
           (br $b0)
         )
       )
-      (local.set $l_newPoints (call $jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI (call $VectorRotationGenerator__uget_vectorAnimationUtil (local.get $this)) (local.get $l_pointsBasicArrayList) (call $jm_size_0 (local.get $l_pointBasicArrayList))))
+      (local.set $l_newPoints (call $jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int (call $VectorRotationGenerator__uget_vectorAnimationUtil (local.get $this)) (local.get $l_pointsBasicArrayList) (call $jm_size_0 (local.get $l_pointBasicArrayList))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -206,7 +206,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $VectorRotationGenerator__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $VectorRotationGenerator__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -223,7 +223,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $VectorRotationGenerator__m_getListAtAngle_4__pIIOO (param $this i64) (param $p_width i64) (param $p_height i64) (param $p_pointBasicArrayList i64) (param $p_angle i64) (result i64)
+(func $VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle (param $this i64) (param $p_width i64) (param $p_height i64) (param $p_pointBasicArrayList i64) (param $p_angle i64) (result i64)
   (local $l_width i64)
   (local $l_height i64)
   (local $l_pointBasicArrayList i64)
@@ -251,7 +251,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_rotateToAngle_1__hO (local.get $l_graphicsPipe) (local.get $l_angle)))
+  (drop (call $jm_rotateToAngle_1__hO__xAngle (local.get $l_graphicsPipe) (local.get $l_angle)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

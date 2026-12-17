@@ -79,7 +79,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicProjectileWeaponPart__m_processScore_5__pOIIOO (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_angle i64) (param $p_otherAngle i64) (param $p_weaponProperties i64) (param $p_scoreableInterface i64) (result i64)
+(func $BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_angle i64) (param $p_otherAngle i64) (param $p_weaponProperties i64) (param $p_scoreableInterface i64) (result i64)
   (local $l_allbinaryLayerManager i64)
   (local $l_angle i64)
   (local $l_otherAngle i64)
@@ -91,7 +91,7 @@
   (local.set $l_otherAngle (local.get $p_otherAngle))
   (local.set $l_weaponProperties (local.get $p_weaponProperties))
   (local.set $l_scoreableInterface (local.get $p_scoreableInterface))
-  (local.set $l_weaponLayer (call $jm_getInstanceWeaponLayer_8__hUIIIIIOO (call $BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool (local.get $this)) (call $jm_getOwnerLayerInterface_0 (local.get $this)) (call $jm_getX_0 (call $BasicProjectileWeaponPart__uget_relativeRelationship (local.get $this))) (call $jm_getY_0 (call $BasicProjectileWeaponPart__uget_relativeRelationship (local.get $this))) (call $jm_getZ_0 (call $BasicProjectileWeaponPart__uget_relativeRelationship (local.get $this))) (local.get $l_angle) (local.get $l_otherAngle) (local.get $l_weaponProperties) (local.get $l_scoreableInterface)))
+  (local.set $l_weaponLayer (call $jm_getInstanceWeaponLayer_8__hUIIIIIOO__x0_int_int_int_int_int_WeaponProperties_ScoreableInterface (call $BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool (local.get $this)) (call $jm_getOwnerLayerInterface_0 (local.get $this)) (call $jm_getX_0 (call $BasicProjectileWeaponPart__uget_relativeRelationship (local.get $this))) (call $jm_getY_0 (call $BasicProjectileWeaponPart__uget_relativeRelationship (local.get $this))) (call $jm_getZ_0 (call $BasicProjectileWeaponPart__uget_relativeRelationship (local.get $this))) (local.get $l_angle) (local.get $l_otherAngle) (local.get $l_weaponProperties) (local.get $l_scoreableInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

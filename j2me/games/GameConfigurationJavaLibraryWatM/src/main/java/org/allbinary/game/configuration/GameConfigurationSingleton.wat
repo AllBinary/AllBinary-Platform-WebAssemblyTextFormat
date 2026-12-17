@@ -99,10 +99,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameConfigurationSingleton__m_add_1__pO (param $this i64) (param $p_gameConfiguration i64) (result i64)
+(func $GameConfigurationSingleton__m_add_1__pO__xGameConfiguration (param $this i64) (param $p_gameConfiguration i64) (result i64)
   (local $l_gameConfiguration i64)
   (local.set $l_gameConfiguration (local.get $p_gameConfiguration))
-  (drop (call $jm_add_1__hO (call $GameConfigurationSingleton__uget_list (local.get $this)) (local.get $l_gameConfiguration)))
+  (drop (call $jm_add_1__hO__xGameConfiguration (call $GameConfigurationSingleton__uget_list (local.get $this)) (local.get $l_gameConfiguration)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -64,7 +64,7 @@
   (local $l_size i64)
   (local $l_gameKeyEvent i64)
   (local $l_index i64)
-  (local $jfirst_N76742 i32)
+  (local $jfirst_N76820 i32)
   (local.set $l_list (call $jm_getGameKeyEventList_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -79,15 +79,15 @@
   )
   (local.set $l_gameKeyEvent (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N76742 (i32.const 1))
+  (local.set $jfirst_N76820 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N76742))
+      (if (i32.eqz (local.get $jfirst_N76820))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N76742 (i32.const 0))
+      (local.set $jfirst_N76820 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -99,7 +99,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $DemoCanvasBasicStartInputProcessor__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Start GameKey: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_gameKeyEvent)))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $GameInputStrings__s_getInstance_0))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $DemoCanvasBasicStartInputProcessor__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Start GameKey: "))) (call $jm_toString_1__hO__xGameKeyEvent (call $StringUtil__s_getInstance_0) (local.get $l_gameKeyEvent)))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $GameInputStrings__s_getInstance_0))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

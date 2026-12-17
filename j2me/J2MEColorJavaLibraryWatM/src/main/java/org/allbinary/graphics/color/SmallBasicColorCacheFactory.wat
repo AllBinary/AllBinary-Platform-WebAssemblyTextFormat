@@ -99,7 +99,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SmallBasicColorCacheFactory__m_add_1__pO (param $this i64) (param $p_basicDefaultColor i64) (result i64)
+(func $SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor (param $this i64) (param $p_basicDefaultColor i64) (result i64)
   (local $l_basicDefaultColor i64)
   (local.set $l_basicDefaultColor (local.get $p_basicDefaultColor))
   (drop (call $jr_aset (call $SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY (local.get $this)) (call $SmallBasicColorCacheFactory__uget_colorIndex (local.get $this)) (local.get $l_basicDefaultColor)))
@@ -159,7 +159,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_add_1__hO (local.get $this) (local.get $l_basicColor)))
+  (drop (call $jm_add_1__hO__xBasicColor (local.get $this) (local.get $l_basicColor)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

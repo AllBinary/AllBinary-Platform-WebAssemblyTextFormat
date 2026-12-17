@@ -74,7 +74,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO (param $this i64) (param $p_selectedRTSLayersPlayerGameInput i64) (result i64)
+(func $SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput (param $this i64) (param $p_selectedRTSLayersPlayerGameInput i64) (result i64)
   (local $l_selectedRTSLayersPlayerGameInput i64)
   (local.set $l_selectedRTSLayersPlayerGameInput (local.get $p_selectedRTSLayersPlayerGameInput))
   (return (call $SelectAdvancedRTSLayerVisitor__new_1 (local.get $l_selectedRTSLayersPlayerGameInput)))

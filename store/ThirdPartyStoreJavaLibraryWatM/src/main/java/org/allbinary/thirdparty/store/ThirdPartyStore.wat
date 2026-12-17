@@ -59,7 +59,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ThirdPartyStore__m_authorize_1__pO (param $this i64) (param $p_clientInformationInterface i64) (result i64)
+(func $ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_clientInformationInterface i64) (result i64)
   (local $l_clientInformationInterface i64)
   (local.set $l_clientInformationInterface (local.get $p_clientInformationInterface))
   (return (i64.const 0))

@@ -61,7 +61,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (param $this i64) (param $p_hashtable i64) (param $p_artificialIntelligenceInterface i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
+(func $NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (param $this i64) (param $p_hashtable i64) (param $p_artificialIntelligenceInterface i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
   (local $l_hashtable i64)
   (local $l_artificialIntelligenceInterface i64)
   (local $l_ownerLayerInterface i64)
@@ -69,12 +69,12 @@
   (local $l_integerArray i64)
   (local $l_list i64)
   (local $l_index i64)
-  (local $jfirst_N71220 i32)
+  (local $jfirst_N71278 i32)
   (local $l_integerCanBeNull i64)
   (local $l_stringBuffer i64)
   (local $l_commonStrings i64)
   (local $l_numberOnSameTeam i64)
-  (local $jfirst_N71984 i32)
+  (local $jfirst_N72042 i32)
   (local.set $l_hashtable (local.get $p_hashtable))
   (local.set $l_artificialIntelligenceInterface (local.get $p_artificialIntelligenceInterface))
   (local.set $l_ownerLayerInterface (local.get $p_ownerLayerInterface))
@@ -92,21 +92,21 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N71220 (i32.const 1))
+  (local.set $jfirst_N71278 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71220))
+      (if (i32.eqz (local.get $jfirst_N71278))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71220 (i32.const 0))
+      (local.set $jfirst_N71278 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_integerArray))))))
         (then
           (br $b0)
         )
       )
-      (local.set $l_integerCanBeNull (call $jm_get_1__hO (local.get $l_hashtable) (call $jr_aget (local.get $l_integerArray) (local.get $l_index))))
+      (local.set $l_integerCanBeNull (call $jm_get_1__hO__xAny (local.get $l_hashtable) (call $jr_aget (local.get $l_integerArray) (local.get $l_index))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -117,7 +117,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_integerCanBeNull)))
+      (drop (call $jm_add_1__hO__xAny (local.get $l_list) (local.get $l_integerCanBeNull)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -171,7 +171,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $NumberOnOwnGroupSequenceAIFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $NumberOnOwnGroupSequenceAIFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -204,15 +204,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N71984 (i32.const 1))
+  (local.set $jfirst_N72042 (i32.const 1))
   (block $b2
     (loop $c3
-      (if (i32.eqz (local.get $jfirst_N71984))
+      (if (i32.eqz (local.get $jfirst_N72042))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71984 (i32.const 0))
+      (local.set $jfirst_N72042 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_numberOnSameTeam))))))
         (then
           (br $b2)

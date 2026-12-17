@@ -80,7 +80,7 @@
   (local $l_scaledImage i64)
   (local $l_openGLUtil i64)
   (local.set $l_instanceId (local.get $p_instanceId))
-  (local.set $l_scaledImage (call $jm_createImage_5__hUIIII (call $ImageAnimationFactory__uget_animationFactoryImageScaleUtil (local.get $this)) (call $jm_getImage_0 (local.get $this)) (call $jgetf_width (call $ImageAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_height (call $ImageAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_scaleWidth (call $ImageAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $ImageAnimationFactory__uget_scaleProperties (local.get $this)))))
+  (local.set $l_scaledImage (call $jm_createImage_5__hUIIII__x0_int_int_int_int (call $ImageAnimationFactory__uget_animationFactoryImageScaleUtil (local.get $this)) (call $jm_getImage_0 (local.get $this)) (call $jgetf_width (call $ImageAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_height (call $ImageAnimationFactory__uget_animationFactoryInitializationVisitor (local.get $this))) (call $jgetf_scaleWidth (call $ImageAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $ImageAnimationFactory__uget_scaleProperties (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -92,7 +92,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_scaledImage (call $jm_addImage_1__hO (local.get $l_openGLUtil) (local.get $l_scaledImage)))
+  (local.set $l_scaledImage (call $jm_addImage_1__hO__xImage (local.get $l_openGLUtil) (local.get $l_scaledImage)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

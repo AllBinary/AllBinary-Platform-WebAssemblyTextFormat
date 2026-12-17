@@ -121,7 +121,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_imageArray (call $jm_generate_3__hOII (call $ImageToRotationImageArrayUtil__s_getInstance_0) (local.get $l_image) (local.get $l_angleIncrement) (local.get $l_totalAngle)))
+  (local.set $l_imageArray (call $jm_generate_3__hOII__xImage_int_int (call $ImageToRotationImageArrayUtil__s_getInstance_0) (local.get $l_image) (local.get $l_angleIncrement) (local.get $l_totalAngle)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -156,7 +156,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO (param $this i64) (param $p_scaleProperties i64) (result i64)
+(func $PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (param $this i64) (param $p_scaleProperties i64) (result i64)
   (local $l_scaleProperties i64)
   (local.set $l_scaleProperties (local.get $p_scaleProperties))
   (return (i64.const 0))

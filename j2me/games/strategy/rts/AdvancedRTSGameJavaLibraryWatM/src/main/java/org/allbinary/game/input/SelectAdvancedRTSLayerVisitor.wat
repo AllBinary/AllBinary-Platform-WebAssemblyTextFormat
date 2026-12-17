@@ -59,7 +59,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SelectAdvancedRTSLayerVisitor__m_visit_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+(func $SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny (param $this i64) (param $p_anyType i64) (result i64)
   (local $l_anyType i64)
   (local $l_selectedLayer i64)
   (local $l_rtsGameLayer i64)
@@ -68,7 +68,7 @@
   (local $l_currentRTSLayer i64)
   (local $l_unitLayer i64)
   (local $l_index i64)
-  (local $jfirst_N78922 i32)
+  (local $jfirst_N78937 i32)
   (local.set $l_anyType (local.get $p_anyType))
   (local.set $l_selectedLayer (local.get $l_anyType))
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_selectedLayer) (call $CollidableDestroyableDamageableLayer__s_getNullInstance_0)))) (then (call $jt (call $jb (i64.eq (call $jm_getType_0 (local.get $l_selectedLayer)) (call $BuildingLayer__s_getStaticType_0))))) (else (i32.const 0)))))
@@ -89,15 +89,15 @@
       (local.set $l_currentRTSLayer (i64.const 0))
       (local.set $l_unitLayer (i64.const 0))
       (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (local.get $l_list)) (i64.const 1))))
-      (local.set $jfirst_N78922 (i32.const 1))
+      (local.set $jfirst_N78937 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N78922))
+          (if (i32.eqz (local.get $jfirst_N78937))
             (then
               (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N78922 (i32.const 0))
+          (local.set $jfirst_N78937 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
             (then
               (br $b0)
@@ -112,13 +112,13 @@
           (if (call $jt (call $jb (i64.eq (call $jm_getType_0 (local.get $l_currentRTSLayer)) (call $UnitLayer__s_getStaticType_0))))
             (then
               (local.set $l_unitLayer (local.get $l_currentRTSLayer))
-              (drop (call $jm_setParentLayer_1__hO (local.get $l_unitLayer) (local.get $l_rtsGameLayer)))
+              (drop (call $jm_setParentLayer_1__hO__xAdvancedRTSGameLayer (local.get $l_unitLayer) (local.get $l_rtsGameLayer)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
                 )
               )
-              (drop (call $jm_set_2__hOO (local.get $l_assignWaypointsUtil) (local.get $l_unitLayer) (local.get $l_rtsGameLayer)))
+              (drop (call $jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer (local.get $l_assignWaypointsUtil) (local.get $l_unitLayer) (local.get $l_rtsGameLayer)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)

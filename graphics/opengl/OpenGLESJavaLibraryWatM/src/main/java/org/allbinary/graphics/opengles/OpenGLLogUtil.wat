@@ -78,7 +78,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLLogUtil__m_logError_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $OpenGLLogUtil__m_logError_1__pO__xGL10 (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local $l_error i64)
   (local $l_stringBuffer i64)
@@ -124,7 +124,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_glGetIntegerv_3__hIAI (local.get $l_gl) (call $GL10__sget_GL_MAX_TEXTURE_SIZE) (local.get $l_maxTextureSize) (i64.const 0)))
+          (drop (call $jm_glGetIntegerv_3__hIAI__xint_intA_int (local.get $l_gl) (call $GL10__sget_GL_MAX_TEXTURE_SIZE) (local.get $l_maxTextureSize) (i64.const 0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -140,7 +140,7 @@
       )
       (if (call $jt (call $jb (i64.eq (local.get $l_error) (i64.const 1280))))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_SET (call $OpenGLStrings__s_getInstance_0))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_SET (call $OpenGLStrings__s_getInstance_0))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -148,7 +148,7 @@
           )
         )
         (else
-          (drop (call $ForcedLogUtil__s_log_2__hSO (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this)))
+          (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -161,7 +161,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLLogUtil__m_logError_2__pOO (param $this i64) (param $p_gl i64) (param $p_image i64) (result i64)
+(func $OpenGLLogUtil__m_logError_2__pOO__xGL10_Image (param $this i64) (param $p_gl i64) (param $p_image i64) (result i64)
   (local $l_gl i64)
   (local $l_image i64)
   (local $l_error i64)
@@ -209,7 +209,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_glGetIntegerv_3__hIAI (local.get $l_gl) (call $GL10__sget_GL_MAX_TEXTURE_SIZE) (local.get $l_maxTextureSize) (i64.const 0)))
+          (drop (call $jm_glGetIntegerv_3__hIAI__xint_intA_int (local.get $l_gl) (call $GL10__sget_GL_MAX_TEXTURE_SIZE) (local.get $l_maxTextureSize) (i64.const 0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -235,7 +235,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $OpenGLLogUtil__uget_LOG_ERROR (local.get $this))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $OpenGLLogUtil__uget_LOG_ERROR (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

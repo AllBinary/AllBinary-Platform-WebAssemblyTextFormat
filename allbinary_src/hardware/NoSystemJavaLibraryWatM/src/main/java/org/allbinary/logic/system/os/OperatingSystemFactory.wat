@@ -111,7 +111,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (local.get $l_osString) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (local.get $l_osString) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -123,7 +123,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

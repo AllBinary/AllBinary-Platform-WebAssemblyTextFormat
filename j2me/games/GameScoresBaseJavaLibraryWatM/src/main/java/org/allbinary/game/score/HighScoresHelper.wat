@@ -67,10 +67,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $HighScoresHelper__m_setHighScoresArray_1__pA (param $this i64) (param $p_highScoresArrayP i64) (result i64)
+(func $HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA (param $this i64) (param $p_highScoresArrayP i64) (result i64)
   (local $l_highScoresArrayP i64)
   (local.set $l_highScoresArrayP (local.get $p_highScoresArrayP))
-  (drop (call $HighScoresHelperBase__m_setHighScoresArray_1__hA (local.get $this) (local.get $l_highScoresArrayP)))
+  (drop (call $HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA (local.get $this) (local.get $l_highScoresArrayP)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -42,7 +42,7 @@
     )
   )
   (drop (call $BufferedLineReader__initFields (local.get $this)))
-  (drop (call $BufferedLineReader__uset_tmpIn (local.get $this) (call $BufferedReader__new_1 (call $FileReader__new_1 (call $AbFileNativeUtil__s_get_1__hO (local.get $l_file))))))
+  (drop (call $BufferedLineReader__uset_tmpIn (local.get $this) (call $BufferedReader__new_1 (call $FileReader__new_1 (call $AbFileNativeUtil__s_get_1__hO__xAbFile (local.get $l_file))))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -132,7 +132,7 @@
   (i64.const 0)
 )
 (func $AllBinaryArrayImageRotationAnimationFactory__m_init_0 (param $this i64) (result i64)
-  (drop (call $jm_setImageArray_1__hU (local.get $this) (call $jm_generate_3__hUII (call $ImageToRotationImageArrayUtil__s_getInstance_0) (call $jm_getImage_0 (local.get $this)) (call $jm_getAngleIncrement_0 (local.get $this)) (call $jgetf_TOTAL_ANGLE (call $AngleFactory__s_getInstance_0)))))
+  (drop (call $jm_setImageArray_1__hU (local.get $this) (call $jm_generate_3__hUII__x0_int_int (call $ImageToRotationImageArrayUtil__s_getInstance_0) (call $jm_getImage_0 (local.get $this)) (call $jm_getAngleIncrement_0 (local.get $this)) (call $jgetf_TOTAL_ANGLE (call $AngleFactory__s_getInstance_0)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -159,7 +159,7 @@
   (local $l_size i64)
   (local $l_image i64)
   (local $l_index i64)
-  (local $jfirst_N74391 i32)
+  (local $jfirst_N74418 i32)
   (local.set $l_instanceId (local.get $p_instanceId))
   (local.set $l_scaledImageArray (call $jr_newArray (call $jr_alen (call $AllBinaryArrayImageRotationAnimationFactory__uget_imageArray (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -175,21 +175,21 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N74391 (i32.const 1))
+  (local.set $jfirst_N74418 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N74391))
+      (if (i32.eqz (local.get $jfirst_N74418))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N74391 (i32.const 0))
+      (local.set $jfirst_N74418 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
         )
       )
-      (drop (call $jr_aset (local.get $l_scaledImageArray) (local.get $l_index) (call $jm_createImage_5__hOIIII (call $AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil (local.get $this)) (local.get $l_image) (call $jm_getWidth_0 (local.get $l_image)) (call $jm_getHeight_0 (local.get $l_image)) (call $jgetf_scaleWidth (call $AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties (local.get $this))))))
+      (drop (call $jr_aset (local.get $l_scaledImageArray) (local.get $l_index) (call $jm_createImage_5__hOIIII__xImage_int_int_int_int (call $AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil (local.get $this)) (local.get $l_image) (call $jm_getWidth_0 (local.get $l_image)) (call $jm_getHeight_0 (local.get $l_image)) (call $jgetf_scaleWidth (call $AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties (local.get $this))) (call $jgetf_scaleHeight (call $AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties (local.get $this))))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -218,7 +218,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA (param $this i64) (param $p_imageArray i64) (result i64)
+(func $AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA (param $this i64) (param $p_imageArray i64) (result i64)
   (local $l_imageArray i64)
   (local.set $l_imageArray (local.get $p_imageArray))
   (drop (call $AllBinaryArrayImageRotationAnimationFactory__uset_imageArray (local.get $this) (local.get $l_imageArray)))

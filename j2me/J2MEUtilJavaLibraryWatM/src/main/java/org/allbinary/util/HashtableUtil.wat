@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HashtableUtil__m_putAll_2__pOO (param $this i64) (param $p_fromHashtable i64) (param $p_hashtable i64) (result i64)
+(func $HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable (param $this i64) (param $p_fromHashtable i64) (param $p_hashtable i64) (result i64)
   (local $l_fromHashtable i64)
   (local $l_hashtable i64)
   (local $l_enumeration i64)
@@ -98,14 +98,14 @@
   (local.set $l_valueCanBeNull (i64.const 0))
   (block $b0
     (loop $c1
-      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
-      (local.set $l_keyCanBeNull (call $jm_nextElement_1__hO (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))
+      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO__xEnumeration (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
+      (local.set $l_keyCanBeNull (call $jm_nextElement_1__hO__xEnumeration (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_valueCanBeNull (call $jm_get_1__hO (local.get $l_hashtable) (local.get $l_keyCanBeNull)))
+      (local.set $l_valueCanBeNull (call $jm_get_1__hO__xAny (local.get $l_hashtable) (local.get $l_keyCanBeNull)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -115,7 +115,7 @@
         (then
         )
         (else
-          (drop (call $jm_put_2__hOO (local.get $l_hashtable) (local.get $l_keyCanBeNull) (local.get $l_valueCanBeNull)))
+          (drop (call $jm_put_2__hOO__xAny_Any (local.get $l_hashtable) (local.get $l_keyCanBeNull) (local.get $l_valueCanBeNull)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -132,7 +132,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HashtableUtil__m_getKeysAsArray_1__pO (param $this i64) (param $p_hashtable i64) (result i64)
+(func $HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable (param $this i64) (param $p_hashtable i64) (result i64)
   (local $l_hashtable i64)
   (local $l_objectArray i64)
   (local $l_index i64)
@@ -153,8 +153,8 @@
   )
   (block $b0
     (loop $c1
-      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
-      (drop (call $jr_aset (local.get $l_objectArray) (block (result i64) (local.get $l_index) (local.set $l_index (i64.extend32_s (i64.add (local.get $l_index) (i64.const 1))))) (call $jm_nextElement_1__hO (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration))))
+      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO__xEnumeration (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
+      (drop (call $jr_aset (local.get $l_objectArray) (block (result i64) (local.get $l_index) (local.set $l_index (i64.extend32_s (i64.add (local.get $l_index) (i64.const 1))))) (call $jm_nextElement_1__hO__xEnumeration (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -170,7 +170,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HashtableUtil__m_getKeysAsList_1__pO (param $this i64) (param $p_hashtable i64) (result i64)
+(func $HashtableUtil__m_getKeysAsList_1__pO__xABHashtable (param $this i64) (param $p_hashtable i64) (result i64)
   (local $l_hashtable i64)
   (local $l_list i64)
   (local $l_enumeration i64)
@@ -189,8 +189,8 @@
   )
   (block $b0
     (loop $c1
-      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
-      (drop (call $jm_add_1__hU (local.get $l_list) (call $jm_nextElement_1__hO (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration))))
+      (br_if $b0 (i32.eqz (call $jt (call $jm_hasMoreElements_1__hO__xEnumeration (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration)))))
+      (drop (call $jm_add_1__hU (local.get $l_list) (call $jm_nextElement_1__hO__xEnumeration (call $HashtableUtil__uget_enumerationUtil (local.get $this)) (local.get $l_enumeration))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

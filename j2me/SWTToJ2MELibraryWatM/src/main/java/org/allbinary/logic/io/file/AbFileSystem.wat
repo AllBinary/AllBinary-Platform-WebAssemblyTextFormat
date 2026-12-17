@@ -138,11 +138,11 @@
       (return (i64.const 0))
     )
   )
-  (return (call $jm_readAsString_2__hSA (local.get $this) (local.get $l_fileName) (local.get $l_bytes)))
+  (return (call $jm_readAsString_2__hSA__xString_byteA (local.get $this) (local.get $l_fileName) (local.get $l_bytes)))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AbFileSystem__m_readAsString_2__pSA (param $this i64) (param $p_fileName i64) (param $p_bytes i64) (result i64)
+(func $AbFileSystem__m_readAsString_2__pSA__xString_byteA (param $this i64) (param $p_fileName i64) (param $p_bytes i64) (result i64)
   (local $l_fileName i64)
   (local $l_bytes i64)
   (local $l_closeable i64)
@@ -167,7 +167,7 @@
         )
       )
       (local.set $l_closeable (local.get $l_idFile))
-      (local.set $l_size (call $jm_read_1__hA (local.get $l_idFile) (local.get $l_bytes)))
+      (local.set $l_size (call $jm_read_1__hA__xbyteA (local.get $l_idFile) (local.get $l_bytes)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -184,7 +184,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AbFileSystem__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AbFileSystem__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "readAsString")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AbFileSystem__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AbFileSystem__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "readAsString")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -194,7 +194,7 @@
   )
   (local.set $jsave_N70261 (global.get $jexc))
   (global.set $jexc (i64.const 0))
-  (drop (call $jm_close_1__hO (local.get $this) (local.get $l_closeable)))
+  (drop (call $jm_close_1__hO__xAny (local.get $this) (local.get $l_closeable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -214,7 +214,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AbFileSystem__m_close_1__pO (param $this i64) (param $p_closeable i64) (result i64)
+(func $AbFileSystem__m_close_1__pO__xAny (param $this i64) (param $p_closeable i64) (result i64)
   (local $l_closeable i64)
   (local $l_inputStream i64)
   (local $l_e i64)
@@ -239,7 +239,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AbFileSystem__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AbFileSystem__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE (call $AbFileSystem__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AbFileSystem__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AbFileSystem__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE (call $AbFileSystem__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

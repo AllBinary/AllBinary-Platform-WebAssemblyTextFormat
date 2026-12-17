@@ -81,7 +81,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ImageRotationUtil__m_createRotatedImage_2__pOI (param $this i64) (param $p_originalImage i64) (param $p_rotationInDegrees i64) (result i64)
+(func $ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (param $this i64) (param $p_originalImage i64) (param $p_rotationInDegrees i64) (result i64)
   (local $l_originalImage i64)
   (local $l_rotationInDegrees i64)
   (local.set $l_originalImage (local.get $p_originalImage))

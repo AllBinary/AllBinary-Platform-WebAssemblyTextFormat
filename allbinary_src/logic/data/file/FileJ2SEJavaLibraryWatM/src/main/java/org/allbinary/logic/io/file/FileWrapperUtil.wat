@@ -104,7 +104,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putSE_4__hSSSU (call $jr_str (jlit "Exception Wrapping Files")) (call $jr_str (jlit "FileWrapperUtil")) (call $jr_str (jlit "wrapFiles")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0 (call $jr_str (jlit "Exception Wrapping Files")) (call $jr_str (jlit "FileWrapperUtil")) (call $jr_str (jlit "wrapFiles")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -135,7 +135,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putSE_4__hSSSU (call $jr_str (jlit "Exception Wrapping File")) (call $jr_str (jlit "FileWrapperUtil")) (call $jr_str (jlit "wrapFile")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0 (call $jr_str (jlit "Exception Wrapping File")) (call $jr_str (jlit "FileWrapperUtil")) (call $jr_str (jlit "wrapFile")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

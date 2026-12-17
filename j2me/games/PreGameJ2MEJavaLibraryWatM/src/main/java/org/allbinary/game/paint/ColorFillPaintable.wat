@@ -64,7 +64,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ColorFillPaintable__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $ColorFillPaintable__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (drop (call $jm_setColor_1__hU (local.get $l_graphics) (call $ColorFillPaintable__uget_colorP (local.get $this))))

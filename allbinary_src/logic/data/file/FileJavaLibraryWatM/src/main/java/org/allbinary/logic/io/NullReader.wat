@@ -72,7 +72,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $NullReader__m_read_3__pAII (param $this i64) (param $p_cbuf i64) (param $p_off i64) (param $p_len i64) (result i64)
+(func $NullReader__m_read_3__pAII__xcharA_int_int (param $this i64) (param $p_cbuf i64) (param $p_off i64) (param $p_len i64) (result i64)
   (local $l_cbuf i64)
   (local $l_off i64)
   (local $l_len i64)

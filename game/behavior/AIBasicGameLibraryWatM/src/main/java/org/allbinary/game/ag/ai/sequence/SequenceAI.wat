@@ -75,10 +75,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SequenceAI__m_processAI_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
-  (drop (call $jm_processAI_1__hO (call $jr_aget (call $jm_getArtificialIntelligenceInterface_0 (local.get $this)) (call $SequenceAI__uget_index (local.get $this))) (local.get $l_allBinaryLayerManager)))
+  (drop (call $jm_processAI_1__hO__xAllBinaryLayerManager (call $jr_aget (call $jm_getArtificialIntelligenceInterface_0 (local.get $this)) (call $SequenceAI__uget_index (local.get $this))) (local.get $l_allBinaryLayerManager)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

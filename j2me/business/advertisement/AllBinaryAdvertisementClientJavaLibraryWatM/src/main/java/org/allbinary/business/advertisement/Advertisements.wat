@@ -73,12 +73,12 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $Advertisements__m_addPage_1__pO (param $this i64) (param $p_advertisementProcessorInterface i64) (result i64)
+(func $Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface (param $this i64) (param $p_advertisementProcessorInterface i64) (result i64)
   (local $l_advertisementProcessorInterface i64)
   (local.set $l_advertisementProcessorInterface (local.get $p_advertisementProcessorInterface))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $Advertisements__uget_pageList (local.get $this)) (local.get $l_advertisementProcessorInterface))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xAdvertisementProcessorInterface (call $Advertisements__uget_pageList (local.get $this)) (local.get $l_advertisementProcessorInterface))))
     (then
-      (drop (call $jm_add_1__hO (call $Advertisements__uget_pageList (local.get $this)) (local.get $l_advertisementProcessorInterface)))
+      (drop (call $jm_add_1__hO__xAdvertisementProcessorInterface (call $Advertisements__uget_pageList (local.get $this)) (local.get $l_advertisementProcessorInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -198,12 +198,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $Advertisements__m_addBanner_1__pO (param $this i64) (param $p_advertisementProcessorInterface i64) (result i64)
+(func $Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface (param $this i64) (param $p_advertisementProcessorInterface i64) (result i64)
   (local $l_advertisementProcessorInterface i64)
   (local.set $l_advertisementProcessorInterface (local.get $p_advertisementProcessorInterface))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $Advertisements__uget_bannerList (local.get $this)) (local.get $l_advertisementProcessorInterface))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xAdvertisementProcessorInterface (call $Advertisements__uget_bannerList (local.get $this)) (local.get $l_advertisementProcessorInterface))))
     (then
-      (drop (call $jm_add_1__hO (call $Advertisements__uget_bannerList (local.get $this)) (local.get $l_advertisementProcessorInterface)))
+      (drop (call $jm_add_1__hO__xAdvertisementProcessorInterface (call $Advertisements__uget_bannerList (local.get $this)) (local.get $l_advertisementProcessorInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

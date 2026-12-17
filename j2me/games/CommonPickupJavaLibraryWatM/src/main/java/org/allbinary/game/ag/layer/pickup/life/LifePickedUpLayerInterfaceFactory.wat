@@ -63,7 +63,7 @@
   (i64.const 0)
 )
 (func $LifePickedUpLayerInterfaceFactory__init_0 (param $this i64) (result i64)
-  (drop (call $PickedUpLayerInterfaceFactory__init_3 (local.get $this) (call $jgetf_LIFE (call $PickedUpLayerTypeFactory__s_getInstance_0)) (call $IconLayerFactory__s_getInstance_3__hUII (call $jm_getInstance_1__hI (call $jm_get_1__hS (call $FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0) (call $jgetf_RESOURCE (call $LifeResources__s_getInstance_0))) (i64.const 0)) (i64.const 10) (i64.const 10)) (call $jm_getInstance_1__hI (call $jm_get_1__hS (call $FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0) (call $jgetf_RESOURCE (call $LifeResources__s_getInstance_0))) (i64.const 0))))
+  (drop (call $PickedUpLayerInterfaceFactory__init_3 (local.get $this) (call $jgetf_LIFE (call $PickedUpLayerTypeFactory__s_getInstance_0)) (call $IconLayerFactory__s_getInstance_3__hUII__x0_int_int (call $jm_getInstance_1__hI (call $jm_get_1__hS (call $FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0) (call $jgetf_RESOURCE (call $LifeResources__s_getInstance_0))) (i64.const 0)) (i64.const 10) (i64.const 10)) (call $jm_getInstance_1__hI (call $jm_get_1__hS (call $FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0) (call $jgetf_RESOURCE (call $LifeResources__s_getInstance_0))) (i64.const 0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -97,10 +97,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LifePickedUpLayerInterfaceFactory__m_process_1__pO (param $this i64) (param $p_sourceLayerInterface i64) (result i64)
+(func $LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer (param $this i64) (param $p_sourceLayerInterface i64) (result i64)
   (local $l_sourceLayerInterface i64)
   (local.set $l_sourceLayerInterface (local.get $p_sourceLayerInterface))
-  (drop (call $jm_visit_1__hO (call $LifePickedUpLayerInterfaceFactory__uget_pool (local.get $this)) (local.get $l_sourceLayerInterface)))
+  (drop (call $jm_visit_1__hO__xAllBinaryLayer (call $LifePickedUpLayerInterfaceFactory__uget_pool (local.get $this)) (local.get $l_sourceLayerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

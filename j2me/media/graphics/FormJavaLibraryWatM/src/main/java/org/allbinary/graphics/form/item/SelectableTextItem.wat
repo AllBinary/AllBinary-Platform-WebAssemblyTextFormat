@@ -70,7 +70,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $SelectableTextItem__m_paintXY_3__pOII (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
+(func $SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
   (local $l_graphics i64)
   (local $l_x i64)
   (local $l_y i64)
@@ -78,7 +78,7 @@
   (local.set $l_graphics (local.get $p_graphics))
   (local.set $l_x (local.get $p_x))
   (local.set $l_y (local.get $p_y))
-  (drop (call $jm_process_1__hO (call $SelectableTextItem__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_process_1__hO__xGraphics (call $SelectableTextItem__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -100,7 +100,7 @@
       )
     )
   )
-  (drop (call $jm_drawString_4__hUIII (local.get $l_graphics) (call $jm_getLabel_0 (local.get $this)) (call $ji (i64.add (local.get $l_x) (i64.const 2))) (local.get $l_y) (i64.const 0)))
+  (drop (call $jm_drawString_4__hUIII__x0_int_int_int (local.get $l_graphics) (call $jm_getLabel_0 (local.get $this)) (call $ji (i64.add (local.get $l_x) (i64.const 2))) (local.get $l_y) (i64.const 0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

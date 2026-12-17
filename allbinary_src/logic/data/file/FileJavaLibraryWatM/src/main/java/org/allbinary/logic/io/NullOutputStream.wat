@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $NullOutputStream__m_write_3__pAII (param $this i64) (param $p_b i64) (param $p_off i64) (param $p_len i64) (result i64)
+(func $NullOutputStream__m_write_3__pAII__xbyteA_int_int (param $this i64) (param $p_b i64) (param $p_off i64) (param $p_len i64) (result i64)
   (local $l_b i64)
   (local $l_off i64)
   (local $l_len i64)

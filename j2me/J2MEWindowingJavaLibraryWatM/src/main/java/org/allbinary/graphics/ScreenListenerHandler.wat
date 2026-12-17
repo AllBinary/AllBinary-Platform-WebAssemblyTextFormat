@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ScreenListenerHandler__m_setListener_1__pO (param $this i64) (param $p_screenListenerInterface i64) (result i64)
+(func $ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface (param $this i64) (param $p_screenListenerInterface i64) (result i64)
   (local $l_screenListenerInterface i64)
   (local.set $l_screenListenerInterface (local.get $p_screenListenerInterface))
   (drop (call $ScreenListenerHandler__uset_screenListenerInterface (local.get $this) (local.get $l_screenListenerInterface)))

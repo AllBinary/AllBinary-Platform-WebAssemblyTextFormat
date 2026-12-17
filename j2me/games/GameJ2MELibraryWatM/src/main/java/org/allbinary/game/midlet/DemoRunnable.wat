@@ -81,7 +81,7 @@
   (local $l_e i64)
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $DemoRunnable__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jr_str (jlit "GameCanvasRunnableInterface")))) (local.get $this) (call $jgetf_RUN (call $DemoRunnable__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $DemoRunnable__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jr_str (jlit "GameCanvasRunnableInterface")))) (local.get $this) (call $jgetf_RUN (call $DemoRunnable__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -123,7 +123,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $DemoRunnable__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $DemoRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $DemoRunnable__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $DemoRunnable__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $DemoRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $DemoRunnable__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -135,7 +135,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $DemoRunnable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $DemoRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $DemoRunnable__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $DemoRunnable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $DemoRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $DemoRunnable__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

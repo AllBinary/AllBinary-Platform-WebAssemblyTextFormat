@@ -74,7 +74,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $Visitor__m_visit_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+(func $Visitor__m_visit_1__pO__xAny (param $this i64) (param $p_anyType i64) (result i64)
   (local $l_anyType i64)
   (local.set $l_anyType (local.get $p_anyType))
   (return (call $jgetf_NULL_OBJECT (call $Visitor__uget_nullUtil (local.get $this))))

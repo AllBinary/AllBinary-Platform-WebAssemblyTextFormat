@@ -70,7 +70,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $Rectangle__m_setPoint_1__pO (param $this i64) (param $p_point i64) (result i64)
+(func $Rectangle__m_setPoint_1__pO__xGPoint (param $this i64) (param $p_point i64) (result i64)
   (local $l_point i64)
   (local.set $l_point (local.get $p_point))
   (drop (call $Rectangle__uset_point (local.get $this) (local.get $l_point)))

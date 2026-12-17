@@ -150,7 +150,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLConfiguration__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $OpenGLConfiguration__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLConfiguration__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $OpenGLConfiguration__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -417,7 +417,7 @@
       )
     )
   )
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_concat (call $jr_str (jlit "Read Configuration: ")) (call $jm_toString_0 (local.get $this))) (local.get $this) (call $jr_str (jlit "read"))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_concat (call $jr_str (jlit "Read Configuration: ")) (call $jm_toString_0 (local.get $this))) (local.get $this) (call $jr_str (jlit "read"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -432,11 +432,11 @@
   (local $l_fileOutputStream i64)
   (local $l_dataOutputStream i64)
   (local $l_e i64)
-  (local $jsave_N75077 i64)
+  (local $jsave_N75197 i64)
   (local.set $l_closeable (call $NullCloseable__sget_NULL_CLOSEABLE))
   (block $b0
     (loop $c1
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_concat (call $jr_str (jlit "Write Configuration: ")) (call $jm_toString_0 (local.get $this))) (local.get $this) (call $jr_str (jlit "write"))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_concat (call $jr_str (jlit "Write Configuration: ")) (call $jm_toString_0 (local.get $this))) (local.get $this) (call $jr_str (jlit "write"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -523,9 +523,9 @@
       )
     )
   )
-  (local.set $jsave_N75077 (global.get $jexc))
+  (local.set $jsave_N75197 (global.get $jexc))
   (global.set $jexc (i64.const 0))
-  (drop (call $jm_close_1__hO (call $StreamUtil__s_getInstance_0) (local.get $l_closeable)))
+  (drop (call $jm_close_1__hO__xCloseable (call $StreamUtil__s_getInstance_0) (local.get $l_closeable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -533,7 +533,7 @@
   )
   (if (i64.eq (global.get $jexc) (i64.const 0))
     (then
-      (global.set $jexc (local.get $jsave_N75077))
+      (global.set $jexc (local.get $jsave_N75197))
     )
   )
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -567,7 +567,7 @@
             (then
               (if (call $jt (call $jnot (call $jm_isDefault_1__hU (local.get $l_features) (call $jgetf_OPENGL (call $OpenGLFeatureFactory__s_getInstance_0)))))
                 (then
-                  (drop (call $jm_putF_3__hSOS (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_str (jlit "Turning on OpenGL as Default")) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
+                  (drop (call $jm_putF_3__hSOS__xString_0_String (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_str (jlit "Turning on OpenGL as Default")) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -579,7 +579,7 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_putF_3__hSOS (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Using OpenGL Type Feature: ")) (call $jr_strOf (call $jm_getType_0 (local.get $this)))) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
+                  (drop (call $jm_putF_3__hSOS__xString_0_String (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Using OpenGL Type Feature: ")) (call $jr_strOf (call $jm_getType_0 (local.get $this)))) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -591,7 +591,7 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_putF_3__hSOS (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Using OpenGL ImageColor Feature: ")) (call $jr_strOf (call $jm_getImageColor_0 (local.get $this)))) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
+                  (drop (call $jm_putF_3__hSOS__xString_0_String (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Using OpenGL ImageColor Feature: ")) (call $jr_strOf (call $jm_getImageColor_0 (local.get $this)))) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -603,7 +603,7 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_putF_3__hSOS (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Using OpenGL Color Feature: ")) (call $jr_strOf (call $jm_getColor_0 (local.get $this)))) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
+                  (drop (call $jm_putF_3__hSOS__xString_0_String (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Using OpenGL Color Feature: ")) (call $jr_strOf (call $jm_getColor_0 (local.get $this)))) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -615,7 +615,7 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_putF_3__hSOS (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Using OpenGL Version Selector Feature: ")) (call $jr_strOf (call $jm_getVersionSelector_0 (local.get $this)))) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
+                  (drop (call $jm_putF_3__hSOS__xString_0_String (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Using OpenGL Version Selector Feature: ")) (call $jr_strOf (call $jm_getVersionSelector_0 (local.get $this)))) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -631,7 +631,7 @@
               )
             )
             (else
-              (drop (call $jm_putF_3__hSOS (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_str (jlit "OpenGL is enabled, but this game does not support OpenGL (Probably from installing with the same package name from a game that had OpenGL available)")) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_str (jlit "OpenGL is enabled, but this game does not support OpenGL (Probably from installing with the same package name from a game that had OpenGL available)")) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -641,7 +641,7 @@
           )
         )
         (else
-          (drop (call $jm_putF_3__hSOS (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_str (jlit "OpenGL is Off")) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $OpenGLConfiguration__uget_logUtil (local.get $this)) (call $jr_str (jlit "OpenGL is Off")) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -653,7 +653,7 @@
     (else
       (if (call $jt (call $jb (if (result i32) (call $jt (call $jm_isOpenGL_0 (local.get $this))) (then (call $jt (call $jnot (call $jm_isDefault_1__hU (local.get $l_features) (call $jgetf_OPENGL (call $OpenGLFeatureFactory__s_getInstance_0)))))) (else (i32.const 0)))))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "OpenGL is set but not Enabled since statics where not cleared (Reboot or Complete exit is Required)")) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "OpenGL is set but not Enabled since statics where not cleared (Reboot or Complete exit is Required)")) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -663,7 +663,7 @@
       )
     )
   )
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (local.get $this)) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (local.get $this)) (local.get $this) (call $jgetf_INIT (call $OpenGLConfiguration__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -672,7 +672,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLConfiguration__m_update_2__pOZ (param $this i64) (param $p_gameFeature i64) (param $p_colorLocked i64) (result i64)
+(func $OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean (param $this i64) (param $p_gameFeature i64) (param $p_colorLocked i64) (result i64)
   (local $l_gameFeature i64)
   (local $l_colorLocked i64)
   (local $l_features i64)
@@ -695,7 +695,7 @@
   (local.set $l_modified (i64.const 0))
   (if (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_OPENGL (local.get $l_openGLFeatureFactory)))))
     (then
-      (if (call $jt (call $jm_isFeature_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+      (if (call $jt (call $jm_isFeature_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
         (then
           (if (call $jt (call $jnot (call $jm_isOpenGL_0 (local.get $this))))
             (then
@@ -727,11 +727,11 @@
   )
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS (local.get $l_openGLFeatureFactory))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_OPENGL_AS_GAME_THREAD (local.get $l_openGLFeatureFactory)))))))))
     (then
-      (if (call $jt (call $jm_isFeature_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+      (if (call $jt (call $jm_isFeature_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
         (then
           (if (call $jt (call $jb (i64.ne (local.get $l_gameFeature) (call $jm_getType_0 (local.get $this)))))
             (then
-              (drop (call $jm_setType_1__hO (local.get $this) (local.get $l_gameFeature)))
+              (drop (call $jm_setType_1__hO__xOpenGLFeature (local.get $this) (local.get $l_gameFeature)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -746,11 +746,11 @@
   )
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_IMAGE_COLOR_DEPTH_4444 (local.get $l_openGLFeatureFactory))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_IMAGE_COLOR_DEPTH_565 (local.get $l_openGLFeatureFactory))))))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_IMAGE_COLOR_DEPTH_8888 (local.get $l_openGLFeatureFactory)))))))))
     (then
-      (if (call $jt (call $jm_isFeature_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+      (if (call $jt (call $jm_isFeature_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
         (then
           (if (call $jt (call $jb (i64.ne (call $jm_getImageColor_0 (local.get $this)) (local.get $l_gameFeature))))
             (then
-              (drop (call $jm_setImageColor_1__hO (local.get $this) (local.get $l_gameFeature)))
+              (drop (call $jm_setImageColor_1__hO__xOpenGLFeature (local.get $this) (local.get $l_gameFeature)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -803,11 +803,11 @@
   )
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_OPENGL_COLOR_DEPTH_4444 (local.get $l_openGLFeatureFactory))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_OPENGL_COLOR_DEPTH_565 (local.get $l_openGLFeatureFactory))))))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_OPENGL_COLOR_DEPTH_8888 (local.get $l_openGLFeatureFactory)))))))))
     (then
-      (if (call $jt (call $jm_isFeature_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+      (if (call $jt (call $jm_isFeature_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
         (then
           (if (call $jt (call $jb (i64.ne (call $jm_getColor_0 (local.get $this)) (local.get $l_gameFeature))))
             (then
-              (drop (call $jm_setColor_1__hO (local.get $this) (local.get $l_gameFeature)))
+              (drop (call $jm_setColor_1__hO__xOpenGLFeature (local.get $this) (local.get $l_gameFeature)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -822,9 +822,9 @@
   )
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_OPENGL_AUTO_SELECT (local.get $l_openGLFeatureFactory))))) (then (i32.const 1)) (else (call $jt (call $jb (i64.eq (local.get $l_gameFeature) (call $jgetf_OPENGL_MINIMUM (local.get $l_openGLFeatureFactory)))))))))
     (then
-      (if (call $jt (call $jm_isFeature_1__hO (local.get $l_features) (local.get $l_gameFeature)))
+      (if (call $jt (call $jm_isFeature_1__hO__xFeature (local.get $l_features) (local.get $l_gameFeature)))
         (then
-          (drop (call $jm_setVersionSelector_1__hO (local.get $this) (local.get $l_gameFeature)))
+          (drop (call $jm_setVersionSelector_1__hO__xOpenGLFeature (local.get $this) (local.get $l_gameFeature)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -860,7 +860,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLConfiguration__m_setImageColor_1__pO (param $this i64) (param $p_imageColor i64) (result i64)
+(func $OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature (param $this i64) (param $p_imageColor i64) (result i64)
   (local $l_imageColor i64)
   (local.set $l_imageColor (local.get $p_imageColor))
   (drop (call $OpenGLConfiguration__uset_imageColor (local.get $this) (local.get $l_imageColor)))
@@ -872,7 +872,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLConfiguration__m_setColor_1__pO (param $this i64) (param $p_color i64) (result i64)
+(func $OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature (param $this i64) (param $p_color i64) (result i64)
   (local $l_color i64)
   (local.set $l_color (local.get $p_color))
   (drop (call $OpenGLConfiguration__uset_color (local.get $this) (local.get $l_color)))
@@ -884,7 +884,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLConfiguration__m_setVersionSelector_1__pO (param $this i64) (param $p_versionSelector i64) (result i64)
+(func $OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature (param $this i64) (param $p_versionSelector i64) (result i64)
   (local $l_versionSelector i64)
   (local.set $l_versionSelector (local.get $p_versionSelector))
   (drop (call $OpenGLConfiguration__uset_versionSelector (local.get $this) (local.get $l_versionSelector)))
@@ -896,7 +896,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLConfiguration__m_setType_1__pO (param $this i64) (param $p_type i64) (result i64)
+(func $OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature (param $this i64) (param $p_type i64) (result i64)
   (local $l_type i64)
   (local.set $l_type (local.get $p_type))
   (drop (call $OpenGLConfiguration__uset_type (local.get $this) (local.get $l_type)))

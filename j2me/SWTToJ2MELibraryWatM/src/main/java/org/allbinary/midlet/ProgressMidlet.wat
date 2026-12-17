@@ -108,7 +108,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_runTask_1__hO (local.get $l_primaryThreadPool) (local.get $l_runnable)))
+      (drop (call $jm_runTask_1__hO__xRunnable (local.get $l_primaryThreadPool) (local.get $l_runnable)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -120,7 +120,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $ProgressMidlet__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ProgressMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "exit")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ProgressMidlet__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ProgressMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "exit")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -140,7 +140,7 @@
         (then
           (local.set $l_e2 (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $ProgressMidlet__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ProgressMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "exit")) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ProgressMidlet__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ProgressMidlet__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "exit")) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))

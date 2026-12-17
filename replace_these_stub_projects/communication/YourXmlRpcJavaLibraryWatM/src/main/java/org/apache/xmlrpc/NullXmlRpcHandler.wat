@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NullXmlRpcHandler__m_execute_2__pSO (param $this i64) (param $p_method i64) (param $p_params i64) (result i64)
+(func $NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList (param $this i64) (param $p_method i64) (param $p_params i64) (result i64)
   (local $l_method i64)
   (local $l_params i64)
   (local.set $l_method (local.get $p_method))

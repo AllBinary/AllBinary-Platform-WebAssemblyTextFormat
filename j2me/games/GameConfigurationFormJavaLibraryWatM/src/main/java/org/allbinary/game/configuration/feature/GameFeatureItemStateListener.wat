@@ -137,9 +137,9 @@
   (local $l_gameFeature i64)
   (drop (call $GameFeatureItemStateListener__clinit))
   (local.set $l_gameFeature (local.get $p_gameFeature))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $GameFeatureItemStateListener__sget_toggleList) (local.get $l_gameFeature))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xGameFeature (call $GameFeatureItemStateListener__sget_toggleList) (local.get $l_gameFeature))))
     (then
-      (drop (call $jm_add_1__hO (call $GameFeatureItemStateListener__sget_toggleList) (local.get $l_gameFeature)))
+      (drop (call $jm_add_1__hO__xGameFeature (call $GameFeatureItemStateListener__sget_toggleList) (local.get $l_gameFeature)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -150,7 +150,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameFeatureItemStateListener__m_itemStateChanged_1__pO (param $this i64) (param $p_item i64) (result i64)
+(func $GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem (param $this i64) (param $p_item i64) (result i64)
   (local $l_item i64)
   (local $l_itemLabel i64)
   (local $l_gameFeatureUtil i64)
@@ -165,7 +165,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $GameFeatureItemStateListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ITEM_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_itemLabel))) (local.get $this) (call $jr_str (jlit "itemStateChanged"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameFeatureItemStateListener__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ITEM_LABEL (call $CommonLabels__s_getInstance_0))) (local.get $l_itemLabel))) (local.get $this) (call $jr_str (jlit "itemStateChanged"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -173,7 +173,7 @@
       )
       (if (call $jt (call $jb (call $jisa (call $jclass (local.get $l_item)) (global.get $jcid_GameConfigurationGauge))))
         (then
-          (drop (call $jm_change_2__hOO (call $GameConfigurationUtil__s_getInstance_0) (call $GameFeatureItemStateListener__uget_gameOptionsForm (local.get $this)) (local.get $l_item)))
+          (drop (call $jm_change_2__hOO__x0_GameConfigurationGauge (call $GameConfigurationUtil__s_getInstance_0) (call $GameFeatureItemStateListener__uget_gameOptionsForm (local.get $this)) (local.get $l_item)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -191,7 +191,7 @@
               )
               (if (call $jt (call $jm_isExclusive_1__hS (local.get $l_gameFeatureUtil) (local.get $l_itemLabel)))
                 (then
-                  (drop (call $jm_updateExclusiveForChoiceGroup_1__hO (local.get $l_gameFeatureUtil) (local.get $l_item)))
+                  (drop (call $jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup (local.get $l_gameFeatureUtil) (local.get $l_item)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b0)
@@ -199,7 +199,7 @@
                   )
                 )
                 (else
-                  (drop (call $jm_updateMultiple_1__hO (local.get $l_gameFeatureUtil) (local.get $l_item)))
+                  (drop (call $jm_updateMultiple_1__hO__xChoiceGroup (local.get $l_gameFeatureUtil) (local.get $l_item)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b0)
@@ -223,7 +223,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $GameFeatureItemStateListener__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "itemStateChanged")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GameFeatureItemStateListener__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "itemStateChanged")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

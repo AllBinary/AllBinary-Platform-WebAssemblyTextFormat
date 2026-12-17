@@ -90,7 +90,7 @@
   (local $l_scale i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N69182 i32)
+  (local $jfirst_N69194 i32)
   (local $l_featureInterface i64)
   (local $l_rectangle i64)
   (local.set $l_resource (local.get $p_resource))
@@ -121,15 +121,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N69182 (i32.const 1))
+  (local.set $jfirst_N69194 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N69182))
+      (if (i32.eqz (local.get $jfirst_N69194))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N69182 (i32.const 0))
+      (local.set $jfirst_N69194 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -193,7 +193,7 @@
   (local $l_featureInterface i64)
   (local $l_animationInterfaceFactoryInterface i64)
   (local $l_index i64)
-  (local $jfirst_N70174 i32)
+  (local $jfirst_N70186 i32)
   (local $l_NO_ANIMATION_AVAILABLE_FROM i64)
   (local $l_FOR_FACTORIES i64)
   (local $l_FOR_RESOURCE i64)
@@ -201,9 +201,9 @@
   (local $l_RESOURCES_LABEL i64)
   (local $l_stringBuffer i64)
   (local $l_size2 i64)
-  (local $jfirst_N71419 i32)
-  (local $jfirst_N71660 i32)
-  (local $jfirst_N70538 i32)
+  (local $jfirst_N71431 i32)
+  (local $jfirst_N71672 i32)
+  (local $jfirst_N70550 i32)
   (local $l_result i64)
   (local.set $l_resource (local.get $p_resource))
   (local.set $l_list (call $jm_getList_0 (local.get $this)))
@@ -227,15 +227,15 @@
   (local.set $l_featureInterface (i64.const 0))
   (local.set $l_animationInterfaceFactoryInterface (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N70174 (i32.const 1))
+  (local.set $jfirst_N70186 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N70174))
+      (if (i32.eqz (local.get $jfirst_N70186))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70174 (i32.const 0))
+      (local.set $jfirst_N70186 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -249,7 +249,7 @@
       )
       (if (call $jt (call $jm_isFeature_0 (local.get $l_featureInterface)))
         (then
-          (drop (call $jm_add_1__hO (local.get $l_resourceTypeAvailableList) (local.get $l_featureInterface)))
+          (drop (call $jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface (local.get $l_resourceTypeAvailableList) (local.get $l_featureInterface)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -324,15 +324,15 @@
         )
       )
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N71419 (i32.const 1))
+      (local.set $jfirst_N71431 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N71419))
+          (if (i32.eqz (local.get $jfirst_N71431))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N71419 (i32.const 0))
+          (local.set $jfirst_N71431 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size2)))))
             (then
               (br $b2)
@@ -369,15 +369,15 @@
         )
       )
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N71660 (i32.const 1))
+      (local.set $jfirst_N71672 (i32.const 1))
       (block $b4
         (loop $c5
-          (if (i32.eqz (local.get $jfirst_N71660))
+          (if (i32.eqz (local.get $jfirst_N71672))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N71660 (i32.const 0))
+          (local.set $jfirst_N71672 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b4)
@@ -397,7 +397,7 @@
           )
           (if (call $jt (call $jm_isFeature_0 (local.get $l_featureInterface)))
             (then
-              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_featureInterface))))
+              (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface (call $StringUtil__s_getInstance_0) (local.get $l_featureInterface))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b4)
@@ -444,15 +444,15 @@
         )
       )
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N70538 (i32.const 1))
+      (local.set $jfirst_N70550 (i32.const 1))
       (block $b6
         (loop $c7
-          (if (i32.eqz (local.get $jfirst_N70538))
+          (if (i32.eqz (local.get $jfirst_N70550))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N70538 (i32.const 0))
+          (local.set $jfirst_N70550 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b6)

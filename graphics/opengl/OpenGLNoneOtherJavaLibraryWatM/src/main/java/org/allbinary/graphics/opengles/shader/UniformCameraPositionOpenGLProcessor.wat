@@ -59,7 +59,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $UniformCameraPositionOpenGLProcessor__m_process_2__pOO (param $this i64) (param $p_gl i64) (param $p_anyType i64) (result i64)
+(func $UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any (param $this i64) (param $p_gl i64) (param $p_anyType i64) (result i64)
   (local $l_gl i64)
   (local $l_anyType i64)
   (local.set $l_gl (local.get $p_gl))

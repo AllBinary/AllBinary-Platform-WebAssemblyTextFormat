@@ -57,7 +57,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $TopULayerBounds__m_visit_1__pO (param $this i64) (param $p_boundsVisitorInterface i64) (result i64)
+(func $TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface (param $this i64) (param $p_boundsVisitorInterface i64) (result i64)
   (local $l_boundsVisitorInterface i64)
   (local.set $l_boundsVisitorInterface (local.get $p_boundsVisitorInterface))
   (if (call $jt (call $jb (i64.gt_s (call $jm_getX_0 (local.get $l_boundsVisitorInterface)) (call $jm_getMaxX_0 (call $TopULayerBounds__uget_rectangle (local.get $this))))))

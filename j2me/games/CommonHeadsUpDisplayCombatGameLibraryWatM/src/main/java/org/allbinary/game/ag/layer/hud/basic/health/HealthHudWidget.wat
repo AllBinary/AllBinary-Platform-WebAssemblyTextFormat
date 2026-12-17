@@ -219,12 +219,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HealthHudWidget__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $HealthHudWidget__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_index i64)
   (local $jfirst_N71174 i32)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_process_1__hO (call $HealthHudWidget__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_process_1__hO__xGraphics (call $HealthHudWidget__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -247,7 +247,7 @@
       )
       (if (call $jt (call $jm_isTime_1__hL (call $HealthHudWidget__uget_timeDelayHelper (local.get $this)) (call $jgetf_startTime (call $HealthHudWidget__uget_gameTickTimeDelayHelper (local.get $this)))))
         (then
-          (drop (call $jm_paintXY_3__hOII (call $HealthHudWidget__uget_animationInterface (local.get $this)) (local.get $l_graphics) (call $jr_aget (call $HealthHudWidget__uget_xArray (local.get $this)) (local.get $l_index)) (call $jm_getY_0 (local.get $this))))
+          (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (call $HealthHudWidget__uget_animationInterface (local.get $this)) (local.get $l_graphics) (call $jr_aget (call $HealthHudWidget__uget_xArray (local.get $this)) (local.get $l_index)) (call $jm_getY_0 (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -264,7 +264,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HealthHudWidget__m_paintThreed_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $HealthHudWidget__m_paintThreed_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (return (i64.const 0))

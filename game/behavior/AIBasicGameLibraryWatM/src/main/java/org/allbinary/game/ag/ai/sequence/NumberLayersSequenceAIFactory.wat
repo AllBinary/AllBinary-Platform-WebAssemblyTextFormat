@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO (param $this i64) (param $p_numberOfEnemiesLeft i64) (param $p_artificialIntelligenceInterface i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
+(func $NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (param $this i64) (param $p_numberOfEnemiesLeft i64) (param $p_artificialIntelligenceInterface i64) (param $p_ownerLayerInterface i64) (param $p_gameInput i64) (result i64)
   (local $l_numberOfEnemiesLeft i64)
   (local $l_artificialIntelligenceInterface i64)
   (local $l_ownerLayerInterface i64)

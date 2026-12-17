@@ -90,7 +90,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addListener_1__hO (call $MineLayer__uget_viewPositionEventHandler (local.get $this)) (local.get $this)))
+  (drop (call $jm_addListener_1__hO__xAllBinaryLayer (call $MineLayer__uget_viewPositionEventHandler (local.get $this)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

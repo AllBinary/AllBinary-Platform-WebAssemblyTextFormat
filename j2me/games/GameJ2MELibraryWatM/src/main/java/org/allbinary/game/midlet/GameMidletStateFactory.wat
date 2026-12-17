@@ -78,10 +78,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameMidletStateFactory__m_setCurrentGameState_1__pO (param $this i64) (param $p_currentGameState i64) (result i64)
+(func $GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState (param $this i64) (param $p_currentGameState i64) (result i64)
   (local $l_currentGameState i64)
   (local.set $l_currentGameState (local.get $p_currentGameState))
-  (drop (call $jm_putF_3__hSOS (call $GameMidletStateFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_CURRENT (call $CommonLabels__s_getInstance_0))) (call $jr_str (jlit " GameState: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_currentGameState)))) (local.get $this) (call $jr_str (jlit "setCurrentGameState"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameMidletStateFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_CURRENT (call $CommonLabels__s_getInstance_0))) (call $jr_str (jlit " GameState: "))) (call $jm_toString_1__hO__xGameState (call $StringUtil__s_getInstance_0) (local.get $l_currentGameState)))) (local.get $this) (call $jr_str (jlit "setCurrentGameState"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

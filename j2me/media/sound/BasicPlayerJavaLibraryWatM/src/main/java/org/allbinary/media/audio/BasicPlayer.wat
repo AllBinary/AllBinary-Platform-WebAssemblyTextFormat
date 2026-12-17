@@ -114,12 +114,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicPlayer__m_addPlayerListener_1__pO (param $this i64) (param $p_playerListener i64) (result i64)
+(func $BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener (param $this i64) (param $p_playerListener i64) (result i64)
   (local $l_playerListener i64)
   (local.set $l_playerListener (local.get $p_playerListener))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $BasicPlayer__uget_listenersList (local.get $this)) (local.get $l_playerListener))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xPlayerListener (call $BasicPlayer__uget_listenersList (local.get $this)) (local.get $l_playerListener))))
     (then
-      (drop (call $jm_add_1__hO (call $BasicPlayer__uget_listenersList (local.get $this)) (local.get $l_playerListener)))
+      (drop (call $jm_add_1__hO__xPlayerListener (call $BasicPlayer__uget_listenersList (local.get $this)) (local.get $l_playerListener)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -130,10 +130,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicPlayer__m_removePlayerListener_1__pO (param $this i64) (param $p_playerListener i64) (result i64)
+(func $BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener (param $this i64) (param $p_playerListener i64) (result i64)
   (local $l_playerListener i64)
   (local.set $l_playerListener (local.get $p_playerListener))
-  (drop (call $jm_remove_1__hO (call $BasicPlayer__uget_listenersList (local.get $this)) (local.get $l_playerListener)))
+  (drop (call $jm_remove_1__hO__xPlayerListener (call $BasicPlayer__uget_listenersList (local.get $this)) (local.get $l_playerListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

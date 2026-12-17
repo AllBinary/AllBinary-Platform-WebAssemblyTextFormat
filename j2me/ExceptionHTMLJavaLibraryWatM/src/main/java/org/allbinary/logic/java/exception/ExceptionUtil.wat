@@ -94,7 +94,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ExceptionUtil__m_getStackTrace_1__pO (param $this i64) (param $p_e i64) (result i64)
+(func $ExceptionUtil__m_getStackTrace_1__pO__xThrowable (param $this i64) (param $p_e i64) (result i64)
   (local $l_e i64)
   (local.set $l_e (local.get $p_e))
   (drop (call $jm_printStackTrace_0 (local.get $l_e)))

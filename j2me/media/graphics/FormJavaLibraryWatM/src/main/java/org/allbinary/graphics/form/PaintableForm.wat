@@ -103,7 +103,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PaintableForm__m_init_2__pOO (param $this i64) (param $p_rectangle i64) (param $p_formType i64) (result i64)
+(func $PaintableForm__m_init_2__pOO__xRectangle_FormType (param $this i64) (param $p_rectangle i64) (param $p_formType i64) (result i64)
   (local $l_rectangle i64)
   (local $l_formType i64)
   (local $l_point i64)

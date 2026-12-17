@@ -86,7 +86,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ColorFromEventUtil__m_getForegroundColor_1__pO (param $this i64) (param $p_gameCanvasInterface i64) (result i64)
+(func $ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas (param $this i64) (param $p_gameCanvasInterface i64) (result i64)
   (local $l_gameCanvasInterface i64)
   (local $l_color i64)
   (local $l_geographicMapCompositeInterface i64)

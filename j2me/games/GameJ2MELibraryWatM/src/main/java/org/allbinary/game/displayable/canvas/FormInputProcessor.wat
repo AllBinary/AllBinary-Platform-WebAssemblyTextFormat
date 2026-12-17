@@ -111,7 +111,7 @@
   (local.set $l_deviceId (local.get $p_deviceId))
   (block $b0
     (loop $c1
-      (drop (call $PreLogUtil__s_put_3__hSOU (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hU (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_KEY_CODE_LABEL (call $FormInputProcessor__uget_inputFactory (local.get $this)))) (local.get $l_keyCode)) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (call $jgetf_DEVICE_ID_LABEL (call $FormInputProcessor__uget_inputFactory (local.get $this)))) (local.get $l_deviceId))) (local.get $this) (call $jgetf_KEY_PRESSED (call $FormInputProcessor__uget_gameInputStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOU__xString_0_0 (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_KEY_CODE_LABEL (call $FormInputProcessor__uget_inputFactory (local.get $this)))) (local.get $l_keyCode)) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (call $jgetf_DEVICE_ID_LABEL (call $FormInputProcessor__uget_inputFactory (local.get $this)))) (local.get $l_deviceId))) (local.get $this) (call $jgetf_KEY_PRESSED (call $FormInputProcessor__uget_gameInputStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -123,13 +123,13 @@
           (br $b0)
         )
       )
-      (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO (call $FormInputProcessor__uget_gameKeyEventFactory (local.get $this)) (call $FormInputProcessor__uget_allBinaryGameCanvas (local.get $this)) (local.get $l_input)))
+      (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO__x0_Input (call $FormInputProcessor__uget_gameKeyEventFactory (local.get $this)) (call $FormInputProcessor__uget_allBinaryGameCanvas (local.get $this)) (local.get $l_input)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_fireEventForGameKeyEvent_1__hO (call $FormInputProcessor__uget_downKeyEventHandler (local.get $this)) (local.get $l_gameKeyEvent)))
+      (drop (call $jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent (call $FormInputProcessor__uget_downKeyEventHandler (local.get $this)) (local.get $l_gameKeyEvent)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -141,7 +141,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $FormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $FormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $FormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $FormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $FormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $FormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -157,7 +157,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $FormInputProcessor__m_keyReleasedByDevice_3__pOII (param $this i64) (param $p_canvas i64) (param $p_keyCode i64) (param $p_deviceId i64) (result i64)
+(func $FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (param $this i64) (param $p_canvas i64) (param $p_keyCode i64) (param $p_deviceId i64) (result i64)
   (local $l_canvas i64)
   (local $l_keyCode i64)
   (local $l_deviceId i64)
@@ -177,9 +177,9 @@
           (br $b0)
         )
       )
-      (if (call $jt (call $jm_isEnter_1__hO (call $FormInputProcessor__uget_platformKeyFactory (local.get $this)) (local.get $l_input)))
+      (if (call $jt (call $jm_isEnter_1__hO__xInput (call $FormInputProcessor__uget_platformKeyFactory (local.get $this)) (local.get $l_input)))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOU (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hU (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_KEY_CODE_LABEL (call $FormInputProcessor__uget_inputFactory (local.get $this)))) (local.get $l_keyCode)) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (call $jgetf_DEVICE_ID_LABEL (call $FormInputProcessor__uget_inputFactory (local.get $this)))) (local.get $l_deviceId))) (local.get $this) (call $jgetf_KEY_RELEASED (call $FormInputProcessor__uget_gameInputStrings (local.get $this)))))
+          (drop (call $PreLogUtil__s_put_3__hSOU__xString_0_0 (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_KEY_CODE_LABEL (call $FormInputProcessor__uget_inputFactory (local.get $this)))) (local.get $l_keyCode)) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (call $jgetf_DEVICE_ID_LABEL (call $FormInputProcessor__uget_inputFactory (local.get $this)))) (local.get $l_deviceId))) (local.get $this) (call $jgetf_KEY_RELEASED (call $FormInputProcessor__uget_gameInputStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -192,19 +192,19 @@
             )
           )
           (local.set $l_gameKeyEventSourceInterface (local.get $l_canvas))
-          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO (call $FormInputProcessor__uget_gameKeyEventFactory (local.get $this)) (local.get $l_gameKeyEventSourceInterface) (local.get $l_gameKey)))
+          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey (call $FormInputProcessor__uget_gameKeyEventFactory (local.get $this)) (local.get $l_gameKeyEventSourceInterface) (local.get $l_gameKey)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $FormInputProcessor__uget_upGameKeyEventHandler (local.get $this)) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $FormInputProcessor__uget_upGameKeyEventHandler (local.get $this)) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $jm_getInstanceForDevice_1__hI (call $FormInputProcessor__uget_upGameKeyEventHandler (local.get $this)) (local.get $l_deviceId)) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $jm_getInstanceForDevice_1__hI (call $FormInputProcessor__uget_upGameKeyEventHandler (local.get $this)) (local.get $l_deviceId)) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -218,7 +218,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $FormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $FormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $FormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $FormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $FormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $FormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

@@ -164,10 +164,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ShaderComposite__m_init_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $ShaderComposite__m_init_1__pO__xGL10 (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local.set $l_gl (local.get $p_gl))
-  (drop (call $ShaderComposite__uset_programHandle (local.get $this) (call $jm_init_3__hOAU (call $ShaderComposite__uget_shaderInitializer (local.get $this)) (local.get $l_gl) (call $ShaderComposite__uget_shaderArray (local.get $this)) (call $jgetf_attributeArray (call $ShaderComposite__uget_compositeShaderUpdater (local.get $this))))))
+  (drop (call $ShaderComposite__uset_programHandle (local.get $this) (call $jm_init_3__hOAU__xGL10_0_0 (call $ShaderComposite__uget_shaderInitializer (local.get $this)) (local.get $l_gl) (call $ShaderComposite__uget_shaderArray (local.get $this)) (call $jgetf_attributeArray (call $ShaderComposite__uget_compositeShaderUpdater (local.get $this))))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

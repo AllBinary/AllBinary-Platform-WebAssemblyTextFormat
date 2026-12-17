@@ -88,7 +88,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DisplayPointScalar__m_process_1__pO (param $this i64) (param $p_point i64) (result i64)
+(func $DisplayPointScalar__m_process_1__pO__xGPoint (param $this i64) (param $p_point i64) (result i64)
   (local $l_point i64)
   (local.set $l_point (local.get $p_point))
   (return (local.get $l_point))

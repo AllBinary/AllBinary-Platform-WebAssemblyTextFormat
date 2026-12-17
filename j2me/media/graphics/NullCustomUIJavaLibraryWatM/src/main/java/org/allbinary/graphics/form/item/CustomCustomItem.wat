@@ -60,7 +60,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CustomCustomItem__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $CustomCustomItem__m_updateMeasurement_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (return (i64.const 0))

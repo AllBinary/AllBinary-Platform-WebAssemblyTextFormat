@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ShaderInitializer__m_init_3__pOAA (param $this i64) (param $p_gl i64) (param $p_shader i64) (param $p_attributeArray i64) (result i64)
+(func $ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA (param $this i64) (param $p_gl i64) (param $p_shader i64) (param $p_attributeArray i64) (result i64)
   (local $l_gl i64)
   (local $l_shader i64)
   (local $l_attributeArray i64)

@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LicenseCheckRunnableFactory__m_getInstance_1__pO (param $this i64) (param $p_specialDemoGameMidlet i64) (result i64)
+(func $LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet (param $this i64) (param $p_specialDemoGameMidlet i64) (result i64)
   (local $l_specialDemoGameMidlet i64)
   (local.set $l_specialDemoGameMidlet (local.get $p_specialDemoGameMidlet))
   (return (call $NullABRunnable__s_getInstance_0))

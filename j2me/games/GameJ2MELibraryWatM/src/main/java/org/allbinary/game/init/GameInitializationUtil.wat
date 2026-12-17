@@ -74,7 +74,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $GameInitializationUtil__m_initDemo_3__pOOO (param $this i64) (param $p_abeClientInformation i64) (param $p_canvas i64) (param $p_gameInitializationInterfaceFactoryInterface i64) (result i64)
+(func $GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (param $this i64) (param $p_abeClientInformation i64) (param $p_canvas i64) (param $p_gameInitializationInterfaceFactoryInterface i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_canvas i64)
   (local $l_gameInitializationInterfaceFactoryInterface i64)
@@ -107,7 +107,7 @@
       )
       (if (call $jt (call $jm_isFeature_1__hU (local.get $l_features) (call $jgetf_LOAD_ALL (local.get $l_mainFeatureFactory))))
         (then
-          (drop (call $jm_initGame_3__hOOO (local.get $this) (local.get $l_abeClientInformation) (local.get $l_canvas) (local.get $l_gameInitializationInterfaceFactoryInterface)))
+          (drop (call $jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (local.get $this) (local.get $l_abeClientInformation) (local.get $l_canvas) (local.get $l_gameInitializationInterfaceFactoryInterface)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -123,7 +123,7 @@
                   (return (i64.const 0))
                 )
               )
-              (drop (call $jm_init_3__hOUI (local.get $l_gameInitializationInterface) (local.get $l_abeClientInformation) (call $jm_getCustomCommandListener_0 (local.get $l_canvas)) (call $jm_getLevel_0 (call $jgetf_LOAD_EARLY (local.get $l_resourceLoadingLevelFactory)))))
+              (drop (call $jm_init_3__hOUI__xAbeClientInformationInterface_0_int (local.get $l_gameInitializationInterface) (local.get $l_abeClientInformation) (call $jm_getCustomCommandListener_0 (local.get $l_canvas)) (call $jm_getLevel_0 (call $jgetf_LOAD_EARLY (local.get $l_resourceLoadingLevelFactory)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -158,7 +158,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameInitializationUtil__m_initGame_3__pOOO (param $this i64) (param $p_abeClientInformation i64) (param $p_canvas i64) (param $p_gameInitializationInterfaceFactoryInterface i64) (result i64)
+(func $GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (param $this i64) (param $p_abeClientInformation i64) (param $p_canvas i64) (param $p_gameInitializationInterfaceFactoryInterface i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_canvas i64)
   (local $l_gameInitializationInterfaceFactoryInterface i64)
@@ -181,7 +181,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_init_3__hOUI (local.get $l_gameInitializationInterface) (local.get $l_abeClientInformation) (call $jm_getCustomCommandListener_0 (local.get $l_canvas)) (call $jm_getLevel_0 (call $jgetf_LOAD_ALL (local.get $l_resourceLoadingLevelFactory)))))
+      (drop (call $jm_init_3__hOUI__xAbeClientInformationInterface_0_int (local.get $l_gameInitializationInterface) (local.get $l_abeClientInformation) (call $jm_getCustomCommandListener_0 (local.get $l_canvas)) (call $jm_getLevel_0 (call $jgetf_LOAD_ALL (local.get $l_resourceLoadingLevelFactory)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

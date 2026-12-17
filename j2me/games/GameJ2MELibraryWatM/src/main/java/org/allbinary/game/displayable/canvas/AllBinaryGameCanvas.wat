@@ -373,7 +373,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $AllBinaryGameCanvas__uset_colorFillPaintable (local.get $this) (call $jm_getInstance_2__hUZ (call $ColorFillPaintableFactory__s_getInstance_0) (call $jgetf_BLACK (call $AllBinaryGameCanvas__uget_basicColorFactory (local.get $this))) (i64.const 1))))
+  (drop (call $AllBinaryGameCanvas__uset_colorFillPaintable (local.get $this) (call $jm_getInstance_2__hUZ__x0_boolean (call $ColorFillPaintableFactory__s_getInstance_0) (call $jgetf_BLACK (call $AllBinaryGameCanvas__uget_basicColorFactory (local.get $this))) (i64.const 1))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -491,7 +491,7 @@
     )
   )
   (drop (call $AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface (local.get $this) (local.get $l_gameInitializationInterfaceFactoryInterface)))
-  (drop (call $jm_init_2__hOZ (local.get $this) (local.get $l_gameLayerManager) (local.get $l_buffered)))
+  (drop (call $jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean (local.get $this) (local.get $l_gameLayerManager) (local.get $l_buffered)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -568,7 +568,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_font i64)
   (local $l_popupMenuRectangle i64)
@@ -584,7 +584,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))) (call $jgetf_FD_WIDTH (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this)))) (call $MyFontProcessor__s_defaultCharWidth_1__hO (local.get $l_font))) (call $jgetf_FD_HEIGHT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this)))) (call $jm_getHeight_0 (local.get $l_font)))) (local.get $this) (call $jgetf_UPDATE_MEASUREMENT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))) (call $jgetf_FD_WIDTH (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this)))) (call $MyFontProcessor__s_defaultCharWidth_1__hO__xFont (local.get $l_font))) (call $jgetf_FD_HEIGHT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this)))) (call $jm_getHeight_0 (local.get $l_font)))) (local.get $this) (call $jgetf_UPDATE_MEASUREMENT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -596,7 +596,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_updateMeasurement_1__hO (call $AllBinaryGameCanvas__uget_myFormUtil (local.get $this)) (local.get $l_graphics)))
+      (drop (call $jm_updateMeasurement_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_myFormUtil (local.get $this)) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -614,7 +614,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_init_1__hO (local.get $l_basicPopupMenuPaintable) (local.get $l_popupMenuRectangle)))
+      (drop (call $jm_init_1__hO__xRectangle (local.get $l_basicPopupMenuPaintable) (local.get $l_popupMenuRectangle)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -628,7 +628,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_init_1__hO (local.get $l_popupMenuInputProcessor) (local.get $l_popupMenuRectangle)))
+          (drop (call $jm_init_1__hO__xRectangle (local.get $l_popupMenuInputProcessor) (local.get $l_popupMenuRectangle)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -648,7 +648,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -691,10 +691,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_onEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local.set $l_eventObject (local.get $p_eventObject))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -703,20 +703,20 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO (param $this i64) (param $p_displayChangeEvent i64) (result i64)
+(func $AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (param $this i64) (param $p_displayChangeEvent i64) (result i64)
   (local $l_displayChangeEvent i64)
   (local $l_e i64)
   (local.set $l_displayChangeEvent (local.get $p_displayChangeEvent))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))) (call $jm_toString_0 (call $DisplayInfoSingleton__s_getInstance_0)))) (local.get $this) (call $jgetf_UPDATE_MEASUREMENT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))) (call $jm_toString_0 (call $DisplayInfoSingleton__s_getInstance_0)))) (local.get $this) (call $jgetf_UPDATE_MEASUREMENT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
       (drop (call $AllBinaryGameCanvas__uset_myFontProcessor (local.get $this) (call $AllBinaryGameCanvas__uget_updateMyFontProcessor (local.get $this))))
-      (drop (call $jm_onDisplayChangeEvent_2__hOO (call $AllBinaryGameCanvas__uget_menuBehavior (local.get $this)) (local.get $this) (local.get $l_displayChangeEvent)))
+      (drop (call $jm_onDisplayChangeEvent_2__hOO__x0_DisplayChangeEvent (call $AllBinaryGameCanvas__uget_menuBehavior (local.get $this)) (local.get $this) (local.get $l_displayChangeEvent)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -728,7 +728,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $AllBinaryGameCanvas__uget_canvasStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -744,7 +744,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO (param $this i64) (param $p_displayChangeEvent i64) (result i64)
+(func $AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent (param $this i64) (param $p_displayChangeEvent i64) (result i64)
   (local $l_displayChangeEvent i64)
   (local $l_formType i64)
   (local $l_rectangle i64)
@@ -761,7 +761,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_init_2__hOO (call $AllBinaryGameCanvas__uget_menuForm (local.get $this)) (local.get $l_rectangle) (local.get $l_formType)))
+  (drop (call $jm_init_2__hOO__xRectangle_FormType (call $AllBinaryGameCanvas__uget_menuForm (local.get $this)) (local.get $l_rectangle) (local.get $l_formType)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -769,7 +769,7 @@
   )
   (if (call $jt (call $jb (i64.ne (call $AllBinaryGameCanvas__uget_currentTouchInputFactory (local.get $this)) (call $NoButtonsTouchInputFactory__s_getInstance_0))))
     (then
-      (drop (call $jm_toggle_2__hZU (call $AllBinaryGameCanvas__uget_touchButtonFactory (local.get $this)) (call $jm_isPaused_0 (local.get $this)) (call $jm_getList_0 (call $AllBinaryGameCanvas__uget_currentTouchInputFactory (local.get $this)))))
+      (drop (call $jm_toggle_2__hZU__xboolean_0 (call $AllBinaryGameCanvas__uget_touchButtonFactory (local.get $this)) (call $jm_isPaused_0 (local.get $this)) (call $jm_getList_0 (call $AllBinaryGameCanvas__uget_currentTouchInputFactory (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -834,13 +834,13 @@
       )
       (if (call $jt (call $jm_isFeature_1__hU (local.get $l_features) (call $jgetf_TOUCH_ENABLED (call $AllBinaryGameCanvas__uget_touchFeatureFactory (local.get $this)))))
         (then
-          (drop (call $jm_setOpenMenuPaintable_1__hO (local.get $this) (call $BasicPopupMenuPaintable__new_3 (local.get $l_popupMenuRectangle) (call $jm_getBackgroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this))) (call $jm_getForegroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this))))))
+          (drop (call $jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable (local.get $this) (call $BasicPopupMenuPaintable__new_3 (local.get $l_popupMenuRectangle) (call $jm_getBackgroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this))) (call $jm_getForegroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this))))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_setPopupMenuInputProcessor_1__hO (local.get $this) (call $PopupMenuInputProcessor__new_4 (call $BasicArrayListD__new_0) (i64.const -1) (local.get $this) (local.get $l_popupMenuRectangle))))
+          (drop (call $jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor (local.get $this) (call $PopupMenuInputProcessor__new_4 (call $BasicArrayListD__new_0) (i64.const -1) (local.get $this) (local.get $l_popupMenuRectangle))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -871,7 +871,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "initMenu")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "initMenu")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -931,7 +931,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setMenuForm_1__hU (local.get $this) (call $CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)) (local.get $l_items) (local.get $l_rectangle) (local.get $l_formType) (i64.const 25) (i64.const 0) (call $jm_getBackgroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this))) (call $jm_getForegroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this))))))
+  (drop (call $jm_setMenuForm_1__hU (local.get $this) (call $CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_0_0 (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)) (local.get $l_items) (local.get $l_rectangle) (local.get $l_formType) (i64.const 25) (i64.const 0) (call $jm_getBackgroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this))) (call $jm_getForegroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this))))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -969,7 +969,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_scrollSelectionForm) (call $ScrollSelectionFormNoneFactory__s_getInstance_0))))
     (then
-      (drop (call $jm_setFormPaintable_1__hO (local.get $this) (call $FormPaintable__new_1 (local.get $l_scrollSelectionForm))))
+      (drop (call $jm_setFormPaintable_1__hO__xFormPaintable (local.get $this) (call $FormPaintable__new_1 (local.get $l_scrollSelectionForm))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1004,7 +1004,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "initMenu")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "initMenu")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1027,7 +1027,7 @@
   (local $l_items i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N112075 i32)
+  (local $jfirst_N112161 i32)
   (local $l_formType i64)
   (local $l_rectangle i64)
   (local.set $l_scrollSelectionForm (call $jm_getMenuForm_0 (local.get $this)))
@@ -1062,15 +1062,15 @@
   )
   (local.set $l_size (call $jr_alen (local.get $l_items)))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N112075 (i32.const 1))
+  (local.set $jfirst_N112161 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N112075))
+      (if (i32.eqz (local.get $jfirst_N112161))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N112075 (i32.const 0))
+      (local.set $jfirst_N112161 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -1100,7 +1100,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_init_2__hOO (local.get $l_scrollSelectionForm) (local.get $l_rectangle) (local.get $l_formType)))
+  (drop (call $jm_init_2__hOO__xRectangle_FormType (local.get $l_scrollSelectionForm) (local.get $l_rectangle) (local.get $l_formType)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1128,7 +1128,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_toggle_2__hZU (call $AllBinaryGameCanvas__uget_touchButtonFactory (local.get $this)) (call $jm_isPaused_0 (local.get $this)) (call $jm_getImmutableInstance_0 (call $BasicArrayListUtil__s_getInstance_0))))
+  (drop (call $jm_toggle_2__hZU__xboolean_0 (call $AllBinaryGameCanvas__uget_touchButtonFactory (local.get $this)) (call $jm_isPaused_0 (local.get $this)) (call $jm_getImmutableInstance_0 (call $BasicArrayListUtil__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1144,7 +1144,7 @@
   (i64.const 0)
 )
 (func $AllBinaryGameCanvas__m_unPause_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UNPAUSE (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UNPAUSE (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1168,7 +1168,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_toggle_2__hZU (call $AllBinaryGameCanvas__uget_touchButtonFactory (local.get $this)) (call $jm_isPaused_0 (local.get $this)) (call $jm_getImmutableInstance_0 (call $BasicArrayListUtil__s_getInstance_0))))
+  (drop (call $jm_toggle_2__hZU__xboolean_0 (call $AllBinaryGameCanvas__uget_touchButtonFactory (local.get $this)) (call $jm_isPaused_0 (local.get $this)) (call $jm_getImmutableInstance_0 (call $BasicArrayListUtil__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1240,7 +1240,7 @@
   (i64.const 0)
 )
 (func $AllBinaryGameCanvas__m_toggleMenu_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_TOGGLE_MENU (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_TOGGLE_MENU (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1388,7 +1388,7 @@
   (i64.const 0)
 )
 (func $AllBinaryGameCanvas__m_setProcessGameProcessorInit_0 (param $this i64) (result i64)
-  (drop (call $jm_setProcessGameProcessor_1__hO (local.get $this) (call $GameProcessor__new_1 (local.get $this))))
+  (drop (call $jm_setProcessGameProcessor_1__hO__xGameProcessor (local.get $this) (call $GameProcessor__new_1 (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1407,7 +1407,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_init_2__pOZ (param $this i64) (param $p_gameLayerManager i64) (param $p_buffered i64) (result i64)
+(func $AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean (param $this i64) (param $p_gameLayerManager i64) (param $p_buffered i64) (result i64)
   (local $l_gameLayerManager i64)
   (local $l_buffered i64)
   (local $l_BUFF_MESSAGE i64)
@@ -1426,7 +1426,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setLayerManager_1__hO (local.get $this) (local.get $l_gameLayerManager)))
+  (drop (call $jm_setLayerManager_1__hO__xAllBinaryGameLayerManager (local.get $this) (local.get $l_gameLayerManager)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1435,7 +1435,7 @@
   (if (call $jt (call $jnot (local.get $l_buffered)))
     (then
       (local.set $l_BUFF_MESSAGE (call $jr_str (jlit "XXX Not Buffering Causes Concurrency Issues XXX")))
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (local.get $l_BUFF_MESSAGE) (local.get $this) (call $jgetf_CONSTRUCTOR (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (local.get $l_BUFF_MESSAGE) (local.get $this) (call $jgetf_CONSTRUCTOR (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1513,7 +1513,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setEndGameStatePaintable_1__hO (local.get $this) (call $EndGamePaintable__new_1 (local.get $this))))
+  (drop (call $jm_setEndGameStatePaintable_1__hO__xEndGamePaintable (local.get $this) (call $EndGamePaintable__new_1 (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1578,7 +1578,7 @@
   (i64.const 0)
 )
 (func $AllBinaryGameCanvas__m_mediaInit_0 (param $this i64) (result i64)
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_NOT_IMPLEMENTED (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_NOT_IMPLEMENTED (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1587,7 +1587,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_initConfigurable_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_progressCanvas i64)
   (local $l_gameFeatureFactory i64)
@@ -1608,7 +1608,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_initGame_3__hOOO (call $GameInitializationUtil__s_getInstance_0) (local.get $l_abeClientInformation) (local.get $this) (call $AllBinaryGameCanvas__uget_gameInitializationInterfaceFactoryInterface (local.get $this))))
+  (drop (call $jm_initGame_3__hOOO__xAbeClientInformationInterface_0_0 (call $GameInitializationUtil__s_getInstance_0) (local.get $l_abeClientInformation) (local.get $this) (call $AllBinaryGameCanvas__uget_gameInitializationInterfaceFactoryInterface (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1634,7 +1634,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Sound Changing To: "))) (call $jm_isFeature_1__hU (local.get $l_features) (call $jgetf_SOUND (local.get $l_gameFeatureFactory))))) (local.get $this) (call $jr_str (jlit "initConfigurable"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Sound Changing To: "))) (call $jm_isFeature_1__hU (local.get $l_features) (call $jgetf_SOUND (local.get $l_gameFeatureFactory))))) (local.get $this) (call $jr_str (jlit "initConfigurable"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1697,10 +1697,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_initApp_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
-  (drop (call $jm_initConfigurable_1__hO (local.get $this) (local.get $l_abeClientInformation)))
+  (drop (call $jm_initConfigurable_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1754,7 +1754,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_fireEvent_1__hO (call $GameInitializedEventHandler__s_getInstance_0) (local.get $l_gameInitializedEvent)))
+  (drop (call $jm_fireEvent_1__hO__xGameInitializedEvent (call $GameInitializedEventHandler__s_getInstance_0) (local.get $l_gameInitializedEvent)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1781,19 +1781,19 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO (param $this i64) (param $p_nextTouchInput i64) (result i64)
+(func $AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput (param $this i64) (param $p_nextTouchInput i64) (result i64)
   (local $l_nextTouchInput i64)
   (local.set $l_nextTouchInput (local.get $p_nextTouchInput))
   (if (call $jt (call $jb (i64.ne (local.get $l_nextTouchInput) (call $AllBinaryGameCanvas__uget_currentTouchInputFactory (local.get $this)))))
     (then
       (drop (call $AllBinaryGameCanvas__uset_currentTouchInputFactory (local.get $this) (local.get $l_nextTouchInput)))
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $AllBinaryGameCanvas__uget_currentTouchInputFactory (local.get $this))) (local.get $this) (call $jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY (call $AllBinaryGameCanvas__uget_gameInputStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $AllBinaryGameCanvas__uget_currentTouchInputFactory (local.get $this))) (local.get $this) (call $jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY (call $AllBinaryGameCanvas__uget_gameInputStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_toggle_2__hZU (call $AllBinaryGameCanvas__uget_touchButtonFactory (local.get $this)) (call $jm_isPaused_0 (local.get $this)) (call $jm_getList_0 (call $AllBinaryGameCanvas__uget_currentTouchInputFactory (local.get $this)))))
+      (drop (call $jm_toggle_2__hZU__xboolean_0 (call $AllBinaryGameCanvas__uget_touchButtonFactory (local.get $this)) (call $jm_isPaused_0 (local.get $this)) (call $jm_getList_0 (call $AllBinaryGameCanvas__uget_currentTouchInputFactory (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1855,7 +1855,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
   (drop (call $jm_removeAllCommands_0 (local.get $this)))
@@ -1870,7 +1870,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCommandListener_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_setCommandListener_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1970,7 +1970,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_itemStateChanged_1__pO (param $this i64) (param $p_item i64) (result i64)
+(func $AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem (param $this i64) (param $p_item i64) (result i64)
   (local $l_item i64)
   (local $l_itemLabel i64)
   (local $l_gameFeatureUtil i64)
@@ -1984,7 +1984,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ITEM_LABEL (call $AllBinaryGameCanvas__uget_commonLabels (local.get $this)))) (local.get $l_itemLabel))) (local.get $this) (call $jr_str (jlit "itemStateChanged"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ITEM_LABEL (call $AllBinaryGameCanvas__uget_commonLabels (local.get $this)))) (local.get $l_itemLabel))) (local.get $this) (call $jr_str (jlit "itemStateChanged"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -2000,7 +2000,7 @@
           )
           (if (call $jt (call $jm_isExclusive_1__hS (local.get $l_gameFeatureUtil) (local.get $l_itemLabel)))
             (then
-              (drop (call $jm_updateExclusiveForChoiceGroup_1__hO (local.get $l_gameFeatureUtil) (local.get $l_item)))
+              (drop (call $jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup (local.get $l_gameFeatureUtil) (local.get $l_item)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -2008,7 +2008,7 @@
               )
             )
             (else
-              (drop (call $jm_updateMultiple_1__hO (local.get $l_gameFeatureUtil) (local.get $l_item)))
+              (drop (call $jm_updateMultiple_1__hO__xChoiceGroup (local.get $l_gameFeatureUtil) (local.get $l_item)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -2048,7 +2048,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "itemStateChanged")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "itemStateChanged")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -2138,7 +2138,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setLayerManager_1__pO (param $this i64) (param $p_layerManager i64) (result i64)
+(func $AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager (param $this i64) (param $p_layerManager i64) (result i64)
   (local $l_layerManager i64)
   (local.set $l_layerManager (local.get $p_layerManager))
   (drop (call $AllBinaryGameCanvas__uset_gameLayerManager (local.get $this) (local.get $l_layerManager)))
@@ -2158,7 +2158,7 @@
   (i64.const 0)
 )
 (func $AllBinaryGameCanvas__m_processGameOver_0 (param $this i64) (result i64)
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_SET_GAME_OVER (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_SET_GAME_OVER (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2210,7 +2210,7 @@
       )
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "isHighScoreSubmitted: "))) (local.get $l_highScoreSubmitted))) (local.get $this) (call $jr_str (jlit "setHighScoreSubmitted"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "isHighScoreSubmitted: "))) (local.get $l_highScoreSubmitted))) (local.get $this) (call $jr_str (jlit "setHighScoreSubmitted"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2224,10 +2224,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setGameState_1__pO (param $this i64) (param $p_gameState i64) (result i64)
+(func $AllBinaryGameCanvas__m_setGameState_1__pO__xGameState (param $this i64) (param $p_gameState i64) (result i64)
   (local $l_gameState i64)
   (local.set $l_gameState (local.get $p_gameState))
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_GAME_STATE (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))) (call $jm_toString_1__hO (call $AllBinaryGameCanvas__uget_stringUtil (local.get $this)) (local.get $l_gameState)))) (local.get $this) (call $jgetf_SET_GAME_STATE (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_GAME_STATE (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))) (call $jm_toString_1__hO__xGameState (call $AllBinaryGameCanvas__uget_stringUtil (local.get $this)) (local.get $l_gameState)))) (local.get $this) (call $jgetf_SET_GAME_STATE (call $AllBinaryGameCanvas__uget_gameStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2320,24 +2320,24 @@
 )
 (func $AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (param $this i64) (result i64)
   (local $l_index i64)
-  (local $jfirst_N120916 i32)
+  (local $jfirst_N121002 i32)
   (local $l_playerGameInput i64)
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Remove PlayerInput Listeners")) (local.get $this) (call $jr_str (jlit "removeAllGameKeyInputListeners"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Remove PlayerInput Listeners")) (local.get $this) (call $jr_str (jlit "removeAllGameKeyInputListeners"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $AllBinaryGameCanvas__uget_localPlayerGameInputList (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N120916 (i32.const 1))
+  (local.set $jfirst_N121002 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N120916))
+      (if (i32.eqz (local.get $jfirst_N121002))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N120916 (i32.const 0))
+      (local.set $jfirst_N121002 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -2349,7 +2349,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_removeKeyInputListener_1__hO (local.get $this) (local.get $l_playerGameInput)))
+      (drop (call $jm_removeKeyInputListener_1__hO__xPlayerGameInput (local.get $this) (local.get $l_playerGameInput)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -2370,10 +2370,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_removeKeyInputListener_1__pO (param $this i64) (param $p_playerGameInput i64) (result i64)
+(func $AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput (param $this i64) (param $p_playerGameInput i64) (result i64)
   (local $l_playerGameInput i64)
   (local.set $l_playerGameInput (local.get $p_playerGameInput))
-  (drop (call $jm_removeListener_1__hO (call $AllBinaryGameCanvas__uget_gameKeyEventHandler (local.get $this)) (local.get $l_playerGameInput)))
+  (drop (call $jm_removeListener_1__hO__xPlayerGameInput (call $AllBinaryGameCanvas__uget_gameKeyEventHandler (local.get $this)) (local.get $l_playerGameInput)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2422,7 +2422,7 @@
 )
 (func $AllBinaryGameCanvas__m_cleanupGame_0 (param $this i64) (result i64)
   (local $l_progressCanvas i64)
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLEANUP (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLEANUP (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2461,7 +2461,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO (param $this i64) (param $p_resourceLoadingLevel i64) (result i64)
+(func $AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel (param $this i64) (param $p_resourceLoadingLevel i64) (result i64)
   (local $l_resourceLoadingLevel i64)
   (local $l_gameInitializedEvent i64)
   (local.set $l_resourceLoadingLevel (local.get $p_resourceLoadingLevel))
@@ -2471,13 +2471,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setResourceLoadingLevel_1__hO (local.get $l_gameInitializedEvent) (local.get $l_resourceLoadingLevel)))
+  (drop (call $jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel (local.get $l_gameInitializedEvent) (local.get $l_resourceLoadingLevel)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_fireEvent_1__hO (call $GameInitializedEventHandler__s_getInstance_0) (local.get $l_gameInitializedEvent)))
+  (drop (call $jm_fireEvent_1__hO__xGameInitializedEvent (call $GameInitializedEventHandler__s_getInstance_0) (local.get $l_gameInitializedEvent)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2502,7 +2502,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_fireEvent_1__hO (call $GameInitializedEventHandler__s_getInstance_0) (local.get $l_gameInitializedEvent)))
+  (drop (call $jm_fireEvent_1__hO__xGameInitializedEvent (call $GameInitializedEventHandler__s_getInstance_0) (local.get $l_gameInitializedEvent)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2667,7 +2667,7 @@
   )
   (if (call $jt (call $jb (i64.eq (call $jm_getCustomCommandListener_0 (local.get $this)) (call $NullCommandListener__sget_NULL_COMMAND_LISTENER))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Show Game Paintable in DemoCanvas Thread")) (local.get $this) (call $AllBinaryGameCanvas__uget_BUILD_GAME (local.get $this))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Show Game Paintable in DemoCanvas Thread")) (local.get $this) (call $AllBinaryGameCanvas__uget_BUILD_GAME (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -2681,7 +2681,7 @@
       )
     )
     (else
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "No GameCanvasStartListener")) (local.get $this) (call $AllBinaryGameCanvas__uget_BUILD_GAME (local.get $this))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "No GameCanvasStartListener")) (local.get $this) (call $AllBinaryGameCanvas__uget_BUILD_GAME (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -2707,8 +2707,8 @@
 (func $AllBinaryGameCanvas__m_buildGame2_0 (param $this i64) (result i64)
   (local $l_playerGameInput i64)
   (local $l_index i64)
-  (local $jfirst_N123512 i32)
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ENABLE_PLAYER_GAME_INPUTS (call $AllBinaryGameCanvas__uget_gameInputStrings (local.get $this)))) (call $jm_size_0 (call $AllBinaryGameCanvas__uget_localPlayerGameInputList (local.get $this))))) (local.get $this) (call $AllBinaryGameCanvas__uget_BUILD_GAME (local.get $this))))
+  (local $jfirst_N123598 i32)
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ENABLE_PLAYER_GAME_INPUTS (call $AllBinaryGameCanvas__uget_gameInputStrings (local.get $this)))) (call $jm_size_0 (call $AllBinaryGameCanvas__uget_localPlayerGameInputList (local.get $this))))) (local.get $this) (call $AllBinaryGameCanvas__uget_BUILD_GAME (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2716,15 +2716,15 @@
   )
   (local.set $l_playerGameInput (i64.const 0))
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $AllBinaryGameCanvas__uget_localPlayerGameInputList (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N123512 (i32.const 1))
+  (local.set $jfirst_N123598 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N123512))
+      (if (i32.eqz (local.get $jfirst_N123598))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N123512 (i32.const 0))
+      (local.set $jfirst_N123598 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -2736,7 +2736,7 @@
           (br $b0)
         )
       )
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ENABLE_PLAYER_GAME_INPUT (call $AllBinaryGameCanvas__uget_gameInputStrings (local.get $this)))) (call $jm_toString_0 (local.get $l_playerGameInput)))) (local.get $this) (call $AllBinaryGameCanvas__uget_BUILD_GAME (local.get $this))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_ENABLE_PLAYER_GAME_INPUT (call $AllBinaryGameCanvas__uget_gameInputStrings (local.get $this)))) (call $jm_toString_0 (local.get $l_playerGameInput)))) (local.get $this) (call $AllBinaryGameCanvas__uget_BUILD_GAME (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -2748,7 +2748,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addKeyInputListener_1__hO (local.get $this) (local.get $l_playerGameInput)))
+      (drop (call $jm_addKeyInputListener_1__hO__xPlayerGameInput (local.get $this) (local.get $l_playerGameInput)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -2763,10 +2763,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_addKeyInputListener_1__pO (param $this i64) (param $p_playerGameInput i64) (result i64)
+(func $AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput (param $this i64) (param $p_playerGameInput i64) (result i64)
   (local $l_playerGameInput i64)
   (local.set $l_playerGameInput (local.get $p_playerGameInput))
-  (drop (call $jm_addListenerForPlayer_2__hOI (call $GameKeyEventHandler__s_getInstance_0) (local.get $l_playerGameInput) (call $jm_getPlayerInputId_0 (local.get $l_playerGameInput))))
+  (drop (call $jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int (call $GameKeyEventHandler__s_getInstance_0) (local.get $l_playerGameInput) (call $jm_getPlayerInputId_0 (local.get $l_playerGameInput))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2775,7 +2775,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO (param $this i64) (param $p_gameCanvasStartListener i64) (result i64)
+(func $AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface (param $this i64) (param $p_gameCanvasStartListener i64) (result i64)
   (local $l_gameCanvasStartListener i64)
   (local.set $l_gameCanvasStartListener (local.get $p_gameCanvasStartListener))
   (drop (call $AllBinaryGameCanvas__uset_gameCanvasStartListener (local.get $this) (local.get $l_gameCanvasStartListener)))
@@ -2787,7 +2787,7 @@
   (local $l_levelAsString i64)
   (local $l_level i64)
   (local $l_gameInfo i64)
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2801,7 +2801,7 @@
   )
   (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.ne (local.get $l_hashtable) (i64.const 0)))) (then (call $jt (call $jb (i64.gt_s (call $jm_size_0 (local.get $l_hashtable)) (i64.const 0))))) (else (i32.const 0)))))
     (then
-      (local.set $l_levelAsString (call $jm_get_1__hO (local.get $l_hashtable) (call $GameInfo__sget_LEVEL_NAME)))
+      (local.set $l_levelAsString (call $jm_get_1__hO__xAny (local.get $l_hashtable) (call $GameInfo__sget_LEVEL_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -2831,7 +2831,7 @@
   (i64.const 0)
 )
 (func $AllBinaryGameCanvas__m_getLoadStateHashtable_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $AllBinaryGameCanvas__uget_commonLabels (local.get $this)))) (call $jm_toString_1__hO (call $AllBinaryGameCanvas__uget_stringUtil (local.get $this)) (call $AllBinaryGameCanvas__uget_hashtable (local.get $this))))) (local.get $this) (call $jr_str (jlit "getLoadStateHashtable"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $AllBinaryGameCanvas__uget_commonLabels (local.get $this)))) (call $jm_toString_1__hO (call $AllBinaryGameCanvas__uget_stringUtil (local.get $this)) (call $AllBinaryGameCanvas__uget_hashtable (local.get $this))))) (local.get $this) (call $jr_str (jlit "getLoadStateHashtable"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2841,10 +2841,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO (param $this i64) (param $p_hashtable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable (param $this i64) (param $p_hashtable i64) (result i64)
   (local $l_hashtable i64)
   (local.set $l_hashtable (local.get $p_hashtable))
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $AllBinaryGameCanvas__uget_commonLabels (local.get $this)))) (call $jm_toString_1__hO (call $AllBinaryGameCanvas__uget_stringUtil (local.get $this)) (local.get $l_hashtable)))) (local.get $this) (call $jr_str (jlit "setLoadStateHashtable"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $AllBinaryGameCanvas__uget_commonLabels (local.get $this)))) (call $jm_toString_1__hO__xABHashtable (call $AllBinaryGameCanvas__uget_stringUtil (local.get $this)) (local.get $l_hashtable)))) (local.get $this) (call $jr_str (jlit "setLoadStateHashtable"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2875,7 +2875,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "End: "))) (call $jm_toString_1__hO (call $AllBinaryGameCanvas__uget_stringUtil (local.get $this)) (local.get $l_hashtable)))) (local.get $this) (call $jr_str (jlit "getCurrentStateHashtable"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "End: "))) (call $jm_toString_1__hO__xABHashtable (call $AllBinaryGameCanvas__uget_stringUtil (local.get $this)) (local.get $l_hashtable)))) (local.get $this) (call $jr_str (jlit "getCurrentStateHashtable"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2885,10 +2885,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_paintGameOver_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_NOT_IMPLEMENTED (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_NOT_IMPLEMENTED (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2897,22 +2897,22 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_draw_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $AllBinaryGameCanvas__m_draw_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paint_1__hO (call $AllBinaryGameCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setBasicColorP_2__hOU (call $AllBinaryGameCanvas__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_getForegroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this)))))
+  (drop (call $jm_setBasicColorP_2__hOU__xGraphics_0 (call $AllBinaryGameCanvas__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_getForegroundBasicColor_0 (call $AllBinaryGameCanvas__uget_gameLayerManager (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $AllBinaryGameCanvas__uget_gameSpecificPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_gameSpecificPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2921,10 +2921,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_clear_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $AllBinaryGameCanvas__m_clear_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paint_1__hO (call $AllBinaryGameCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2933,10 +2933,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $AllBinaryGameCanvas__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_process_1__hO (call $AllBinaryGameCanvas__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_process_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2948,19 +2948,19 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_draw_1__hO (local.get $this) (local.get $l_graphics)))
+  (drop (call $jm_draw_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $AllBinaryGameCanvas__uget_menuPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_menuPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $AllBinaryGameCanvas__uget_progressPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_progressPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -2969,7 +2969,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_paintThreed_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (return (i64.const 0))
@@ -2979,28 +2979,28 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_nonBotPaint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paint_1__hO (call $AllBinaryGameCanvas__uget_endGamePaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_endGamePaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $AllBinaryGameCanvas__uget_intermissionPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_intermissionPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paintIntermission_1__hO (local.get $this) (local.get $l_graphics)))
+  (drop (call $jm_paintIntermission_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $AllBinaryGameCanvas__uget_touchPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $AllBinaryGameCanvas__uget_touchPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -3009,7 +3009,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_paintIntermission_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (return (i64.const 0))
@@ -3088,7 +3088,7 @@
   (local $l_deviceId i64)
   (local.set $l_keyCode (local.get $p_keyCode))
   (local.set $l_deviceId (local.get $p_deviceId))
-  (drop (call $jm_keyReleasedByDevice_3__hOII (call $AllBinaryGameCanvas__uget_inputProcessor (local.get $this)) (local.get $this) (local.get $l_keyCode) (local.get $l_deviceId)))
+  (drop (call $jm_keyReleasedByDevice_3__hOII__x0_int_int (call $AllBinaryGameCanvas__uget_inputProcessor (local.get $this)) (local.get $this) (local.get $l_keyCode) (local.get $l_deviceId)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -3134,7 +3134,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_commandAction_2__hUO (call $jm_getCustomCommandListener_0 (local.get $this)) (call $jgetf_SET_DISPLAYABLE (local.get $l_myCommandsFactory)) (local.get $l_progressCanvas)))
+      (drop (call $jm_commandAction_2__hUO__x0_ProgressCanvas (call $jm_getCustomCommandListener_0 (local.get $this)) (call $jgetf_SET_DISPLAYABLE (local.get $l_myCommandsFactory)) (local.get $l_progressCanvas)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -3298,7 +3298,7 @@
   (local $l_e i64)
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START_RUNNABLE (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_START_RUNNABLE (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -3390,7 +3390,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -3402,7 +3402,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -3431,7 +3431,7 @@
     (then
       (if (call $jt (call $jm_isDefault_1__hU (local.get $l_features) (call $jgetf_OPENGL_AS_GAME_THREAD (call $AllBinaryGameCanvas__uget_openGLFeatureFactory (local.get $this)))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_getName_0 (call $jgetf_OPENGL_AS_GAME_THREAD (call $AllBinaryGameCanvas__uget_openGLFeatureFactory (local.get $this)))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_getName_0 (call $jgetf_OPENGL_AS_GAME_THREAD (call $AllBinaryGameCanvas__uget_openGLFeatureFactory (local.get $this)))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -3441,7 +3441,7 @@
       )
       (if (call $jt (call $J2MEUtil__s_isHTML_0))
         (then
-          (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_HTML (call $GraphicsStrings__s_getInstance_0)) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_HTML (call $GraphicsStrings__s_getInstance_0)) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -3477,7 +3477,7 @@
     (else
       (if (call $jt (call $jm_isDefault_1__hU (local.get $l_features) (call $jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS (call $AllBinaryGameCanvas__uget_openGLFeatureFactory (local.get $this)))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_getName_0 (call $jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS (call $AllBinaryGameCanvas__uget_openGLFeatureFactory (local.get $this)))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jm_getName_0 (call $jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS (call $AllBinaryGameCanvas__uget_openGLFeatureFactory (local.get $this)))) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -3512,7 +3512,7 @@
           )
         )
         (else
-          (drop (call $jm_putF_3__hSOS (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "this thread")) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "this thread")) (local.get $this) (call $jgetf_RUN (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -3632,7 +3632,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOUU (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $AllBinaryGameCanvas__uget_SET_RUNNING (local.get $this)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOUU__xString_0_0_0 (call $AllBinaryGameCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $AllBinaryGameCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $AllBinaryGameCanvas__uget_SET_RUNNING (local.get $this)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -3737,7 +3737,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ (param $this i64) (param $p_abeClientInformation i64) (param $p_name i64) (param $p_score i64) (param $p_autoSubmit i64) (param $p_isLast i64) (result i64)
+(func $AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean (param $this i64) (param $p_abeClientInformation i64) (param $p_name i64) (param $p_score i64) (param $p_autoSubmit i64) (param $p_isLast i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_name i64)
   (local $l_score i64)
@@ -3748,7 +3748,7 @@
   (local.set $l_score (local.get $p_score))
   (local.set $l_autoSubmit (local.get $p_autoSubmit))
   (local.set $l_isLast (local.get $p_isLast))
-  (drop (call $jm_setHighScore_6__hOOSLZZ (call $AllBinaryGameCanvas__uget_gameBehavior (local.get $this)) (local.get $l_abeClientInformation) (local.get $this) (local.get $l_name) (local.get $l_score) (local.get $l_autoSubmit) (local.get $l_isLast)))
+  (drop (call $jm_setHighScore_6__hOOSLZZ__xAbeClientInformationInterface_0_String_long_boolean_boolean (call $AllBinaryGameCanvas__uget_gameBehavior (local.get $this)) (local.get $l_abeClientInformation) (local.get $this) (local.get $l_name) (local.get $l_score) (local.get $l_autoSubmit) (local.get $l_isLast)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -3757,7 +3757,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ (param $this i64) (param $p_abeClientInformation i64) (param $p_name i64) (param $p_score i64) (param $p_autoSubmit i64) (param $p_isLast i64) (result i64)
+(func $AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean (param $this i64) (param $p_abeClientInformation i64) (param $p_name i64) (param $p_score i64) (param $p_autoSubmit i64) (param $p_isLast i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_name i64)
   (local $l_score i64)
@@ -3784,7 +3784,7 @@
   )
   (if (call $jt (local.get $l_isLast))
     (then
-      (drop (call $jm_commandAction_2__hUO (call $jm_getCustomCommandListener_0 (local.get $this)) (call $jgetf_SET_MENU_DISPLAYABLE (call $GameCommandsFactory__s_getInstance_0)) (local.get $l_textBox)))
+      (drop (call $jm_commandAction_2__hUO__x0_HighScoreTextBox (call $jm_getCustomCommandListener_0 (local.get $this)) (call $jgetf_SET_MENU_DISPLAYABLE (call $GameCommandsFactory__s_getInstance_0)) (local.get $l_textBox)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -3794,7 +3794,7 @@
   )
   (if (call $jt (local.get $l_autoSubmit))
     (then
-      (drop (call $jm_runTask_1__hO (call $SecondaryThreadPool__s_getInstance_0) (call $SaveHighScoreRunnable__new_2 (local.get $l_isLast) (local.get $l_textBox))))
+      (drop (call $jm_runTask_1__hO__xSaveHighScoreRunnable (call $SecondaryThreadPool__s_getInstance_0) (call $SaveHighScoreRunnable__new_2 (local.get $l_isLast) (local.get $l_textBox))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -3827,7 +3827,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setProgressPaintable_1__pO (param $this i64) (param $p_paintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface (param $this i64) (param $p_paintable i64) (result i64)
   (local $l_paintable i64)
   (local.set $l_paintable (local.get $p_paintable))
   (drop (call $AllBinaryGameCanvas__uset_progressPaintable (local.get $this) (local.get $l_paintable)))
@@ -3844,7 +3844,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setTouchPaintableP_1__pO (param $this i64) (param $p_paintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable (param $this i64) (param $p_paintable i64) (result i64)
   (local $l_paintable i64)
   (local.set $l_paintable (local.get $p_paintable))
   (drop (call $AllBinaryGameCanvas__uset_touchPaintable (local.get $this) (local.get $l_paintable)))
@@ -3856,7 +3856,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setEndGamePaintable_1__pO (param $this i64) (param $p_endGamePaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable (param $this i64) (param $p_endGamePaintable i64) (result i64)
   (local $l_endGamePaintable i64)
   (local.set $l_endGamePaintable (local.get $p_endGamePaintable))
   (drop (call $AllBinaryGameCanvas__uset_endGamePaintable (local.get $this) (local.get $l_endGamePaintable)))
@@ -3868,7 +3868,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO (param $this i64) (param $p_intermissionPaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable (param $this i64) (param $p_intermissionPaintable i64) (result i64)
   (local $l_intermissionPaintable i64)
   (local.set $l_intermissionPaintable (local.get $p_intermissionPaintable))
   (drop (call $AllBinaryGameCanvas__uset_intermissionPaintable (local.get $this) (local.get $l_intermissionPaintable)))
@@ -3885,7 +3885,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO (param $this i64) (param $p_highScoresPaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable (param $this i64) (param $p_highScoresPaintable i64) (result i64)
   (local $l_highScoresPaintable i64)
   (local.set $l_highScoresPaintable (local.get $p_highScoresPaintable))
   (drop (call $AllBinaryGameCanvas__uset_highScoresPaintable (local.get $this) (local.get $l_highScoresPaintable)))
@@ -3905,18 +3905,18 @@
 (func $AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (param $this i64) (result i64)
   (local $l_playerGameInput i64)
   (local $l_index i64)
-  (local $jfirst_N132911 i32)
+  (local $jfirst_N132997 i32)
   (local.set $l_playerGameInput (i64.const 0))
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $AllBinaryGameCanvas__uget_localPlayerGameInputList (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N132911 (i32.const 1))
+  (local.set $jfirst_N132997 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N132911))
+      (if (i32.eqz (local.get $jfirst_N132997))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N132911 (i32.const 0))
+      (local.set $jfirst_N132997 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -3928,7 +3928,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_removeListener_1__hO (call $AllBinaryGameCanvas__uget_gameKeyEventHandler (local.get $this)) (local.get $l_playerGameInput)))
+      (drop (call $jm_removeListener_1__hO__xPlayerGameInput (call $AllBinaryGameCanvas__uget_gameKeyEventHandler (local.get $this)) (local.get $l_playerGameInput)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -3949,10 +3949,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_addPlayerGameInput_1__pO (param $this i64) (param $p_playerGameInput i64) (result i64)
+(func $AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput (param $this i64) (param $p_playerGameInput i64) (result i64)
   (local $l_playerGameInput i64)
   (local.set $l_playerGameInput (local.get $p_playerGameInput))
-  (drop (call $jm_add_1__hO (call $AllBinaryGameCanvas__uget_localPlayerGameInputList (local.get $this)) (local.get $l_playerGameInput)))
+  (drop (call $jm_add_1__hO__xPlayerGameInput (call $AllBinaryGameCanvas__uget_localPlayerGameInputList (local.get $this)) (local.get $l_playerGameInput)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -3961,7 +3961,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO (param $this i64) (param $p_menuInputProcessor i64) (result i64)
+(func $AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (param $this i64) (param $p_menuInputProcessor i64) (result i64)
   (local $l_menuInputProcessor i64)
   (local.set $l_menuInputProcessor (local.get $p_menuInputProcessor))
   (drop (call $AllBinaryGameCanvas__uset_menuInputProcessor (local.get $this) (local.get $l_menuInputProcessor)))
@@ -3978,7 +3978,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setMenuForm_1__pO (param $this i64) (param $p_menuForm i64) (result i64)
+(func $AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm (param $this i64) (param $p_menuForm i64) (result i64)
   (local $l_menuForm i64)
   (local.set $l_menuForm (local.get $p_menuForm))
   (drop (call $AllBinaryGameCanvas__uset_menuForm (local.get $this) (local.get $l_menuForm)))
@@ -3997,7 +3997,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO (param $this i64) (param $p_touchButtonsPaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable (param $this i64) (param $p_touchButtonsPaintable i64) (result i64)
   (local $l_touchButtonsPaintable i64)
   (local.set $l_touchButtonsPaintable (local.get $p_touchButtonsPaintable))
   (drop (call $AllBinaryGameCanvas__uset_touchButtonsPaintable (local.get $this) (local.get $l_touchButtonsPaintable)))
@@ -4009,7 +4009,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setGameInputProcessor_1__pO (param $this i64) (param $p_gameInputProcessor i64) (result i64)
+(func $AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor (param $this i64) (param $p_gameInputProcessor i64) (result i64)
   (local $l_gameInputProcessor i64)
   (local.set $l_gameInputProcessor (local.get $p_gameInputProcessor))
   (drop (call $AllBinaryGameCanvas__uset_gameInputProcessor (local.get $this) (local.get $l_gameInputProcessor)))
@@ -4021,7 +4021,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setEndGameProcessor_1__pO (param $this i64) (param $p_endGameProcessor i64) (result i64)
+(func $AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor (param $this i64) (param $p_endGameProcessor i64) (result i64)
   (local $l_endGameProcessor i64)
   (local.set $l_endGameProcessor (local.get $p_endGameProcessor))
   (drop (call $AllBinaryGameCanvas__uset_endGameProcessor (local.get $this) (local.get $l_endGameProcessor)))
@@ -4033,7 +4033,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO (param $this i64) (param $p_endGameStatePaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable (param $this i64) (param $p_endGameStatePaintable i64) (result i64)
   (local $l_endGameStatePaintable i64)
   (local.set $l_endGameStatePaintable (local.get $p_endGameStatePaintable))
   (drop (call $AllBinaryGameCanvas__uset_endGameStatePaintable (local.get $this) (local.get $l_endGameStatePaintable)))
@@ -4045,7 +4045,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO (param $this i64) (param $p_nonBotPaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable (param $this i64) (param $p_nonBotPaintable i64) (result i64)
   (local $l_nonBotPaintable i64)
   (local.set $l_nonBotPaintable (local.get $p_nonBotPaintable))
   (drop (call $AllBinaryGameCanvas__uset_nonBotPaintable (local.get $this) (local.get $l_nonBotPaintable)))
@@ -4057,7 +4057,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO (param $this i64) (param $p_startIntermissionPaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable (param $this i64) (param $p_startIntermissionPaintable i64) (result i64)
   (local $l_startIntermissionPaintable i64)
   (local.set $l_startIntermissionPaintable (local.get $p_startIntermissionPaintable))
   (drop (call $AllBinaryGameCanvas__uset_startIntermissionPaintable (local.get $this) (local.get $l_startIntermissionPaintable)))
@@ -4069,7 +4069,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setMainStateProcessor_1__pO (param $this i64) (param $p_mainStateProcessor i64) (result i64)
+(func $AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor (param $this i64) (param $p_mainStateProcessor i64) (result i64)
   (local $l_mainStateProcessor i64)
   (local.set $l_mainStateProcessor (local.get $p_mainStateProcessor))
   (drop (call $AllBinaryGameCanvas__uset_mainStateProcessor (local.get $this) (local.get $l_mainStateProcessor)))
@@ -4081,7 +4081,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO (param $this i64) (param $p_processGameProcessor i64) (result i64)
+(func $AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor (param $this i64) (param $p_processGameProcessor i64) (result i64)
   (local $l_processGameProcessor i64)
   (local.set $l_processGameProcessor (local.get $p_processGameProcessor))
   (drop (call $AllBinaryGameCanvas__uset_processGameProcessor (local.get $this) (local.get $l_processGameProcessor)))
@@ -4093,7 +4093,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO (param $this i64) (param $p_openMenuPaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable (param $this i64) (param $p_openMenuPaintable i64) (result i64)
   (local $l_openMenuPaintable i64)
   (local.set $l_openMenuPaintable (local.get $p_openMenuPaintable))
   (drop (call $AllBinaryGameCanvas__uset_openMenuPaintable (local.get $this) (local.get $l_openMenuPaintable)))
@@ -4105,7 +4105,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO (param $this i64) (param $p_popupMenuInputProcessor i64) (result i64)
+(func $AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor (param $this i64) (param $p_popupMenuInputProcessor i64) (result i64)
   (local $l_popupMenuInputProcessor i64)
   (local.set $l_popupMenuInputProcessor (local.get $p_popupMenuInputProcessor))
   (drop (call $AllBinaryGameCanvas__uset_popupMenuInputProcessor (local.get $this) (local.get $l_popupMenuInputProcessor)))
@@ -4132,7 +4132,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setInputProcessor_1__pO (param $this i64) (param $p_inputProcessor i64) (result i64)
+(func $AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor (param $this i64) (param $p_inputProcessor i64) (result i64)
   (local $l_inputProcessor i64)
   (local.set $l_inputProcessor (local.get $p_inputProcessor))
   (drop (call $AllBinaryGameCanvas__uset_inputProcessor (local.get $this) (local.get $l_inputProcessor)))
@@ -4144,7 +4144,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setMenuPaintable_1__pO (param $this i64) (param $p_menuPaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable (param $this i64) (param $p_menuPaintable i64) (result i64)
   (local $l_menuPaintable i64)
   (local.set $l_menuPaintable (local.get $p_menuPaintable))
   (drop (call $AllBinaryGameCanvas__uset_menuPaintable (local.get $this) (local.get $l_menuPaintable)))
@@ -4156,7 +4156,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setFormPaintable_1__pO (param $this i64) (param $p_formPaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable (param $this i64) (param $p_formPaintable i64) (result i64)
   (local $l_formPaintable i64)
   (local.set $l_formPaintable (local.get $p_formPaintable))
   (drop (call $AllBinaryGameCanvas__uset_formPaintable (local.get $this) (local.get $l_formPaintable)))
@@ -4168,7 +4168,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO (param $this i64) (param $p_gameSpecificPaintable i64) (result i64)
+(func $AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable (param $this i64) (param $p_gameSpecificPaintable i64) (result i64)
   (local $l_gameSpecificPaintable i64)
   (local.set $l_gameSpecificPaintable (local.get $p_gameSpecificPaintable))
   (drop (call $AllBinaryGameCanvas__uset_gameSpecificPaintable (local.get $this) (local.get $l_gameSpecificPaintable)))

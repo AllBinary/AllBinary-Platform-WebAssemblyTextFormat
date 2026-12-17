@@ -132,7 +132,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLUtil__m_onSurfaceCreated_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local $l_e i64)
   (local.set $l_gl (local.get $p_gl))
@@ -141,7 +141,7 @@
       (if (call $jt (call $jnot (call $OpenGLUtil__uget_created (local.get $this))))
         (then
           (drop (call $OpenGLUtil__uset_created (local.get $this) (i64.const 1)))
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_concat (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0)) (call $jm_toString_0 (call $OpenGLCapabilities__s_getInstance_0))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $OpenGLUtil__uget_renderStrings (local.get $this)))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_concat (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0)) (call $jm_toString_0 (call $OpenGLCapabilities__s_getInstance_0))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $OpenGLUtil__uget_renderStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -155,7 +155,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $OpenGLUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLUtil__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $OpenGLUtil__uget_renderStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OpenGLUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLUtil__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $OpenGLUtil__uget_renderStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -171,7 +171,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLUtil__m_onSurfaceCreated_2__pOO (param $this i64) (param $p_gl i64) (param $p_loadTextures i64) (result i64)
+(func $OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures (param $this i64) (param $p_gl i64) (param $p_loadTextures i64) (result i64)
   (local $l_gl i64)
   (local $l_loadTextures i64)
   (local $l_e i64)
@@ -179,13 +179,13 @@
   (local.set $l_loadTextures (local.get $p_loadTextures))
   (block $b0
     (loop $c1
-      (drop (call $jm_load_1__hO (local.get $l_loadTextures) (local.get $l_gl)))
+      (drop (call $jm_load_1__hO__xGL10 (local.get $l_loadTextures) (local.get $l_gl)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_logError_1__hO (call $OpenGLLogUtil__s_getInstance_0) (local.get $l_gl)))
+      (drop (call $jm_logError_1__hO__xGL10 (call $OpenGLLogUtil__s_getInstance_0) (local.get $l_gl)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -197,7 +197,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $OpenGLUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLUtil__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $OpenGLUtil__uget_renderStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OpenGLUtil__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OpenGLUtil__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $OpenGLUtil__uget_renderStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -213,7 +213,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLUtil__m_onSurfaceChanged_2__pOO (param $this i64) (param $p_gl i64) (param $p_graphics i64) (result i64)
+(func $OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics (param $this i64) (param $p_gl i64) (param $p_graphics i64) (result i64)
   (local $l_gl i64)
   (local $l_graphics i64)
   (local $l_progressCanvas i64)
@@ -242,13 +242,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_update_1__hO (local.get $l_progressCanvas) (local.get $l_graphics)))
+  (drop (call $jm_update_1__hO__xOpenGLESGraphics (local.get $l_progressCanvas) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_update_1__hO (call $OpenGLImageCacheFactory__s_getInstance_0) (local.get $l_gl)))
+  (drop (call $jm_update_1__hO__xGL10 (call $OpenGLImageCacheFactory__s_getInstance_0) (local.get $l_gl)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -260,7 +260,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_set_1__hO (local.get $this) (local.get $l_gl)))
+  (drop (call $jm_set_1__hO__xGL10 (local.get $this) (local.get $l_gl)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -269,11 +269,11 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLUtil__m_addImage_1__pO (param $this i64) (param $p_image i64) (result i64)
+(func $OpenGLUtil__m_addImage_1__pO__xImage (param $this i64) (param $p_image i64) (result i64)
   (local $l_image i64)
   (local $l_encapsulateImage i64)
   (local.set $l_image (local.get $p_image))
-  (local.set $l_encapsulateImage (call $jm_encapsulate_1__hO (call $OpenGLUtil__uget_preResourceImageUtil (local.get $this)) (local.get $l_image)))
+  (local.set $l_encapsulateImage (call $jm_encapsulate_1__hO__xImage (call $OpenGLUtil__uget_preResourceImageUtil (local.get $this)) (local.get $l_image)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -281,7 +281,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_encapsulateImage) (local.get $l_image))))
     (then
-      (drop (call $jm_add_1__hO (call $OpenGLUtil__uget_list (local.get $this)) (local.get $l_encapsulateImage)))
+      (drop (call $jm_add_1__hO__xImage (call $OpenGLUtil__uget_list (local.get $this)) (local.get $l_encapsulateImage)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -304,12 +304,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLUtil__m_addRunnable_1__pO (param $this i64) (param $p_runnable i64) (result i64)
+(func $OpenGLUtil__m_addRunnable_1__pO__xRunnable (param $this i64) (param $p_runnable i64) (result i64)
   (local $l_runnable i64)
   (local.set $l_runnable (local.get $p_runnable))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $OpenGLUtil__uget_runnableList (local.get $this)) (local.get $l_runnable))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xRunnable (call $OpenGLUtil__uget_runnableList (local.get $this)) (local.get $l_runnable))))
     (then
-      (drop (call $jm_add_1__hO (call $OpenGLUtil__uget_runnableList (local.get $this)) (local.get $l_runnable)))
+      (drop (call $jm_add_1__hO__xRunnable (call $OpenGLUtil__uget_runnableList (local.get $this)) (local.get $l_runnable)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -330,7 +330,7 @@
   (local $l_runnable i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N88818 i32)
+  (local $jfirst_N88931 i32)
   (local.set $l_runnable (i64.const 0))
   (local.set $l_size (call $jm_size_0 (call $OpenGLUtil__uget_runnableList (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -339,15 +339,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N88818 (i32.const 1))
+  (local.set $jfirst_N88931 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N88818))
+      (if (i32.eqz (local.get $jfirst_N88931))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N88818 (i32.const 0))
+      (local.set $jfirst_N88931 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -380,12 +380,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLUtil__m_set_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $OpenGLUtil__m_set_1__pO__xGL10 (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local $l_size i64)
   (local $l_image i64)
   (local $l_index2 i64)
-  (local $jfirst_N89117 i32)
+  (local $jfirst_N89230 i32)
   (local.set $l_gl (local.get $p_gl))
   (local.set $l_size (call $jm_size_0 (call $OpenGLUtil__uget_list (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -395,15 +395,15 @@
   )
   (local.set $l_image (i64.const 0))
   (local.set $l_index2 (i64.const 0))
-  (local.set $jfirst_N89117 (i32.const 1))
+  (local.set $jfirst_N89230 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N89117))
+      (if (i32.eqz (local.get $jfirst_N89230))
         (then
           (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N89117 (i32.const 0))
+      (local.set $jfirst_N89230 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (local.get $l_size)))))
         (then
           (br $b0)
@@ -415,7 +415,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_set_1__hO (local.get $l_image) (local.get $l_gl)))
+      (drop (call $jm_set_1__hO__xGL10 (local.get $l_image) (local.get $l_gl)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

@@ -75,7 +75,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $Sound__m_setPlayerP_1__pO (param $this i64) (param $p_player i64) (result i64)
+(func $Sound__m_setPlayerP_1__pO__xPlayer (param $this i64) (param $p_player i64) (result i64)
   (local $l_player i64)
   (local.set $l_player (local.get $p_player))
   (drop (call $Sound__uset_player (local.get $this) (local.get $l_player)))
@@ -114,7 +114,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

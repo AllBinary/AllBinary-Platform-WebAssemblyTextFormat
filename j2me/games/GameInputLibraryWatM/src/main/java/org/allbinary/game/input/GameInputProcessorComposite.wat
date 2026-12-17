@@ -79,7 +79,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_onInput_1__hO (call $GameInputProcessorComposite__uget_gameInputProcessorInterface (local.get $this)) (local.get $l_list)))
+      (drop (call $jm_onInput_1__hO__xBasicArrayList (call $GameInputProcessorComposite__uget_gameInputProcessorInterface (local.get $this)) (local.get $l_list)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -91,7 +91,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $GameInputProcessorComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GameInputProcessorComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UPDATE (call $GameInputProcessorComposite__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GameInputProcessorComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GameInputProcessorComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UPDATE (call $GameInputProcessorComposite__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LinePathRelativeAnimation__m_paint_4__pOOOO (param $this i64) (param $p_graphics i64) (param $p_point i64) (param $p_nextPoint i64) (param $p_tiledLayer i64) (result i64)
+(func $LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer (param $this i64) (param $p_graphics i64) (param $p_point i64) (param $p_nextPoint i64) (param $p_tiledLayer i64) (result i64)
   (local $l_graphics i64)
   (local $l_point i64)
   (local $l_nextPoint i64)

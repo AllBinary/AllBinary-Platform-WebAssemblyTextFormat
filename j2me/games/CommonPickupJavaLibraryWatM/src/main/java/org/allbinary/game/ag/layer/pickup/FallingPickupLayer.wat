@@ -70,7 +70,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $FallingPickupLayer__m_processTick_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
   (drop (call $jm_setPosition_3__hUUU (local.get $this) (call $FallingPickupLayer__uget_x (local.get $this)) (call $ji (i64.add (call $FallingPickupLayer__uget_y (local.get $this)) (i64.const 1))) (call $FallingPickupLayer__uget_z (local.get $this))))

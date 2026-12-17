@@ -61,7 +61,7 @@
     )
   )
   (drop (call $DamageWeaponLayer__initFields (local.get $this)))
-  (drop (call $jm_setCollidableInferface_1__hO (local.get $this) (call $CollidableDamageWeaponBehavior__new_1 (i64.const 1))))
+  (drop (call $jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior (local.get $this) (call $CollidableDamageWeaponBehavior__new_1 (i64.const 1))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

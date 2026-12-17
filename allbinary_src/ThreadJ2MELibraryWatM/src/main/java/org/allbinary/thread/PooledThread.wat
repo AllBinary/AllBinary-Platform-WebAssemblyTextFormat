@@ -66,7 +66,7 @@
     )
   )
   (drop (call $PooledThread__initFields (local.get $this)))
-  (drop (call $jm_putF_3__hSOS (call $PooledThread__uget_logUtil (local.get $this)) (call $jgetf_CONSTRUCTOR (call $PooledThread__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $PooledThread__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $PooledThread__uget_logUtil (local.get $this)) (call $jgetf_CONSTRUCTOR (call $PooledThread__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $PooledThread__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -113,7 +113,7 @@
             )
           )
           (drop (call $jsetf_runningTask (call $PooledThread__uget_threadPool (local.get $this)) (i64.const 1)))
-          (drop (call $jm_startTask_1__hO (call $PooledThread__uget_threadPool (local.get $this)) (local.get $l_task2)))
+          (drop (call $jm_startTask_1__hO__xRunnable (call $PooledThread__uget_threadPool (local.get $this)) (local.get $l_task2)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -131,7 +131,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_putF_3__hSOS (local.get $l_logUtil) (call $PooledThread__uget_INTERRUPT_EXCEPTION (local.get $this)) (local.get $this) (call $jgetf_RUN (call $PooledThread__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (local.get $l_logUtil) (call $PooledThread__uget_INTERRUPT_EXCEPTION (local.get $this)) (local.get $this) (call $jgetf_RUN (call $PooledThread__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -158,7 +158,7 @@
               (br $b4)
             )
           )
-          (drop (call $jm_completedTask_1__hO (call $PooledThread__uget_threadPool (local.get $this)) (local.get $l_task2)))
+          (drop (call $jm_completedTask_1__hO__xRunnable (call $PooledThread__uget_threadPool (local.get $this)) (local.get $l_task2)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b4)
@@ -177,7 +177,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_put_4__hSOSU (local.get $l_logUtil) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_EXCEPTION_LABEL (call $PooledThread__uget_commonStrings (local.get $this)))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_task2)))) (local.get $this) (call $jgetf_RUN (call $PooledThread__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (local.get $l_logUtil) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_EXCEPTION_LABEL (call $PooledThread__uget_commonStrings (local.get $this)))) (call $jm_toString_1__hO__xRunnable (call $StringUtil__s_getInstance_0) (local.get $l_task2)))) (local.get $this) (call $jgetf_RUN (call $PooledThread__uget_commonStrings (local.get $this))) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)

@@ -267,7 +267,7 @@
     )
   )
   (drop (call $StartCanvas__uset_gameInitializationInterfaceFactoryInterface (local.get $this) (local.get $l_gameInitializationInterfaceFactoryInterface)))
-  (drop (call $jm_initDemo_3__hOOO (call $GameInitializationUtil__s_getInstance_0) (local.get $l_abeClientInformation) (local.get $this) (local.get $l_gameInitializationInterfaceFactoryInterface)))
+  (drop (call $jm_initDemo_3__hOOO__xAbeClientInformationInterface_0_BasicBuildGameInitializerFactory (call $GameInitializationUtil__s_getInstance_0) (local.get $l_abeClientInformation) (local.get $this) (local.get $l_gameInitializationInterfaceFactoryInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -281,7 +281,7 @@
   )
   (drop (call $StartCanvas__uset_overlayPaintable (local.get $this) (local.get $l_overlayPaintable)))
   (drop (call $StartCanvas__uset_highScoresFactoryInterface (local.get $this) (local.get $l_highScoresFactoryInterface)))
-  (drop (call $jm_setDefaultPaintableInterface_1__hO (local.get $this) (local.get $l_paintable)))
+  (drop (call $jm_setDefaultPaintableInterface_1__hO__xPaintable (local.get $this) (local.get $l_paintable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -335,10 +335,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $StartCanvas__m_onEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local.set $l_eventObject (local.get $p_eventObject))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -347,7 +347,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_onDisplayChangeEvent_1__pO (param $this i64) (param $p_displayChangeEvent i64) (result i64)
+(func $StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (param $this i64) (param $p_displayChangeEvent i64) (result i64)
   (local $l_displayChangeEvent i64)
   (local $l_scrollSelectionForm i64)
   (local $l_formType i64)
@@ -376,7 +376,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_init_2__hOO (local.get $l_scrollSelectionForm) (local.get $l_rectangle) (local.get $l_formType)))
+          (drop (call $jm_init_2__hOO__xRectangle_FormType (local.get $l_scrollSelectionForm) (local.get $l_rectangle) (local.get $l_formType)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -396,7 +396,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $StartCanvas__uget_canvasStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $StartCanvas__uget_canvasStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -463,7 +463,7 @@
               (return (i64.const 0))
             )
           )
-          (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.gt_s (call $jm_size_0 (local.get $l_list)) (i64.const 0)))) (then (call $jt (call $jnot (call $jm_isPurchased_1__hO (local.get $l_inApplicationPurchaseFactory) (call $jm_get_1__hI (local.get $l_list) (i64.const 0)))))) (else (i32.const 0)))))
+          (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.gt_s (call $jm_size_0 (local.get $l_list)) (i64.const 0)))) (then (call $jt (call $jnot (call $jm_isPurchased_1__hO__xLockableFeature (local.get $l_inApplicationPurchaseFactory) (call $jm_get_1__hI (local.get $l_list) (i64.const 0)))))) (else (i32.const 0)))))
             (then
               (drop (call $jm_add_1__hU (local.get $l_commandList) (call $jgetf_BUY_COMMAND (local.get $l_gameCommandsFactory))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -554,12 +554,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $StartCanvas__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local $l_commandArray i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N100178 i32)
+  (local $jfirst_N100342 i32)
   (local.set $l_cmdListener (local.get $p_cmdListener))
   (drop (call $jm_removeAllCommands_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -575,21 +575,21 @@
   )
   (local.set $l_size (call $jr_alen (local.get $l_commandArray)))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N100178 (i32.const 1))
+  (local.set $jfirst_N100342 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N100178))
+      (if (i32.eqz (local.get $jfirst_N100342))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N100178 (i32.const 0))
+      (local.set $jfirst_N100342 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_addCommand_1__hO (local.get $this) (call $jr_aget (local.get $l_commandArray) (local.get $l_index))))
+      (drop (call $jm_addCommand_1__hO__xCommand (local.get $this) (call $jr_aget (local.get $l_commandArray) (local.get $l_index))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -607,7 +607,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCommandListener_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_setCommandListener_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -630,10 +630,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_itemStateChanged_1__pO (param $this i64) (param $p_item i64) (result i64)
+(func $StartCanvas__m_itemStateChanged_1__pO__xLcduiItem (param $this i64) (param $p_item i64) (result i64)
   (local $l_item i64)
   (local.set $l_item (local.get $p_item))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_NOT_IMPLEMENTED (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_NOT_IMPLEMENTED (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -787,7 +787,7 @@
   (local.set $l_repeated (local.get $p_repeated))
   (block $b0
     (loop $c1
-      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI (call $StartCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
+      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI__x0_int (call $StartCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -795,13 +795,13 @@
       )
       (if (call $jt (call $jb (i64.ne (local.get $l_gameKey) (call $StartCanvas__uget_NONE (local.get $this)))))
         (then
-          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO (call $StartCanvas__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey)))
+          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO__x0_GameKey (call $StartCanvas__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $DownGameKeyEventHandler__s_getInstance_0) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $DownGameKeyEventHandler__s_getInstance_0) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -809,7 +809,7 @@
           )
         )
         (else
-          (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NO_KEY (call $StartCanvas__uget_gameInputStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $StartCanvas__uget_gameInputStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NO_KEY (call $StartCanvas__uget_gameInputStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $StartCanvas__uget_gameInputStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -823,7 +823,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $StartCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $StartCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -849,7 +849,7 @@
   (local.set $l_repeated (local.get $p_repeated))
   (block $b0
     (loop $c1
-      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI (call $StartCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
+      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI__x0_int (call $StartCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -857,13 +857,13 @@
       )
       (if (call $jt (call $jb (i64.ne (local.get $l_gameKey) (call $StartCanvas__uget_NONE (local.get $this)))))
         (then
-          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO (call $StartCanvas__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey)))
+          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO__x0_GameKey (call $StartCanvas__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $UpGameKeyEventHandler__s_getInstance_0) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $UpGameKeyEventHandler__s_getInstance_0) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -871,7 +871,7 @@
           )
         )
         (else
-          (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NO_KEY (call $StartCanvas__uget_gameInputStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_REMOVE_KEY_EVENT (call $StartCanvas__uget_gameInputStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NO_KEY (call $StartCanvas__uget_gameInputStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_REMOVE_KEY_EVENT (call $StartCanvas__uget_gameInputStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -885,7 +885,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_REMOVE_KEY_EVENT (call $StartCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_REMOVE_KEY_EVENT (call $StartCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -946,7 +946,7 @@
   (i64.const 0)
 )
 (func $StartCanvas__m_isGameOver_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NOT_IMPLEMENTED (call $StartCanvas__uget_commonStrings (local.get $this)))) (call $jr_str (jlit " since not a game")))) (local.get $this) (call $jr_str (jlit "isGameOver"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NOT_IMPLEMENTED (call $StartCanvas__uget_commonStrings (local.get $this)))) (call $jr_str (jlit " since not a game")))) (local.get $this) (call $jr_str (jlit "isGameOver"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -956,10 +956,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_setLoadStateHashtable_1__pO (param $this i64) (param $p_hashtable i64) (result i64)
+(func $StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable (param $this i64) (param $p_hashtable i64) (result i64)
   (local $l_hashtable i64)
   (local.set $l_hashtable (local.get $p_hashtable))
-  (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Trying to continue a demo lol - only continue a game canvas not the demo")) (local.get $this) (call $jr_str (jlit "setLoadStateHashtable"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Trying to continue a demo lol - only continue a game canvas not the demo")) (local.get $this) (call $jr_str (jlit "setLoadStateHashtable"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -969,7 +969,7 @@
   (i64.const 0)
 )
 (func $StartCanvas__m_getLoadStateHashtable_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Trying to continue a demo lol - only continue a game canvas not the demo")) (local.get $this) (call $jr_str (jlit "getLoadStateHashtable"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Trying to continue a demo lol - only continue a game canvas not the demo")) (local.get $this) (call $jr_str (jlit "getLoadStateHashtable"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -980,7 +980,7 @@
   (i64.const 0)
 )
 (func $StartCanvas__m_getCurrentStateHashtable_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Trying to save the AI lol")) (local.get $this) (call $jr_str (jlit "getCurrentStateHashtable"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Trying to save the AI lol")) (local.get $this) (call $jr_str (jlit "getCurrentStateHashtable"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -996,40 +996,40 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $StartCanvas__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paint_1__hO (call $StartCanvas__uget_paintableInterface (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $StartCanvas__uget_paintableInterface (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paintXY_3__hOII (call $StartCanvas__uget_paintedSpecialAnimationInterface (local.get $this)) (local.get $l_graphics) (i64.const 0) (i64.const 0)))
+  (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (call $StartCanvas__uget_paintedSpecialAnimationInterface (local.get $this)) (local.get $l_graphics) (i64.const 0) (i64.const 0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $StartCanvas__uget_highScoresPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $StartCanvas__uget_highScoresPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $jm_getBasicGameDemoPaintable_0 (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $jm_getBasicGameDemoPaintable_0 (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $StartCanvas__uget_overlayPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $StartCanvas__uget_overlayPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $StartCanvas__uget_progressPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $StartCanvas__uget_progressPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1038,16 +1038,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_paintThreed_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $StartCanvas__m_paintThreed_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paintThreed_1__hO (call $StartCanvas__uget_paintableInterface (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paintThreed_1__hO__xGraphics (call $StartCanvas__uget_paintableInterface (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paintThreedXYZ_4__hOIII (call $StartCanvas__uget_paintedSpecialAnimationInterface (local.get $this)) (local.get $l_graphics) (i64.const 0) (i64.const 0) (i64.const 0)))
+  (drop (call $jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (call $StartCanvas__uget_paintedSpecialAnimationInterface (local.get $this)) (local.get $l_graphics) (i64.const 0) (i64.const 0) (i64.const 0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1057,7 +1057,7 @@
   (i64.const 0)
 )
 (func $StartCanvas__m_processGameOver_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Not Implemented since not a game")) (local.get $this) (call $jr_str (jlit "setGameOver"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Not Implemented since not a game")) (local.get $this) (call $jr_str (jlit "setGameOver"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1093,7 +1093,7 @@
                   (local.set $l_newState (i64.const 0))
                 )
                 (else
-                  (drop (call $jm_setHighScores_1__hO (call $jm_getRealHighScoresPaintable_0 (local.get $this)) (local.get $l_highScores)))
+                  (drop (call $jm_setHighScores_1__hO__xHighScores (call $jm_getRealHighScoresPaintable_0 (local.get $this)) (local.get $l_highScores)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -1124,7 +1124,7 @@
 )
 (func $StartCanvas__m_updateDemoState_0 (param $this i64) (result i64)
   (local $l_gameAdState i64)
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_createInstance_1__hI (call $SmallIntegerSingletonFactory__s_getInstance_0) (call $StartCanvas__uget_state (local.get $this)))) (local.get $this) (call $StartCanvas__uget_SET_STATE (local.get $this))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_createInstance_1__hI (call $SmallIntegerSingletonFactory__s_getInstance_0) (call $StartCanvas__uget_state (local.get $this)))) (local.get $this) (call $StartCanvas__uget_SET_STATE (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1335,7 +1335,7 @@
 (func $StartCanvas__m_run_0 (param $this i64) (result i64)
   (local $l_progressCanvas i64)
   (local $l_e i64)
-  (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_START_RUNNABLE (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $StartCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_START_RUNNABLE (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $StartCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1464,7 +1464,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1477,7 +1477,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $StartCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $StartCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1527,7 +1527,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOUU (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $StartCanvas__uget_SET_RUNNING (local.get $this)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOUU__xString_0_0_0 (call $StartCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StartCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $StartCanvas__uget_SET_RUNNING (local.get $this)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -1573,7 +1573,7 @@
       )
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Demo End")) (local.get $this) (call $jgetf_RUN (call $StartCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Demo End")) (local.get $this) (call $jgetf_RUN (call $StartCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1594,7 +1594,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_setGameState_1__pO (param $this i64) (param $p_gameState i64) (result i64)
+(func $StartCanvas__m_setGameState_1__pO__xGameState (param $this i64) (param $p_gameState i64) (result i64)
   (local $l_gameState i64)
   (local.set $l_gameState (local.get $p_gameState))
   (return (i64.const 0))
@@ -1618,7 +1618,7 @@
   (i64.const 0)
 )
 (func $StartCanvas__m_isHighScoreSubmitted_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Wow the AI got a high score!")) (local.get $this) (call $jr_str (jlit "isHighScoreSubmitted"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $StartCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Wow the AI got a high score!")) (local.get $this) (call $jr_str (jlit "isHighScoreSubmitted"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -1633,7 +1633,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_setSpecialAnimationInterface_1__pO (param $this i64) (param $p_specialAnimationInterface i64) (result i64)
+(func $StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation (param $this i64) (param $p_specialAnimationInterface i64) (result i64)
   (local $l_specialAnimationInterface i64)
   (local.set $l_specialAnimationInterface (local.get $p_specialAnimationInterface))
   (drop (call $jm_setFrame_1__hI (local.get $l_specialAnimationInterface) (i64.const 0)))
@@ -1651,7 +1651,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_setPaintableInterface_1__pO (param $this i64) (param $p_paintableInterface i64) (result i64)
+(func $StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface (param $this i64) (param $p_paintableInterface i64) (result i64)
   (local $l_paintableInterface i64)
   (local.set $l_paintableInterface (local.get $p_paintableInterface))
   (drop (call $StartCanvas__uset_paintableInterface (local.get $this) (local.get $l_paintableInterface)))
@@ -1663,7 +1663,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_setDefaultPaintableInterface_1__pO (param $this i64) (param $p_defaultPaintableInterface i64) (result i64)
+(func $StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable (param $this i64) (param $p_defaultPaintableInterface i64) (result i64)
   (local $l_defaultPaintableInterface i64)
   (local.set $l_defaultPaintableInterface (local.get $p_defaultPaintableInterface))
   (drop (call $StartCanvas__uset_defaultPaintableInterface (local.get $this) (local.get $l_defaultPaintableInterface)))
@@ -1680,7 +1680,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_setMenuInputProcessor_1__pO (param $this i64) (param $p_menuInputProcessor i64) (result i64)
+(func $StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (param $this i64) (param $p_menuInputProcessor i64) (result i64)
   (local $l_menuInputProcessor i64)
   (local.set $l_menuInputProcessor (local.get $p_menuInputProcessor))
   (drop (call $StartCanvas__uset_menuInputProcessor (local.get $this) (local.get $l_menuInputProcessor)))
@@ -1697,7 +1697,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_setMenuForm_1__pO (param $this i64) (param $p_menuForm i64) (result i64)
+(func $StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm (param $this i64) (param $p_menuForm i64) (result i64)
   (local $l_menuForm i64)
   (local.set $l_menuForm (local.get $p_menuForm))
   (drop (call $StartCanvas__uset_menuForm (local.get $this) (local.get $l_menuForm)))
@@ -1714,7 +1714,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StartCanvas__m_setBasicGameDemoPaintable_1__pO (param $this i64) (param $p_basicGameDemoPaintable i64) (result i64)
+(func $StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable (param $this i64) (param $p_basicGameDemoPaintable i64) (result i64)
   (local $l_basicGameDemoPaintable i64)
   (local.set $l_basicGameDemoPaintable (local.get $p_basicGameDemoPaintable))
   (drop (call $StartCanvas__uset_basicGameDemoPaintable (local.get $this) (local.get $l_basicGameDemoPaintable)))

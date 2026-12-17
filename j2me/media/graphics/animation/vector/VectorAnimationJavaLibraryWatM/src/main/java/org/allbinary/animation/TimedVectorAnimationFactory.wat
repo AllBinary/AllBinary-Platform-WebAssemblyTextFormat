@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $TimedVectorAnimationFactory__m_getInstance_2__pAO (param $this i64) (param $p_points i64) (param $p_basicColor i64) (result i64)
+(func $TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor (param $this i64) (param $p_points i64) (param $p_basicColor i64) (result i64)
   (local $l_points i64)
   (local $l_basicColor i64)
   (local.set $l_points (local.get $p_points))

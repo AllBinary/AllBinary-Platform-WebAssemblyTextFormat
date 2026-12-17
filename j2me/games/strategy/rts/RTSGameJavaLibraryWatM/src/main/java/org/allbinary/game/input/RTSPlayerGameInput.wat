@@ -147,10 +147,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
+(func $RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
   (local $l_allBinaryGameLayerManager i64)
   (local.set $l_allBinaryGameLayerManager (local.get $p_allBinaryGameLayerManager))
-  (drop (call $jm_setAllBinaryGameLayerManager_1__hO (call $RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput (local.get $this)) (local.get $l_allBinaryGameLayerManager)))
+  (drop (call $jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (call $RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput (local.get $this)) (local.get $l_allBinaryGameLayerManager)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -158,7 +158,7 @@
   )
   (if (call $jt (call $jb (i64.ne (call $RTSPlayerGameInput__uget_selectedRtsFormInput (local.get $this)) (call $NullRTSFormInputFactory__s_getInstance_0))))
     (then
-      (drop (call $jm_setAllBinaryGameLayerManager_1__hO (call $RTSPlayerGameInput__uget_selectedRtsFormInput (local.get $this)) (local.get $l_allBinaryGameLayerManager)))
+      (drop (call $jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (call $RTSPlayerGameInput__uget_selectedRtsFormInput (local.get $this)) (local.get $l_allBinaryGameLayerManager)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -169,13 +169,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO (param $this i64) (param $p_displayChangeEvent i64) (result i64)
+(func $RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (param $this i64) (param $p_displayChangeEvent i64) (result i64)
   (local $l_displayChangeEvent i64)
   (local $l_e i64)
   (local.set $l_displayChangeEvent (local.get $p_displayChangeEvent))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_START (call $RTSPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onDisplayChangeEvent"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_START (call $RTSPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onDisplayChangeEvent"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -193,7 +193,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RTSPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onDisplayChangeEvent")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RTSPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onDisplayChangeEvent")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -311,18 +311,18 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RTSPlayerGameInput__m_processInput_1__pO (param $this i64) (param $p_layerManager i64) (result i64)
+(func $RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_layerManager i64) (result i64)
   (local $l_layerManager i64)
   (local $l_size i64)
   (local $l_key i64)
   (local $l_index i64)
-  (local $jfirst_N97708 i32)
+  (local $jfirst_N97809 i32)
   (local $l_gameKeyEvent i64)
   (local $l_e i64)
   (local.set $l_layerManager (local.get $p_layerManager))
   (block $b0
     (loop $c1
-      (drop (call $jm_processMotionInput_1__hO (local.get $this) (local.get $l_layerManager)))
+      (drop (call $jm_processMotionInput_1__hO__xAllBinaryLayerManager (local.get $this) (local.get $l_layerManager)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -336,15 +336,15 @@
       )
       (local.set $l_key (i64.const 0))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N97708 (i32.const 1))
+      (local.set $jfirst_N97809 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N97708))
+          (if (i32.eqz (local.get $jfirst_N97809))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N97708 (i32.const 0))
+          (local.set $jfirst_N97809 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -374,13 +374,13 @@
               (br $b2)
             )
           )
-          (drop (call $jm_processEvent_2__hOO (call $jr_aget (call $RTSPlayerGameInput__uget_inputProcessorArray (local.get $this)) (local.get $l_key)) (local.get $l_layerManager) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent (call $jr_aget (call $RTSPlayerGameInput__uget_inputProcessorArray (local.get $this)) (local.get $l_key)) (local.get $l_layerManager) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
             )
           )
-          (drop (call $jm_processEvent_2__hOO (call $jr_aget (call $RTSPlayerGameInput__uget_removeInputProcessorArray (local.get $this)) (local.get $l_key)) (local.get $l_layerManager) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent (call $jr_aget (call $RTSPlayerGameInput__uget_removeInputProcessorArray (local.get $this)) (local.get $l_key)) (local.get $l_layerManager) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -416,7 +416,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RTSPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $RTSPlayerGameInput__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RTSPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $RTSPlayerGameInput__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -432,13 +432,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RTSPlayerGameInput__m_processMotionInput_1__pO (param $this i64) (param $p_layerManager i64) (result i64)
+(func $RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_layerManager i64) (result i64)
   (local $l_layerManager i64)
   (local.set $l_layerManager (local.get $p_layerManager))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RTSPlayerGameInput__m_select_1__pO (param $this i64) (param $p_motionGestureEvent i64) (result i64)
+(func $RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent (param $this i64) (param $p_motionGestureEvent i64) (result i64)
   (local $l_motionGestureEvent i64)
   (local $l_point i64)
   (local $l_geographicMapCompositeInterface i64)
@@ -501,7 +501,7 @@
           (return (i64.const 0))
         )
       )
-      (local.set $l_layer (call $jm_getLayerInterface_1__hO (call $RTSPlayerGameInput__uget_layerPositionFinderInterface (local.get $this)) (local.get $l_geographicMapCellPosition)))
+      (local.set $l_layer (call $jm_getLayerInterface_1__hO__xGeographicMapCellPosition (call $RTSPlayerGameInput__uget_layerPositionFinderInterface (local.get $this)) (local.get $l_geographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -526,7 +526,7 @@
         )
       )
       (local.set $l_foundRTSLayer (local.get $l_layer))
-      (drop (call $jm_setSelectedRTSLayer_2__hOO (local.get $this) (local.get $l_foundRTSLayer) (local.get $l_geographicMapCellPosition)))
+      (drop (call $jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition (local.get $this) (local.get $l_foundRTSLayer) (local.get $l_geographicMapCellPosition)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -540,7 +540,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Off Of Map -"))) (call $jgetf_WIDTH_LABEL (local.get $l_commonLabels))) (call $jm_getWidth_0 (local.get $l_allBinaryTiledLayer))) (call $jgetf_HEIGHT_LABEL (local.get $l_commonLabels))) (call $jm_getHeight_0 (local.get $l_allBinaryTiledLayer)))) (local.get $this) (call $jr_str (jlit "select"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Off Of Map -"))) (call $jgetf_WIDTH_LABEL (local.get $l_commonLabels))) (call $jm_getWidth_0 (local.get $l_allBinaryTiledLayer))) (call $jgetf_HEIGHT_LABEL (local.get $l_commonLabels))) (call $jm_getHeight_0 (local.get $l_allBinaryTiledLayer)))) (local.get $this) (call $jr_str (jlit "select"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -551,12 +551,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (param $this i64) (param $p_rtsLayer i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition (param $this i64) (param $p_rtsLayer i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_rtsLayer i64)
   (local $l_geographicMapCellPosition i64)
   (local.set $l_rtsLayer (local.get $p_rtsLayer))
   (local.set $l_geographicMapCellPosition (local.get $p_geographicMapCellPosition))
-  (drop (call $jm_setSelectedRTSLayer_1__hO (call $jm_getSelectedBuildingPlayerGameInput_0 (local.get $this)) (local.get $l_rtsLayer)))
+  (drop (call $jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer (call $jm_getSelectedBuildingPlayerGameInput_0 (local.get $this)) (local.get $l_rtsLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -565,7 +565,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RTSPlayerGameInput__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $RTSPlayerGameInput__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_geographicMapCellPosition i64)
   (local $l_geographicMapCompositeInterface i64)
@@ -575,7 +575,7 @@
   (local $l_width i64)
   (local $l_height i64)
   (local $l_index i64)
-  (local $jfirst_N100237 i32)
+  (local $jfirst_N100338 i32)
   (local $l_rtsLayer i64)
   (local $l_point i64)
   (local.set $l_graphics (local.get $p_graphics))
@@ -620,15 +620,15 @@
   (if (call $jt (call $jb (i64.gt_s (call $jm_size_0 (local.get $l_list)) (i64.const 0))))
     (then
       (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (local.get $l_list)) (i64.const 1))))
-      (local.set $jfirst_N100237 (i32.const 1))
+      (local.set $jfirst_N100338 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N100237))
+          (if (i32.eqz (local.get $jfirst_N100338))
             (then
               (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N100237 (i32.const 0))
+          (local.set $jfirst_N100338 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
             (then
               (br $b0)
@@ -713,10 +713,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (param $this i64) (param $p_selectedRtsFormInput i64) (result i64)
+(func $RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput (param $this i64) (param $p_selectedRtsFormInput i64) (result i64)
   (local $l_selectedRtsFormInput i64)
   (local.set $l_selectedRtsFormInput (local.get $p_selectedRtsFormInput))
-  (drop (call $jm_putF_3__hSOS (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "RTSFormInput: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_selectedRtsFormInput)))) (local.get $this) (call $jr_str (jlit "setSelectedRtsFormInput"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $RTSPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "RTSFormInput: "))) (call $jm_toString_1__hO__xRTSFormInput (call $StringUtil__s_getInstance_0) (local.get $l_selectedRtsFormInput)))) (local.get $this) (call $jr_str (jlit "setSelectedRtsFormInput"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

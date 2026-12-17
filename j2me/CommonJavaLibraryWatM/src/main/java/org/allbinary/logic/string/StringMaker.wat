@@ -64,7 +64,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_getChars_4__hIIAI (local.get $l_string) (i64.const 0) (local.get $l_stringLength) (call $StringMaker__uget_charArray (local.get $this)) (call $StringMaker__uget_currentLength (local.get $this))))
+  (drop (call $jm_getChars_4__hIIAI__xint_int_0_int (local.get $l_string) (i64.const 0) (local.get $l_stringLength) (call $StringMaker__uget_charArray (local.get $this)) (call $StringMaker__uget_currentLength (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -94,7 +94,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StringMaker__m_appendCharArray_3__pAII (param $this i64) (param $p_charArray i64) (param $p_start i64) (param $p_end i64) (result i64)
+(func $StringMaker__m_appendCharArray_3__pAII__xcharA_int_int (param $this i64) (param $p_charArray i64) (param $p_start i64) (param $p_end i64) (result i64)
   (local $l_charArray i64)
   (local $l_start i64)
   (local $l_end i64)

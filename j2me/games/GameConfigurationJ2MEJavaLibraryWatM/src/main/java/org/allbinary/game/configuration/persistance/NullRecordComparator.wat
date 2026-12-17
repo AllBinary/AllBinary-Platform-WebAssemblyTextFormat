@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NullRecordComparator__m_compare_2__pAA (param $this i64) (param $p_rec1 i64) (param $p_rec2 i64) (result i64)
+(func $NullRecordComparator__m_compare_2__pAA__xbyteA_byteA (param $this i64) (param $p_rec1 i64) (param $p_rec2 i64) (result i64)
   (local $l_rec1 i64)
   (local $l_rec2 i64)
   (local.set $l_rec1 (local.get $p_rec1))

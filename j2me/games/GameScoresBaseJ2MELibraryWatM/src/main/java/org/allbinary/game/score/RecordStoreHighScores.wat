@@ -142,7 +142,7 @@
   (local.set $l_heading (local.get $p_heading))
   (local.set $l_columnTwoHeading (local.get $p_columnTwoHeading))
   (local.set $l_recordComparatorInterface (local.get $p_recordComparatorInterface))
-  (local.set $l_highScoresCanBeNull (call $jm_get_1__hO (call $RecordStoreHighScores__sget_hashTable) (local.get $l_highScoreName)))
+  (local.set $l_highScoresCanBeNull (call $jm_get_1__hO__xAny (call $RecordStoreHighScores__sget_hashTable) (local.get $l_highScoreName)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -156,7 +156,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_2__hSO (call $RecordStoreHighScores__sget_hashTable) (call $jm_getName_0 (local.get $l_highScores)) (local.get $l_highScores)))
+      (drop (call $jm_put_2__hSO__xString_HighScores (call $RecordStoreHighScores__sget_hashTable) (call $jm_getName_0 (local.get $l_highScores)) (local.get $l_highScores)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -169,25 +169,25 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RecordStoreHighScores__m_getRecordId_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
-  (return (call $jm_getRecordId_2__hOS (call $RecordStoreHighScores__uget_platformRecordIdUtil (local.get $this)) (local.get $l_abeClientInformation) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_UNDERSCORE (call $CommonSeps__s_getInstance_0))) (call $jm_getName_0 (local.get $this))) (call $RecordStoreHighScores__uget_RECORD_ID (local.get $this))))))
+  (return (call $jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (call $RecordStoreHighScores__uget_platformRecordIdUtil (local.get $this)) (local.get $l_abeClientInformation) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_UNDERSCORE (call $CommonSeps__s_getInstance_0))) (call $jm_getName_0 (local.get $this))) (call $RecordStoreHighScores__uget_RECORD_ID (local.get $this))))))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RecordStoreHighScores__m_addHighScore_1__pO (param $this i64) (param $p_newHighScore i64) (result i64)
+(func $RecordStoreHighScores__m_addHighScore_1__pO__xHighScore (param $this i64) (param $p_newHighScore i64) (result i64)
   (local $l_newHighScore i64)
   (local $l_recordStore i64)
   (local $l_highScoreBytes i64)
   (local $l_recordId i64)
   (local $l_e i64)
-  (local $jsave_N74206 i64)
+  (local $jsave_N74249 i64)
   (local.set $l_newHighScore (local.get $p_newHighScore))
   (local.set $l_recordStore (call $NullRecordStore__sget_NULL_RECORD_STORE))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Adding HighScore: "))) (call $jm_getScore_0 (local.get $l_newHighScore)))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Adding HighScore: "))) (call $jm_getScore_0 (local.get $l_newHighScore)))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -195,7 +195,7 @@
       )
       (if (call $jt (call $jm_isTooManyHighScores_0 (local.get $this)))
         (then
-          (drop (call $jm_putF_3__hSOS (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "Removing Lowest Score")) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "Removing Lowest Score")) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -209,7 +209,7 @@
           )
         )
       )
-      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ (call $jm_getRecordId_1__hO (local.get $this) (call $RecordStoreHighScores__uget_abeClientInformation (local.get $this))) (i64.const 1)))
+      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ__x0_boolean (call $jm_getRecordId_1__hO (local.get $this) (call $RecordStoreHighScores__uget_abeClientInformation (local.get $this))) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -221,7 +221,7 @@
           (br $b0)
         )
       )
-      (local.set $l_recordId (call $jm_addRecord_3__hAII (local.get $l_recordStore) (local.get $l_highScoreBytes) (i64.const 0) (call $jr_alen (local.get $l_highScoreBytes))))
+      (local.set $l_recordId (call $jm_addRecord_3__hAII__xbyteA_int_int (local.get $l_recordStore) (local.get $l_highScoreBytes) (i64.const 0) (call $jr_alen (local.get $l_highScoreBytes))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -239,7 +239,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -251,7 +251,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -263,7 +263,7 @@
             (then
               (local.set $l_e (global.get $jexc))
               (global.set $jexc (i64.const 0))
-              (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+              (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -275,13 +275,13 @@
       )
     )
   )
-  (local.set $jsave_N74206 (global.get $jexc))
+  (local.set $jsave_N74249 (global.get $jexc))
   (global.set $jexc (i64.const 0))
   (block $b2
     (loop $c3
       (if (call $jt (call $jb (i64.ne (local.get $l_recordStore) (i64.const 0))))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -301,7 +301,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -316,7 +316,7 @@
   )
   (if (i64.eq (global.get $jexc) (i64.const 0))
     (then
-      (global.set $jexc (local.get $jsave_N74206))
+      (global.set $jexc (local.get $jsave_N74249))
     )
   )
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -340,17 +340,17 @@
   (local $l_nextScore i64)
   (local $l_nextCurrentHighScore i64)
   (local $l_e i64)
-  (local $jsave_N75288 i64)
+  (local $jsave_N75331 i64)
   (local.set $l_recordStore (call $NullRecordStore__sget_NULL_RECORD_STORE))
   (block $b0
     (loop $c1
-      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ (call $jm_getRecordId_1__hO (local.get $this) (call $RecordStoreHighScores__uget_abeClientInformation (local.get $this))) (i64.const 1)))
+      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ__x0_boolean (call $jm_getRecordId_1__hO (local.get $this) (call $RecordStoreHighScores__uget_abeClientInformation (local.get $this))) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_recordEnum (call $jm_enumerateRecords_3__hUUZ (local.get $l_recordStore) (call $NullRecordFilter__sget_NULL_RECORD_FILTER) (call $NullRecordComparator__sget_NULL_RECORD_COMPARATOR) (i64.const 1)))
+      (local.set $l_recordEnum (call $jm_enumerateRecords_3__hUUZ__x0_0_boolean (local.get $l_recordStore) (call $NullRecordFilter__sget_NULL_RECORD_FILTER) (call $NullRecordComparator__sget_NULL_RECORD_COMPARATOR) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -375,7 +375,7 @@
               (br $b2)
             )
           )
-          (local.set $l_recordAsBytes (call $jm_getRecord_2__hOI (call $RecordStoreHighScores__uget_tsUtil (local.get $this)) (local.get $l_recordStore) (local.get $l_id)))
+          (local.set $l_recordAsBytes (call $jm_getRecord_2__hOI__xRecordStore_int (call $RecordStoreHighScores__uget_tsUtil (local.get $this)) (local.get $l_recordStore) (local.get $l_id)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -428,7 +428,7 @@
       )
       (if (call $jt (call $jb (i64.ne (call $jm_getId_0 (local.get $l_bestHighScore)) (i64.const -1))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Removing Lowest HighScore: "))) (call $jm_getScore_0 (local.get $l_bestHighScore)))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Removing Lowest HighScore: "))) (call $jm_getScore_0 (local.get $l_bestHighScore)))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -448,7 +448,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "removeLowestHighScore")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "removeLowestHighScore")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -460,7 +460,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "removeLowestHighScore")) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "removeLowestHighScore")) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -470,13 +470,13 @@
       )
     )
   )
-  (local.set $jsave_N75288 (global.get $jexc))
+  (local.set $jsave_N75331 (global.get $jexc))
   (global.set $jexc (i64.const 0))
   (block $b4
     (loop $c5
       (if (call $jt (call $jb (i64.ne (local.get $l_recordStore) (i64.const 0))))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jr_str (jlit "removeLowestHighScore"))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jr_str (jlit "removeLowestHighScore"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b4)
@@ -496,7 +496,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "removeLowestHighScore")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "removeLowestHighScore")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -511,7 +511,7 @@
   )
   (if (i64.eq (global.get $jexc) (i64.const 0))
     (then
-      (global.set $jexc (local.get $jsave_N75288))
+      (global.set $jexc (local.get $jsave_N75331))
     )
   )
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -536,26 +536,26 @@
   (local $l_size i64)
   (local $l_lastIndex i64)
   (local $l_index i64)
-  (local $jfirst_N77882 i32)
+  (local $jfirst_N77925 i32)
   (local $l_highScore i64)
   (local $l_e i64)
-  (local $jsave_N76851 i64)
+  (local $jsave_N76894 i64)
   (local.set $l_recordStore (call $NullRecordStore__sget_NULL_RECORD_STORE))
   (block $b0
     (loop $c1
-      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ (call $jm_getRecordId_1__hO (local.get $this) (call $RecordStoreHighScores__uget_abeClientInformation (local.get $this))) (i64.const 1)))
+      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ__x0_boolean (call $jm_getRecordId_1__hO (local.get $this) (call $RecordStoreHighScores__uget_abeClientInformation (local.get $this))) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_setList_1__hO (local.get $this) (call $BasicArrayListD__new_0)))
+      (drop (call $jm_setList_1__hO__xBasicArrayListD (local.get $this) (call $BasicArrayListD__new_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_recordEnum (call $jm_enumerateRecords_3__hUUZ (local.get $l_recordStore) (call $NullRecordFilter__sget_NULL_RECORD_FILTER) (call $NullRecordComparator__sget_NULL_RECORD_COMPARATOR) (i64.const 1)))
+      (local.set $l_recordEnum (call $jm_enumerateRecords_3__hUUZ__x0_0_boolean (local.get $l_recordStore) (call $NullRecordFilter__sget_NULL_RECORD_FILTER) (call $NullRecordComparator__sget_NULL_RECORD_COMPARATOR) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -573,7 +573,7 @@
               (br $b2)
             )
           )
-          (local.set $l_recordAsBytes (call $jm_getRecord_2__hOI (call $RecordStoreHighScores__uget_tsUtil (local.get $this)) (local.get $l_recordStore) (local.get $l_id)))
+          (local.set $l_recordAsBytes (call $jm_getRecord_2__hOI__xRecordStore_int (call $RecordStoreHighScores__uget_tsUtil (local.get $this)) (local.get $l_recordStore) (local.get $l_id)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -627,15 +627,15 @@
                   )
                   (local.set $l_lastIndex (local.get $l_size))
                   (local.set $l_index (i64.const 0))
-                  (local.set $jfirst_N77882 (i32.const 1))
+                  (local.set $jfirst_N77925 (i32.const 1))
                   (block $b6
                     (loop $c7
-                      (if (i32.eqz (local.get $jfirst_N77882))
+                      (if (i32.eqz (local.get $jfirst_N77925))
                         (then
                           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
                         )
                       )
-                      (local.set $jfirst_N77882 (i32.const 0))
+                      (local.set $jfirst_N77925 (i32.const 0))
                       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
                         (then
                           (br $b6)
@@ -659,7 +659,7 @@
                       (br $b4)
                     )
                   )
-                  (drop (call $jm_addAt_2__hIO (local.get $l_list) (local.get $l_lastIndex) (local.get $l_newHighScore)))
+                  (drop (call $jm_addAt_2__hIO__xint_HighScore (local.get $l_list) (local.get $l_lastIndex) (local.get $l_newHighScore)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b4)
@@ -671,7 +671,7 @@
                 (then
                   (local.set $l_e (global.get $jexc))
                   (global.set $jexc (i64.const 0))
-                  (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "EOF")) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+                  (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "EOF")) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b2)
@@ -704,7 +704,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "No High Scores")) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "No High Scores")) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -716,7 +716,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_UNKNOWN (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_UNKNOWN (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -728,7 +728,7 @@
             (then
               (local.set $l_e (global.get $jexc))
               (global.set $jexc (i64.const 0))
-              (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_UNKNOWN (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+              (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_UNKNOWN (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -740,7 +740,7 @@
                 (then
                   (local.set $l_e (global.get $jexc))
                   (global.set $jexc (i64.const 0))
-                  (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_UNKNOWN (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+                  (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_UNKNOWN (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -754,13 +754,13 @@
       )
     )
   )
-  (local.set $jsave_N76851 (global.get $jexc))
+  (local.set $jsave_N76894 (global.get $jexc))
   (global.set $jexc (i64.const 0))
   (block $b8
     (loop $c9
       (if (call $jt (call $jb (i64.ne (local.get $l_recordStore) (i64.const 0))))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b8)
@@ -780,7 +780,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -795,7 +795,7 @@
   )
   (if (i64.eq (global.get $jexc) (i64.const 0))
     (then
-      (global.set $jexc (local.get $jsave_N76851))
+      (global.set $jexc (local.get $jsave_N76894))
     )
   )
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -812,7 +812,7 @@
       (return (i64.const 0))
     )
     (else
-      (drop (call $jm_putF_3__hSOS (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "HighScores RecordStore Max Reached: "))) (call $RecordStoreHighScores__uget_MAXHIGHSCORES (local.get $this)))) (local.get $this) (call $jr_str (jlit "isTooManyHighScores"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "HighScores RecordStore Max Reached: "))) (call $RecordStoreHighScores__uget_MAXHIGHSCORES (local.get $this)))) (local.get $this) (call $jr_str (jlit "isTooManyHighScores"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -824,12 +824,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RecordStoreHighScores__m_isBestScore_1__pO (param $this i64) (param $p_newHighScore i64) (result i64)
+(func $RecordStoreHighScores__m_isBestScore_1__pO__xHighScore (param $this i64) (param $p_newHighScore i64) (result i64)
   (local $l_newHighScore i64)
   (local $l_list i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N79105 i32)
+  (local $jfirst_N79148 i32)
   (local $l_highScore i64)
   (local $l_e i64)
   (local.set $l_newHighScore (local.get $p_newHighScore))
@@ -837,7 +837,7 @@
     (loop $c1
       (if (call $jt (call $jnot (call $jm_isTooManyHighScores_0 (local.get $this))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "Slot Available for a High Score")) (local.get $this) (call $jr_str (jlit "isBestScore"))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "Slot Available for a High Score")) (local.get $this) (call $jr_str (jlit "isBestScore"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -859,15 +859,15 @@
             )
           )
           (local.set $l_index (i64.const 0))
-          (local.set $jfirst_N79105 (i32.const 1))
+          (local.set $jfirst_N79148 (i32.const 1))
           (block $b2
             (loop $c3
-              (if (i32.eqz (local.get $jfirst_N79105))
+              (if (i32.eqz (local.get $jfirst_N79148))
                 (then
                   (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
                 )
               )
-              (local.set $jfirst_N79105 (i32.const 0))
+              (local.set $jfirst_N79148 (i32.const 0))
               (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
                 (then
                   (br $b2)
@@ -881,7 +881,7 @@
               )
               (if (call $jt (call $jb (i64.eq (call $jm_compare_2__hUU (call $RecordStoreHighScores__uget_recordComparatorInterface (local.get $this)) (call $jm_getAsBytes_0 (local.get $l_newHighScore)) (call $jm_getAsBytes_0 (local.get $l_highScore))) (call $RecordComparator__sget_FOLLOWS))))
                 (then
-                  (drop (call $jm_putF_3__hSOS (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "Obtained a High Score")) (local.get $this) (call $jr_str (jlit "isBestScore"))))
+                  (drop (call $jm_putF_3__hSOS__xString_0_String (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "Obtained a High Score")) (local.get $this) (call $jr_str (jlit "isBestScore"))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b2)
@@ -898,7 +898,7 @@
           )
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "Not a High Score")) (local.get $this) (call $jr_str (jlit "isBestScore"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jr_str (jlit "Not a High Score")) (local.get $this) (call $jr_str (jlit "isBestScore"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -911,7 +911,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RecordStoreHighScores__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ADD (call $RecordStoreHighScores__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -938,7 +938,7 @@
   (local $l_list i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N79856 i32)
+  (local $jfirst_N79899 i32)
   (local $l_highScore i64)
   (local.set $l_stringBuffer (call $StringMaker__new_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -965,15 +965,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N79856 (i32.const 1))
+  (local.set $jfirst_N79899 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N79856))
+      (if (i32.eqz (local.get $jfirst_N79899))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N79856 (i32.const 0))
+      (local.set $jfirst_N79899 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)

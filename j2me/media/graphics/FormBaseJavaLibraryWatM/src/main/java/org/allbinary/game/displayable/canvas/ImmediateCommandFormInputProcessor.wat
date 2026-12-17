@@ -71,13 +71,13 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (param $this i64) (param $p_gameKeyEvent i64) (result i64)
+(func $ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (param $this i64) (param $p_gameKeyEvent i64) (result i64)
   (local $l_gameKeyEvent i64)
   (local $l_e i64)
   (local.set $l_gameKeyEvent (local.get $p_gameKeyEvent))
   (block $b0
     (loop $c1
-      (drop (call $CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO (local.get $this) (local.get $l_gameKeyEvent)))
+      (drop (call $CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent (local.get $this) (local.get $l_gameKeyEvent)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -105,7 +105,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $ImmediateCommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ImmediateCommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_PRESS_GAME_KEY (call $ImmediateCommandFormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ImmediateCommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ImmediateCommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_PRESS_GAME_KEY (call $ImmediateCommandFormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -121,13 +121,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (param $this i64) (param $p_gameKeyEvent i64) (result i64)
+(func $ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (param $this i64) (param $p_gameKeyEvent i64) (result i64)
   (local $l_gameKeyEvent i64)
   (local $l_e i64)
   (local.set $l_gameKeyEvent (local.get $p_gameKeyEvent))
   (block $b0
     (loop $c1
-      (drop (call $CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO (local.get $this) (local.get $l_gameKeyEvent)))
+      (drop (call $CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent (local.get $this) (local.get $l_gameKeyEvent)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -155,7 +155,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $ImmediateCommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ImmediateCommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DOWN_GAME_KEY (call $ImmediateCommandFormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ImmediateCommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ImmediateCommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DOWN_GAME_KEY (call $ImmediateCommandFormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -171,13 +171,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (param $this i64) (param $p_gameKeyEvent i64) (result i64)
+(func $ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (param $this i64) (param $p_gameKeyEvent i64) (result i64)
   (local $l_gameKeyEvent i64)
   (local $l_e i64)
   (local.set $l_gameKeyEvent (local.get $p_gameKeyEvent))
   (block $b0
     (loop $c1
-      (drop (call $CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO (local.get $this) (local.get $l_gameKeyEvent)))
+      (drop (call $CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent (local.get $this) (local.get $l_gameKeyEvent)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -205,7 +205,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $ImmediateCommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ImmediateCommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_UP_GAME_KEY (call $ImmediateCommandFormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ImmediateCommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ImmediateCommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_UP_GAME_KEY (call $ImmediateCommandFormInputProcessor__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -221,13 +221,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO (param $this i64) (param $p_motionGestureEvent i64) (result i64)
+(func $ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (param $this i64) (param $p_motionGestureEvent i64) (result i64)
   (local $l_motionGestureEvent i64)
   (local $l_e i64)
   (local.set $l_motionGestureEvent (local.get $p_motionGestureEvent))
   (block $b0
     (loop $c1
-      (drop (call $CommandFormInputProcessor__m_onMotionGestureEvent_1__hO (local.get $this) (local.get $l_motionGestureEvent)))
+      (drop (call $CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent (local.get $this) (local.get $l_motionGestureEvent)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -255,7 +255,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $ImmediateCommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ImmediateCommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onMotionGestureEvent")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ImmediateCommandFormInputProcessor__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ImmediateCommandFormInputProcessor__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onMotionGestureEvent")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

@@ -105,7 +105,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LicenseInitInfoUtil__m_write_1__pO (param $this i64) (param $p_initData i64) (result i64)
+(func $LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (param $this i64) (param $p_initData i64) (result i64)
   (local $l_initData i64)
   (local.set $l_initData (local.get $p_initData))
   (return (i64.const 0))

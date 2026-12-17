@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ColorFillPaintableFactory__m_getInstance_2__pOZ (param $this i64) (param $p_basicColor i64) (param $p_forThreedCanvas i64) (result i64)
+(func $ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean (param $this i64) (param $p_basicColor i64) (param $p_forThreedCanvas i64) (result i64)
   (local $l_basicColor i64)
   (local $l_forThreedCanvas i64)
   (local $l_operatingSystem i64)

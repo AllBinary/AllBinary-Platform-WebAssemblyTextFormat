@@ -85,7 +85,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_add_1__hO (call $BasicGeographicMapExtractedPathsCacheFactory__uget_list (local.get $this)) (call $BasicArrayListS__new_1 (local.get $l_maxPaths))))
+          (drop (call $jm_add_1__hO__xBasicArrayListS (call $BasicGeographicMapExtractedPathsCacheFactory__uget_list (local.get $this)) (call $BasicArrayListS__new_1 (local.get $l_maxPaths))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -116,7 +116,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (param $this i64) (param $p_list i64) (result i64)
+(func $BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList (param $this i64) (param $p_list i64) (result i64)
   (local $l_list i64)
   (local $l_index i64)
   (local $jfirst_N67035 i32)
@@ -136,7 +136,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_release_1__hO (call $BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0) (call $jm_get_1__hI (local.get $l_list) (local.get $l_index))))
+      (drop (call $jm_release_1__hO__xBasicArrayList (call $BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0) (call $jm_get_1__hI (local.get $l_list) (local.get $l_index))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -154,7 +154,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_add_1__hO (call $BasicGeographicMapExtractedPathsCacheFactory__uget_list (local.get $this)) (local.get $l_list)))
+  (drop (call $jm_add_1__hO__xBasicArrayList (call $BasicGeographicMapExtractedPathsCacheFactory__uget_list (local.get $this)) (local.get $l_list)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -74,7 +74,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $ImageToRotationImageArrayUtil__m_generate_3__pOII (param $this i64) (param $p_image i64) (param $p_angleIncrement i64) (param $p_totalAngle i64) (result i64)
+(func $ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int (param $this i64) (param $p_image i64) (param $p_angleIncrement i64) (param $p_totalAngle i64) (result i64)
   (local $l_image i64)
   (local $l_angleIncrement i64)
   (local $l_totalAngle i64)
@@ -82,7 +82,7 @@
   (local $l_totalFrames i64)
   (local $l_imageArray i64)
   (local $l_index i64)
-  (local $jfirst_N70815 i32)
+  (local $jfirst_N70842 i32)
   (local.set $l_image (local.get $p_image))
   (local.set $l_angleIncrement (local.get $p_angleIncrement))
   (local.set $l_totalAngle (local.get $p_totalAngle))
@@ -106,21 +106,21 @@
     )
   )
   (local.set $l_index (i64.const 1))
-  (local.set $jfirst_N70815 (i32.const 1))
+  (local.set $jfirst_N70842 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N70815))
+      (if (i32.eqz (local.get $jfirst_N70842))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70815 (i32.const 0))
+      (local.set $jfirst_N70842 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_totalFrames)))))
         (then
           (br $b0)
         )
       )
-      (drop (call $jr_aset (local.get $l_imageArray) (local.get $l_index) (call $jm_createRotatedImage_2__hOI (local.get $l_imageRotationUtil) (local.get $l_image) (call $ji (i64.mul (local.get $l_index) (local.get $l_angleIncrement))))))
+      (drop (call $jr_aset (local.get $l_imageArray) (local.get $l_index) (call $jm_createRotatedImage_2__hOI__xImage_int (local.get $l_imageRotationUtil) (local.get $l_image) (call $ji (i64.mul (local.get $l_index) (local.get $l_angleIncrement))))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

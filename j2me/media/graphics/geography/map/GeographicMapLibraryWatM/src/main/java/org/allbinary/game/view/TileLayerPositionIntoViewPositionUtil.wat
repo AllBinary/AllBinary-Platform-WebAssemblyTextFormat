@@ -81,7 +81,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setTiledLayer_1__hO (local.get $l_viewPosition) (local.get $l_tiledLayer)))
+  (drop (call $jm_setTiledLayer_1__hO__xAllBinaryTiledLayer (local.get $l_viewPosition) (local.get $l_tiledLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

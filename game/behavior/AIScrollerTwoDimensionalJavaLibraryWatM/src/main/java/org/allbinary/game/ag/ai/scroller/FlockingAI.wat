@@ -75,7 +75,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $FlockingAI__m_processAI_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_maxDistance i64)
   (local $l_farAllbinaryLayer i64)
@@ -85,7 +85,7 @@
   (local $l_allBinaryLayer i64)
   (local $l_ownerLayerInterface i64)
   (local $l_index i64)
-  (local $jfirst_N80771 i32)
+  (local $jfirst_N80907 i32)
   (local $l_distance i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
   (local.set $l_maxDistance (i64.const 0))
@@ -111,15 +111,15 @@
   (local.set $l_allBinaryLayer (i64.const 0))
   (local.set $l_ownerLayerInterface (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N80771 (i32.const 1))
+  (local.set $jfirst_N80907 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N80771))
+      (if (i32.eqz (local.get $jfirst_N80907))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N80771 (i32.const 0))
+      (local.set $jfirst_N80907 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -133,7 +133,7 @@
       )
       (if (call $jt (call $jb (i64.ne (call $jm_getType_0 (local.get $l_allBinaryLayer)) (call $WeaponLayer__s_getStaticType_0))))
         (then
-          (local.set $l_distance (call $jm_getXYDistance_1__hO (local.get $this) (local.get $l_allBinaryLayer)))
+          (local.set $l_distance (call $jm_getXYDistance_1__hO__xAllBinaryLayer (local.get $this) (local.get $l_allBinaryLayer)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -221,7 +221,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $FlockingAI__m_getXYDistance_1__pO (param $this i64) (param $p_allBinaryLayer i64) (result i64)
+(func $FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer (param $this i64) (param $p_allBinaryLayer i64) (result i64)
   (local $l_allBinaryLayer i64)
   (local $l_ownerLayerInterface i64)
   (local $l_xTotalDistance i64)

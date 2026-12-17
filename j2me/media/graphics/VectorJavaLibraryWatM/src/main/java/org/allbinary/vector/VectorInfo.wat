@@ -97,7 +97,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $VectorInfo__m_setPoints_1__pA (param $this i64) (param $p_points i64) (result i64)
+(func $VectorInfo__m_setPoints_1__pA__xintAA (param $this i64) (param $p_points i64) (result i64)
   (local $l_points i64)
   (local.set $l_points (local.get $p_points))
   (drop (call $VectorInfo__uset_points (local.get $this) (local.get $l_points)))

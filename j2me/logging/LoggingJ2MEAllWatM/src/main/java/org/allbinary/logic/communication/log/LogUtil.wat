@@ -87,7 +87,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LogUtil__m_putL_1__pO (param $this i64) (param $p_log i64) (result i64)
+(func $LogUtil__m_putL_1__pO__xLog (param $this i64) (param $p_log i64) (result i64)
   (local $l_log i64)
   (local $l_specialMessage i64)
   (local $l_anyType i64)
@@ -118,7 +118,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_put_4__hSOSO (local.get $this) (local.get $l_specialMessage) (local.get $l_anyType) (local.get $l_functionName) (local.get $l_exception)))
+  (drop (call $jm_put_4__hSOSO__xString_Any_String_Any (local.get $this) (local.get $l_specialMessage) (local.get $l_anyType) (local.get $l_functionName) (local.get $l_exception)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -127,7 +127,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LogUtil__m_putF_3__pSOS (param $this i64) (param $p_specialMessage i64) (param $p_anyType i64) (param $p_functionName i64) (result i64)
+(func $LogUtil__m_putF_3__pSOS__xString_Any_String (param $this i64) (param $p_specialMessage i64) (param $p_anyType i64) (param $p_functionName i64) (result i64)
   (local $l_specialMessage i64)
   (local $l_anyType i64)
   (local $l_functionName i64)
@@ -144,7 +144,7 @@
   )
   (if (call $jt (call $jb (i64.ne (call $jr_classNameOf (local.get $l_anyType)) (i64.const 0))))
     (then
-      (local.set $l_className (call $jr_newString1 (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_classNameOf (local.get $l_anyType))) (call $jgetf_COLON (call $CommonSeps__s_getInstance_0))) (call $Integer__s_toHexString_1__hI (call $jm_hashCode_1__hO (call $TsUtil__s_getInstance_0) (local.get $l_anyType)))))))
+      (local.set $l_className (call $jr_newString1 (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_classNameOf (local.get $l_anyType))) (call $jgetf_COLON (call $CommonSeps__s_getInstance_0))) (call $Integer__s_toHexString_1__hI (call $jm_hashCode_1__hO__xAny (call $TsUtil__s_getInstance_0) (local.get $l_anyType)))))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -202,7 +202,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LogUtil__m_put_4__pSOSO (param $this i64) (param $p_specialMessage i64) (param $p_anyType i64) (param $p_functionName i64) (param $p_exception i64) (result i64)
+(func $LogUtil__m_put_4__pSOSO__xString_Any_String_Any (param $this i64) (param $p_specialMessage i64) (param $p_anyType i64) (param $p_functionName i64) (param $p_exception i64) (result i64)
   (local $l_specialMessage i64)
   (local $l_anyType i64)
   (local $l_functionName i64)
@@ -223,7 +223,7 @@
   )
   (if (call $jt (call $jb (i64.ne (call $jr_classNameOf (local.get $l_anyType)) (i64.const 0))))
     (then
-      (local.set $l_hashCodeValue (call $jm_hashCode_1__hO (call $TsUtil__s_getInstance_0) (local.get $l_anyType)))
+      (local.set $l_hashCodeValue (call $jm_hashCode_1__hO__xAny (call $TsUtil__s_getInstance_0) (local.get $l_anyType)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -243,7 +243,7 @@
       )
     )
   )
-  (local.set $l_message (call $jm_get_4__hSSSO (call $LogUtil__uget_logFormatUtil (local.get $this)) (local.get $l_className) (local.get $l_functionName) (local.get $l_specialMessage) (local.get $l_exception)))
+  (local.set $l_message (call $jm_get_4__hSSSO__xString_String_String_Any (call $LogUtil__uget_logFormatUtil (local.get $this)) (local.get $l_className) (local.get $l_functionName) (local.get $l_specialMessage) (local.get $l_exception)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

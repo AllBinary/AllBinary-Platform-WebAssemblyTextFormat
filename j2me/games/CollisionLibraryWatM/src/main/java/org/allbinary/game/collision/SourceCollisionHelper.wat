@@ -57,7 +57,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SourceCollisionHelper__m_isCollidable_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (if (call $jt (call $jb (i64.ne (call $SourceCollisionHelper__uget_sourceLayerInterface (local.get $this)) (local.get $l_layerInterface))))

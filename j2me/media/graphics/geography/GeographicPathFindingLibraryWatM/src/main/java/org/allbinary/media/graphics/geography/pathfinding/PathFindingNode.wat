@@ -57,7 +57,7 @@
   )
   (drop (call $PathFindingNode__initFields (local.get $this)))
   (drop (call $PathFindingNode__uset_parent (local.get $this) (local.get $l_parent)))
-  (drop (call $jm_setGeographicMapCellPositionP_1__hO (local.get $this) (local.get $l_geographicMapCellPosition)))
+  (drop (call $jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition (local.get $this) (local.get $l_geographicMapCellPosition)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -94,7 +94,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PathFindingNode__m_setGeographicMapCellPositionP_1__pO (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_geographicMapCellPosition i64)
   (local.set $l_geographicMapCellPosition (local.get $p_geographicMapCellPosition))
   (drop (call $PathFindingNode__uset_geographicMapCellPosition (local.get $this) (local.get $l_geographicMapCellPosition)))

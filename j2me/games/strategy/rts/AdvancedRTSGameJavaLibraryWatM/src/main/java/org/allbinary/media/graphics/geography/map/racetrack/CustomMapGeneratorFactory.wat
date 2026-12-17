@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CustomMapGeneratorFactory__m_create_1__pO (param $this i64) (param $p_raceTrackGeographicMap i64) (result i64)
+(func $CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap (param $this i64) (param $p_raceTrackGeographicMap i64) (result i64)
   (local $l_raceTrackGeographicMap i64)
   (local.set $l_raceTrackGeographicMap (local.get $p_raceTrackGeographicMap))
   (return (call $CustomMapGenerator__new_1 (local.get $l_raceTrackGeographicMap)))

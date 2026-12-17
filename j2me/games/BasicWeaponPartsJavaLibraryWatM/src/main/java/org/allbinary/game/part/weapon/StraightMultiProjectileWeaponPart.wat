@@ -88,7 +88,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_angle i64) (param $p_otherAngle i64) (param $p_weaponProperties i64) (param $p_scoreableInterface i64) (result i64)
+(func $StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_angle i64) (param $p_otherAngle i64) (param $p_weaponProperties i64) (param $p_scoreableInterface i64) (result i64)
   (local $l_allbinaryLayerManager i64)
   (local $l_angle i64)
   (local $l_otherAngle i64)
@@ -107,7 +107,7 @@
   (local $l_increment i64)
   (local $l_next i64)
   (local $l_index i64)
-  (local $jfirst_N74354 i32)
+  (local $jfirst_N74369 i32)
   (local.set $l_allbinaryLayerManager (local.get $p_allbinaryLayerManager))
   (local.set $l_angle (local.get $p_angle))
   (local.set $l_otherAngle (local.get $p_otherAngle))
@@ -146,15 +146,15 @@
   (local.set $l_increment (call $jidiv (local.get $l_reducedWidth) (call $ji (i64.sub (call $StraightMultiProjectileWeaponPart__uget_total (local.get $this)) (i64.const 1)))))
   (local.set $l_next (call $ji (i64.sub (i64.const 0) (local.get $l_halfWidth))))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N74354 (i32.const 1))
+  (local.set $jfirst_N74369 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N74354))
+      (if (i32.eqz (local.get $jfirst_N74369))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N74354 (i32.const 0))
+      (local.set $jfirst_N74369 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $StraightMultiProjectileWeaponPart__uget_total (local.get $this))))))
         (then
           (br $b0)
@@ -174,7 +174,7 @@
         )
       )
       (local.set $l_beamY (call $ji (i64.sub (i64.const 0) (call $ji (call $jldiv (local.get $l_cosine) (call $jgetf_SCALE (call $StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable (local.get $this))))))))
-      (local.set $l_weaponLayer (call $jm_getInstanceWeaponLayer_8__hOIIIIIOO (call $StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool (local.get $this)) (local.get $l_sourceLayerInterface) (call $ji (i64.add (local.get $l_x) (local.get $l_beamX))) (call $ji (i64.add (local.get $l_y) (local.get $l_beamY))) (i64.const 0) (local.get $l_angle) (local.get $l_otherAngle) (local.get $l_weaponProperties) (local.get $l_scoreableInterface)))
+      (local.set $l_weaponLayer (call $jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface (call $StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool (local.get $this)) (local.get $l_sourceLayerInterface) (call $ji (i64.add (local.get $l_x) (local.get $l_beamX))) (call $ji (i64.add (local.get $l_y) (local.get $l_beamY))) (i64.const 0) (local.get $l_angle) (local.get $l_otherAngle) (local.get $l_weaponProperties) (local.get $l_scoreableInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

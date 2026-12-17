@@ -69,7 +69,7 @@
     )
   )
   (drop (call $GameNotificationEvent__uset_seconds (local.get $this) (local.get $l_seconds)))
-  (drop (call $jm_setBasicColorP_1__hO (local.get $this) (local.get $l_basicColor)))
+  (drop (call $jm_setBasicColorP_1__hO__xBasicColor (local.get $this) (local.get $l_basicColor)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -119,7 +119,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameNotificationEvent__m_setBasicColorP_1__pO (param $this i64) (param $p_basicColor i64) (result i64)
+(func $GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor (param $this i64) (param $p_basicColor i64) (result i64)
   (local $l_basicColor i64)
   (local.set $l_basicColor (local.get $p_basicColor))
   (drop (call $GameNotificationEvent__uset_basicColor (local.get $this) (local.get $l_basicColor)))

@@ -169,7 +169,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StringUtil__m_toString_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+(func $StringUtil__m_toString_1__pO__xAny (param $this i64) (param $p_anyType i64) (result i64)
   (local $l_anyType i64)
   (local.set $l_anyType (local.get $p_anyType))
   (if (call $jt (call $jb (i64.ne (local.get $l_anyType) (i64.const 0))))

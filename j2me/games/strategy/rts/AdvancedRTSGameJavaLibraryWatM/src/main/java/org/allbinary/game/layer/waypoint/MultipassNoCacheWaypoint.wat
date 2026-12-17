@@ -67,10 +67,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
+(func $MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
   (local $l_allBinaryGameLayerManager i64)
   (local.set $l_allBinaryGameLayerManager (local.get $p_allBinaryGameLayerManager))
-  (drop (call $WaypointBase__m_setAllBinaryGameLayerManager_1__hO (local.get $this) (local.get $l_allBinaryGameLayerManager)))
+  (drop (call $WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (local.get $this) (local.get $l_allBinaryGameLayerManager)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -83,7 +83,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_geographicMapCellPosition i64)
   (local $l_startGeographicMapCellPosition i64)
   (local $l_endGeographicMapCellPosition i64)
@@ -96,7 +96,7 @@
   (local $l_pathFindingInfo i64)
   (local.set $l_geographicMapCellPosition (local.get $p_geographicMapCellPosition))
   (local.set $l_startGeographicMapCellPosition (local.get $l_geographicMapCellPosition))
-  (local.set $l_endGeographicMapCellPosition (call $jm_getEndGeographicMapCellPosition_1__hO (local.get $this) (local.get $l_startGeographicMapCellPosition)))
+  (local.set $l_endGeographicMapCellPosition (call $jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition (local.get $this) (local.get $l_startGeographicMapCellPosition)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -168,7 +168,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_pathFindingInfo (call $jm_getInstancePathFindingInfo_2__hOA (call $PathFindingInfoFactory__s_getInstance_0) (local.get $l_raceTrackGeographicMap) (local.get $l_customMapArray)))
+  (local.set $l_pathFindingInfo (call $jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA (call $PathFindingInfoFactory__s_getInstance_0) (local.get $l_raceTrackGeographicMap) (local.get $l_customMapArray)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -178,7 +178,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipassNoCacheWaypoint__m_getPathsList_3__pOOO (param $this i64) (param $p_geographicMapCellPosition i64) (param $p_pathFindingInfo i64) (param $p_multipassState i64) (result i64)
+(func $MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState (param $this i64) (param $p_geographicMapCellPosition i64) (param $p_pathFindingInfo i64) (param $p_multipassState i64) (result i64)
   (local $l_geographicMapCellPosition i64)
   (local $l_pathFindingInfo i64)
   (local $l_multipassState i64)
@@ -194,7 +194,7 @@
     (loop $c1
       (if (call $jt (call $jb (i64.eq (local.get $l_pathFindingInfo) (i64.const 0))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $MultipassNoCacheWaypoint__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "pathFindingInfo: ")) (call $jr_strOf (local.get $l_pathFindingInfo))) (local.get $this) (call $jr_str (jlit "getPathsList"))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $MultipassNoCacheWaypoint__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "pathFindingInfo: ")) (call $jr_strOf (local.get $l_pathFindingInfo))) (local.get $this) (call $jr_str (jlit "getPathsList"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -210,7 +210,7 @@
           (br $b0)
         )
       )
-      (local.set $l_list (call $jm_createN_4__hOOIO (call $PathGenerator__s_getInstance_0) (local.get $l_geographicMapInterface) (local.get $l_pathFindingInfo) (i64.const 2) (local.get $l_multipassState)))
+      (local.set $l_list (call $jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState (call $PathGenerator__s_getInstance_0) (local.get $l_geographicMapInterface) (local.get $l_pathFindingInfo) (i64.const 2) (local.get $l_multipassState)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -244,7 +244,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $MultipassNoCacheWaypoint__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "getPathsList")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $MultipassNoCacheWaypoint__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "getPathsList")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -261,12 +261,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO (param $this i64) (param $p_startGeographicMapCellPosition i64) (result i64)
+(func $MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (param $this i64) (param $p_startGeographicMapCellPosition i64) (result i64)
   (local $l_startGeographicMapCellPosition i64)
   (local $l_endList i64)
   (local $l_endGeographicMapCellPosition i64)
   (local $l_index i64)
-  (local $jfirst_N82012 i32)
+  (local $jfirst_N82027 i32)
   (local.set $l_startGeographicMapCellPosition (local.get $p_startGeographicMapCellPosition))
   (local.set $l_endList (call $jm_getEndGeographicMapCellPositionList_0 (call $MultipassNoCacheWaypoint__uget_ownerLayer (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -274,7 +274,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_endGeographicMapCellPosition (call $jm_getRandom_1__hO (call $BasicArrayListUtil__s_getInstance_0) (local.get $l_endList)))
+  (local.set $l_endGeographicMapCellPosition (call $jm_getRandom_1__hO__xBasicArrayList (call $BasicArrayListUtil__s_getInstance_0) (local.get $l_endList)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -283,15 +283,15 @@
   (if (call $jt (call $jb (i64.eq (local.get $l_startGeographicMapCellPosition) (local.get $l_endGeographicMapCellPosition))))
     (then
       (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (local.get $l_endList)) (i64.const 1))))
-      (local.set $jfirst_N82012 (i32.const 1))
+      (local.set $jfirst_N82027 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N82012))
+          (if (i32.eqz (local.get $jfirst_N82027))
             (then
               (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N82012 (i32.const 0))
+          (local.set $jfirst_N82027 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
             (then
               (br $b0)
@@ -320,10 +320,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipassNoCacheWaypoint__m_onEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local.set $l_eventObject (local.get $p_eventObject))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -332,7 +332,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO (param $this i64) (param $p_event i64) (result i64)
+(func $MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent (param $this i64) (param $p_event i64) (result i64)
   (local $l_event i64)
   (local.set $l_event (local.get $p_event))
   (return (i64.const 0))
@@ -348,7 +348,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MultipassNoCacheWaypoint__m_visit_1__pO (param $this i64) (param $p_unitLayer i64) (result i64)
+(func $MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface (param $this i64) (param $p_unitLayer i64) (result i64)
   (local $l_unitLayer i64)
   (local $l_size i64)
   (local $l_unitWaypointBehavior i64)
@@ -384,7 +384,7 @@
           )
           (if (call $jt (call $jm_isDestroyed_0 (local.get $l_rtsLayer)))
             (then
-              (drop (call $jm_remove_1__hO (call $jm_getConnectedWaypointList_0 (local.get $this)) (local.get $l_rtsLayer)))
+              (drop (call $jm_remove_1__hO__xCollidableDestroyableDamageableLayer (call $jm_getConnectedWaypointList_0 (local.get $this)) (local.get $l_rtsLayer)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -398,7 +398,7 @@
                   (br $b0)
                 )
               )
-              (drop (call $jm_insertWaypoint_2__hIO (local.get $l_unitWaypointBehavior) (i64.const 0) (local.get $l_rtsLayer)))
+              (drop (call $jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer (local.get $l_unitWaypointBehavior) (i64.const 0) (local.get $l_rtsLayer)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)

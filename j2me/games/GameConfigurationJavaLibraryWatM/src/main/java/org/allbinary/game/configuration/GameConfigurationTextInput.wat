@@ -141,7 +141,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_gameConfigurationTextInput (call $jm_get_1__hO (call $GameConfigurationTextInput__sget_hashtable) (local.get $l_anyType)))
+  (local.set $l_gameConfigurationTextInput (call $jm_get_1__hO__xAny (call $GameConfigurationTextInput__sget_hashtable) (local.get $l_anyType)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

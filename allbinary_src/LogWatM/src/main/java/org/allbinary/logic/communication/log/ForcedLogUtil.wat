@@ -75,7 +75,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (call $CommonStrings__s_getInstance_0)) (local.get $l_anyType) (call $jr_str (jlit "log")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_Any_String_0 (call $jgetf_EXCEPTION (call $CommonStrings__s_getInstance_0)) (local.get $l_anyType) (call $jr_str (jlit "log")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

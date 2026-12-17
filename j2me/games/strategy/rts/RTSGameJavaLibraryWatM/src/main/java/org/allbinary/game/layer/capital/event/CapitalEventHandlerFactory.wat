@@ -30,7 +30,7 @@
 )
 (func $CapitalEventHandlerFactory__clinit (result i64)
   (local $l_index i64)
-  (local $jfirst_N67645 i32)
+  (local $jfirst_N68855 i32)
   (if (i64.ne (global.get $CapitalEventHandlerFactory__sinit) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -40,15 +40,15 @@
   (drop (call $Object__clinit))
   (global.set $CapitalEventHandlerFactory__sv_capitalEventHandlerArray (call $jr_newArray (i64.const 10)))
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $CapitalEventHandlerFactory__sget_capitalEventHandlerArray)) (i64.const 1))))
-  (local.set $jfirst_N67645 (i32.const 1))
+  (local.set $jfirst_N68855 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N67645))
+      (if (i32.eqz (local.get $jfirst_N68855))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N67645 (i32.const 0))
+      (local.set $jfirst_N68855 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -113,18 +113,18 @@
 )
 (func $CapitalEventHandlerFactory__s_removeAll_0 (result i64)
   (local $l_index i64)
-  (local $jfirst_N67944 i32)
+  (local $jfirst_N69154 i32)
   (drop (call $CapitalEventHandlerFactory__clinit))
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $CapitalEventHandlerFactory__sget_capitalEventHandlerArray)) (i64.const 1))))
-  (local.set $jfirst_N67944 (i32.const 1))
+  (local.set $jfirst_N69154 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N67944))
+      (if (i32.eqz (local.get $jfirst_N69154))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N67944 (i32.const 0))
+      (local.set $jfirst_N69154 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)

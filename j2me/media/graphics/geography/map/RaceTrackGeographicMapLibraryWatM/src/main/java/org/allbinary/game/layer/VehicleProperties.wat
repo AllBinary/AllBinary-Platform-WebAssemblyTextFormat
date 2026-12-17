@@ -67,7 +67,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $VehicleProperties__m_setVehicleFrictionProperties_1__pO (param $this i64) (param $p_vehicleFrictionProperties i64) (result i64)
+(func $VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties (param $this i64) (param $p_vehicleFrictionProperties i64) (result i64)
   (local $l_vehicleFrictionProperties i64)
   (local.set $l_vehicleFrictionProperties (local.get $p_vehicleFrictionProperties))
   (drop (call $VehicleProperties__uset_vehicleFrictionProperties (local.get $this) (local.get $l_vehicleFrictionProperties)))

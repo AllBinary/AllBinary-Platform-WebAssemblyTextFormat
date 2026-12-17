@@ -224,7 +224,7 @@
   )
   (if (call $jt (call $jb (i64.eq (local.get $l_anchor) (call $Graphics__sget_TOP))))
     (then
-      (drop (call $jm_putF_3__hSOS (call $ScrollMapPlayerGameInput__uget_logUtil (local.get $this)) (call $jr_str (jlit "Top")) (local.get $this) (call $jr_str (jlit "scrollY"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $ScrollMapPlayerGameInput__uget_logUtil (local.get $this)) (call $jr_str (jlit "Top")) (local.get $this) (call $jr_str (jlit "scrollY"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -234,7 +234,7 @@
     (else
       (if (call $jt (call $jb (i64.eq (local.get $l_anchor) (call $Graphics__sget_BOTTOM))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $ScrollMapPlayerGameInput__uget_logUtil (local.get $this)) (call $jr_str (jlit "Bottom")) (local.get $this) (call $jr_str (jlit "scrollY"))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $ScrollMapPlayerGameInput__uget_logUtil (local.get $this)) (call $jr_str (jlit "Bottom")) (local.get $this) (call $jr_str (jlit "scrollY"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -256,7 +256,7 @@
         (else
           (if (call $jt (call $jb (i64.eq (local.get $l_anchor) (call $Graphics__sget_VCENTER))))
             (then
-              (drop (call $jm_putF_3__hSOS (call $ScrollMapPlayerGameInput__uget_logUtil (local.get $this)) (call $jr_str (jlit "Center")) (local.get $this) (call $jr_str (jlit "scrollY"))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $ScrollMapPlayerGameInput__uget_logUtil (local.get $this)) (call $jr_str (jlit "Center")) (local.get $this) (call $jr_str (jlit "scrollY"))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -421,12 +421,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ScrollMapPlayerGameInput__m_processInput_1__pO (param $this i64) (param $p_layerManager i64) (result i64)
+(func $ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_layerManager i64) (result i64)
   (local $l_layerManager i64)
   (local $l_size i64)
   (local $l_key i64)
   (local $l_index i64)
-  (local $jfirst_N81940 i32)
+  (local $jfirst_N82018 i32)
   (local $l_gameKeyEvent i64)
   (local $l_e i64)
   (local.set $l_layerManager (local.get $p_layerManager))
@@ -440,15 +440,15 @@
       )
       (local.set $l_key (i64.const 0))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N81940 (i32.const 1))
+      (local.set $jfirst_N82018 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N81940))
+          (if (i32.eqz (local.get $jfirst_N82018))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N81940 (i32.const 0))
+          (local.set $jfirst_N82018 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -502,7 +502,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $ScrollMapPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ScrollMapPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $ScrollMapPlayerGameInput__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ScrollMapPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ScrollMapPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $ScrollMapPlayerGameInput__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

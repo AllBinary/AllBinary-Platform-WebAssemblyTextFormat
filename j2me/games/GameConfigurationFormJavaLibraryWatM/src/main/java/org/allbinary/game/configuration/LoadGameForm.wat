@@ -54,7 +54,7 @@
     )
   )
   (drop (call $LoadGameForm__initFields (local.get $this)))
-  (drop (call $jm_putF_3__hSOS (call $LoadGameForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $LoadGameForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $LoadGameForm__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $LoadGameForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $LoadGameForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $LoadGameForm__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -66,7 +66,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_initCommands_1__hO (local.get $this) (local.get $l_commandListener)))
+  (drop (call $jm_initCommands_1__hO__xCommandListener (local.get $this) (local.get $l_commandListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -88,7 +88,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LoadGameForm__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $LoadGameForm__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local $l_gameCommandsFactory i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
@@ -122,7 +122,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCommandListener_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_setCommandListener_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -147,7 +147,7 @@
   )
   (if (call $jt (call $jb (i64.gt_s (call $jm_size_0 (local.get $l_list)) (i64.const 0))))
     (then
-      (drop (call $jm_add_3__hOSI (local.get $this) (local.get $l_list) (call $jr_str (jlit "Select A Saved Game")) (call $Choice__sget_EXCLUSIVE)))
+      (drop (call $jm_add_3__hOSI__xBasicArrayList_String_int (local.get $this) (local.get $l_list) (call $jr_str (jlit "Select A Saved Game")) (call $Choice__sget_EXCLUSIVE)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -156,7 +156,7 @@
       (drop (call $LoadGameForm__uset_areChoices (local.get $this) (i64.const 1)))
     )
     (else
-      (drop (call $jm_appendItem_2__hOO (call $LoadGameForm__uget_meUtil (local.get $this)) (local.get $this) (call $StringItem__new_3 (call $jr_str (jlit "No Saved Games")) (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)) (call $LcduiItem__sget_PLAIN))))
+      (drop (call $jm_appendItem_2__hOO__x0_StringItem (call $LoadGameForm__uget_meUtil (local.get $this)) (local.get $this) (call $StringItem__new_3 (call $jr_str (jlit "No Saved Games")) (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)) (call $LcduiItem__sget_PLAIN))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -174,7 +174,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LoadGameForm__m_add_3__pOSI (param $this i64) (param $p_list i64) (param $p_name i64) (param $p_option i64) (result i64)
+(func $LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int (param $this i64) (param $p_list i64) (param $p_name i64) (param $p_option i64) (result i64)
   (local $l_list i64)
   (local $l_name i64)
   (local $l_option i64)
@@ -182,7 +182,7 @@
   (local.set $l_list (local.get $p_list))
   (local.set $l_name (local.get $p_name))
   (local.set $l_option (local.get $p_option))
-  (local.set $l_choiceGroup (call $jm_getChoiceGroup_3__hOSI (local.get $this) (local.get $l_list) (local.get $l_name) (local.get $l_option)))
+  (local.set $l_choiceGroup (call $jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int (local.get $this) (local.get $l_list) (local.get $l_name) (local.get $l_option)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -198,7 +198,7 @@
       )
     )
   )
-  (drop (call $jm_appendItem_2__hOO (call $LoadGameForm__uget_meUtil (local.get $this)) (local.get $this) (local.get $l_choiceGroup)))
+  (drop (call $jm_appendItem_2__hOO__x0_ChoiceGroup (call $LoadGameForm__uget_meUtil (local.get $this)) (local.get $this) (local.get $l_choiceGroup)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -207,7 +207,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LoadGameForm__m_getChoiceGroup_3__pOSI (param $this i64) (param $p_list i64) (param $p_name i64) (param $p_option i64) (result i64)
+(func $LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int (param $this i64) (param $p_list i64) (param $p_name i64) (param $p_option i64) (result i64)
   (local $l_list i64)
   (local $l_name i64)
   (local $l_option i64)
@@ -216,7 +216,7 @@
   (local $l_choiceGroup i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N80747 i32)
+  (local $jfirst_N80856 i32)
   (local $l_anyType i64)
   (local.set $l_list (local.get $p_list))
   (local.set $l_name (local.get $p_name))
@@ -236,15 +236,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N80747 (i32.const 1))
+  (local.set $jfirst_N80856 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N80747))
+      (if (i32.eqz (local.get $jfirst_N80856))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N80747 (i32.const 0))
+      (local.set $jfirst_N80856 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -256,13 +256,13 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $LoadGameForm__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_ADDING_CHOICE)) (call $jm_toString_0 (local.get $l_anyType)))) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $LoadGameForm__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_ADDING_CHOICE)) (call $jm_toString_0 (local.get $l_anyType)))) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_append_2__hSU (local.get $l_choiceGroup) (call $jm_toString_0 (local.get $l_anyType)) (call $NullImage__sget_NULL_IMAGE)))
+      (drop (call $jm_append_2__hSU__xString_0 (local.get $l_choiceGroup) (call $jm_toString_0 (local.get $l_anyType)) (call $NullImage__sget_NULL_IMAGE)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

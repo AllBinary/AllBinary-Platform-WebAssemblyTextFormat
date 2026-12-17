@@ -67,10 +67,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SWTBlackPaintable__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $SWTBlackPaintable__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_setBasicColorP_2__hOO (call $SWTBlackPaintable__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $SWTBlackPaintable__uget_BLACK (local.get $this))))
+  (drop (call $jm_setBasicColorP_2__hOO__xGraphics_0 (call $SWTBlackPaintable__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $SWTBlackPaintable__uget_BLACK (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

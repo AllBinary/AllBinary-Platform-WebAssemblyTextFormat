@@ -49,7 +49,7 @@
   )
   (drop (call $BasicPaintablesCanvas__initFields (local.get $this)))
   (drop (call $BasicPaintablesCanvas__uset_paintableArray (local.get $this) (local.get $l_paintableArray)))
-  (drop (call $BasicPaintablesCanvas__uset_colorFillPaintable (local.get $this) (call $jm_getInstance_2__hUZ (call $ColorFillPaintableFactory__s_getInstance_0) (call $jm_getBackgroundBasicColor_0 (local.get $l_allBinaryGameLayerManager)) (i64.const 0))))
+  (drop (call $BasicPaintablesCanvas__uset_colorFillPaintable (local.get $this) (call $jm_getInstance_2__hUZ__x0_boolean (call $ColorFillPaintableFactory__s_getInstance_0) (call $jm_getBackgroundBasicColor_0 (local.get $l_allBinaryGameLayerManager)) (i64.const 0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -71,12 +71,12 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicPaintablesCanvas__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $BasicPaintablesCanvas__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_index i64)
-  (local $jfirst_N78999 i32)
+  (local $jfirst_N79104 i32)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paint_1__hO (call $BasicPaintablesCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $BasicPaintablesCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -89,21 +89,21 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $BasicPaintablesCanvas__uget_paintableArray (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N78999 (i32.const 1))
+  (local.set $jfirst_N79104 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N78999))
+      (if (i32.eqz (local.get $jfirst_N79104))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N78999 (i32.const 0))
+      (local.set $jfirst_N79104 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_paint_1__hO (call $jr_aget (call $BasicPaintablesCanvas__uget_paintableArray (local.get $this)) (local.get $l_index)) (local.get $l_graphics)))
+      (drop (call $jm_paint_1__hO__xGraphics (call $jr_aget (call $BasicPaintablesCanvas__uget_paintableArray (local.get $this)) (local.get $l_index)) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -115,7 +115,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $GameCommandCanvas__m_paint_1__hO (local.get $this) (local.get $l_graphics)))
+  (drop (call $GameCommandCanvas__m_paint_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

@@ -180,7 +180,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TitleAnimation__m_setSequence_1__pA (param $this i64) (param $p_sequence i64) (result i64)
+(func $TitleAnimation__m_setSequence_1__pA__xintA (param $this i64) (param $p_sequence i64) (result i64)
   (local $l_sequence i64)
   (local.set $l_sequence (local.get $p_sequence))
   (return (i64.const 0))
@@ -302,7 +302,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TitleAnimation__m_paintFrameXY_4__pOIII (param $this i64) (param $p_graphics i64) (param $p_frame i64) (param $p_x i64) (param $p_y i64) (result i64)
+(func $TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int (param $this i64) (param $p_graphics i64) (param $p_frame i64) (param $p_x i64) (param $p_y i64) (result i64)
   (local $l_graphics i64)
   (local $l_frame i64)
   (local $l_x i64)
@@ -317,7 +317,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paintXY_3__hOII (local.get $this) (local.get $l_graphics) (local.get $l_x) (local.get $l_y)))
+  (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (local.get $this) (local.get $l_graphics) (local.get $l_x) (local.get $l_y)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -326,7 +326,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TitleAnimation__m_paintXY_3__pOII (param $this i64) (param $p_graphics i64) (param $p_ax i64) (param $p_ay i64) (result i64)
+(func $TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int (param $this i64) (param $p_graphics i64) (param $p_ax i64) (param $p_ay i64) (result i64)
   (local $l_graphics i64)
   (local $l_ax i64)
   (local $l_ay i64)
@@ -380,7 +380,7 @@
       )
       (if (call $jt (call $jb (i64.ne (call $jr_aget (call $TitleAnimation__uget_basicColorArray (local.get $this)) (local.get $l_index)) (call $TitleAnimation__uget_CLEAR_COLOR (local.get $this)))))
         (then
-          (drop (call $jm_setBasicColorP_2__hOO (call $TitleAnimation__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jr_aget (call $TitleAnimation__uget_basicColorArray (local.get $this)) (local.get $l_index))))
+          (drop (call $jm_setBasicColorP_2__hOO__xGraphics_0 (call $TitleAnimation__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jr_aget (call $TitleAnimation__uget_basicColorArray (local.get $this)) (local.get $l_index))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -388,7 +388,7 @@
           )
         )
       )
-      (drop (call $jm_paintXY_3__hOII (call $jr_aget (call $TitleAnimation__uget_animationInterfaceArray (local.get $this)) (local.get $l_index)) (local.get $l_graphics) (local.get $l_deltaX) (local.get $l_deltaY)))
+      (drop (call $jm_paintXY_3__hOII__xGraphics_int_int (call $jr_aget (call $TitleAnimation__uget_animationInterfaceArray (local.get $this)) (local.get $l_index)) (local.get $l_graphics) (local.get $l_deltaX) (local.get $l_deltaY)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

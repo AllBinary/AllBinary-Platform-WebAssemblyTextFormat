@@ -87,7 +87,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $OrderedObjectArrayPermutationUtil__m_getNext_1__pA (param $this i64) (param $p_data i64) (result i64)
+(func $OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA (param $this i64) (param $p_data i64) (result i64)
   (local $l_data i64)
   (local $l_length i64)
   (local $l_i i64)
@@ -123,7 +123,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_swap_3__hAII (local.get $this) (local.get $l_data) (call $ji (i64.sub (local.get $l_i) (i64.const 1))) (call $ji (i64.sub (local.get $l_j) (i64.const 1)))))
+  (drop (call $jm_swap_3__hAII__xAnyA_int_int (local.get $this) (local.get $l_data) (call $ji (i64.sub (local.get $l_i) (i64.const 1))) (call $ji (i64.sub (local.get $l_j) (i64.const 1)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -134,7 +134,7 @@
   (block $b4
     (loop $c5
       (br_if $b4 (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_i) (local.get $l_j))))))
-      (drop (call $jm_swap_3__hAII (local.get $this) (local.get $l_data) (call $ji (i64.sub (local.get $l_i) (i64.const 1))) (call $ji (i64.sub (local.get $l_j) (i64.const 1)))))
+      (drop (call $jm_swap_3__hAII__xAnyA_int_int (local.get $this) (local.get $l_data) (call $ji (i64.sub (local.get $l_i) (i64.const 1))) (call $ji (i64.sub (local.get $l_j) (i64.const 1)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b4)
@@ -151,7 +151,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OrderedObjectArrayPermutationUtil__m_swap_3__pAII (param $this i64) (param $p_data i64) (param $p_a i64) (param $p_b i64) (result i64)
+(func $OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int (param $this i64) (param $p_data i64) (param $p_a i64) (param $p_b i64) (result i64)
   (local $l_data i64)
   (local $l_a i64)
   (local $l_b i64)
@@ -184,21 +184,21 @@
   (local $l_dataLength i64)
   (local $l_temp i64)
   (local $l_i i64)
-  (local $jfirst_N68042 i32)
+  (local $jfirst_N68028 i32)
   (local.set $l_dataLength (local.get $p_dataLength))
   (local.set $l_temp (i64.const 1))
   (if (call $jt (call $jb (i64.gt_s (local.get $l_dataLength) (i64.const 1))))
     (then
       (local.set $l_i (i64.const 1))
-      (local.set $jfirst_N68042 (i32.const 1))
+      (local.set $jfirst_N68028 (i32.const 1))
       (block $b0
         (loop $c1
-          (if (i32.eqz (local.get $jfirst_N68042))
+          (if (i32.eqz (local.get $jfirst_N68028))
             (then
               (local.set $l_i (call $ji (i64.add (local.get $l_i) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N68042 (i32.const 0))
+          (local.set $jfirst_N68028 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.le_s (local.get $l_i) (local.get $l_dataLength)))))
             (then
               (br $b0)
@@ -212,12 +212,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OrderedObjectArrayPermutationUtil__m_generate_2__pAO (param $this i64) (param $p_data i64) (param $p_visitor i64) (result i64)
+(func $OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor (param $this i64) (param $p_data i64) (param $p_visitor i64) (result i64)
   (local $l_data i64)
   (local $l_visitor i64)
   (local $l_iterations i64)
   (local $l_count i64)
-  (local $jfirst_N68332 i32)
+  (local $jfirst_N68318 i32)
   (local.set $l_data (local.get $p_data))
   (local.set $l_visitor (local.get $p_visitor))
   (local.set $l_iterations (call $jm_factorial_1__hI (local.get $this) (call $jr_alen (local.get $l_data))))
@@ -239,21 +239,21 @@
     )
   )
   (local.set $l_count (i64.const 0))
-  (local.set $jfirst_N68332 (i32.const 1))
+  (local.set $jfirst_N68318 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N68332))
+      (if (i32.eqz (local.get $jfirst_N68318))
         (then
           (local.set $l_count (call $jladd (local.get $l_count) (i64.const 1)))
         )
       )
-      (local.set $jfirst_N68332 (i32.const 0))
+      (local.set $jfirst_N68318 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_count) (call $jlsub (local.get $l_iterations) (i64.const 1))))))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_getNext_1__hA (local.get $this) (local.get $l_data)))
+      (drop (call $jm_getNext_1__hA__xAnyA (local.get $this) (local.get $l_data)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -285,7 +285,7 @@
   (local $l_TOTAL i64)
   (local $l_data i64)
   (local $l_i i64)
-  (local $jfirst_N68684 i32)
+  (local $jfirst_N68670 i32)
   (local $l_permutationVisitor i64)
   (local $l_ORIGINAL_DATA_LABEL i64)
   (drop (call $OrderedObjectArrayPermutationUtil__clinit))
@@ -298,15 +298,15 @@
     )
   )
   (local.set $l_i (i64.const 0))
-  (local.set $jfirst_N68684 (i32.const 1))
+  (local.set $jfirst_N68670 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N68684))
+      (if (i32.eqz (local.get $jfirst_N68670))
         (then
           (local.set $l_i (call $ji (i64.add (local.get $l_i) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N68684 (i32.const 0))
+      (local.set $jfirst_N68670 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_i) (local.get $l_TOTAL)))))
         (then
           (br $b0)
@@ -343,13 +343,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_visit_1__hA (local.get $l_permutationVisitor) (local.get $l_data)))
+  (drop (call $jm_visit_1__hA__xAnyA (local.get $l_permutationVisitor) (local.get $l_data)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_generate_2__hAO (call $OrderedObjectArrayPermutationUtil__s_getInstance_0) (local.get $l_data) (local.get $l_permutationVisitor)))
+  (drop (call $jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor (call $OrderedObjectArrayPermutationUtil__s_getInstance_0) (local.get $l_data) (local.get $l_permutationVisitor)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

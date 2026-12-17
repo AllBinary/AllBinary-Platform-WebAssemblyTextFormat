@@ -53,7 +53,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $NullCompleteMotionGestureReceiver__uget_logUtil (local.get $this)) (call $jr_str (jlit "Null Gesture Reciever")) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $NullCompleteMotionGestureReceiver__uget_logUtil (local.get $this)) (call $jr_str (jlit "Null Gesture Reciever")) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -75,7 +75,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO (param $this i64) (param $p_list i64) (result i64)
+(func $NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList (param $this i64) (param $p_list i64) (result i64)
   (local $l_list i64)
   (local.set $l_list (local.get $p_list))
   (return (i64.const 0))

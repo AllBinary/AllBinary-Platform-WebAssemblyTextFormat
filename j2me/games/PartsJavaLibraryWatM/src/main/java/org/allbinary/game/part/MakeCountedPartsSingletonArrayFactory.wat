@@ -86,7 +86,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (param $this i64) (param $p_partInterfaceArray i64) (result i64)
+(func $MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA (param $this i64) (param $p_partInterfaceArray i64) (result i64)
   (local $l_partInterfaceArray i64)
   (local $l_index i64)
   (local $jfirst_N69594 i32)
@@ -167,7 +167,7 @@
           (br $b2)
         )
       )
-      (drop (call $jm_add_1__hO (call $MakeCountedPartsSingletonArrayFactory__uget_list (local.get $this)) (call $CountedLayerInterfaceFactoryPart__new_2 (i64.const 0) (local.get $l_layerInterfaceFactoryInterface))))
+      (drop (call $jm_add_1__hO__xCountedLayerInterfaceFactoryPart (call $MakeCountedPartsSingletonArrayFactory__uget_list (local.get $this)) (call $CountedLayerInterfaceFactoryPart__new_2 (i64.const 0) (local.get $l_layerInterfaceFactoryInterface))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b2)
@@ -215,7 +215,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $MakeCountedPartsSingletonArrayFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $MakeCountedPartsSingletonArrayFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

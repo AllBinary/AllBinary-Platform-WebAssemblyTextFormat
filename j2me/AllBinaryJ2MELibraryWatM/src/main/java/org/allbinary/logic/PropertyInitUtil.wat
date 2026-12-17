@@ -85,7 +85,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "PropertyInitUtil: "))) (local.get $l_value))) (local.get $l_logUtil) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_LogUtil_String (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "PropertyInitUtil: "))) (local.get $l_value))) (local.get $l_logUtil) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

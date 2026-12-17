@@ -47,7 +47,7 @@
   (local.set $l_geographicMapCellPositionBaseFactory (local.get $p_geographicMapCellPositionBaseFactory))
   (local.set $l_geographicMapCellTypeFactory (local.get $p_geographicMapCellTypeFactory))
   (local.set $l_customMapGeneratorBaseFactory (local.get $p_customMapGeneratorBaseFactory))
-  (drop (call $BaseRaceTrackGeographicMap__init_7 (local.get $this) (local.get $l_raceTrackInfo) (local.get $l_raceTrackData) (call $jm_getInstance_2__hOO (local.get $l_tiledLayerFactoryInterface) (local.get $l_raceTrackInfo) (local.get $l_raceTrackData)) (call $jm_getInstance_5__hOOOOO (call $BasicGeographicMapFactory__new_0) (local.get $l_raceTrackInfo) (local.get $l_raceTrackData) (local.get $l_tiledLayerFactoryInterface) (local.get $l_geographicMapCellPositionFactoryInterface) (local.get $l_geographicMapCellTypeFactory)) (local.get $l_geographicMapCellPositionFactoryInterface) (local.get $l_geographicMapCellPositionBaseFactory) (local.get $l_geographicMapCellTypeFactory)))
+  (drop (call $BaseRaceTrackGeographicMap__init_7 (local.get $this) (local.get $l_raceTrackInfo) (local.get $l_raceTrackData) (call $jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData (local.get $l_tiledLayerFactoryInterface) (local.get $l_raceTrackInfo) (local.get $l_raceTrackData)) (call $jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory (call $BasicGeographicMapFactory__new_0) (local.get $l_raceTrackInfo) (local.get $l_raceTrackData) (local.get $l_tiledLayerFactoryInterface) (local.get $l_geographicMapCellPositionFactoryInterface) (local.get $l_geographicMapCellTypeFactory)) (local.get $l_geographicMapCellPositionFactoryInterface) (local.get $l_geographicMapCellPositionBaseFactory) (local.get $l_geographicMapCellTypeFactory)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -81,7 +81,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RaceTrackGeographicMap__m_isValid_1__pO (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_geographicMapCellPosition i64)
   (local $l_customMapArray i64)
   (local $l_stringBuffer i64)
@@ -124,7 +124,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $RaceTrackGeographicMap__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_IS_VALID (call $RaceTrackGeographicMap__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $RaceTrackGeographicMap__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_IS_VALID (call $RaceTrackGeographicMap__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -172,7 +172,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $RaceTrackGeographicMap__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_IS_VALID (call $RaceTrackGeographicMap__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $RaceTrackGeographicMap__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_IS_VALID (call $RaceTrackGeographicMap__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))

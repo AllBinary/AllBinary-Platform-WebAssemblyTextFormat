@@ -101,7 +101,7 @@
     )
   )
   (drop (call $HighScoresCanvas__initFields (local.get $this)))
-  (drop (call $jm_putF_3__hSOS (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $HighScoresCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $HighScoresCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -128,7 +128,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $HighScoresCanvas__uset_colorFillPaintable (local.get $this) (call $jm_getInstance_2__hUZ (call $ColorFillPaintableFactory__s_getInstance_0) (call $jm_getBackgroundBasicColor_0 (local.get $l_allBinaryGameLayerManager)) (i64.const 0))))
+  (drop (call $HighScoresCanvas__uset_colorFillPaintable (local.get $this) (call $jm_getInstance_2__hUZ__x0_boolean (call $ColorFillPaintableFactory__s_getInstance_0) (call $jm_getBackgroundBasicColor_0 (local.get $l_allBinaryGameLayerManager)) (i64.const 0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -144,7 +144,7 @@
       )
     )
     (else
-      (drop (call $jm_putF_3__hSOS (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Show HighScores that are already loaded")) (local.get $this) (call $jgetf_CONSTRUCTOR (call $HighScoresCanvas__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Show HighScores that are already loaded")) (local.get $this) (call $jgetf_CONSTRUCTOR (call $HighScoresCanvas__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -164,7 +164,7 @@
       )
     )
   )
-  (drop (call $jm_runTask_1__hO (call $SecondaryThreadPool__s_getInstance_0) (call $HighScoreRunnable__new_1 (local.get $this))))
+  (drop (call $jm_runTask_1__hO__xHighScoreRunnable (call $SecondaryThreadPool__s_getInstance_0) (call $HighScoreRunnable__new_1 (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -186,7 +186,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $HighScoresCanvas__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $HighScoresCanvas__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
   (drop (call $jm_removeAllCommands_0 (local.get $this)))
@@ -201,7 +201,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCommandListener_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_setCommandListener_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -242,16 +242,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoresCanvas__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $HighScoresCanvas__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_paint_1__hO (call $HighScoresCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $HighScoresCanvas__uget_colorFillPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $HighScoresCanvas__uget_paintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $HighScoresCanvas__uget_paintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -259,7 +259,7 @@
   )
   (if (call $jt (call $jb (i64.ne (call $HighScoresCanvas__uget_waitPaintable (local.get $this)) (call $HighScoresCanvas__uget_paintable (local.get $this)))))
     (then
-      (drop (call $jm_paint_1__hO (call $HighScoresCanvas__uget_highScoresCanvasInputProcessor (local.get $this)) (local.get $l_graphics)))
+      (drop (call $jm_paint_1__hO__xGraphics (call $HighScoresCanvas__uget_highScoresCanvasInputProcessor (local.get $this)) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -267,7 +267,7 @@
       )
     )
   )
-  (drop (call $GameCommandCanvas__m_paint_1__hO (local.get $this) (local.get $l_graphics)))
+  (drop (call $GameCommandCanvas__m_paint_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -293,7 +293,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UPDATE (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UPDATE (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -314,7 +314,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoresCanvas__m_setHighScoresArray_1__pA (param $this i64) (param $p_highScoresArray i64) (result i64)
+(func $HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA (param $this i64) (param $p_highScoresArray i64) (result i64)
   (local $l_highScoresArray i64)
   (local $l_e i64)
   (local.set $l_highScoresArray (local.get $p_highScoresArray))
@@ -322,7 +322,7 @@
     (loop $c1
       (if (call $jt (call $jb (i64.ne (local.get $l_highScoresArray) (i64.const 0))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $HighScoresCanvas__uget_commonStrings (local.get $this)))) (call $jr_alen (local.get $l_highScoresArray)))) (local.get $this) (call $jr_str (jlit "setHighScoresArray"))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $HighScoresCanvas__uget_commonStrings (local.get $this)))) (call $jr_alen (local.get $l_highScoresArray)))) (local.get $this) (call $jr_str (jlit "setHighScoresArray"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -330,7 +330,7 @@
           )
         )
         (else
-          (drop (call $jm_putF_3__hSOS (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "setHighScoresArray"))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "setHighScoresArray"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -338,7 +338,7 @@
           )
         )
       )
-      (drop (call $jm_setHighScoresArray_1__hA (call $HighScoresCanvas__uget_highScoresHelper (local.get $this)) (local.get $l_highScoresArray)))
+      (drop (call $jm_setHighScoresArray_1__hA__xHighScoresA (call $HighScoresCanvas__uget_highScoresHelper (local.get $this)) (local.get $l_highScoresArray)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -362,7 +362,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UPDATE (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_UPDATE (call $HighScoresCanvas__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -378,14 +378,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoresCanvas__m_updateCommand_1__pO (param $this i64) (param $p_command i64) (result i64)
+(func $HighScoresCanvas__m_updateCommand_1__pO__xCommand (param $this i64) (param $p_command i64) (result i64)
   (local $l_command i64)
   (local $l_gameCommandsFactory i64)
   (local $l_index i64)
   (local $l_nextIndex i64)
   (local $l_highScoresArray i64)
   (local.set $l_command (local.get $p_command))
-  (drop (call $jm_putF_3__hSOS (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $HighScoresCanvas__uget_commonStrings (local.get $this)))) (call $jm_toString_1__hO (call $HighScoresCanvas__uget_stringUtil (local.get $this)) (local.get $l_command)))) (local.get $this) (call $jgetf_UPDATE (call $HighScoresCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoresCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $HighScoresCanvas__uget_commonStrings (local.get $this)))) (call $jm_toString_1__hO__xCommand (call $HighScoresCanvas__uget_stringUtil (local.get $this)) (local.get $l_command)))) (local.get $this) (call $jgetf_UPDATE (call $HighScoresCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -397,9 +397,9 @@
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $jm_isHighScoreCommand_1__hO (call $HighScoresCanvas__uget_highScoreCommandsFactory (local.get $this)) (local.get $l_command)))
+  (if (call $jt (call $jm_isHighScoreCommand_1__hO__xCommand (call $HighScoresCanvas__uget_highScoreCommandsFactory (local.get $this)) (local.get $l_command)))
     (then
-      (local.set $l_index (call $jm_getIndex_1__hO (call $HighScoresCanvas__uget_highScoreCommandsFactory (local.get $this)) (local.get $l_command)))
+      (local.set $l_index (call $jm_getIndex_1__hO__xCommand (call $HighScoresCanvas__uget_highScoreCommandsFactory (local.get $this)) (local.get $l_command)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -492,7 +492,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoresCanvas__m_setPaintable_1__pO (param $this i64) (param $p_paintable i64) (result i64)
+(func $HighScoresCanvas__m_setPaintable_1__pO__xPaintable (param $this i64) (param $p_paintable i64) (result i64)
   (local $l_paintable i64)
   (local.set $l_paintable (local.get $p_paintable))
   (drop (call $HighScoresCanvas__uset_paintable (local.get $this) (local.get $l_paintable)))

@@ -85,7 +85,7 @@
   (local $l_layerInterface i64)
   (local $l_CHAR_ARRAY i64)
   (local $l_index i64)
-  (local $jfirst_N70656 i32)
+  (local $jfirst_N70671 i32)
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (drop (call $DamageFloaters__init_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -108,15 +108,15 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $PtsDamageFloaters__uget_lastDamageString (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N70656 (i32.const 1))
+  (local.set $jfirst_N70671 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N70656))
+      (if (i32.eqz (local.get $jfirst_N70671))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70656 (i32.const 0))
+      (local.set $jfirst_N70671 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -187,13 +187,13 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PtsDamageFloaters__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $PtsDamageFloaters__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_viewPosition i64)
   (local $l_x i64)
   (local $l_y i64)
   (local $l_index i64)
-  (local $jfirst_N71316 i32)
+  (local $jfirst_N71331 i32)
   (local $l_delta i64)
   (local.set $l_graphics (local.get $p_graphics))
   (local.set $l_viewPosition (call $jm_getViewPosition_0 (call $PtsDamageFloaters__uget_layerInterface (local.get $this))))
@@ -215,15 +215,15 @@
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $PtsDamageFloaters__uget_lastDamage (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N71316 (i32.const 1))
+  (local.set $jfirst_N71331 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71316))
+      (if (i32.eqz (local.get $jfirst_N71331))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71316 (i32.const 0))
+      (local.set $jfirst_N71331 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -232,13 +232,13 @@
       (if (call $jt (call $jb (i64.ne (call $jr_aget (call $PtsDamageFloaters__uget_lastDamage (local.get $this)) (local.get $l_index)) (i64.const 0))))
         (then
           (local.set $l_delta (call $ji (i64.mul (i64.const 10) (call $ji (i64.add (local.get $l_index) (i64.const 2))))))
-          (drop (call $jm_setBasicColorP_2__hOU (call $PtsDamageFloaters__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_get_0 (call $PtsDamageFloaters__sget_basicColorArrayIndexer))))
+          (drop (call $jm_setBasicColorP_2__hOU__xGraphics_0 (call $PtsDamageFloaters__uget_basicSetColorUtil (local.get $this)) (local.get $l_graphics) (call $jm_get_0 (call $PtsDamageFloaters__sget_basicColorArrayIndexer))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_drawChars_6__hAIIIII (local.get $l_graphics) (call $jr_aget (call $PtsDamageFloaters__uget_lastDamageString (local.get $this)) (local.get $l_index)) (i64.const 0) (call $jr_aget (call $PtsDamageFloaters__uget_lastDamageStringSizeArray (local.get $this)) (local.get $l_index)) (call $ji (i64.sub (local.get $l_x) (call $jm_getNextInt_1__hI (call $PtsDamageFloaters__uget_myRandomFactory (local.get $this)) (local.get $l_delta)))) (call $ji (i64.sub (local.get $l_y) (local.get $l_delta))) (i64.const 0)))
+          (drop (call $jm_drawChars_6__hAIIIII__x0_int_int_int_int_int (local.get $l_graphics) (call $jr_aget (call $PtsDamageFloaters__uget_lastDamageString (local.get $this)) (local.get $l_index)) (i64.const 0) (call $jr_aget (call $PtsDamageFloaters__uget_lastDamageStringSizeArray (local.get $this)) (local.get $l_index)) (call $ji (i64.sub (local.get $l_x) (call $jm_getNextInt_1__hI (call $PtsDamageFloaters__uget_myRandomFactory (local.get $this)) (local.get $l_delta)))) (call $ji (i64.sub (local.get $l_y) (local.get $l_delta))) (i64.const 0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)

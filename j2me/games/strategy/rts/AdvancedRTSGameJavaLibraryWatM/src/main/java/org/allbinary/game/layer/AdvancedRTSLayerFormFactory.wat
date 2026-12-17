@@ -68,7 +68,7 @@
           (br $b0)
         )
       )
-      (local.set $l_scrollSelectionForm (call $RTSScrollSelectionFormFactory__s_getInstance_2__hSA (local.get $l_label) (local.get $l_items)))
+      (local.set $l_scrollSelectionForm (call $RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA (local.get $l_label) (local.get $l_items)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -86,7 +86,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $AdvancedRTSLayerFormFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $AdvancedRTSLayerFormFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -116,7 +116,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AdvancedRTSLayerFormFactory__m_getInstance_1__pO (param $this i64) (param $p_rtsLayer i64) (result i64)
+(func $AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer (param $this i64) (param $p_rtsLayer i64) (result i64)
   (local $l_rtsLayer i64)
   (local.set $l_rtsLayer (local.get $p_rtsLayer))
   (return (call $AdvancedRTSLayerFormFactory__uget_scrollSelectionForm (local.get $this)))

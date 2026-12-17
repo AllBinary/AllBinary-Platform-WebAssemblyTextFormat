@@ -97,7 +97,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GeographicMapCellPositionAreaBase__m_update_1__pO (param $this i64) (param $p_geographicMapInterface i64) (result i64)
+(func $GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap (param $this i64) (param $p_geographicMapInterface i64) (result i64)
   (local $l_geographicMapInterface i64)
   (local.set $l_geographicMapInterface (local.get $p_geographicMapInterface))
   (drop (call $jthrow (call $RuntimeException__new_0)))

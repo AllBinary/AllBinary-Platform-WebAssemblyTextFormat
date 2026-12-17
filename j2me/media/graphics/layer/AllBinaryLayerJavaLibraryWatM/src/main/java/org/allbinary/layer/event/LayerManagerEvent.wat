@@ -72,7 +72,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LayerManagerEvent__m_setLayerInterface_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (drop (call $LayerManagerEvent__uset_layerInterface (local.get $this) (local.get $l_layerInterface)))

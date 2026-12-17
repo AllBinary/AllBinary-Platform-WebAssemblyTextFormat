@@ -58,7 +58,7 @@
 (func $TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI (param $this i64) (param $p_level i64) (result i64)
   (local $l_level i64)
   (local.set $l_level (local.get $p_level))
-  (drop (call $TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI (local.get $this) (call $OpenGLImageCacheFactory__s_getInstance_0) (local.get $l_level)))
+  (drop (call $TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__x0_int (local.get $this) (call $OpenGLImageCacheFactory__s_getInstance_0) (local.get $l_level)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

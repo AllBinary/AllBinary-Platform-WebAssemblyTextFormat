@@ -94,7 +94,7 @@
   )
   (block $b0
     (loop $c1
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "Compound Motion Gestures")) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "Compound Motion Gestures")) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -124,7 +124,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addMotionGestureAction_2__hOU (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0)))
+      (drop (call $jm_addMotionGestureAction_2__hOU__xBasicArrayList_0 (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -142,7 +142,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addMotionGestureAction_2__hOU (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0)))
+      (drop (call $jm_addMotionGestureAction_2__hOU__xBasicArrayList_0 (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -160,7 +160,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addMotionGestureAction_2__hOU (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0)))
+      (drop (call $jm_addMotionGestureAction_2__hOU__xBasicArrayList_0 (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -178,7 +178,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addMotionGestureAction_2__hOU (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0)))
+      (drop (call $jm_addMotionGestureAction_2__hOU__xBasicArrayList_0 (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -196,7 +196,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addMotionGestureAction_2__hOU (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $LeftTouchInputToGameKeyEventAction__s_getInstance_0)))
+      (drop (call $jm_addMotionGestureAction_2__hOU__xBasicArrayList_0 (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $LeftTouchInputToGameKeyEventAction__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -214,7 +214,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addMotionGestureAction_2__hOU (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $RightTouchInputToGameKeyEventAction__s_getInstance_0)))
+      (drop (call $jm_addMotionGestureAction_2__hOU__xBasicArrayList_0 (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $RightTouchInputToGameKeyEventAction__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -232,7 +232,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addMotionGestureAction_2__hOU (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DownTouchInputToGameKeyEventAction__s_getInstance_0)))
+      (drop (call $jm_addMotionGestureAction_2__hOU__xBasicArrayList_0 (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $DownTouchInputToGameKeyEventAction__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -250,7 +250,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addMotionGestureAction_2__hOU (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $UpTouchInputToGameKeyEventAction__s_getInstance_0)))
+      (drop (call $jm_addMotionGestureAction_2__hOU__xBasicArrayList_0 (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $UpTouchInputToGameKeyEventAction__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -268,7 +268,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addMotionGestureAction_2__hOU (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $ReleaseTouchInputToGameKeyEventAction__s_getInstance_0)))
+      (drop (call $jm_addMotionGestureAction_2__hOU__xBasicArrayList_0 (local.get $l_motionGestureConfiguration) (local.get $l_list) (call $ReleaseTouchInputToGameKeyEventAction__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -280,7 +280,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $CompleteMotionGestureInputToGameMotionGestureInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $CompleteMotionGestureInputToGameMotionGestureInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

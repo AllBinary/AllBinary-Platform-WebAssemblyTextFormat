@@ -93,12 +93,12 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LayerManagerEventHandler__m_addListener_1__pO (param $this i64) (param $p_layerManagerEventListener i64) (result i64)
+(func $LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener (param $this i64) (param $p_layerManagerEventListener i64) (result i64)
   (local $l_layerManagerEventListener i64)
   (local.set $l_layerManagerEventListener (local.get $p_layerManagerEventListener))
-  (if (call $jt (call $jnot (call $jm_contains_1__hO (call $LayerManagerEventHandler__uget_list (local.get $this)) (local.get $l_layerManagerEventListener))))
+  (if (call $jt (call $jnot (call $jm_contains_1__hO__xLayerManagerEventListener (call $LayerManagerEventHandler__uget_list (local.get $this)) (local.get $l_layerManagerEventListener))))
     (then
-      (drop (call $jm_add_1__hO (call $LayerManagerEventHandler__uget_list (local.get $this)) (local.get $l_layerManagerEventListener)))
+      (drop (call $jm_add_1__hO__xLayerManagerEventListener (call $LayerManagerEventHandler__uget_list (local.get $this)) (local.get $l_layerManagerEventListener)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -125,16 +125,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LayerManagerEventHandler__m_removeListener_1__pO (param $this i64) (param $p_eventListenerInterface i64) (result i64)
+(func $LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface (param $this i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventListenerInterface i64)
   (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
-  (drop (call $jm_remove_1__hO (call $LayerManagerEventHandler__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
+  (drop (call $jm_remove_1__hO__xEventListenerInterface (call $LayerManagerEventHandler__uget_list (local.get $this)) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $BasicEventHandler__m_removeListener_1__hO (local.get $this) (local.get $l_eventListenerInterface)))
+  (drop (call $BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (local.get $this) (local.get $l_eventListenerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -143,7 +143,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LayerManagerEventHandler__m_fireEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local $l_index i64)
   (local $jfirst_N68378 i32)
@@ -168,7 +168,7 @@
               (br $b2)
             )
           )
-          (drop (call $jm_onCreateLayerManagerEvent_1__hO (local.get $l_layerManagerEventListener) (local.get $l_eventObject)))
+          (drop (call $jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent (local.get $l_layerManagerEventListener) (local.get $l_eventObject)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -180,7 +180,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $LayerManagerEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LayerManagerEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $LayerManagerEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LayerManagerEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -199,7 +199,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $BasicEventHandler__m_fireEvent_1__hO (local.get $this) (local.get $l_eventObject)))
+  (drop (call $BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject (local.get $this) (local.get $l_eventObject)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -208,7 +208,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LayerManagerEventHandler__m_fireDeleteEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local $l_index i64)
   (local $jfirst_N68870 i32)
@@ -237,7 +237,7 @@
               (br $b2)
             )
           )
-          (drop (call $jm_onDeleteLayerManagerEvent_1__hO (local.get $l_layerManagerEventListener) (local.get $l_eventObject)))
+          (drop (call $jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent (local.get $l_layerManagerEventListener) (local.get $l_eventObject)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -249,7 +249,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $LayerManagerEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LayerManagerEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $LayerManagerEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LayerManagerEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -284,7 +284,7 @@
             )
           )
           (local.set $l_layerManagerEventListenerInterface (local.get $l_eventListenerInterface))
-          (drop (call $jm_onDeleteLayerManagerEvent_1__hO (local.get $l_layerManagerEventListenerInterface) (local.get $l_eventObject)))
+          (drop (call $jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent (local.get $l_layerManagerEventListenerInterface) (local.get $l_eventObject)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b6)
@@ -296,7 +296,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $LayerManagerEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LayerManagerEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $LayerManagerEventHandler__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $LayerManagerEventHandler__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_FIRE_EVENT (call $EventStrings__s_getInstance_0)) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b4)
@@ -319,14 +319,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LayerManagerEventHandler__m_process_2__pOO (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
+(func $LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventObject i64)
   (local $l_eventListenerInterface i64)
   (local $l_layerManagerEventListenerInterface i64)
   (local.set $l_eventObject (local.get $p_eventObject))
   (local.set $l_eventListenerInterface (local.get $p_eventListenerInterface))
   (local.set $l_layerManagerEventListenerInterface (local.get $l_eventListenerInterface))
-  (drop (call $jm_onCreateLayerManagerEvent_1__hO (local.get $l_layerManagerEventListenerInterface) (local.get $l_eventObject)))
+  (drop (call $jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent (local.get $l_layerManagerEventListenerInterface) (local.get $l_eventObject)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

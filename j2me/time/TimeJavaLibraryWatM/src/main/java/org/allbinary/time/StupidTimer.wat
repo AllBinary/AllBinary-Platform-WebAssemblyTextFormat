@@ -65,7 +65,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $StupidTimer__m_visitBool_1__pO (param $this i64) (param $p_visitorInterface i64) (result i64)
+(func $StupidTimer__m_visitBool_1__pO__xVisitor (param $this i64) (param $p_visitorInterface i64) (result i64)
   (local $l_visitorInterface i64)
   (local $l_result i64)
   (local $l_result2 i64)
@@ -86,7 +86,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $StupidTimer__m_visit_2__pOO (param $this i64) (param $p_visitorInterface i64) (param $p_timeDelayHelper i64) (result i64)
+(func $StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper (param $this i64) (param $p_visitorInterface i64) (param $p_timeDelayHelper i64) (result i64)
   (local $l_visitorInterface i64)
   (local $l_timeDelayHelper i64)
   (local $l_tookTooLong i64)
@@ -96,7 +96,7 @@
   (local.set $l_timeDelayHelper (local.get $p_timeDelayHelper))
   (local.set $l_tookTooLong (i64.const 0))
   (local.set $l_WAITING_FOR (call $jr_str (jlit "Waiting for: ")))
-  (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_WAITING_FOR)) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_visitorInterface)))) (local.get $this) (call $jgetf_VISIT (call $StupidTimer__uget_commonStrings (local.get $this)))))
+  (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_WAITING_FOR)) (call $jm_toString_1__hO__xVisitor (call $StringUtil__s_getInstance_0) (local.get $l_visitorInterface)))) (local.get $this) (call $jgetf_VISIT (call $StupidTimer__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -105,10 +105,10 @@
   (local.set $l_index (i64.const 0))
   (block $b0
     (loop $c1
-      (br_if $b0 (i32.eqz (call $jt (call $jm_visitBool_1__hO (local.get $this) (local.get $l_visitorInterface)))))
+      (br_if $b0 (i32.eqz (call $jt (call $jm_visitBool_1__hO__xVisitor (local.get $this) (local.get $l_visitorInterface)))))
       (if (call $jt (call $jb (i64.eq (call $jirem (local.get $l_index) (i64.const 10)) (i64.const 0))))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_WAITING_FOR)) (local.get $l_index))) (local.get $this) (call $jgetf_VISIT (call $StupidTimer__uget_commonStrings (local.get $this)))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_WAITING_FOR)) (local.get $l_index))) (local.get $this) (call $jgetf_VISIT (call $StupidTimer__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -117,7 +117,7 @@
         )
       )
       (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
-      (drop (call $jm_waitObjectFor_2__hOI (call $StupidTimer__uget_threadObjectUtil (local.get $this)) (local.get $this) (i64.const 1800)))
+      (drop (call $jm_waitObjectFor_2__hOI__x0_int (call $StupidTimer__uget_threadObjectUtil (local.get $this)) (local.get $this) (i64.const 1800)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -137,7 +137,7 @@
   )
   (if (call $jt (local.get $l_tookTooLong))
     (then
-      (drop (call $jm_put_4__hSOSO (call $StupidTimer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StupidTimer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_VISIT (call $StupidTimer__uget_commonStrings (local.get $this))) (call $Exception__new_1 (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Took Too Long: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_visitorInterface)))))))
+      (drop (call $jm_put_4__hSOSO__xString_0_String_Exception (call $StupidTimer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $StupidTimer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_VISIT (call $StupidTimer__uget_commonStrings (local.get $this))) (call $Exception__new_1 (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Took Too Long: "))) (call $jm_toString_1__hO__xVisitor (call $StringUtil__s_getInstance_0) (local.get $l_visitorInterface)))))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -145,7 +145,7 @@
       )
     )
     (else
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (local.get $l_timeDelayHelper)) (local.get $this) (call $jgetf_VISIT (call $StupidTimer__uget_commonStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (local.get $l_timeDelayHelper)) (local.get $this) (call $jgetf_VISIT (call $StupidTimer__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

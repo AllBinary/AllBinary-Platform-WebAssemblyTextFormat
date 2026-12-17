@@ -121,10 +121,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $TouchButtonsPaintableComposite__m_onEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local.set $l_eventObject (local.get $p_eventObject))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -133,7 +133,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO (param $this i64) (param $p_completeMotionGestureInputEvent i64) (result i64)
+(func $TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (param $this i64) (param $p_completeMotionGestureInputEvent i64) (result i64)
   (local $l_completeMotionGestureInputEvent i64)
   (local $l_touchMotionGestureFactory i64)
   (local $l_gameKeyCompleteMotionGestureInputEvent i64)
@@ -143,7 +143,7 @@
   (local.set $l_completeMotionGestureInputEvent (local.get $p_completeMotionGestureInputEvent))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $jgetf_START (call $TouchButtonsPaintableComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onCompleteMotionGestureInputEvent"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $jgetf_START (call $TouchButtonsPaintableComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onCompleteMotionGestureInputEvent"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -170,7 +170,7 @@
       )
       (if (call $jt (call $jb (i64.eq (local.get $l_motionGestureInput) (call $jgetf_RELEASED (local.get $l_touchMotionGestureFactory)))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $TouchButtonsPaintableComposite__uget_RELEASE (local.get $this)) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $TouchButtonsPaintableComposite__uget_RELEASE (local.get $this)) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -182,7 +182,7 @@
       )
       (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.eq (local.get $l_motionGestureInput) (call $jgetf_NO_MOTION (call $TouchMotionGestureFactory__s_getInstance_0))))) (then (call $jt (call $jnot (call $jm_isTimeTNT_0 (call $TouchButtonsPaintableComposite__uget_timeHelper (local.get $this)))))) (else (i32.const 0)))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $TouchButtonsPaintableComposite__uget_FAST_REPEAT (local.get $this)) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $TouchButtonsPaintableComposite__uget_FAST_REPEAT (local.get $this)) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -193,7 +193,7 @@
       )
       (if (call $jt (call $jnot (call $TouchButtonsPaintableComposite__uget_released (local.get $this))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $TouchButtonsPaintableComposite__uget_IGNORE (local.get $this)) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $TouchButtonsPaintableComposite__uget_IGNORE (local.get $this)) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -203,13 +203,13 @@
         )
       )
       (drop (call $TouchButtonsPaintableComposite__uset_released (local.get $this) (i64.const 0)))
-      (drop (call $jm_putF_3__hSOS (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "GameKey: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_gameKey))) (call $jr_str (jlit " MotionGestureInput: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_motionGestureInput)))) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "GameKey: "))) (call $jm_toString_1__hO__xGameKey (call $StringUtil__s_getInstance_0) (local.get $l_gameKey))) (call $jr_str (jlit " MotionGestureInput: "))) (call $jm_toString_1__hO__xMotionGestureInput (call $StringUtil__s_getInstance_0) (local.get $l_motionGestureInput)))) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_processInputMapping_2__hOO (call $TouchButtonsPaintableComposite__uget_inputMappingInterface (local.get $this)) (local.get $l_gameKey) (local.get $l_motionGestureInput)))
+      (drop (call $jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput (call $TouchButtonsPaintableComposite__uget_inputMappingInterface (local.get $this)) (local.get $l_gameKey) (local.get $l_motionGestureInput)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -221,7 +221,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $TouchButtonsPaintableComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $TouchButtonsPaintableComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $TouchButtonsPaintableComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $TouchButtonsPaintableComposite__uget_METHOD_NAME (local.get $this)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

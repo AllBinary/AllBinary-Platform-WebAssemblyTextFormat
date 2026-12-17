@@ -78,7 +78,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PostGameCommandFactory__m_addCommands_1__pO (param $this i64) (param $p_canvas i64) (result i64)
+(func $PostGameCommandFactory__m_addCommands_1__pO__xCanvas (param $this i64) (param $p_canvas i64) (result i64)
   (local $l_canvas i64)
   (local.set $l_canvas (local.get $p_canvas))
   (return (i64.const 0))

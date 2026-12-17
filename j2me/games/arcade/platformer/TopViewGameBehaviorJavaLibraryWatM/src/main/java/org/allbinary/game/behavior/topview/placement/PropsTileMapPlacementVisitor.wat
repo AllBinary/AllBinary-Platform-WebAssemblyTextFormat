@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PropsTileMapPlacementVisitor__m_visit_2__pOA (param $this i64) (param $p_lastMap i64) (param $p_mapData i64) (result i64)
+(func $PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (param $this i64) (param $p_lastMap i64) (param $p_mapData i64) (result i64)
   (local $l_lastMap i64)
   (local $l_mapData i64)
   (local $l_layerIndex i64)
@@ -76,9 +76,9 @@
   (local $l_size i64)
   (local $l_size2 i64)
   (local $l_index i64)
-  (local $jfirst_N70340 i32)
+  (local $jfirst_N70367 i32)
   (local $l_index2 i64)
-  (local $jfirst_N70348 i32)
+  (local $jfirst_N70375 i32)
   (local $l_randomInt i64)
   (local.set $l_lastMap (local.get $p_lastMap))
   (local.set $l_mapData (local.get $p_mapData))
@@ -103,30 +103,30 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N70340 (i32.const 1))
+  (local.set $jfirst_N70367 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N70340))
+      (if (i32.eqz (local.get $jfirst_N70367))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70340 (i32.const 0))
+      (local.set $jfirst_N70367 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
         )
       )
       (local.set $l_index2 (i64.const 0))
-      (local.set $jfirst_N70348 (i32.const 1))
+      (local.set $jfirst_N70375 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N70348))
+          (if (i32.eqz (local.get $jfirst_N70375))
             (then
               (local.set $l_index2 (call $ji (i64.add (local.get $l_index2) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N70348 (i32.const 0))
+          (local.set $jfirst_N70375 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index2) (local.get $l_size2)))))
             (then
               (br $b2)
@@ -136,7 +136,7 @@
             (then
             )
             (else
-              (drop (call $jm_visit2_4__hAAII (local.get $this) (local.get $l_mapArray) (local.get $l_mapData) (local.get $l_index) (local.get $l_index2)))
+              (drop (call $jm_visit2_4__hAAII__xintAA_intAA_int_int (local.get $this) (local.get $l_mapArray) (local.get $l_mapData) (local.get $l_index) (local.get $l_index2)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
@@ -313,7 +313,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PropsTileMapPlacementVisitor__m_visit2_4__pAAII (param $this i64) (param $p_mapArray i64) (param $p_mapData i64) (param $p_index i64) (param $p_index2 i64) (result i64)
+(func $PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int (param $this i64) (param $p_mapArray i64) (param $p_mapData i64) (param $p_index i64) (param $p_index2 i64) (result i64)
   (local $l_mapArray i64)
   (local $l_mapData i64)
   (local $l_index i64)
@@ -323,11 +323,11 @@
   (local $l_countY i64)
   (local $l_index3 i64)
   (local $l_index4 i64)
-  (local $jfirst_N71962 i32)
+  (local $jfirst_N71989 i32)
   (local $l_index5 i64)
-  (local $jfirst_N72182 i32)
+  (local $jfirst_N72209 i32)
   (local $l_index6 i64)
-  (local $jfirst_N72190 i32)
+  (local $jfirst_N72217 i32)
   (local $l_x i64)
   (local $l_y i64)
   (local.set $l_mapArray (local.get $p_mapArray))
@@ -344,15 +344,15 @@
   (local.set $l_countY (i64.const 0))
   (local.set $l_index3 (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
   (local.set $l_index4 (call $ji (i64.sub (local.get $l_index2) (i64.const 1))))
-  (local.set $jfirst_N71962 (i32.const 1))
+  (local.set $jfirst_N71989 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71962))
+      (if (i32.eqz (local.get $jfirst_N71989))
         (then
           (local.set $l_index4 (call $ji (i64.sub (local.get $l_index4) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71962 (i32.const 0))
+      (local.set $jfirst_N71989 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.gt_s (local.get $l_index4) (i64.const 0)))))
         (then
           (br $b0)
@@ -369,30 +369,30 @@
           (if (call $jt (call $jb (if (result i32) (call $jt (call $jb (i64.gt_s (local.get $l_countX) (i64.const 10)))) (then (call $jt (call $jb (i64.gt_s (local.get $l_countY) (i64.const 10))))) (else (i32.const 0)))))
             (then
               (local.set $l_index5 (call $ji (i64.add (local.get $l_index3) (i64.const 1))))
-              (local.set $jfirst_N72182 (i32.const 1))
+              (local.set $jfirst_N72209 (i32.const 1))
               (block $b2
                 (loop $c3
-                  (if (i32.eqz (local.get $jfirst_N72182))
+                  (if (i32.eqz (local.get $jfirst_N72209))
                     (then
                       (local.set $l_index5 (call $ji (i64.add (local.get $l_index5) (i64.const 1))))
                     )
                   )
-                  (local.set $jfirst_N72182 (i32.const 0))
+                  (local.set $jfirst_N72209 (i32.const 0))
                   (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index5) (call $ji (i64.sub (local.get $l_index) (i64.const 1)))))))
                     (then
                       (br $b2)
                     )
                   )
                   (local.set $l_index6 (call $ji (i64.add (local.get $l_index4) (i64.const 1))))
-                  (local.set $jfirst_N72190 (i32.const 1))
+                  (local.set $jfirst_N72217 (i32.const 1))
                   (block $b4
                     (loop $c5
-                      (if (i32.eqz (local.get $jfirst_N72190))
+                      (if (i32.eqz (local.get $jfirst_N72217))
                         (then
                           (local.set $l_index6 (call $ji (i64.add (local.get $l_index6) (i64.const 1))))
                         )
                       )
-                      (local.set $jfirst_N72190 (i32.const 0))
+                      (local.set $jfirst_N72217 (i32.const 0))
                       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index6) (call $ji (i64.sub (local.get $l_index2) (i64.const 1)))))))
                         (then
                           (br $b4)

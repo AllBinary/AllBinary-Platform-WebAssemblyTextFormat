@@ -58,7 +58,7 @@
   (local $l_demoCanvas i64)
   (drop (call $DemoCanvasProgressUtil__clinit))
   (local.set $l_demoCanvas (local.get $p_demoCanvas))
-  (drop (call $DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ (local.get $l_demoCanvas) (i64.const 0)))
+  (drop (call $DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean (local.get $l_demoCanvas) (i64.const 0)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -105,7 +105,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setDefaultPaintableInterface_1__hO (local.get $l_demoCanvas) (call $PaintableComposite__new_1 (local.get $l_paintableArray))))
+  (drop (call $jm_setDefaultPaintableInterface_1__hO__xPaintableComposite (local.get $l_demoCanvas) (call $PaintableComposite__new_1 (local.get $l_paintableArray))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

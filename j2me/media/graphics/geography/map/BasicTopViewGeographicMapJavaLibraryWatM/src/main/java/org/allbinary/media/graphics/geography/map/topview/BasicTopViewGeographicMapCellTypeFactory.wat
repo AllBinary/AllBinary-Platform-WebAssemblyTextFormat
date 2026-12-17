@@ -53,7 +53,7 @@
   (local $l_key i64)
   (local $l_basicPlatormGeographicMapCellType i64)
   (local $l_index i64)
-  (local $jfirst_N69310 i32)
+  (local $jfirst_N69353 i32)
   (local.set $l_tileTypeToTileIdsMap (local.get $p_tileTypeToTileIdsMap))
   (local.set $l_maxTileId (local.get $p_maxTileId))
   (drop (call $GeographicMapCellTypeFactory__init_0 (local.get $this)))
@@ -69,7 +69,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $BasicTopViewGeographicMapCellTypeFactory__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $BasicTopViewGeographicMapCellTypeFactory__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -119,7 +119,7 @@
   (local.set $l_STAIRS_UP_CELL_TYPE (local.get $l_BLOCK_CELL_TYPE))
   (local.set $l_STAIRS_DOWN_CELL_TYPE (local.get $l_BLOCK_CELL_TYPE))
   (local.set $l_OTHER_CELL_TYPE (local.get $l_BLOCK_CELL_TYPE))
-  (local.set $l_keyArray (call $jm_getKeysAsArray_1__hO (call $HashtableUtil__s_getInstance_0) (local.get $l_tileTypeToTileIdsMap)))
+  (local.set $l_keyArray (call $jm_getKeysAsArray_1__hO__xABHashtable (call $HashtableUtil__s_getInstance_0) (local.get $l_tileTypeToTileIdsMap)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -130,15 +130,15 @@
   (local.set $l_key (i64.const 0))
   (local.set $l_basicPlatormGeographicMapCellType (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N69310 (i32.const 1))
+  (local.set $jfirst_N69353 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N69310))
+      (if (i32.eqz (local.get $jfirst_N69353))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N69310 (i32.const 0))
+      (local.set $jfirst_N69353 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -315,10 +315,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO (param $this i64) (param $p_cellType i64) (result i64)
+(func $BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (param $this i64) (param $p_cellType i64) (result i64)
   (local $l_cellType i64)
   (local.set $l_cellType (local.get $p_cellType))
-  (if (call $jt (call $jm_isType_1__hO (call $BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE (local.get $this)) (local.get $l_cellType)))
+  (if (call $jt (call $jm_isType_1__hO__xGeographicMapCellType (call $BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE (local.get $this)) (local.get $l_cellType)))
     (then
       (return (i64.const 1))
     )

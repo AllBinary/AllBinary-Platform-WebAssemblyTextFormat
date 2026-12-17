@@ -64,10 +64,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $OscillateVelocityMovement__m_process_1__pO (param $this i64) (param $p_layer i64) (result i64)
+(func $OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (param $this i64) (param $p_layer i64) (result i64)
   (local $l_layer i64)
   (local.set $l_layer (local.get $p_layer))
-  (drop (call $BasicConstantVelocityMovement__m_process_1__hO (local.get $this) (local.get $l_layer)))
+  (drop (call $BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer (local.get $this) (local.get $l_layer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

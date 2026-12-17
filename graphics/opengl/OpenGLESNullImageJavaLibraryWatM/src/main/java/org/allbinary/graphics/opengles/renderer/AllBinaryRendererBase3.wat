@@ -61,7 +61,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AllBinaryRendererBase3__m_update_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $AllBinaryRendererBase3__m_update_1__pO__xGL10 (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local $l_openGLESImage i64)
   (local.set $l_gl (local.get $p_gl))
@@ -76,7 +76,7 @@
       )
       (if (call $jt (call $jb (i64.ne (local.get $l_openGLESImage) (i64.const 0))))
         (then
-          (drop (call $jm_set_1__hO (local.get $l_openGLESImage) (local.get $l_gl)))
+          (drop (call $jm_set_1__hO__xGL10 (local.get $l_openGLESImage) (local.get $l_gl)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -93,10 +93,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AllBinaryRendererBase3__m_add_1__pO (param $this i64) (param $p_image i64) (result i64)
+(func $AllBinaryRendererBase3__m_add_1__pO__xImage (param $this i64) (param $p_image i64) (result i64)
   (local $l_image i64)
   (local.set $l_image (local.get $p_image))
-  (drop (call $jm_add_1__hO (call $AllBinaryRendererBase3__uget_list (local.get $this)) (local.get $l_image)))
+  (drop (call $jm_add_1__hO__xImage (call $AllBinaryRendererBase3__uget_list (local.get $this)) (local.get $l_image)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

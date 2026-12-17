@@ -65,10 +65,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PreGameScrollSelectionForm__m_init_1__pO (param $this i64) (param $p_rectangle i64) (result i64)
+(func $PreGameScrollSelectionForm__m_init_1__pO__xRectangle (param $this i64) (param $p_rectangle i64) (result i64)
   (local $l_rectangle i64)
   (local.set $l_rectangle (local.get $p_rectangle))
-  (drop (call $ScrollCurrentSelectionForm__m_init_2__hOU (local.get $this) (local.get $l_rectangle) (call $jgetf_TEMP_HORIZONTAL_FORM (call $FormTypeFactory__s_getInstance_0))))
+  (drop (call $ScrollCurrentSelectionForm__m_init_2__hOU__xRectangle_0 (local.get $this) (local.get $l_rectangle) (call $jgetf_TEMP_HORIZONTAL_FORM (call $FormTypeFactory__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

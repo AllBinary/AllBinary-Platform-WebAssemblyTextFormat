@@ -82,7 +82,7 @@
   (local $l_e2 i64)
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $ExitRunnable__uget_logUtil (local.get $this)) (call $jgetf_START_RUNNABLE (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $ExitRunnable__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $ExitRunnable__uget_logUtil (local.get $this)) (call $jgetf_START_RUNNABLE (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $ExitRunnable__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -106,7 +106,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $ExitRunnable__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $ExitRunnable__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $ExitRunnable__uget_logUtil (local.get $this)) (call $jgetf_END_RUNNABLE (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $ExitRunnable__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -124,7 +124,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $ExitRunnable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ExitRunnable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -144,7 +144,7 @@
         (then
           (local.set $l_e2 (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $ExitRunnable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $ExitRunnable__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_RUN (call $ExitRunnable__uget_commonStrings (local.get $this))) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))

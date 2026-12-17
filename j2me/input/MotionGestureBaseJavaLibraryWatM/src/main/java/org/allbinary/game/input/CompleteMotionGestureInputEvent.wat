@@ -72,7 +72,7 @@
   )
   (block $b0
     (loop $c1
-      (drop (call $jm_setMotionGestureInput_1__hO (local.get $this) (local.get $l_motionGestureInput)))
+      (drop (call $jm_setMotionGestureInput_1__hO__xMotionGestureInput (local.get $this) (local.get $l_motionGestureInput)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -90,7 +90,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $CompleteMotionGestureInputEvent__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "InputToGameKeyEventAction")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $CompleteMotionGestureInputEvent__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "InputToGameKeyEventAction")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -131,7 +131,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO (param $this i64) (param $p_motionGestureInput i64) (result i64)
+(func $CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput (param $this i64) (param $p_motionGestureInput i64) (result i64)
   (local $l_motionGestureInput i64)
   (local.set $l_motionGestureInput (local.get $p_motionGestureInput))
   (drop (call $CompleteMotionGestureInputEvent__uset_motionGestureInput (local.get $this) (local.get $l_motionGestureInput)))

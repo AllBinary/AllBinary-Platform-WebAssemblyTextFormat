@@ -66,7 +66,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CommonGameInitialization__m_init_3__pOOI (param $this i64) (param $p_abeClientInformation i64) (param $p_commandListener i64) (param $p_level i64) (result i64)
+(func $CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int (param $this i64) (param $p_abeClientInformation i64) (param $p_commandListener i64) (param $p_level i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_commandListener i64)
   (local $l_level i64)
@@ -75,7 +75,7 @@
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
   (local.set $l_commandListener (local.get $p_commandListener))
   (local.set $l_level (local.get $p_level))
-  (drop (call $BaseGameInitialization__m_init_3__hOOI (local.get $this) (local.get $l_abeClientInformation) (local.get $l_commandListener) (local.get $l_level)))
+  (drop (call $BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int (local.get $this) (local.get $l_abeClientInformation) (local.get $l_commandListener) (local.get $l_level)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

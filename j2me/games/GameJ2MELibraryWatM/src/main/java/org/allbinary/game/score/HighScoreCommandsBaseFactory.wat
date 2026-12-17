@@ -65,21 +65,21 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO (param $this i64) (param $p_command i64) (result i64)
+(func $HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand (param $this i64) (param $p_command i64) (result i64)
   (local $l_command i64)
   (local $l_index i64)
-  (local $jfirst_N69092 i32)
+  (local $jfirst_N69178 i32)
   (local.set $l_command (local.get $p_command))
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N69092 (i32.const 1))
+  (local.set $jfirst_N69178 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N69092))
+      (if (i32.eqz (local.get $jfirst_N69178))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N69092 (i32.const 0))
+      (local.set $jfirst_N69178 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -100,21 +100,21 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoreCommandsBaseFactory__m_getIndex_1__pO (param $this i64) (param $p_command i64) (result i64)
+(func $HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand (param $this i64) (param $p_command i64) (result i64)
   (local $l_command i64)
   (local $l_index i64)
-  (local $jfirst_N69295 i32)
+  (local $jfirst_N69381 i32)
   (local.set $l_command (local.get $p_command))
   (local.set $l_index (call $ji (i64.sub (call $jr_alen (call $HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N69295 (i32.const 1))
+  (local.set $jfirst_N69381 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N69295))
+      (if (i32.eqz (local.get $jfirst_N69381))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N69295 (i32.const 0))
+      (local.set $jfirst_N69381 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)

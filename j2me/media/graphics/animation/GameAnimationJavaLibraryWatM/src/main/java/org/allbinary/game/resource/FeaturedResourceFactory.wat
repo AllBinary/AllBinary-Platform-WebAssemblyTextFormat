@@ -179,7 +179,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $FeaturedResourceFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $FeaturedResourceFactory__uget_GAME_FEATURE_CONTROLLED (local.get $this))) (call $jm_toString_0 (local.get $l_featureInterface))) (call $FeaturedResourceFactory__uget_IS_LOADING_LEVEL_LABEL (local.get $this))) (call $jm_getLevelString_1__hI (call $ResourceLoadingLevelFactory__s_getInstance_0) (local.get $l_level))) (call $jgetf_COLON_SEP (call $CommonSeps__s_getInstance_0))) (local.get $l_isLoadingLevel)) (call $FeaturedResourceFactory__uget_IS_FEATURE (local.get $this))) (local.get $l_isFeature))) (local.get $this) (call $jgetf_INIT (call $FeaturedResourceFactory__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $FeaturedResourceFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $FeaturedResourceFactory__uget_GAME_FEATURE_CONTROLLED (local.get $this))) (call $jm_toString_0 (local.get $l_featureInterface))) (call $FeaturedResourceFactory__uget_IS_LOADING_LEVEL_LABEL (local.get $this))) (call $jm_getLevelString_1__hI (call $ResourceLoadingLevelFactory__s_getInstance_0) (local.get $l_level))) (call $jgetf_COLON_SEP (call $CommonSeps__s_getInstance_0))) (local.get $l_isLoadingLevel)) (call $FeaturedResourceFactory__uget_IS_FEATURE (local.get $this))) (local.get $l_isFeature))) (local.get $this) (call $jgetf_INIT (call $FeaturedResourceFactory__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -243,7 +243,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $FeaturedResourceFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (call $FeaturedResourceFactory__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $FeaturedResourceFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (call $FeaturedResourceFactory__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -305,7 +305,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $FeaturedResourceFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (call $FeaturedResourceFactory__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $FeaturedResourceFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jgetf_INIT (call $FeaturedResourceFactory__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -326,16 +326,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $FeaturedResourceFactory__m_add_1__pO (param $this i64) (param $p_featureInterface i64) (result i64)
+(func $FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface (param $this i64) (param $p_featureInterface i64) (result i64)
   (local $l_featureInterface i64)
   (local.set $l_featureInterface (local.get $p_featureInterface))
-  (drop (call $jm_putF_3__hSOS (call $FeaturedResourceFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_featureInterface)))) (local.get $this) (call $jgetf_ADD (call $FeaturedResourceFactory__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $FeaturedResourceFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START_LABEL (call $CommonLabels__s_getInstance_0))) (call $jm_toString_1__hO__xGameFeatureControlledInterface (call $StringUtil__s_getInstance_0) (local.get $l_featureInterface)))) (local.get $this) (call $jgetf_ADD (call $FeaturedResourceFactory__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_add_1__hO (call $FeaturedResourceFactory__uget_list (local.get $this)) (local.get $l_featureInterface)))
+  (drop (call $jm_add_1__hO__xGameFeatureControlledInterface (call $FeaturedResourceFactory__uget_list (local.get $this)) (local.get $l_featureInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

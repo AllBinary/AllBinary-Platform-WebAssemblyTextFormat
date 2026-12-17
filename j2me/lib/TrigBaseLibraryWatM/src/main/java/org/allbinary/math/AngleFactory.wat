@@ -97,10 +97,10 @@
   (local $l_commonPhoneStrings i64)
   (local $l_total i64)
   (local $l_index i64)
-  (local $jfirst_N68543 i32)
-  (local $jfirst_N68778 i32)
-  (local $jfirst_N69013 i32)
-  (local $jfirst_N69248 i32)
+  (local $jfirst_N68529 i32)
+  (local $jfirst_N68764 i32)
+  (local $jfirst_N68999 i32)
+  (local $jfirst_N69234 i32)
   (drop (call $Object__init_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -128,15 +128,15 @@
     )
   )
   (local.set $l_index (i64.const 1))
-  (local.set $jfirst_N68543 (i32.const 1))
+  (local.set $jfirst_N68529 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N68543))
+      (if (i32.eqz (local.get $jfirst_N68529))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N68543 (i32.const 0))
+      (local.set $jfirst_N68529 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (i64.const 90)))))
         (then
           (br $b0)
@@ -167,15 +167,15 @@
     )
   )
   (local.set $l_index (i64.const 91))
-  (local.set $jfirst_N68778 (i32.const 1))
+  (local.set $jfirst_N68764 (i32.const 1))
   (block $b2
     (loop $c3
-      (if (i32.eqz (local.get $jfirst_N68778))
+      (if (i32.eqz (local.get $jfirst_N68764))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N68778 (i32.const 0))
+      (local.set $jfirst_N68764 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (i64.const 180)))))
         (then
           (br $b2)
@@ -206,15 +206,15 @@
     )
   )
   (local.set $l_index (i64.const 181))
-  (local.set $jfirst_N69013 (i32.const 1))
+  (local.set $jfirst_N68999 (i32.const 1))
   (block $b4
     (loop $c5
-      (if (i32.eqz (local.get $jfirst_N69013))
+      (if (i32.eqz (local.get $jfirst_N68999))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N69013 (i32.const 0))
+      (local.set $jfirst_N68999 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (i64.const 270)))))
         (then
           (br $b4)
@@ -245,15 +245,15 @@
     )
   )
   (local.set $l_index (i64.const 271))
-  (local.set $jfirst_N69248 (i32.const 1))
+  (local.set $jfirst_N69234 (i32.const 1))
   (block $b6
     (loop $c7
-      (if (i32.eqz (local.get $jfirst_N69248))
+      (if (i32.eqz (local.get $jfirst_N69234))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N69248 (i32.const 0))
+      (local.set $jfirst_N69234 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_total)))))
         (then
           (br $b6)
@@ -349,7 +349,7 @@
   (local $l_stringMaker i64)
   (local $l_angleFactory i64)
   (local $l_index i64)
-  (local $jfirst_N70164 i32)
+  (local $jfirst_N70150 i32)
   (drop (call $AngleFactory__clinit))
   (local.set $l_args (local.get $p_args))
   (local.set $l_stringMaker (call $StringMaker__new_0))
@@ -365,15 +365,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N70164 (i32.const 1))
+  (local.set $jfirst_N70150 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N70164))
+      (if (i32.eqz (local.get $jfirst_N70150))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N70164 (i32.const 0))
+      (local.set $jfirst_N70150 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (i64.const 360)))))
         (then
           (br $b0)

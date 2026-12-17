@@ -66,7 +66,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ShakeAnimationListener__m_onShakeEvent_1__pO (param $this i64) (param $p_shakeEvent i64) (result i64)
+(func $ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent (param $this i64) (param $p_shakeEvent i64) (result i64)
   (local $l_shakeEvent i64)
   (local.set $l_shakeEvent (local.get $p_shakeEvent))
   (return (i64.const 0))

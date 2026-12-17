@@ -81,7 +81,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AdConfiguration__m_process_1__pO (param $this i64) (param $p_gameState i64) (result i64)
+(func $AdConfiguration__m_process_1__pO__xGameState (param $this i64) (param $p_gameState i64) (result i64)
   (local $l_gameState i64)
   (local.set $l_gameState (local.get $p_gameState))
   (return (i64.const 0))

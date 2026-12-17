@@ -80,16 +80,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameLevelDisplayChangeEventListenersFactory__m_add_1__pO (param $this i64) (param $p_displayChangeEventListener i64) (result i64)
+(func $GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener (param $this i64) (param $p_displayChangeEventListener i64) (result i64)
   (local $l_displayChangeEventListener i64)
   (local.set $l_displayChangeEventListener (local.get $p_displayChangeEventListener))
-  (drop (call $jm_add_1__hO (call $GameLevelDisplayChangeEventListenersFactory__uget_list (local.get $this)) (local.get $l_displayChangeEventListener)))
+  (drop (call $jm_add_1__hO__xDisplayChangeEventListener (call $GameLevelDisplayChangeEventListenersFactory__uget_list (local.get $this)) (local.get $l_displayChangeEventListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addListenerInterface_1__hO (call $DisplayChangeEventHandler__s_getInstance_0) (local.get $l_displayChangeEventListener)))
+  (drop (call $jm_addListenerInterface_1__hO__xDisplayChangeEventListener (call $DisplayChangeEventHandler__s_getInstance_0) (local.get $l_displayChangeEventListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -126,7 +126,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_removeListener_1__hO (local.get $l_displayChangeEventHandler) (local.get $l_displayChangeEventListener)))
+      (drop (call $jm_removeListener_1__hO__xDisplayChangeEventListener (local.get $l_displayChangeEventHandler) (local.get $l_displayChangeEventListener)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)

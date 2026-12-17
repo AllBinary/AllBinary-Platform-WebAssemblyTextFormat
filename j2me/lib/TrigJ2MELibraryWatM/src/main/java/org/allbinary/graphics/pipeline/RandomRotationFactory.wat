@@ -86,7 +86,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RandomRotationFactory__m_getInstanceList_2__pOI (param $this i64) (param $p_vector i64) (param $p_howMuch i64) (result i64)
+(func $RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int (param $this i64) (param $p_vector i64) (param $p_howMuch i64) (result i64)
   (local $l_vector i64)
   (local $l_howMuch i64)
   (local $l_graphicsPipe i64)

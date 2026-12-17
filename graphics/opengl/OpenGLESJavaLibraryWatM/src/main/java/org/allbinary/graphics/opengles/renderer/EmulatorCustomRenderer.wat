@@ -73,7 +73,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO (param $this i64) (param $p_gl i64) (param $p_eglConfig i64) (result i64)
+(func $EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig (param $this i64) (param $p_gl i64) (param $p_eglConfig i64) (result i64)
   (local $l_gl i64)
   (local $l_eglConfig i64)
   (local $l_initEmulatorFactory i64)
@@ -81,7 +81,7 @@
   (local $l_e i64)
   (local.set $l_gl (local.get $p_gl))
   (local.set $l_eglConfig (local.get $p_eglConfig))
-  (drop (call $jm_putF_3__hSOS (call $EmulatorCustomRenderer__uget_logUtil (local.get $this)) (call $jgetf_START (call $EmulatorCustomRenderer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $EmulatorCustomRenderer__uget_renderStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $EmulatorCustomRenderer__uget_logUtil (local.get $this)) (call $jgetf_START (call $EmulatorCustomRenderer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $EmulatorCustomRenderer__uget_renderStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -101,7 +101,7 @@
           (block $b2
             (loop $c3
               (br_if $b2 (i32.eqz (call $jt (call $jnot (call $jm_isInitEmulator_0 (local.get $l_initEmulatorFactory))))))
-              (drop (call $PreLogUtil__s_put_3__hSOS (local.get $l_WAIT_FOR_EMULATOR) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $EmulatorCustomRenderer__uget_renderStrings (local.get $this)))))
+              (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (local.get $l_WAIT_FOR_EMULATOR) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $EmulatorCustomRenderer__uget_renderStrings (local.get $this)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
@@ -125,7 +125,7 @@
         (then
           (local.set $l_e (global.get $jexc))
           (global.set $jexc (i64.const 0))
-          (drop (call $jm_put_4__hSOSU (call $EmulatorCustomRenderer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $EmulatorCustomRenderer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $EmulatorCustomRenderer__uget_renderStrings (local.get $this))) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $EmulatorCustomRenderer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $EmulatorCustomRenderer__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_SURFACE_CREATED (call $EmulatorCustomRenderer__uget_renderStrings (local.get $this))) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))

@@ -84,7 +84,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicRandomAI__m_processAI_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_repeat i64)
   (local $l_repeatLikelyhoodIntegerArray i64)
@@ -92,7 +92,7 @@
   (local $l_size i64)
   (local $l_likelyhoodIntegerKeyArray i64)
   (local $l_index i64)
-  (local $jfirst_N78216 i32)
+  (local $jfirst_N78309 i32)
   (local $l_key i64)
   (local.set $l_allBinaryLayerManager (local.get $p_allBinaryLayerManager))
   (if (call $jt (call $jm_isTime_1__hL (call $jm_getTimeDelayHelper_0 (call $BasicRandomAI__uget_inputProbability (local.get $this))) (call $jgetf_startTime (call $GameTickTimeDelayHelperFactory__s_getInstance_0))))
@@ -132,15 +132,15 @@
           (local.set $l_size (call $jr_alen (call $BasicRandomAI__uget_keyArray (local.get $this))))
           (local.set $l_likelyhoodIntegerKeyArray (i64.const 0))
           (local.set $l_index (i64.const 0))
-          (local.set $jfirst_N78216 (i32.const 1))
+          (local.set $jfirst_N78309 (i32.const 1))
           (block $b0
             (loop $c1
-              (if (i32.eqz (local.get $jfirst_N78216))
+              (if (i32.eqz (local.get $jfirst_N78309))
                 (then
                   (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
                 )
               )
-              (local.set $jfirst_N78216 (i32.const 0))
+              (local.set $jfirst_N78309 (i32.const 0))
               (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
                 (then
                   (br $b0)

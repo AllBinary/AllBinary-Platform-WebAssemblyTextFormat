@@ -92,7 +92,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicCryptUtil__m_getDecryptedInputStream_2__pOO (param $this i64) (param $p_inputStream i64) (param $p_cryptInterface i64) (result i64)
+(func $BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface (param $this i64) (param $p_inputStream i64) (param $p_cryptInterface i64) (result i64)
   (local $l_inputStream i64)
   (local $l_cryptInterface i64)
   (local $l_buffer i64)

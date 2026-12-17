@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $NotificationUtil__m_notify_3__pOSS (param $this i64) (param $p_command i64) (param $p_resource i64) (param $p_message i64) (result i64)
+(func $NotificationUtil__m_notify_3__pOSS__xCommand_String_String (param $this i64) (param $p_command i64) (param $p_resource i64) (param $p_message i64) (result i64)
   (local $l_command i64)
   (local $l_resource i64)
   (local $l_message i64)

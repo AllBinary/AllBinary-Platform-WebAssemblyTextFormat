@@ -64,7 +64,7 @@
     )
   )
   (drop (call $TerrainPatrolAI__initFields (local.get $this)))
-  (drop (call $jm_addListener_1__hO (call $TerrainEventHandler__s_getInstance_1__hO (local.get $l_ownerLayerInterface)) (call $TerrainPatrolAI__uget_terrainEventListener (local.get $this))))
+  (drop (call $jm_addListener_1__hO (call $TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer (local.get $l_ownerLayerInterface)) (call $TerrainPatrolAI__uget_terrainEventListener (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -112,7 +112,7 @@
   (local $l_list i64)
   (local $l_size i64)
   (local $l_index i64)
-  (local $jfirst_N71593 i32)
+  (local $jfirst_N71651 i32)
   (local $l_terrainEvent i64)
   (local $l_basicTerrainInfo i64)
   (local $l_angle i64)
@@ -129,15 +129,15 @@
     )
   )
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N71593 (i32.const 1))
+  (local.set $jfirst_N71651 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N71593))
+      (if (i32.eqz (local.get $jfirst_N71651))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N71593 (i32.const 0))
+      (local.set $jfirst_N71651 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -171,7 +171,7 @@
           )
           (if (call $jt (call $jnot (call $TerrainPatrolAI__uget_isFollowLimitedByTerrain (local.get $this))))
             (then
-              (drop (call $jm_putF_3__hSOS (call $TerrainPatrolAI__uget_logUtil (local.get $this)) (call $jr_str (jlit "Following Limited")) (local.get $this) (call $jr_str (jlit "onTerrainEvent"))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $TerrainPatrolAI__uget_logUtil (local.get $this)) (call $jr_str (jlit "Following Limited")) (local.get $this) (call $jr_str (jlit "onTerrainEvent"))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)

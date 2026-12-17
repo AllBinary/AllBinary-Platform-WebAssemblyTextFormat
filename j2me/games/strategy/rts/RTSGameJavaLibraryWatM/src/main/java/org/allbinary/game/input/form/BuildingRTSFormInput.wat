@@ -135,12 +135,12 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
+(func $BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
   (local $l_allBinaryGameLayerManager i64)
   (local $l_geographicMapCompositeInterface i64)
   (local $l_geographicMapInterface i64)
   (local.set $l_allBinaryGameLayerManager (local.get $p_allBinaryGameLayerManager))
-  (drop (call $RTSFormInput__m_setAllBinaryGameLayerManager_1__hO (local.get $this) (local.get $l_allBinaryGameLayerManager)))
+  (drop (call $RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (local.get $this) (local.get $l_allBinaryGameLayerManager)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -210,7 +210,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_item i64) (param $p_itemIndex i64) (result i64)
+(func $BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (param $this i64) (param $p_associatedRtsLayer i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_item i64) (param $p_itemIndex i64) (result i64)
   (local $l_associatedRtsLayer i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_layerManager i64)
@@ -221,13 +221,13 @@
   (local.set $l_layerManager (local.get $p_layerManager))
   (local.set $l_item (local.get $p_item))
   (local.set $l_itemIndex (local.get $p_itemIndex))
-  (drop (call $RTSFormInput__m_process_1__hO (local.get $this) (local.get $l_layerManager)))
+  (drop (call $RTSFormInput__m_process_1__hO__xAllBinaryLayerManager (local.get $this) (local.get $l_layerManager)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_buildFromMotionInput_4__hOOOI (local.get $this) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_item) (local.get $l_itemIndex)))
+  (drop (call $jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (local.get $this) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_item) (local.get $l_itemIndex)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -241,7 +241,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingRTSFormInput__m_isDemoLocked_1__pO (param $this i64) (param $p_item i64) (result i64)
+(func $BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem (param $this i64) (param $p_item i64) (result i64)
   (local $l_item i64)
   (local $l_factoryItem i64)
   (local $l_layerInterfaceFactoryInterface i64)
@@ -264,7 +264,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (param $this i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_item i64) (param $p_itemIndex i64) (result i64)
+(func $BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (param $this i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_item i64) (param $p_itemIndex i64) (result i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_layerManager i64)
   (local $l_item i64)
@@ -288,7 +288,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $BuildingRTSFormInput__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "buildFromMotionInput"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $BuildingRTSFormInput__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (call $jr_str (jlit "buildFromMotionInput"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -311,7 +311,7 @@
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $jm_isDemoLocked_1__hO (local.get $this) (local.get $l_item)))
+  (if (call $jt (call $jm_isDemoLocked_1__hO__xABCustomItem (local.get $this) (local.get $l_item)))
     (then
       (drop (call $jm_add_1__hU (local.get $l_rtsPlayerLayerInterface) (call $ErrorSound__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -338,7 +338,7 @@
     (then
       (if (call $jt (call $jnot (call $jm_isPositionBlocked_0 (local.get $this))))
         (then
-          (local.set $l_geographicMapCellType (call $jm_getCellTypeAt_1__hO (local.get $l_geographicMapInterface) (local.get $l_geographicMapCellPosition)))
+          (local.set $l_geographicMapCellType (call $jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (local.get $l_geographicMapInterface) (local.get $l_geographicMapCellPosition)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -350,11 +350,11 @@
               (return (i64.const 0))
             )
           )
-          (if (call $jt (call $jnot (call $jm_isPath_1__hO (local.get $l_raceTrackGeographicMapCellTypeFactory) (local.get $l_geographicMapCellType))))
+          (if (call $jt (call $jnot (call $jm_isPath_1__hO__xGeographicMapCellType (local.get $l_raceTrackGeographicMapCellTypeFactory) (local.get $l_geographicMapCellType))))
             (then
               (if (call $jt (call $jb (i64.eq (call $jr_aget (call $BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (local.get $this)) (local.get $l_itemIndex)) (call $CollidableDestroyableDamageableLayer__s_getNullInstance_0))))
                 (then
-                  (drop (call $jr_aset (call $BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (local.get $this)) (local.get $l_itemIndex) (call $jm_getInstance_3__hOOO (local.get $this) (local.get $l_layerManager) (local.get $l_item) (local.get $l_geographicMapCellPosition))))
+                  (drop (call $jr_aset (call $BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (local.get $this)) (local.get $l_itemIndex) (call $jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition (local.get $this) (local.get $l_layerManager) (local.get $l_item) (local.get $l_geographicMapCellPosition))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -380,7 +380,7 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_update_1__hO (call $jgetf_geographicMapCellPositionAreaBase (local.get $l_positionedLayer)) (local.get $l_geographicMapInterface)))
+                  (drop (call $jm_update_1__hO__xBasicGeographicMap (call $jgetf_geographicMapCellPositionAreaBase (local.get $l_positionedLayer)) (local.get $l_geographicMapInterface)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -394,7 +394,7 @@
                   (return (i64.const 0))
                 )
               )
-              (drop (call $jm_attemptBuild_4__hOOOI (local.get $this) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_rtsLayer) (local.get $l_itemIndex)))
+              (drop (call $jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (local.get $this) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_rtsLayer) (local.get $l_itemIndex)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (return (i64.const 0))
@@ -463,7 +463,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingRTSFormInput__m_attemptBuild_4__pOOOI (param $this i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_layerInterface i64) (param $p_itemIndex i64) (result i64)
+(func $BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (param $this i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_layerInterface i64) (param $p_itemIndex i64) (result i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_layerManager i64)
   (local $l_layerInterface i64)
@@ -472,7 +472,7 @@
   (local $l_occupyList i64)
   (local $l_geographicMapCellType i64)
   (local $l_index i64)
-  (local $jfirst_N92558 i32)
+  (local $jfirst_N93322 i32)
   (local $l_geographicMapCompositeInterface i64)
   (local $l_geographicMapInterface i64)
   (local $l_raceTrackGeographicMapCellTypeFactory i64)
@@ -483,7 +483,7 @@
   (local.set $l_layerManager (local.get $p_layerManager))
   (local.set $l_layerInterface (local.get $p_layerInterface))
   (local.set $l_itemIndex (local.get $p_itemIndex))
-  (drop (call $jm_putF_3__hSOS (call $BuildingRTSFormInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Layer: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_layerInterface)))) (local.get $this) (call $jr_str (jlit "attemptBuild"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $BuildingRTSFormInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Layer: "))) (call $jm_toString_1__hO__xRTSLayer (call $StringUtil__s_getInstance_0) (local.get $l_layerInterface)))) (local.get $this) (call $jr_str (jlit "attemptBuild"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -496,22 +496,22 @@
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $jnot (call $jm_isBuildAttemptValid_2__hOO (local.get $this) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerInterface))))
+  (if (call $jt (call $jnot (call $jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer (local.get $this) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerInterface))))
     (then
       (return (i64.const 0))
     )
   )
   (local.set $l_geographicMapCellType (i64.const 0))
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (local.get $l_occupyList)) (i64.const 1))))
-  (local.set $jfirst_N92558 (i32.const 1))
+  (local.set $jfirst_N93322 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N92558))
+      (if (i32.eqz (local.get $jfirst_N93322))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N92558 (i32.const 0))
+      (local.set $jfirst_N93322 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -524,7 +524,7 @@
           (br $b0)
         )
       )
-      (local.set $l_geographicMapCellType (call $jm_getCellTypeAt_1__hO (local.get $l_geographicMapInterface) (call $jm_get_1__hI (local.get $l_occupyList) (local.get $l_index))))
+      (local.set $l_geographicMapCellType (call $jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (local.get $l_geographicMapInterface) (call $jm_get_1__hI (local.get $l_occupyList) (local.get $l_index))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -536,7 +536,7 @@
           (br $b0)
         )
       )
-      (if (call $jt (call $jm_isPath_1__hO (local.get $l_raceTrackGeographicMapCellTypeFactory) (local.get $l_geographicMapCellType)))
+      (if (call $jt (call $jm_isPath_1__hO__xGeographicMapCellType (local.get $l_raceTrackGeographicMapCellTypeFactory) (local.get $l_geographicMapCellType)))
         (then
           (drop (call $jm_add_1__hU (local.get $l_rtsPlayerLayerInterface) (call $ErrorSound__s_getInstance_0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -617,7 +617,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $BuildingRTSFormInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "attemptBuild"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $BuildingRTSFormInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "attemptBuild"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -625,7 +625,7 @@
   )
   (if (call $jt (call $jb (i64.le_s (local.get $l_cost) (call $jm_getTotalMoney_0 (local.get $l_capital)))))
     (then
-      (drop (call $jm_construct_1__hO (local.get $l_layerInterface) (local.get $l_rtsPlayerLayerInterface)))
+      (drop (call $jm_construct_1__hO__xRTSPlayerLayerInterface (local.get $l_layerInterface) (local.get $l_rtsPlayerLayerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -643,7 +643,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_add_3__hOOO (local.get $this) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_layerInterface)))
+      (drop (call $jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (local.get $this) (local.get $l_rtsPlayerLayerInterface) (local.get $l_layerManager) (local.get $l_layerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -674,7 +674,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO (param $this i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerInterface i64) (result i64)
+(func $BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer (param $this i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerInterface i64) (result i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_layerInterface i64)
   (local $l_geographicMapCellPositionArea i64)
@@ -688,7 +688,7 @@
       (return (i64.const 0))
     )
   )
-  (if (call $jt (call $jm_anyCellPositionWithDrop_1__hO (call $BuildingRTSFormInput__uget_dropCellPositionHistory (local.get $this)) (local.get $l_occupyList)))
+  (if (call $jt (call $jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (call $BuildingRTSFormInput__uget_dropCellPositionHistory (local.get $this)) (local.get $l_occupyList)))
     (then
       (drop (call $jm_add_1__hU (local.get $l_rtsPlayerLayerInterface) (call $ErrorSound__s_getInstance_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -730,7 +730,7 @@
       (return (i64.const 0))
     )
     (else
-      (if (call $jt (call $jm_isSurroundingCellsOffMap_1__hO (local.get $this) (local.get $l_layerInterface)))
+      (if (call $jt (call $jm_isSurroundingCellsOffMap_1__hO__xRTSLayer (local.get $this) (local.get $l_layerInterface)))
         (then
           (drop (call $jm_add_1__hU (local.get $l_rtsPlayerLayerInterface) (call $ErrorSound__s_getInstance_0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -757,7 +757,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingRTSFormInput__m_add_3__pOOO (param $this i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_layerInterface i64) (result i64)
+(func $BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (param $this i64) (param $p_rtsPlayerLayerInterface i64) (param $p_layerManager i64) (param $p_layerInterface i64) (result i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_layerManager i64)
   (local $l_layerInterface i64)
@@ -774,7 +774,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addAll_2__hOO (call $BuildingRTSFormInput__uget_dropCellPositionHistory (local.get $this)) (local.get $l_occupyList) (local.get $l_layerInterface)))
+  (drop (call $jm_addAll_2__hOO__xBasicArrayList_RTSLayer (call $BuildingRTSFormInput__uget_dropCellPositionHistory (local.get $this)) (local.get $l_occupyList) (local.get $l_layerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -786,7 +786,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setSelectedRTSLayer_2__hOU (local.get $l_rtsPlayerGameInput) (local.get $l_layerInterface) (call $jm_getSelectedGeographicCellPosition_0 (local.get $this))))
+  (drop (call $jm_setSelectedRTSLayer_2__hOU__xRTSLayer_0 (local.get $l_rtsPlayerGameInput) (local.get $l_layerInterface) (call $jm_getSelectedGeographicCellPosition_0 (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -817,7 +817,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO (param $this i64) (param $p_layerInterface i64) (result i64)
+(func $BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer (param $this i64) (param $p_layerInterface i64) (result i64)
   (local $l_layerInterface i64)
   (local $l_geographicMapCellPositionArea i64)
   (local $l_occupyList i64)
@@ -888,13 +888,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (local.get $l_surroundList))))
+  (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_toString_1__hO__xBasicArrayList (call $StringUtil__s_getInstance_0) (local.get $l_surroundList))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $BuildingRTSFormInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "isSurroundingCellsOffMap"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $BuildingRTSFormInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "isSurroundingCellsOffMap"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

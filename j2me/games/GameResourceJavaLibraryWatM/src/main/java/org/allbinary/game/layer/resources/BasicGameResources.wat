@@ -87,7 +87,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BasicGameResources__m_init_2__pSA (param $this i64) (param $p_ROOT i64) (param $p_SIZE i64) (result i64)
+(func $BasicGameResources__m_init_2__pSA__xString_StringA (param $this i64) (param $p_ROOT i64) (param $p_SIZE i64) (result i64)
   (local $l_ROOT i64)
   (local $l_SIZE i64)
   (local $l_scale i64)
@@ -133,7 +133,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (call $BasicGameResources__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $BasicGameResources__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_INIT (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

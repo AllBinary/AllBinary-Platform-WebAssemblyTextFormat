@@ -168,7 +168,7 @@
   (local $l_currentLevel i64)
   (local.set $l_currentLevel (local.get $p_currentLevel))
   (drop (call $GameInfo__uset_currentLevel (local.get $this) (local.get $l_currentLevel)))
-  (drop (call $jm_putF_3__hSOS (call $GameInfo__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $GameInfo__uget_NEW_LEVEL (local.get $this))) (call $jm_getCurrentLevel_0 (local.get $this)))) (local.get $this) (call $GameInfo__uget_SET_CURRENT_LEVEL (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInfo__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $GameInfo__uget_NEW_LEVEL (local.get $this))) (call $jm_getCurrentLevel_0 (local.get $this)))) (local.get $this) (call $GameInfo__uget_SET_CURRENT_LEVEL (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -183,7 +183,7 @@
       (drop (call $GameInfo__uset_currentLevel (local.get $this) (call $ji (i64.add (call $GameInfo__uget_currentLevel (local.get $this)) (i64.const 1)))))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $GameInfo__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NEXT (call $CommonLabels__s_getInstance_0))) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (call $GameInfo__uget_NEW_LEVEL (local.get $this))) (call $jm_getCurrentLevel_0 (local.get $this)))) (local.get $this) (call $GameInfo__uget_NEXT_GAME_LEVEL (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameInfo__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NEXT (call $CommonLabels__s_getInstance_0))) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (call $GameInfo__uget_NEW_LEVEL (local.get $this))) (call $jm_getCurrentLevel_0 (local.get $this)))) (local.get $this) (call $GameInfo__uget_NEXT_GAME_LEVEL (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

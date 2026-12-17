@@ -14,7 +14,7 @@
 ;;  
 ;; Generated Code Do Not Modify
 ;; jpackage org.allbinary.media.audio
-;; jclass NullJ2SEControl extends Control
+;; jclass NullJ2SEControl extends SampledControl
 (global $NullJ2SEControl__sinit (mut i64) (i64.const 0))
 (func $NullJ2SEControl__clinit (result i64)
   (if (i64.ne (global.get $NullJ2SEControl__sinit) (i64.const 0))
@@ -23,7 +23,7 @@
     )
   )
   (global.set $NullJ2SEControl__sinit (i64.const 1))
-  (drop (call $Control__clinit))
+  (drop (call $SampledControl__clinit))
   (return (i64.const 0))
   (i64.const 0)
 )
@@ -34,7 +34,7 @@
 (func $NullJ2SEControl__init_1 (param $this i64) (param $p_type i64) (result i64)
   (local $l_type i64)
   (local.set $l_type (local.get $p_type))
-  (drop (call $Control__init_1 (local.get $this) (local.get $l_type)))
+  (drop (call $SampledControl__init_1 (local.get $this) (local.get $l_type)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

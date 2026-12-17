@@ -86,7 +86,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ShaderUpdater__m_onSurfaceCreated_2__pOO (param $this i64) (param $p_gl i64) (param $p_eglConfig i64) (result i64)
+(func $ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig (param $this i64) (param $p_gl i64) (param $p_eglConfig i64) (result i64)
   (local $l_gl i64)
   (local $l_eglConfig i64)
   (local.set $l_gl (local.get $p_gl))

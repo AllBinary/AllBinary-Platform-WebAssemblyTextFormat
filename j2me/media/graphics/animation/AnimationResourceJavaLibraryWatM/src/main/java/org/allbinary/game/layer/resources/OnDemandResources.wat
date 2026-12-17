@@ -83,7 +83,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OnDemandResources__m_initAt_5__pOOISI (param $this i64) (param $p_imageCache i64) (param $p_resourceAnimationInterfaceFactoryInterfaceFactory i64) (param $p_portion i64) (param $p_loadingString i64) (param $p_index i64) (result i64)
+(func $OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int (param $this i64) (param $p_imageCache i64) (param $p_resourceAnimationInterfaceFactoryInterfaceFactory i64) (param $p_portion i64) (param $p_loadingString i64) (param $p_index i64) (result i64)
   (local $l_imageCache i64)
   (local $l_resourceAnimationInterfaceFactoryInterfaceFactory i64)
   (local $l_portion i64)

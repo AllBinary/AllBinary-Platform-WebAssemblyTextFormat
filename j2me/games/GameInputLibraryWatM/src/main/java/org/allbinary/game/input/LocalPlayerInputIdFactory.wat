@@ -214,7 +214,7 @@
       )
     )
     (else
-      (drop (call $jm_putF_3__hSOS (call $LocalPlayerInputIdFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Added DeviceId: "))) (local.get $l_deviceId)) (call $jr_str (jlit " beyond fast Id list")))) (local.get $this) (call $jr_str (jlit "getPlayerForDevice"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $LocalPlayerInputIdFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Added DeviceId: "))) (local.get $l_deviceId)) (call $jr_str (jlit " beyond fast Id list")))) (local.get $this) (call $jr_str (jlit "getPlayerForDevice"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -235,7 +235,7 @@
     )
   )
   (drop (call $LocalPlayerInputIdFactory__uset_totalDevicesMapped (local.get $this) (call $ji (i64.add (call $LocalPlayerInputIdFactory__uget_totalDevicesMapped (local.get $this)) (i64.const 1)))))
-  (drop (call $jm_putF_3__hSOS (call $LocalPlayerInputIdFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Added DeviceId: "))) (local.get $l_deviceId)) (call $jr_str (jlit " at: "))) (local.get $l_index)) (call $jr_str (jlit " Total: "))) (call $LocalPlayerInputIdFactory__uget_totalDevicesMapped (local.get $this)))) (local.get $this) (call $jr_str (jlit "getPlayerForDevice"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $LocalPlayerInputIdFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Added DeviceId: "))) (local.get $l_deviceId)) (call $jr_str (jlit " at: "))) (local.get $l_index)) (call $jr_str (jlit " Total: "))) (call $LocalPlayerInputIdFactory__uget_totalDevicesMapped (local.get $this)))) (local.get $this) (call $jr_str (jlit "getPlayerForDevice"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -290,7 +290,7 @@
 (func $LocalPlayerInputIdFactory__m_setPlayerInPlay_1__pI (param $this i64) (param $p_playerInputId i64) (result i64)
   (local $l_playerInputId i64)
   (local.set $l_playerInputId (local.get $p_playerInputId))
-  (drop (call $jm_putF_3__hSOS (call $LocalPlayerInputIdFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Setting PlayerInPlay with playerInputId: "))) (local.get $l_playerInputId))) (local.get $this) (call $jr_str (jlit "setPlayerInPlay"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $LocalPlayerInputIdFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Setting PlayerInPlay with playerInputId: "))) (local.get $l_playerInputId))) (local.get $this) (call $jr_str (jlit "setPlayerInPlay"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -308,7 +308,7 @@
 (func $LocalPlayerInputIdFactory__m_setPlayerOutOfPlay_1__pI (param $this i64) (param $p_playerInputId i64) (result i64)
   (local $l_playerInputId i64)
   (local.set $l_playerInputId (local.get $p_playerInputId))
-  (drop (call $jm_putF_3__hSOS (call $LocalPlayerInputIdFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Setting PlayerOutOfPlay with playerInputId: "))) (local.get $l_playerInputId))) (local.get $this) (call $jr_str (jlit "setPlayerOutOfPlay"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $LocalPlayerInputIdFactory__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Setting PlayerOutOfPlay with playerInputId: "))) (local.get $l_playerInputId))) (local.get $this) (call $jr_str (jlit "setPlayerOutOfPlay"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

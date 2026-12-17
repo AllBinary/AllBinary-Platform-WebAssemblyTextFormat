@@ -142,7 +142,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
+(func $SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (param $this i64) (param $p_allBinaryGameLayerManager i64) (result i64)
   (local $l_allBinaryGameLayerManager i64)
   (local $l_geographicMapCompositeInterface i64)
   (local $l_geographicMapInterface i64)
@@ -175,10 +175,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO (param $this i64) (param $p_rtsLayer i64) (result i64)
+(func $SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer (param $this i64) (param $p_rtsLayer i64) (result i64)
   (local $l_rtsLayer i64)
   (local.set $l_rtsLayer (local.get $p_rtsLayer))
-  (if (call $jt (call $jm_contains_1__hO (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this)) (local.get $l_rtsLayer)))
+  (if (call $jt (call $jm_contains_1__hO__xRTSLayer (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this)) (local.get $l_rtsLayer)))
     (then
       (return (i64.const 1))
     )
@@ -192,22 +192,22 @@
 (func $SelectedRTSLayersPlayerGameInput__m_upgrade_0 (param $this i64) (result i64)
   (local $l_anyChanged i64)
   (local $l_index i64)
-  (local $jfirst_N90781 i32)
+  (local $jfirst_N90874 i32)
   (local $l_rtsLayer i64)
   (local $l_capital i64)
   (local $l_upgradeCost i64)
   (local $l_rtsPlayerGameInput i64)
   (local.set $l_anyChanged (i64.const 0))
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N90781 (i32.const 1))
+  (local.set $jfirst_N90874 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N90781))
+      (if (i32.eqz (local.get $jfirst_N90874))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N90781 (i32.const 0))
+      (local.set $jfirst_N90874 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -314,17 +314,17 @@
 (func $SelectedRTSLayersPlayerGameInput__m_downgrade_0 (param $this i64) (result i64)
   (local $l_anyChanged i64)
   (local $l_index i64)
-  (local $jfirst_N91596 i32)
+  (local $jfirst_N91689 i32)
   (local $l_rtsLayer i64)
   (local $l_downgradeCost i64)
   (local $l_capital i64)
   (local $l_rtsPlayerGameInput i64)
   (local.set $l_anyChanged (i64.const 0))
   (local.set $l_index (call $jm_size_0 (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this))))
-  (local.set $jfirst_N91596 (i32.const 1))
+  (local.set $jfirst_N91689 (i32.const 1))
   (block $b0
     (loop $c1
-      (local.set $jfirst_N91596 (i32.const 0))
+      (local.set $jfirst_N91689 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
         (then
           (br $b0)
@@ -444,12 +444,12 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $SelectedRTSLayersPlayerGameInput__m_processInput_1__pO (param $this i64) (param $p_layerManager i64) (result i64)
+(func $SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_layerManager i64) (result i64)
   (local $l_layerManager i64)
   (local $l_size i64)
   (local $l_key i64)
   (local $l_index i64)
-  (local $jfirst_N92598 i32)
+  (local $jfirst_N92691 i32)
   (local $l_gameKeyEvent i64)
   (local $l_e i64)
   (local.set $l_layerManager (local.get $p_layerManager))
@@ -463,15 +463,15 @@
       )
       (local.set $l_key (i64.const 0))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N92598 (i32.const 1))
+      (local.set $jfirst_N92691 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N92598))
+          (if (i32.eqz (local.get $jfirst_N92691))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N92598 (i32.const 0))
+          (local.set $jfirst_N92691 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -525,7 +525,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $SelectedRTSLayersPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $SelectedRTSLayersPlayerGameInput__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $SelectedRTSLayersPlayerGameInput__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_PROCESS_INPUT (call $SelectedRTSLayersPlayerGameInput__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -546,7 +546,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO (param $this i64) (param $p_selectedLayer i64) (result i64)
+(func $SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer (param $this i64) (param $p_selectedLayer i64) (result i64)
   (local $l_selectedLayer i64)
   (local.set $l_selectedLayer (local.get $p_selectedLayer))
   (drop (call $SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList (local.get $this) (call $jm_getImmutableInstance_0 (call $BasicArrayListUtil__s_getInstance_0))))
@@ -571,9 +571,9 @@
       )
     )
     (else
-      (if (call $jt (call $jnot (call $jm_contains_1__hO (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this)) (local.get $l_selectedLayer))))
+      (if (call $jt (call $jnot (call $jm_contains_1__hO__xRTSLayer (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this)) (local.get $l_selectedLayer))))
         (then
-          (drop (call $jm_add_1__hO (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this)) (local.get $l_selectedLayer)))
+          (drop (call $jm_add_1__hO__xRTSLayer (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this)) (local.get $l_selectedLayer)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -587,7 +587,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (param $this i64) (param $p_selectedLayer i64) (result i64)
+(func $SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer (param $this i64) (param $p_selectedLayer i64) (result i64)
   (local $l_selectedLayer i64)
   (local $l_stringBuffer i64)
   (local $l_tempList i64)
@@ -614,7 +614,7 @@
       )
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "setSelectedRTSLayer"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "setSelectedRTSLayer"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -626,7 +626,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_visit_1__hO (call $SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface (local.get $this)) (local.get $l_selectedLayer)))
+  (drop (call $jm_visit_1__hO__xCollidableDestroyableDamageableLayer (call $SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface (local.get $this)) (local.get $l_selectedLayer)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -654,7 +654,7 @@
       )
       (drop (call $SelectedRTSLayersPlayerGameInput__uset_preSelectedRTSLayersList (local.get $this) (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this))))
       (drop (call $SelectedRTSLayersPlayerGameInput__uset_selectedRTSLayersList (local.get $this) (local.get $l_tempList)))
-      (drop (call $jm_putF_3__hSOS (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Preselected: "))) (call $jm_toString_0 (call $SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList (local.get $this))))) (local.get $this) (call $jr_str (jlit "setSelectedRTSLayer"))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Preselected: "))) (call $jm_toString_0 (call $SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList (local.get $this))))) (local.get $this) (call $jr_str (jlit "setSelectedRTSLayer"))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -664,7 +664,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_selectedLayer) (call $CollidableDestroyableDamageableLayer__s_getNullInstance_0))))
     (then
-      (drop (call $jm_add_1__hO (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this)) (local.get $l_selectedLayer)))
+      (drop (call $jm_add_1__hO__xCollidableDestroyableDamageableLayer (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this)) (local.get $l_selectedLayer)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -691,7 +691,7 @@
 (func $SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 (param $this i64) (result i64)
   (local $l_stringBuffer i64)
   (local $l_index i64)
-  (local $jfirst_N94374 i32)
+  (local $jfirst_N94467 i32)
   (local $l_rtsLayer i64)
   (local.set $l_stringBuffer (call $StringMaker__new_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -711,22 +711,22 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "selectAllPreselected"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "selectAllPreselected"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N94374 (i32.const 1))
+  (local.set $jfirst_N94467 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N94374))
+      (if (i32.eqz (local.get $jfirst_N94467))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N94374 (i32.const 0))
+      (local.set $jfirst_N94467 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -756,7 +756,7 @@
 (func $SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 (param $this i64) (result i64)
   (local $l_stringBuffer i64)
   (local $l_index i64)
-  (local $jfirst_N94746 i32)
+  (local $jfirst_N94839 i32)
   (local $l_rtsLayer i64)
   (local.set $l_stringBuffer (call $StringMaker__new_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -776,22 +776,22 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "deselectAllPreselected"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $SelectedRTSLayersPlayerGameInput__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $jr_str (jlit "deselectAllPreselected"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N94746 (i32.const 1))
+  (local.set $jfirst_N94839 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N94746))
+      (if (i32.eqz (local.get $jfirst_N94839))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N94746 (i32.const 0))
+      (local.set $jfirst_N94839 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)
@@ -826,18 +826,18 @@
 )
 (func $SelectedRTSLayersPlayerGameInput__m_deselectAll_0 (param $this i64) (result i64)
   (local $l_index i64)
-  (local $jfirst_N94977 i32)
+  (local $jfirst_N95070 i32)
   (local $l_rtsLayer i64)
   (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (call $SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (local.get $this))) (i64.const 1))))
-  (local.set $jfirst_N94977 (i32.const 1))
+  (local.set $jfirst_N95070 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N94977))
+      (if (i32.eqz (local.get $jfirst_N95070))
         (then
           (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N94977 (i32.const 0))
+      (local.set $jfirst_N95070 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
         (then
           (br $b0)

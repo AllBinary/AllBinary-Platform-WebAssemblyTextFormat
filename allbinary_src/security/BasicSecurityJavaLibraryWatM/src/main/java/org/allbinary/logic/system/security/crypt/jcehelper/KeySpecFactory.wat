@@ -93,7 +93,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $KeySpecFactory__m_getInstance_2__pSA (param $this i64) (param $p_algorithm i64) (param $p_keyData i64) (result i64)
+(func $KeySpecFactory__m_getInstance_2__pSA__xString_byteA (param $this i64) (param $p_algorithm i64) (param $p_keyData i64) (result i64)
   (local $l_algorithm i64)
   (local $l_keyData i64)
   (local $l_tsUtil i64)
@@ -141,7 +141,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_putOE_4__hSOSU (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0 (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_GET_INSTANCE (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

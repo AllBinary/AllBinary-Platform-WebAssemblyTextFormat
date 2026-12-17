@@ -65,7 +65,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $CommandTextItemArrayFactory__m_getInstance_3__pOOO (param $this i64) (param $p_vector i64) (param $p_backgroundBasicColor i64) (param $p_foregroundBasicColor i64) (result i64)
+(func $CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor (param $this i64) (param $p_vector i64) (param $p_backgroundBasicColor i64) (param $p_foregroundBasicColor i64) (result i64)
   (local $l_vector i64)
   (local $l_backgroundBasicColor i64)
   (local $l_foregroundBasicColor i64)
@@ -77,11 +77,11 @@
   (local $l_isLargeEnoughDisplayForBigMenu i64)
   (local $l_command i64)
   (local $l_index i64)
-  (local $jfirst_N73682 i32)
+  (local $jfirst_N73768 i32)
   (local $l_aBoolean i64)
   (local $l_textItemArray i64)
   (local $l_size2 i64)
-  (local $jfirst_N74217 i32)
+  (local $jfirst_N74303 i32)
   (local.set $l_vector (local.get $p_vector))
   (local.set $l_backgroundBasicColor (local.get $p_backgroundBasicColor))
   (local.set $l_foregroundBasicColor (local.get $p_foregroundBasicColor))
@@ -91,7 +91,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_size (call $jm_getSize_1__hO (local.get $l_vectorUtil) (local.get $l_vector)))
+  (local.set $l_size (call $jm_getSize_1__hO__xAny (local.get $l_vectorUtil) (local.get $l_vector)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -124,21 +124,21 @@
   )
   (local.set $l_command (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N73682 (i32.const 1))
+  (local.set $jfirst_N73768 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N73682))
+      (if (i32.eqz (local.get $jfirst_N73768))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N73682 (i32.const 0))
+      (local.set $jfirst_N73768 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
         )
       )
-      (local.set $l_command (call $jm_elementAt_2__hOI (local.get $l_vectorUtil) (local.get $l_vector) (local.get $l_index)))
+      (local.set $l_command (call $jm_elementAt_2__hOI__xAny_int (local.get $l_vectorUtil) (local.get $l_vector) (local.get $l_index)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -146,7 +146,7 @@
       )
       (if (call $jt (call $jb (i64.lt_s (call $jm_getPriority_0 (local.get $l_command)) (local.get $l_priorityLimit))))
         (then
-          (local.set $l_aBoolean (call $jm_visit_1__hO (call $CommandTextItemArrayFactory__uget_visitorInterface (local.get $this)) (local.get $l_command)))
+          (local.set $l_aBoolean (call $jm_visit_1__hO__xCommand (call $CommandTextItemArrayFactory__uget_visitorInterface (local.get $this)) (local.get $l_command)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -160,7 +160,7 @@
                   (br $b0)
                 )
               )
-              (drop (call $jm_add_1__hO (call $CommandTextItemArrayFactory__uget_list (local.get $this)) (local.get $l_textItem)))
+              (drop (call $jm_add_1__hO__xCommandTextItem (call $CommandTextItemArrayFactory__uget_list (local.get $this)) (local.get $l_textItem)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -184,15 +184,15 @@
   )
   (local.set $l_size2 (call $jr_alen (local.get $l_textItemArray)))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N74217 (i32.const 1))
+  (local.set $jfirst_N74303 (i32.const 1))
   (block $b2
     (loop $c3
-      (if (i32.eqz (local.get $jfirst_N74217))
+      (if (i32.eqz (local.get $jfirst_N74303))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N74217 (i32.const 0))
+      (local.set $jfirst_N74303 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size2)))))
         (then
           (br $b2)

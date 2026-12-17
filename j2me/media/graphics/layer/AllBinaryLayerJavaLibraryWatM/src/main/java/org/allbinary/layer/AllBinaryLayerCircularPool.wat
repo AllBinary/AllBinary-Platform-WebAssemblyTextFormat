@@ -55,7 +55,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI (param $this i64) (param $p_allbinaryLayerFactoryInterface i64) (param $p_total i64) (result i64)
+(func $AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int (param $this i64) (param $p_allbinaryLayerFactoryInterface i64) (param $p_total i64) (result i64)
   (local $l_allbinaryLayerFactoryInterface i64)
   (local $l_total i64)
   (local $l_localIndex i64)

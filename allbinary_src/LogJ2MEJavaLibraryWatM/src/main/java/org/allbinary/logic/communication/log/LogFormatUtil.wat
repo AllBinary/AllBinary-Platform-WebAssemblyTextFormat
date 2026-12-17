@@ -153,7 +153,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LogFormatUtil__m_get_4__pSSSO (param $this i64) (param $p_className i64) (param $p_functionName i64) (param $p_specialMessage i64) (param $p_exception i64) (result i64)
+(func $LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any (param $this i64) (param $p_className i64) (param $p_functionName i64) (param $p_specialMessage i64) (param $p_exception i64) (result i64)
   (local $l_className i64)
   (local $l_functionName i64)
   (local $l_specialMessage i64)
@@ -169,7 +169,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_append_1 (local.get $l_stringBuffer) (call $jr_strOf (call $jm_getO_1__hO (local.get $this) (local.get $l_exception)))))
+  (drop (call $jm_append_1 (local.get $l_stringBuffer) (call $jr_strOf (call $jm_getO_1__hO__xAny (local.get $this) (local.get $l_exception)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -285,7 +285,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LogFormatUtil__m_getO_1__pO (param $this i64) (param $p_exception i64) (result i64)
+(func $LogFormatUtil__m_getO_1__pO__xAny (param $this i64) (param $p_exception i64) (result i64)
   (local $l_exception i64)
   (local $l_stringBuffer i64)
   (local $l_exceptionAsString i64)
@@ -324,7 +324,7 @@
       )
       (if (call $jt (call $jb (i64.ne (local.get $l_exception) (call $jgetf_NULL_OBJECT (call $LogFormatUtil__uget_nullUtil (local.get $this))))))
         (then
-          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_getStackTrace_1__hO (call $LogFormatUtil__uget_exceptionUtil (local.get $this)) (local.get $l_exception))))
+          (drop (call $jm_append_1__hS (local.get $l_stringBuffer) (call $jm_getStackTrace_1__hO__xThrowable (call $LogFormatUtil__uget_exceptionUtil (local.get $this)) (local.get $l_exception))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))

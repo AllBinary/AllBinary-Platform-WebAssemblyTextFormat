@@ -166,7 +166,7 @@
     )
   )
   (drop (call $RunnableCanvas__initFields (local.get $this)))
-  (drop (call $jm_putF_3__hSOS (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "RunnableCanvas delay: "))) (call $jgetf_delay (call $RunnableCanvas__uget_loopTimeHelper (local.get $this))))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $RunnableCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "RunnableCanvas delay: "))) (call $jgetf_delay (call $RunnableCanvas__uget_loopTimeHelper (local.get $this))))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $RunnableCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -180,7 +180,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_commandListener) (i64.const 0))))
     (then
-      (drop (call $jm_initCommands_1__hO (local.get $this) (local.get $l_commandListener)))
+      (drop (call $jm_initCommands_1__hO__xCommandListener (local.get $this) (local.get $l_commandListener)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -190,7 +190,7 @@
     (else
       (if (call $jt (local.get $l_hasParam))
         (then
-          (drop (call $jm_putF_3__hSOS (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "commandListener was null")) (local.get $this) (call $jr_str (jlit "initCommands"))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "commandListener was null")) (local.get $this) (call $jr_str (jlit "initCommands"))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -216,10 +216,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $RunnableCanvas__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $RunnableCanvas__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
-  (drop (call $jm_putF_3__hSOS (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jgetf_NOT_IMPLEMENTED (call $RunnableCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "initCommands"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jgetf_NOT_IMPLEMENTED (call $RunnableCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "initCommands"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -240,7 +240,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $RunnableCanvas__m_setThread_1__pO (param $this i64) (param $p_thread i64) (result i64)
+(func $RunnableCanvas__m_setThread_1__pO__xThread (param $this i64) (param $p_thread i64) (result i64)
   (local $l_thread i64)
   (local.set $l_thread (local.get $p_thread))
   (drop (call $RunnableCanvas__uset_thread (local.get $this) (local.get $l_thread)))
@@ -262,7 +262,7 @@
       )
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $StringMaker__new_0) (call $RunnableCanvas__uget_IS_RUNNING (local.get $this))) (call $RunnableCanvas__uget_running (local.get $this)))) (local.get $this) (call $RunnableCanvas__uget_SET_RUNNING (local.get $this))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendboolean_1__hZ (call $jm_append_1__hS (call $StringMaker__new_0) (call $RunnableCanvas__uget_IS_RUNNING (local.get $this))) (call $RunnableCanvas__uget_running (local.get $this)))) (local.get $this) (call $RunnableCanvas__uget_SET_RUNNING (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -316,7 +316,7 @@
           )
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $RunnableCanvas__uget_IS_RUNNING (local.get $this))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this) (call $RunnableCanvas__uget_IS_RUNNING (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -338,7 +338,7 @@
   (local.set $l_wait (local.get $p_wait))
   (drop (call $jsetf_delay (call $RunnableCanvas__uget_loopTimeHelper (local.get $this)) (local.get $l_wait)))
   (drop (call $RunnableCanvas__uset_pauseWait (local.get $this) (call $jlmul (local.get $l_wait) (i64.const 3))))
-  (drop (call $jm_putF_3__hSOS (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "setWait - delay: "))) (call $jgetf_delay (call $RunnableCanvas__uget_loopTimeHelper (local.get $this))))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $RunnableCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "setWait - delay: "))) (call $jgetf_delay (call $RunnableCanvas__uget_loopTimeHelper (local.get $this))))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $RunnableCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -383,7 +383,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RunnableCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "showNotify")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $RunnableCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "showNotify")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -423,7 +423,7 @@
     (then
       (if (call $jt (call $jb (i64.gt_s (local.get $l_wait) (i64.const 0))))
         (then
-          (drop (call $jm_waitObjectFor_2__hOL (call $RunnableCanvas__uget_threadObjectUtil (local.get $this)) (local.get $this) (local.get $l_wait)))
+          (drop (call $jm_waitObjectFor_2__hOL__x0_long (call $RunnableCanvas__uget_threadObjectUtil (local.get $this)) (local.get $this) (local.get $l_wait)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -504,7 +504,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_putF_3__hSOS (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (call $jm_appendlong_1__hL (call $jm_append_1__hS (local.get $l_stringMaker) (call $RunnableCanvas__uget_START_PAUSE (local.get $this))) (local.get $l_currentTimeMillis)) (call $RunnableCanvas__uget_PAUSE_SLEEP (local.get $this))) (call $RunnableCanvas__uget_pauseWait (local.get $this)))) (local.get $this) (call $RunnableCanvas__uget_PROCESS_LOOP_SLEEP (local.get $this))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (call $jm_appendlong_1__hL (call $jm_append_1__hS (local.get $l_stringMaker) (call $RunnableCanvas__uget_START_PAUSE (local.get $this))) (local.get $l_currentTimeMillis)) (call $RunnableCanvas__uget_PAUSE_SLEEP (local.get $this))) (call $RunnableCanvas__uget_pauseWait (local.get $this)))) (local.get $this) (call $RunnableCanvas__uget_PROCESS_LOOP_SLEEP (local.get $this))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -527,7 +527,7 @@
                       (br $b0)
                     )
                   )
-                  (drop (call $jm_putF_3__hSOS (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (local.get $l_stringMaker) (call $RunnableCanvas__uget_END_PAUSE (local.get $this))) (local.get $l_currentTimeMillis))) (local.get $this) (call $RunnableCanvas__uget_PROCESS_LOOP_SLEEP (local.get $this))))
+                  (drop (call $jm_putF_3__hSOS__xString_0_String (call $RunnableCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (local.get $l_stringMaker) (call $RunnableCanvas__uget_END_PAUSE (local.get $this))) (local.get $l_currentTimeMillis))) (local.get $this) (call $RunnableCanvas__uget_PROCESS_LOOP_SLEEP (local.get $this))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b0)

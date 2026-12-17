@@ -55,7 +55,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO (param $this i64) (param $p_sourceLayerInterface i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (param $p_angle i64) (param $p_otherAngle i64) (param $p_weaponProperties i64) (param $p_scoreable i64) (result i64)
+(func $WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface (param $this i64) (param $p_sourceLayerInterface i64) (param $p_x i64) (param $p_y i64) (param $p_z i64) (param $p_angle i64) (param $p_otherAngle i64) (param $p_weaponProperties i64) (param $p_scoreable i64) (result i64)
   (local $l_sourceLayerInterface i64)
   (local $l_x i64)
   (local $l_y i64)
@@ -85,7 +85,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_init_5__hOIIOO (local.get $l_weaponLayer) (local.get $l_sourceLayerInterface) (local.get $l_angle) (local.get $l_otherAngle) (local.get $l_weaponProperties) (local.get $l_scoreable)))
+  (drop (call $jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface (local.get $l_weaponLayer) (local.get $l_sourceLayerInterface) (local.get $l_angle) (local.get $l_otherAngle) (local.get $l_weaponProperties) (local.get $l_scoreable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

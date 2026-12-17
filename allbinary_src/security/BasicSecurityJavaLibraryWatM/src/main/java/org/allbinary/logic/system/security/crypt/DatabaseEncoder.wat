@@ -60,7 +60,7 @@
   (local $l_array i64)
   (local $l_stringBuffer i64)
   (local $l_index i64)
-  (local $jfirst_N67942 i32)
+  (local $jfirst_N69125 i32)
   (local $l_e i64)
   (local $l_commonStrings i64)
   (drop (call $DatabaseEncoder__clinit))
@@ -75,15 +75,15 @@
         )
       )
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N67942 (i32.const 1))
+      (local.set $jfirst_N69125 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N67942))
+          (if (i32.eqz (local.get $jfirst_N69125))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N67942 (i32.const 0))
+          (local.set $jfirst_N69125 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (call $jr_alen (local.get $l_array))))))
             (then
               (br $b2)
@@ -124,7 +124,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_putOE_4__hSSSU (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (call $jr_str (jlit "DatabaseEncoder")) (call $jr_str (jlit "decode")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0 (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (call $jr_str (jlit "DatabaseEncoder")) (call $jr_str (jlit "decode")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -149,7 +149,7 @@
   (local $l_decode i64)
   (local $l_byteOfData i64)
   (local $l_index i64)
-  (local $jfirst_N68725 i32)
+  (local $jfirst_N69908 i32)
   (local $l_e i64)
   (local $l_commonStrings i64)
   (drop (call $DatabaseEncoder__clinit))
@@ -162,7 +162,7 @@
           (br $b0)
         )
       )
-      (local.set $l_vector (call $jm_getTokensFromString_2__hSO (local.get $l_tokenizer) (local.get $l_value) (call $BasicArrayListD__new_0)))
+      (local.set $l_vector (call $jm_getTokensFromString_2__hSO__xString_BasicArrayListD (local.get $l_tokenizer) (local.get $l_value) (call $BasicArrayListD__new_0)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -182,15 +182,15 @@
       )
       (local.set $l_byteOfData (i64.const 0))
       (local.set $l_index (i64.const 0))
-      (local.set $jfirst_N68725 (i32.const 1))
+      (local.set $jfirst_N69908 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N68725))
+          (if (i32.eqz (local.get $jfirst_N69908))
             (then
               (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N68725 (i32.const 0))
+          (local.set $jfirst_N69908 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
             (then
               (br $b2)
@@ -227,7 +227,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $PreLogUtil__s_putSE_4__hSSSU (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (call $jr_str (jlit "DatabaseEncoder")) (call $jr_str (jlit "decode")) (local.get $l_e)))
+      (drop (call $PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0 (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (call $jr_str (jlit "DatabaseEncoder")) (call $jr_str (jlit "decode")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

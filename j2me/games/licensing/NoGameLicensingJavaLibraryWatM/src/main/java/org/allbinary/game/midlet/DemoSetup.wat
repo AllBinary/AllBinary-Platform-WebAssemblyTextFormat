@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $DemoSetup__m_init_1__pO (param $this i64) (param $p_gameMidlet i64) (result i64)
+(func $DemoSetup__m_init_1__pO__xGameMidlet (param $this i64) (param $p_gameMidlet i64) (result i64)
   (local $l_gameMidlet i64)
   (local.set $l_gameMidlet (local.get $p_gameMidlet))
   (return (i64.const 0))

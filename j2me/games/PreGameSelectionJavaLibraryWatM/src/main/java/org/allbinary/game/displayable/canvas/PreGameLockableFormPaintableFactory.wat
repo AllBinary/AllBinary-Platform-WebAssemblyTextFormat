@@ -59,7 +59,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO (param $this i64) (param $p_paintableForm i64) (result i64)
+(func $PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm (param $this i64) (param $p_paintableForm i64) (result i64)
   (local $l_paintableForm i64)
   (local.set $l_paintableForm (local.get $p_paintableForm))
   (return (call $PreGameLockablePaintable__new_2 (local.get $l_paintableForm) (call $PreGameLockableFormPaintableFactory__uget_lockedIndex (local.get $this))))

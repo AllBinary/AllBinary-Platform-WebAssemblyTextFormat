@@ -169,7 +169,7 @@
               (return (i64.const 0))
             )
           )
-          (return (call $jm_createPlayerFromInputStream_2__hOS (call $MIDPUtil__s_getInstance_0) (local.get $l_inputStream) (call $jm_getName_0 (call $jgetf_MIME_AUDIO_WAV (call $AudioContentTypeDataFactory__s_getInstance_0)))))
+          (return (call $jm_createPlayerFromInputStream_2__hOS__xInputStream_String (call $MIDPUtil__s_getInstance_0) (local.get $l_inputStream) (call $jm_getName_0 (call $jgetf_MIME_AUDIO_WAV (call $AudioContentTypeDataFactory__s_getInstance_0)))))
         )
       )
     )

@@ -71,7 +71,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSO (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $l_primitiveLongUtil) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (call $Exception__new_1 (call $jr_str (jlit "Max must be power of 10")))))
+      (drop (call $jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $l_primitiveLongUtil) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (call $Exception__new_1 (call $jr_str (jlit "Max must be power of 10")))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

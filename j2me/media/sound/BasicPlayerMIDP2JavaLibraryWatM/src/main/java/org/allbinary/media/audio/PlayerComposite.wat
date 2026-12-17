@@ -86,10 +86,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PlayerComposite__m_addPlayerListener_1__pO (param $this i64) (param $p_playerListener i64) (result i64)
+(func $PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener (param $this i64) (param $p_playerListener i64) (result i64)
   (local $l_playerListener i64)
   (local.set $l_playerListener (local.get $p_playerListener))
-  (drop (call $jm_addPlayerListener_1__hO (call $PlayerComposite__uget_player (local.get $this)) (local.get $l_playerListener)))
+  (drop (call $jm_addPlayerListener_1__hO__xPlayerListener (call $PlayerComposite__uget_player (local.get $this)) (local.get $l_playerListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -98,10 +98,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PlayerComposite__m_removePlayerListener_1__pO (param $this i64) (param $p_playerListener i64) (result i64)
+(func $PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener (param $this i64) (param $p_playerListener i64) (result i64)
   (local $l_playerListener i64)
   (local.set $l_playerListener (local.get $p_playerListener))
-  (drop (call $jm_removePlayerListener_1__hO (call $PlayerComposite__uget_player (local.get $this)) (local.get $l_playerListener)))
+  (drop (call $jm_removePlayerListener_1__hO__xPlayerListener (call $PlayerComposite__uget_player (local.get $this)) (local.get $l_playerListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -150,10 +150,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $PlayerComposite__m_setTimeBase_1__pO (param $this i64) (param $p_timeBase i64) (result i64)
+(func $PlayerComposite__m_setTimeBase_1__pO__xTimeBase (param $this i64) (param $p_timeBase i64) (result i64)
   (local $l_timeBase i64)
   (local.set $l_timeBase (local.get $p_timeBase))
-  (drop (call $jm_setTimeBase_1__hO (call $PlayerComposite__uget_player (local.get $this)) (local.get $l_timeBase)))
+  (drop (call $jm_setTimeBase_1__hO__xTimeBase (call $PlayerComposite__uget_player (local.get $this)) (local.get $l_timeBase)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -178,7 +178,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "prefetch")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "prefetch")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -210,7 +210,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "realize")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "realize")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -256,7 +256,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "setMediaTime")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "setMediaTime")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -293,7 +293,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_START_METHOD_NAME (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_START_METHOD_NAME (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -325,7 +325,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "stop")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $PlayerComposite__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $PlayerComposite__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "stop")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

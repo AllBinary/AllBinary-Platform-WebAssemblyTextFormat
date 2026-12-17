@@ -159,7 +159,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BooleanUtil__m_toStringFromBooleanArray_1__pA (param $this i64) (param $p_booleanArray i64) (result i64)
+(func $BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA (param $this i64) (param $p_booleanArray i64) (result i64)
   (local $l_booleanArray i64)
   (local $l_stringMaker i64)
   (local $l_size i64)

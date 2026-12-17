@@ -73,7 +73,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO (param $this i64) (param $p_basicGameResources i64) (param $p_basicColor i64) (result i64)
+(func $DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor (param $this i64) (param $p_basicGameResources i64) (param $p_basicColor i64) (result i64)
   (local $l_basicGameResources i64)
   (local $l_basicColor i64)
   (local $l_animationInterfaceFactoryInterface i64)

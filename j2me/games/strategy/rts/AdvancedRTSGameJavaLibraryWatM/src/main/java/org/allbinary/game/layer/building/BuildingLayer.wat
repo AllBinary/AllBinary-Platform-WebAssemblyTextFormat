@@ -100,13 +100,13 @@
     )
   )
   (drop (call $BuildingLayer__initFields (local.get $this)))
-  (drop (call $jm_setCollidableInferface_1__hO (local.get $this) (call $CollidableRTSBehavior__new_1 (i64.const 1))))
+  (drop (call $jm_setCollidableInferface_1__hO__xCollidableRTSBehavior (local.get $this) (call $CollidableRTSBehavior__new_1 (i64.const 1))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setWaypoint_1__hO (call $jm_getWaypointBehavior_0 (local.get $this)) (call $Waypoint__new_2 (local.get $this) (call $SelectSound__s_getInstance_0))))
+  (drop (call $jm_setWaypoint_1__hO__xWaypoint (call $jm_getWaypointBehavior_0 (local.get $this)) (call $Waypoint__new_2 (local.get $this) (call $SelectSound__s_getInstance_0))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -184,7 +184,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $BuildingLayer__m_initVisibility_1__pO (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
+(func $BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local $l_advancedRTSPlayerLayerInterface i64)
   (local.set $l_rtsPlayerLayerInterface (local.get $p_rtsPlayerLayerInterface))
@@ -203,7 +203,7 @@
       (drop (call $BuildingLayer__uset_local (local.get $this) (i64.const 0)))
     )
   )
-  (drop (call $AdvancedRTSGameLayer__m_initVisibility_1__hO (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
+  (drop (call $AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -212,10 +212,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingLayer__m_construct_1__pO (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
+(func $BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface (param $this i64) (param $p_rtsPlayerLayerInterface i64) (result i64)
   (local $l_rtsPlayerLayerInterface i64)
   (local.set $l_rtsPlayerLayerInterface (local.get $p_rtsPlayerLayerInterface))
-  (drop (call $AdvancedRTSGameLayer__m_construct_1__hO (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
+  (drop (call $AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface (local.get $this) (local.get $l_rtsPlayerLayerInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -230,7 +230,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingLayer__m_onMovement_1__pO (param $this i64) (param $p_trackingEvent i64) (result i64)
+(func $BuildingLayer__m_onMovement_1__pO__xTrackingEvent (param $this i64) (param $p_trackingEvent i64) (result i64)
   (local $l_trackingEvent i64)
   (local $l_layerInterface i64)
   (local $l_e i64)
@@ -259,7 +259,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $BuildingLayer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $BuildingLayer__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onMovement")) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $BuildingLayer__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $BuildingLayer__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "onMovement")) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -275,7 +275,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingLayer__m_processBuiltTick_1__pO (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
+(func $BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager (param $this i64) (param $p_allBinaryLayerManager i64) (result i64)
   (local $l_allBinaryLayerManager i64)
   (local $l_currentFrame i64)
   (local $l_size i64)
@@ -348,7 +348,7 @@
               (return (i64.const 0))
             )
           )
-          (drop (call $jm_vibrate_3__hUII (call $BuildingLayer__uget_vibration (local.get $this)) (call $BuildingLayer__uget_duration (local.get $this)) (i64.const 0) (i64.const 0)))
+          (drop (call $jm_vibrate_3__hUII__x0_int_int (call $BuildingLayer__uget_vibration (local.get $this)) (call $BuildingLayer__uget_duration (local.get $this)) (i64.const 0) (i64.const 0)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -370,7 +370,7 @@
       )
     )
     (else
-      (drop (call $AdvancedRTSGameLayer__m_processBuiltTick_1__hO (local.get $this) (local.get $l_allBinaryLayerManager)))
+      (drop (call $AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager (local.get $this) (local.get $l_allBinaryLayerManager)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -412,7 +412,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_putF_3__hSOS (call $BuildingLayer__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Cost: ")) (call $jr_strOfLong (local.get $l_downgradeCost))) (local.get $this) (call $jr_str (jlit "getDowngradeCost"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $BuildingLayer__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "Cost: ")) (call $jr_strOfLong (local.get $l_downgradeCost))) (local.get $this) (call $jr_str (jlit "getDowngradeCost"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -536,9 +536,9 @@
   (local $l_surroundGeographicMapCellPosition i64)
   (local $l_list i64)
   (local $l_index2 i64)
-  (local $jfirst_N90315 i32)
+  (local $jfirst_N91561 i32)
   (local $l_index i64)
-  (local $jfirst_N90408 i32)
+  (local $jfirst_N91654 i32)
   (local.set $l_occupyList (call $jm_getOccupyingGeographicMapCellPositionList_0 (call $BuildingLayer__uget_geographicMapCellPositionAreaBase (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -568,15 +568,15 @@
   (local.set $l_surroundGeographicMapCellPosition (i64.const 0))
   (local.set $l_list (i64.const 0))
   (local.set $l_index2 (call $ji (i64.sub (call $jm_size_0 (local.get $l_occupyList)) (i64.const 1))))
-  (local.set $jfirst_N90315 (i32.const 1))
+  (local.set $jfirst_N91561 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N90315))
+      (if (i32.eqz (local.get $jfirst_N91561))
         (then
           (local.set $l_index2 (call $ji (i64.sub (local.get $l_index2) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N90315 (i32.const 0))
+      (local.set $jfirst_N91561 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index2) (i64.const 0)))))
         (then
           (br $b0)
@@ -595,15 +595,15 @@
         )
       )
       (local.set $l_index (call $ji (i64.sub (call $jm_size_0 (local.get $l_surroundList)) (i64.const 1))))
-      (local.set $jfirst_N90408 (i32.const 1))
+      (local.set $jfirst_N91654 (i32.const 1))
       (block $b2
         (loop $c3
-          (if (i32.eqz (local.get $jfirst_N90408))
+          (if (i32.eqz (local.get $jfirst_N91654))
             (then
               (local.set $l_index (call $ji (i64.sub (local.get $l_index) (i64.const 1))))
             )
           )
-          (local.set $jfirst_N90408 (i32.const 0))
+          (local.set $jfirst_N91654 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.get $l_index) (i64.const 0)))))
             (then
               (br $b2)
@@ -615,7 +615,7 @@
               (br $b2)
             )
           )
-          (if (call $jt (call $jb (i64.ne (call $jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO (local.get $l_geographicMapDirectionUtil) (local.get $l_surroundGeographicMapCellPosition) (local.get $l_occupyGeographicMapCellPosition)) (local.get $l_NO_DIRECTION))))
+          (if (call $jt (call $jb (i64.ne (call $jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (local.get $l_geographicMapDirectionUtil) (local.get $l_surroundGeographicMapCellPosition) (local.get $l_occupyGeographicMapCellPosition)) (local.get $l_NO_DIRECTION))))
             (then
               (local.set $l_list (call $BasicArrayListS__new_1 (i64.const 1)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -623,13 +623,13 @@
                   (br $b2)
                 )
               )
-              (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_surroundGeographicMapCellPosition)))
+              (drop (call $jm_add_1__hO__xGeographicMapCellPosition (local.get $l_list) (local.get $l_surroundGeographicMapCellPosition)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
                 )
               )
-              (drop (call $jm_add_1__hO (local.get $l_pathsList) (local.get $l_list)))
+              (drop (call $jm_add_1__hO__xBasicArrayList (local.get $l_pathsList) (local.get $l_list)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
@@ -643,7 +643,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_put_2__hOO (call $BuildingLayer__uget_pathsHashtable (local.get $this)) (local.get $l_occupyGeographicMapCellPosition) (local.get $l_pathsList)))
+      (drop (call $jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList (call $BuildingLayer__uget_pathsHashtable (local.get $this)) (local.get $l_occupyGeographicMapCellPosition) (local.get $l_pathsList)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -658,11 +658,11 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
+(func $BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (param $this i64) (param $p_geographicMapCellPosition i64) (result i64)
   (local $l_geographicMapCellPosition i64)
   (local $l_pathsList i64)
   (local.set $l_geographicMapCellPosition (local.get $p_geographicMapCellPosition))
-  (local.set $l_pathsList (call $jm_get_1__hO (call $BuildingLayer__uget_pathsHashtable (local.get $this)) (local.get $l_geographicMapCellPosition)))
+  (local.set $l_pathsList (call $jm_get_1__hO__xGeographicMapCellPosition (call $BuildingLayer__uget_pathsHashtable (local.get $this)) (local.get $l_geographicMapCellPosition)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -682,24 +682,24 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BuildingLayer__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $BuildingLayer__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
   (if (call $jt (call $jm_isVisible_0 (local.get $this)))
     (then
-      (drop (call $AdvancedRTSGameLayer__m_paint_1__hO (local.get $this) (local.get $l_graphics)))
+      (drop (call $AdvancedRTSGameLayer__m_paint_1__hO__xGraphics (local.get $this) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_paint_1__hO (call $BuildingLayer__uget_damageFloatersPaintableInterface (local.get $this)) (local.get $l_graphics)))
+      (drop (call $jm_paint_1__hO__xGraphics (call $BuildingLayer__uget_damageFloatersPaintableInterface (local.get $this)) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_paint_1__hO (call $BuildingLayer__uget_healthBar (local.get $this)) (local.get $l_graphics)))
+      (drop (call $jm_paint_1__hO__xGraphics (call $BuildingLayer__uget_healthBar (local.get $this)) (local.get $l_graphics)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -758,7 +758,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addStationaryCellPositions_1__hO (call $VisibleCellPositionsSingleton__s_getInstance_0) (local.get $l_occupyList)))
+  (drop (call $jm_addStationaryCellPositions_1__hO__xBasicArrayList (call $VisibleCellPositionsSingleton__s_getInstance_0) (local.get $l_occupyList)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -770,7 +770,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addStationaryCellPositions_1__hO (call $VisibleCellPositionsSingleton__s_getInstance_0) (local.get $l_surroundList)))
+  (drop (call $jm_addStationaryCellPositions_1__hO__xBasicArrayList (call $VisibleCellPositionsSingleton__s_getInstance_0) (local.get $l_surroundList)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -788,7 +788,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_removeStationaryCellPositions_1__hO (call $VisibleCellPositionsSingleton__s_getInstance_0) (local.get $l_occupyList)))
+  (drop (call $jm_removeStationaryCellPositions_1__hO__xBasicArrayList (call $VisibleCellPositionsSingleton__s_getInstance_0) (local.get $l_occupyList)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -800,7 +800,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_removeStationaryCellPositions_1__hO (call $VisibleCellPositionsSingleton__s_getInstance_0) (local.get $l_surroundList)))
+  (drop (call $jm_removeStationaryCellPositions_1__hO__xBasicArrayList (call $VisibleCellPositionsSingleton__s_getInstance_0) (local.get $l_surroundList)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -867,7 +867,7 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_vibrate_3__hUII (call $BuildingLayer__uget_vibration (local.get $this)) (call $BuildingLayer__uget_duration (local.get $this)) (i64.const 0) (i64.const 0)))
+                  (drop (call $jm_vibrate_3__hUII__x0_int_int (call $BuildingLayer__uget_vibration (local.get $this)) (call $BuildingLayer__uget_duration (local.get $this)) (i64.const 0) (i64.const 0)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))
@@ -883,7 +883,7 @@
                           (return (i64.const 0))
                         )
                       )
-                      (drop (call $jm_vibrate_3__hUII (call $BuildingLayer__uget_vibration (local.get $this)) (call $ji (i64.mul (call $BuildingLayer__uget_duration (local.get $this)) (i64.const 2))) (i64.const 0) (i64.const 0)))
+                      (drop (call $jm_vibrate_3__hUII__x0_int_int (call $BuildingLayer__uget_vibration (local.get $this)) (call $ji (i64.mul (call $BuildingLayer__uget_duration (local.get $this)) (i64.const 2))) (i64.const 0) (i64.const 0)))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (return (i64.const 0))
@@ -899,7 +899,7 @@
                               (return (i64.const 0))
                             )
                           )
-                          (drop (call $jm_vibrate_3__hUII (call $BuildingLayer__uget_vibration (local.get $this)) (call $ji (i64.mul (call $BuildingLayer__uget_duration (local.get $this)) (i64.const 4))) (i64.const 0) (i64.const 0)))
+                          (drop (call $jm_vibrate_3__hUII__x0_int_int (call $BuildingLayer__uget_vibration (local.get $this)) (call $ji (i64.mul (call $BuildingLayer__uget_duration (local.get $this)) (i64.const 4))) (i64.const 0) (i64.const 0)))
                           (if (i64.ne (global.get $jexc) (i64.const 0))
                             (then
                               (return (i64.const 0))

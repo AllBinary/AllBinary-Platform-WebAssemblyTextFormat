@@ -141,7 +141,7 @@
       )
       (if (call $jt (call $jnot (call $OperatingSystemFactory__uget_hasDetected (local.get $this))))
         (then
-          (drop (call $jm_putF_3__hSOS (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "osName: ")) (local.get $l_osName)) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jr_concat (call $jr_str (jlit "osName: ")) (local.get $l_osName)) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -152,7 +152,7 @@
             (then
               (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_FACTORYERROR (call $LogConfigTypeFactory__s_getInstance_0))))
                 (then
-                  (drop (call $jm_putF_3__hSOS (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Found a Linux OS")) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
+                  (drop (call $jm_putF_3__hSOS__xString_0_String (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Found a Linux OS")) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b0)
@@ -172,7 +172,7 @@
                 (then
                   (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_FACTORYERROR (call $LogConfigTypeFactory__s_getInstance_0))))
                     (then
-                      (drop (call $jm_putF_3__hSOS (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Found a Windows OS")) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
+                      (drop (call $jm_putF_3__hSOS__xString_0_String (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Found a Windows OS")) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
                       (if (i64.ne (global.get $jexc) (i64.const 0))
                         (then
                           (br $b0)
@@ -192,7 +192,7 @@
                     (then
                       (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_FACTORYERROR (call $LogConfigTypeFactory__s_getInstance_0))))
                         (then
-                          (drop (call $jm_putF_3__hSOS (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Found a Solaris OS")) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
+                          (drop (call $jm_putF_3__hSOS__xString_0_String (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jr_str (jlit "Found a Solaris OS")) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
                           (if (i64.ne (global.get $jexc) (i64.const 0))
                             (then
                               (br $b0)
@@ -220,7 +220,7 @@
               )
             )
           )
-          (local.set $l_log (call $LogFactory__s_getInstanceF_3__hSOS (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "OperatingSystem Info: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (call $OperatingSystemFactory__uget_genericOperatingSystem (local.get $this))))) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
+          (local.set $l_log (call $LogFactory__s_getInstanceF_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "OperatingSystem Info: "))) (call $jm_toString_1__hO (call $StringUtil__s_getInstance_0) (call $OperatingSystemFactory__uget_genericOperatingSystem (local.get $this))))) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -232,7 +232,7 @@
               (br $b0)
             )
           )
-          (drop (call $jm_putL_1__hO (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (local.get $l_log)))
+          (drop (call $jm_putL_1__hO__xLog (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (local.get $l_log)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -249,7 +249,7 @@
       (global.set $jexc (i64.const 0))
       (if (call $jt (call $jm_contains_1__hU (call $LogConfigTypes__sget_LOGGING) (call $jgetf_FACTORYERROR (call $LogConfigTypeFactory__s_getInstance_0))))
         (then
-          (drop (call $jm_put_4__hSOSU (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OperatingSystemFactory__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this))) (local.get $l_e)))
+          (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $OperatingSystemFactory__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $OperatingSystemFactory__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_GET_INSTANCE (call $OperatingSystemFactory__uget_commonStrings (local.get $this))) (local.get $l_e)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))

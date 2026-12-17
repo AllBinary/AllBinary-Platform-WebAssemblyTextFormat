@@ -94,7 +94,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $CombatGameCanvas__m_initApp_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
   (drop (call $jm_CombatGameCanvas_init_0 (local.get $this)))
@@ -103,7 +103,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $AllBinaryGameCanvas__m_initApp_1__hO (local.get $this) (local.get $l_abeClientInformation)))
+  (drop (call $AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -182,7 +182,7 @@
 )
 (func $CombatGameCanvas__m_processPlayingGame_0 (param $this i64) (result i64)
   (local $l_index i64)
-  (local $jfirst_N84425 i32)
+  (local $jfirst_N84503 i32)
   (drop (call $AllBinaryGameCanvas__m_processPlayingGame_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -190,10 +190,10 @@
     )
   )
   (local.set $l_index (call $jr_alen (call $CombatGameCanvas__sget_basicLayerProcessor)))
-  (local.set $jfirst_N84425 (i32.const 1))
+  (local.set $jfirst_N84503 (i32.const 1))
   (block $b0
     (loop $c1
-      (local.set $jfirst_N84425 (i32.const 0))
+      (local.set $jfirst_N84503 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
         (then
           (br $b0)
@@ -216,7 +216,7 @@
 )
 (func $CombatGameCanvas__m_cleanupGame_0 (param $this i64) (result i64)
   (local $l_index i64)
-  (local $jfirst_N84620 i32)
+  (local $jfirst_N84698 i32)
   (drop (call $AllBinaryGameCanvas__m_cleanupGame_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -224,10 +224,10 @@
     )
   )
   (local.set $l_index (call $jr_alen (call $CombatGameCanvas__sget_basicLayerProcessor)))
-  (local.set $jfirst_N84620 (i32.const 1))
+  (local.set $jfirst_N84698 (i32.const 1))
   (block $b0
     (loop $c1
-      (local.set $jfirst_N84620 (i32.const 0))
+      (local.set $jfirst_N84698 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
         (then
           (br $b0)

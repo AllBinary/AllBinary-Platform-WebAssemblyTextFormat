@@ -98,7 +98,7 @@
   )
   (if (call $jt (call $jb (i64.ne (local.get $l_eventListenerInterface) (call $NullEventListener__sget_NULL_EVENT_LISTENER))))
     (then
-      (drop (call $jm_addListenerInterface_1__hO (local.get $this) (local.get $l_eventListenerInterface)))
+      (drop (call $jm_addListenerInterface_1__hO__xEventListenerInterface (local.get $this) (local.get $l_eventListenerInterface)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -115,7 +115,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameNotificationEventHandler__m_process_2__pOO (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
+(func $GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (param $this i64) (param $p_eventObject i64) (param $p_eventListenerInterface i64) (result i64)
   (local $l_eventObject i64)
   (local $l_eventListenerInterface i64)
   (local $l_gameNotificationListenerInterface i64)
@@ -127,7 +127,7 @@
     )
   )
   (local.set $l_gameNotificationListenerInterface (local.get $l_eventListenerInterface))
-  (drop (call $jm_onGameNotificationEvent_1__hO (local.get $l_gameNotificationListenerInterface) (local.get $l_eventObject)))
+  (drop (call $jm_onGameNotificationEvent_1__hO__xGameNotificationEvent (local.get $l_gameNotificationListenerInterface) (local.get $l_eventObject)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

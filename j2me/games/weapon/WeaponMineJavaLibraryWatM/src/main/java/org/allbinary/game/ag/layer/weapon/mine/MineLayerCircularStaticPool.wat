@@ -77,7 +77,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_initAllBinaryLayerCircularPool_2__hOI (call $MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL) (call $MineLayerFactory__new_1 (local.get $l_viewPositionFactoryInterface)) (i64.const 20)))
+  (drop (call $jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int (call $MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL) (call $MineLayerFactory__new_1 (local.get $l_viewPositionFactoryInterface)) (i64.const 20)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

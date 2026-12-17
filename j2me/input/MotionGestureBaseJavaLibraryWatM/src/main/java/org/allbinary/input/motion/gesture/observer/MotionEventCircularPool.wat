@@ -62,7 +62,7 @@
     )
   )
   (drop (call $MotionEventCircularPool__initFields (local.get $this)))
-  (drop (call $jm_initAllBinaryEventCircularPool_1__hO (call $MotionEventCircularPool__uget_eventPool (local.get $this)) (call $MotionEventFactory__new_2 (call $MotionEventCircularPool__uget_eventPool (local.get $this)) (local.get $l_id))))
+  (drop (call $jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory (call $MotionEventCircularPool__uget_eventPool (local.get $this)) (call $MotionEventFactory__new_2 (call $MotionEventCircularPool__uget_eventPool (local.get $this)) (local.get $l_id))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -84,7 +84,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $MotionEventCircularPool__m_getInstance_1__pO (param $this i64) (param $p_motionGestureInput i64) (result i64)
+(func $MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput (param $this i64) (param $p_motionGestureInput i64) (result i64)
   (local $l_motionGestureInput i64)
   (local.set $l_motionGestureInput (local.get $p_motionGestureInput))
   (return (call $jm_getInstance_1__hI (call $MotionEventCircularPool__uget_eventPool (local.get $this)) (call $ji (i64.sub (call $jm_getId_0 (local.get $l_motionGestureInput)) (call $MotionEventCircularPool__uget_MIN (local.get $this))))))

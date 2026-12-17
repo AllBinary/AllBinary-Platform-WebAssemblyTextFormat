@@ -64,7 +64,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $InputMappingEvent__m_setInputToGameKeyMapping_1__pO (param $this i64) (param $p_inputToGameKeyMapping i64) (result i64)
+(func $InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping (param $this i64) (param $p_inputToGameKeyMapping i64) (result i64)
   (local $l_inputToGameKeyMapping i64)
   (local.set $l_inputToGameKeyMapping (local.get $p_inputToGameKeyMapping))
   (drop (call $InputMappingEvent__uset_inputToGameKeyMapping (local.get $this) (local.get $l_inputToGameKeyMapping)))

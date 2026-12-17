@@ -69,7 +69,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $InputProcessor__m_keyReleasedByDevice_3__pOII (param $this i64) (param $p_canvas i64) (param $p_keyCode i64) (param $p_deviceId i64) (result i64)
+(func $InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (param $this i64) (param $p_canvas i64) (param $p_keyCode i64) (param $p_deviceId i64) (result i64)
   (local $l_canvas i64)
   (local $l_keyCode i64)
   (local $l_deviceId i64)

@@ -77,7 +77,7 @@
     )
   )
   (drop (call $LogConfigTypeFactory__initFields (local.get $this)))
-  (drop (call $jm_add_1__hO (call $LogConfigTypes__sget_LOGGING) (call $LogConfigTypeFactory__uget_OS (local.get $this))))
+  (drop (call $jm_add_1__hO__xLogConfigType (call $LogConfigTypes__sget_LOGGING) (call $LogConfigTypeFactory__uget_OS (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

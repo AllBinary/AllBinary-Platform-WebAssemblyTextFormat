@@ -95,7 +95,7 @@
                       (return (i64.const 0))
                     )
                   )
-                  (drop (call $jm_setHighScores_1__hO (call $jm_getRealHighScoresPaintable_0 (call $EndGameProcessor__uget_gameCanvas (local.get $this))) (local.get $l_highScores)))
+                  (drop (call $jm_setHighScores_1__hO__xHighScores (call $jm_getRealHighScoresPaintable_0 (call $EndGameProcessor__uget_gameCanvas (local.get $this))) (local.get $l_highScores)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (return (i64.const 0))

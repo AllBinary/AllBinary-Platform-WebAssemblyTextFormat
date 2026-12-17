@@ -71,7 +71,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addListenerInterface_1__hO (local.get $l_gameInitializedEventHandler) (local.get $this)))
+  (drop (call $jm_addListenerInterface_1__hO__xGameInitializedListenerInterface (local.get $l_gameInitializedEventHandler) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -93,10 +93,10 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $DefaultGameInitializationListener__m_onEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local.set $l_eventObject (local.get $p_eventObject))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -105,7 +105,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $DefaultGameInitializationListener__m_onGameInitialized_1__pO (param $this i64) (param $p_gameInitializedEvent i64) (result i64)
+(func $DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent (param $this i64) (param $p_gameInitializedEvent i64) (result i64)
   (local $l_gameInitializedEvent i64)
   (local $l_ON_GAME_INITIALIZED i64)
   (local $l_commonStrings i64)
@@ -120,7 +120,7 @@
   )
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $DefaultGameInitializationListener__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (local.get $l_ON_GAME_INITIALIZED)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $DefaultGameInitializationListener__uget_logUtil (local.get $this)) (call $jgetf_START (local.get $l_commonStrings)) (local.get $this) (local.get $l_ON_GAME_INITIALIZED)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -129,7 +129,7 @@
       (block $b2
         (loop $c3
           (br_if $b2 (i32.eqz (call $jt (call $jnot (call $jm_isHolderCreated_0 (call $DefaultGameInitializationListener__uget_swtJOGLProcessor (local.get $this)))))))
-          (drop (call $jm_putF_3__hSOS (call $DefaultGameInitializationListener__uget_logUtil (local.get $this)) (call $jgetf_UPDATE (local.get $l_commonStrings)) (local.get $this) (local.get $l_ON_GAME_INITIALIZED)))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $DefaultGameInitializationListener__uget_logUtil (local.get $this)) (call $jgetf_UPDATE (local.get $l_commonStrings)) (local.get $this) (local.get $l_ON_GAME_INITIALIZED)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -172,7 +172,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $DefaultGameInitializationListener__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (local.get $l_ON_GAME_INITIALIZED) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $DefaultGameInitializationListener__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (local.get $l_ON_GAME_INITIALIZED) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

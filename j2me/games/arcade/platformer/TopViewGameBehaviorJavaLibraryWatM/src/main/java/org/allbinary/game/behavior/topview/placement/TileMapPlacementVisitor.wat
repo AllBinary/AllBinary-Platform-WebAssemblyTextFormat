@@ -54,7 +54,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $TileMapPlacementVisitor__m_visit_2__pOA (param $this i64) (param $p_lastMap i64) (param $p_mapData i64) (result i64)
+(func $TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (param $this i64) (param $p_lastMap i64) (param $p_mapData i64) (result i64)
   (local $l_lastMap i64)
   (local $l_mapData i64)
   (local.set $l_lastMap (local.get $p_lastMap))

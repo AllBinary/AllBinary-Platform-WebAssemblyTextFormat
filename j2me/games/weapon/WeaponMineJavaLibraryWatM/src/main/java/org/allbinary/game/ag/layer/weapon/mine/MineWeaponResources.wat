@@ -101,7 +101,7 @@
   (local.set $l_SIZE_FIVE (local.get $l_SMALL))
   (local.set $l_SIZE_SIX (local.get $l_SMALL))
   (local.set $l_SIZE (call $jr_arrayWrap (array.new_fixed $I64Arr 5 (local.get $l_SMALL) (local.get $l_MEDIUM) (local.get $l_SIZE_FOUR) (local.get $l_SIZE_FIVE) (local.get $l_SIZE_SIX))))
-  (drop (call $BasicGameResources__m_init_2__hSA (local.get $this) (local.get $l_ROOT) (local.get $l_SIZE)))
+  (drop (call $BasicGameResources__m_init_2__hSA__xString_StringA (local.get $this) (local.get $l_ROOT) (local.get $l_SIZE)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

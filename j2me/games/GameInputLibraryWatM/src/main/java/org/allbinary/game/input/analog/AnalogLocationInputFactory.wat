@@ -90,7 +90,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_add_1__hO (call $AnalogLocationInputFactory__uget_list (local.get $this)) (local.get $l_analogLocationInput)))
+      (drop (call $jm_add_1__hO__xAnalogLocationInput (call $AnalogLocationInputFactory__uget_list (local.get $this)) (local.get $l_analogLocationInput)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

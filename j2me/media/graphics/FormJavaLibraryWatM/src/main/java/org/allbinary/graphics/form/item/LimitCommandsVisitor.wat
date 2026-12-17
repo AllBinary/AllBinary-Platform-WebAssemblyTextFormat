@@ -69,7 +69,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $LimitCommandsVisitor__m_visit_1__pO (param $this i64) (param $p_anyType i64) (result i64)
+(func $LimitCommandsVisitor__m_visit_1__pO__xAny (param $this i64) (param $p_anyType i64) (result i64)
   (local $l_anyType i64)
   (local $l_command i64)
   (local $l_booleanFactory i64)

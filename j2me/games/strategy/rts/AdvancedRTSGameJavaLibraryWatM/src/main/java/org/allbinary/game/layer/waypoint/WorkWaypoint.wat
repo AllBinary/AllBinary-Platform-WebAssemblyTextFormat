@@ -70,7 +70,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $WorkWaypoint__m_visit_1__pO (param $this i64) (param $p_unitLayer i64) (result i64)
+(func $WorkWaypoint__m_visit_1__pO__xUnitLayer (param $this i64) (param $p_unitLayer i64) (result i64)
   (local $l_unitLayer i64)
   (local $l_size i64)
   (local $l_occupyList i64)
@@ -78,7 +78,7 @@
   (local $l_geologicalGeographicMapCellPosition i64)
   (local $l_geologicalResource i64)
   (local $l_index i64)
-  (local $jfirst_N79331 i32)
+  (local $jfirst_N79346 i32)
   (local $l_maxResourceLoad i64)
   (local $l_waypointInfoHudPaintable i64)
   (local $l_unitWaypointBehavior i64)
@@ -107,10 +107,10 @@
       (local.set $l_geologicalGeographicMapCellPosition (i64.const 0))
       (local.set $l_geologicalResource (i64.const 0))
       (local.set $l_index (call $jm_size_0 (local.get $l_occupyList)))
-      (local.set $jfirst_N79331 (i32.const 1))
+      (local.set $jfirst_N79346 (i32.const 1))
       (block $b0
         (loop $c1
-          (local.set $jfirst_N79331 (i32.const 0))
+          (local.set $jfirst_N79346 (i32.const 0))
           (if (i32.eqz (call $jt (call $jb (i64.ge_s (local.tee $l_index (i64.extend32_s (i64.sub (local.get $l_index) (i64.const 1)))) (i64.const 0)))))
             (then
               (br $b0)
@@ -193,7 +193,7 @@
               )
               (if (call $jt (call $jm_isDestroyed_0 (local.get $l_rtsLayer)))
                 (then
-                  (drop (call $jm_remove_1__hO (call $jm_getConnectedWaypointList_0 (local.get $this)) (local.get $l_rtsLayer)))
+                  (drop (call $jm_remove_1__hO__xRTSLayer (call $jm_getConnectedWaypointList_0 (local.get $this)) (local.get $l_rtsLayer)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b2)
@@ -201,7 +201,7 @@
                   )
                 )
                 (else
-                  (drop (call $jm_insertWaypoint_2__hIO (local.get $l_unitWaypointBehavior) (i64.const 0) (local.get $l_rtsLayer)))
+                  (drop (call $jm_insertWaypoint_2__hIO__xint_RTSLayer (local.get $l_unitWaypointBehavior) (i64.const 0) (local.get $l_rtsLayer)))
                   (if (i64.ne (global.get $jexc) (i64.const 0))
                     (then
                       (br $b2)

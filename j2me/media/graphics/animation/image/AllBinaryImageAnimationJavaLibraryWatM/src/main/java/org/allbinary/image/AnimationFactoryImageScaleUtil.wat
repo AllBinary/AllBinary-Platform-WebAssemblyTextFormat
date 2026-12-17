@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (param $this i64) (param $p_image i64) (param $p_width i64) (param $p_height i64) (param $p_scaleWidth i64) (param $p_scaleHeight i64) (result i64)
+(func $AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int (param $this i64) (param $p_image i64) (param $p_width i64) (param $p_height i64) (param $p_scaleWidth i64) (param $p_scaleHeight i64) (result i64)
   (local $l_image i64)
   (local $l_width i64)
   (local $l_height i64)
@@ -108,7 +108,7 @@
         (else
           (local.set $l_scaledWidth (call $jr_d2i (call $jd2f (call $jd (f64.mul (call $jf (local.get $l_scaleX)) (call $jf (call $jd2f (call $jl2d (local.get $l_width)))))))))
           (local.set $l_scaledHeight (call $jr_d2i (call $jd2f (call $jd (f64.mul (call $jf (local.get $l_scaleY)) (call $jf (call $jd2f (call $jl2d (local.get $l_height)))))))))
-          (local.set $l_scaledImage (call $jm_scale_3__hOII (call $AnimationFactoryImageScaleUtil__uget_imageScaleUtil (local.get $this)) (local.get $l_image) (local.get $l_scaledWidth) (local.get $l_scaledHeight)))
+          (local.set $l_scaledImage (call $jm_scale_3__hOII__xImage_int_int (call $AnimationFactoryImageScaleUtil__uget_imageScaleUtil (local.get $this)) (local.get $l_image) (local.get $l_scaledWidth) (local.get $l_scaledHeight)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (return (i64.const 0))
@@ -125,7 +125,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $AnimationFactoryImageScaleUtil__m_processAdjust_1__pO (param $this i64) (param $p_baseImageAnimationFactory i64) (result i64)
+(func $AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory (param $this i64) (param $p_baseImageAnimationFactory i64) (result i64)
   (local $l_baseImageAnimationFactory i64)
   (local $l_scaleProperties i64)
   (local $l_animationFactoryInitializationVisitor i64)

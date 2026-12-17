@@ -43,7 +43,7 @@
     )
   )
   (drop (call $PointsLayerCircularStaticPool__initFields (local.get $this)))
-  (drop (call $AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI (local.get $this) (local.get $l_allbinaryLayerFactoryInterface) (local.get $l_total)))
+  (drop (call $AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int (local.get $this) (local.get $l_allbinaryLayerFactoryInterface) (local.get $l_total)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -65,7 +65,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $PointsLayerCircularStaticPool__m_visit_1__pO (param $this i64) (param $p_sourceLayerInterface i64) (result i64)
+(func $PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (param $this i64) (param $p_sourceLayerInterface i64) (result i64)
   (local $l_sourceLayerInterface i64)
   (local $l_pointsLayer i64)
   (local $l_scoreableInterface i64)
@@ -77,7 +77,7 @@
     )
   )
   (local.set $l_scoreableInterface (local.get $l_sourceLayerInterface))
-  (drop (call $jm_visit_1__hO (local.get $l_pointsLayer) (local.get $l_scoreableInterface)))
+  (drop (call $jm_visit_1__hO__xScoreableInterface (local.get $l_pointsLayer) (local.get $l_scoreableInterface)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

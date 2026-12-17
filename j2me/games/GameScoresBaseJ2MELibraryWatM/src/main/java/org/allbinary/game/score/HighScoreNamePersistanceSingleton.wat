@@ -126,7 +126,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO (param $this i64) (param $p_abeClientInformation i64) (param $p_gameInfo i64) (result i64)
+(func $HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo (param $this i64) (param $p_abeClientInformation i64) (param $p_gameInfo i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_gameInfo i64)
   (local $l_size i64)
@@ -162,7 +162,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_delete_3__hOOI (local.get $this) (local.get $l_abeClientInformation) (local.get $l_gameInfo) (call $jm_intValue_0 (local.get $l_integer))))
+      (drop (call $jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int (local.get $this) (local.get $l_abeClientInformation) (local.get $l_gameInfo) (call $jm_intValue_0 (local.get $l_integer))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -183,14 +183,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoreNamePersistanceSingleton__m_getRecordId_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
-  (return (call $jm_getRecordId_2__hOS (call $HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil (local.get $this)) (local.get $l_abeClientInformation) (call $HighScoreNamePersistanceSingleton__uget_RECORD_ID (local.get $this))))
+  (return (call $jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (call $HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil (local.get $this)) (local.get $l_abeClientInformation) (call $HighScoreNamePersistanceSingleton__uget_RECORD_ID (local.get $this))))
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoreNamePersistanceSingleton__m_delete_3__pOOI (param $this i64) (param $p_abeClientInformation i64) (param $p_gameInfo i64) (param $p_deleteId i64) (result i64)
+(func $HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int (param $this i64) (param $p_abeClientInformation i64) (param $p_gameInfo i64) (param $p_deleteId i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_gameInfo i64)
   (local $l_deleteId i64)
@@ -203,13 +203,13 @@
   (local.set $l_recordStore (call $NullRecordStore__sget_NULL_RECORD_STORE))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Deleting: "))) (local.get $l_deleteId))) (local.get $this) (call $jgetf_delete (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Deleting: "))) (local.get $l_deleteId))) (local.get $this) (call $jgetf_delete (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ (call $jm_getRecordId_1__hO (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
+      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ__x0_boolean (call $jm_getRecordId_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -239,7 +239,7 @@
   (global.set $jexc (i64.const 0))
   (if (call $jt (call $jb (i64.ne (local.get $l_recordStore) (i64.const 0))))
     (then
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_delete (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_delete (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -271,7 +271,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoreNamePersistanceSingleton__m_load_2__pOO (param $this i64) (param $p_abeClientInformation i64) (param $p_gameInfo i64) (result i64)
+(func $HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo (param $this i64) (param $p_abeClientInformation i64) (param $p_gameInfo i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_gameInfo i64)
   (local $l_recordStore i64)
@@ -292,13 +292,13 @@
       (if (call $jt (call $jb (i64.eq (call $HighScoreNamePersistanceSingleton__uget_name (local.get $this)) (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)))))
         (then
           (local.set $l_LOADING_ID (call $jr_str (jlit "Loading id: ")))
-          (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ (call $jm_getRecordId_1__hO (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
+          (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ__x0_boolean (call $jm_getRecordId_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (local.set $l_recordEnum (call $jm_enumerateRecords_3__hUUZ (local.get $l_recordStore) (call $NullRecordFilter__sget_NULL_RECORD_FILTER) (call $NullRecordComparator__sget_NULL_RECORD_COMPARATOR) (i64.const 1)))
+          (local.set $l_recordEnum (call $jm_enumerateRecords_3__hUUZ__x0_0_boolean (local.get $l_recordStore) (call $NullRecordFilter__sget_NULL_RECORD_FILTER) (call $NullRecordComparator__sget_NULL_RECORD_COMPARATOR) (i64.const 1)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -322,13 +322,13 @@
                   (br $b2)
                 )
               )
-              (drop (call $jm_putF_3__hSOS (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_LOADING_ID)) (local.get $l_id))) (local.get $this) (call $jgetf_LOAD (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
+              (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (local.get $l_LOADING_ID)) (local.get $l_id))) (local.get $this) (call $jgetf_LOAD (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
                 )
               )
-              (local.set $l_recordAsBytes (call $jm_getRecord_2__hOI (call $HighScoreNamePersistanceSingleton__uget_tsUtil (local.get $this)) (local.get $l_recordStore) (local.get $l_id)))
+              (local.set $l_recordAsBytes (call $jm_getRecord_2__hOI__xRecordStore_int (call $HighScoreNamePersistanceSingleton__uget_tsUtil (local.get $this)) (local.get $l_recordStore) (local.get $l_id)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b2)
@@ -381,13 +381,13 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_save_3__hOOS (local.get $this) (local.get $l_abeClientInformation) (local.get $l_gameInfo) (call $HighScoreNamePersistanceSingleton__uget_name (local.get $this))))
+      (drop (call $jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String (local.get $this) (local.get $l_abeClientInformation) (local.get $l_gameInfo) (call $HighScoreNamePersistanceSingleton__uget_name (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_EXCEPTION_LABEL (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))) (call $jm_getStackTrace_1__hU (call $ExceptionUtil__s_getInstance_0) (local.get $l_e)))) (local.get $this) (call $jgetf_LOAD (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_EXCEPTION_LABEL (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))) (call $jm_getStackTrace_1__hU (call $ExceptionUtil__s_getInstance_0) (local.get $l_e)))) (local.get $this) (call $jgetf_LOAD (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -401,7 +401,7 @@
     (loop $c7
       (if (call $jt (call $jb (i64.ne (local.get $l_recordStore) (i64.const 0))))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_LOAD (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_LOAD (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b6)
@@ -421,7 +421,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_LOAD (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -448,7 +448,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $HighScoreNamePersistanceSingleton__m_save_3__pOOS (param $this i64) (param $p_abeClientInformation i64) (param $p_gameInfo i64) (param $p_name i64) (result i64)
+(func $HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String (param $this i64) (param $p_abeClientInformation i64) (param $p_gameInfo i64) (param $p_name i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_gameInfo i64)
   (local $l_name i64)
@@ -464,13 +464,13 @@
   (local.set $l_recordStore (call $NullRecordStore__sget_NULL_RECORD_STORE))
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Saving: "))) (local.get $l_name))) (local.get $this) (call $jgetf_SAVE (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Saving: "))) (local.get $l_name))) (local.get $this) (call $jgetf_SAVE (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ (call $jm_getRecordId_1__hO (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
+      (local.set $l_recordStore (call $RecordStore__s_openRecordStore_2__hOZ__x0_boolean (call $jm_getRecordId_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation)) (i64.const 1)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -500,7 +500,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_addRecord_3__hAII (local.get $l_recordStore) (local.get $l_savedGameBytes) (i64.const 0) (call $jr_alen (local.get $l_savedGameBytes))))
+      (drop (call $jm_addRecord_3__hAII__xbyteA_int_int (local.get $l_recordStore) (local.get $l_savedGameBytes) (i64.const 0) (call $jr_alen (local.get $l_savedGameBytes))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -513,7 +513,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_SAVE (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_SAVE (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -527,7 +527,7 @@
     (loop $c3
       (if (call $jt (call $jb (i64.ne (local.get $l_recordStore) (i64.const 0))))
         (then
-          (drop (call $PreLogUtil__s_put_3__hSOS (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_SAVE (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
+          (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jr_str (jlit "Closing RecordStore")) (local.get $this) (call $jgetf_SAVE (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b2)
@@ -547,7 +547,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_SAVE (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $HighScoreNamePersistanceSingleton__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_SAVE (call $HighScoreNamePersistanceSingleton__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

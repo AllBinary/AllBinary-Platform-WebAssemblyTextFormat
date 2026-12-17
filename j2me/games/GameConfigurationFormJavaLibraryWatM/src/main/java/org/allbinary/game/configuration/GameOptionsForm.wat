@@ -55,7 +55,7 @@
     )
   )
   (drop (call $GameOptionsForm__initFields (local.get $this)))
-  (drop (call $jm_putF_3__hSOS (call $GameOptionsForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameOptionsForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $GameOptionsForm__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameOptionsForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameOptionsForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $GameOptionsForm__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -73,25 +73,25 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addChoiceGroup_3__hOUI (local.get $l_gameFeatureFormUtil) (local.get $this) (call $jm_get_0 (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (call $Choice__sget_EXCLUSIVE)))
+  (drop (call $jm_addChoiceGroup_3__hOUI__x0_0_int (local.get $l_gameFeatureFormUtil) (local.get $this) (call $jm_get_0 (call $GameFeatureChoiceGroups__s_getExclusiveInstance_0)) (call $Choice__sget_EXCLUSIVE)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_addChoiceGroup_3__hOUI (local.get $l_gameFeatureFormUtil) (local.get $this) (call $jm_get_0 (call $GameFeatureChoiceGroups__s_getMultipleInstance_0)) (call $Choice__sget_MULTIPLE)))
+  (drop (call $jm_addChoiceGroup_3__hOUI__x0_0_int (local.get $l_gameFeatureFormUtil) (local.get $this) (call $jm_get_0 (call $GameFeatureChoiceGroups__s_getMultipleInstance_0)) (call $Choice__sget_MULTIPLE)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_initCommands_1__hO (local.get $this) (local.get $l_commandListener)))
+  (drop (call $jm_initCommands_1__hO__xCommandListener (local.get $this) (local.get $l_commandListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setItemStateListener_1__hO (local.get $this) (call $GameFeatureItemStateListener__new_1 (local.get $this))))
+  (drop (call $jm_setItemStateListener_1__hO__xGameFeatureItemStateListener (local.get $this) (call $GameFeatureItemStateListener__new_1 (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -119,7 +119,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $GameOptionsForm__m_closeClientInformation_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
   (drop (call $CommandForm__m_close_0 (local.get $this)))
@@ -128,7 +128,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_save_1__hO (local.get $this) (local.get $l_abeClientInformation)))
+  (drop (call $jm_save_1__hO__xAbeClientInformationInterface (local.get $this) (local.get $l_abeClientInformation)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -189,7 +189,7 @@
   (local $l_gameConfigurationTextInput i64)
   (local $l_textField i64)
   (local $l_index i64)
-  (local $jfirst_N82421 i32)
+  (local $jfirst_N83157 i32)
   (local.set $l_hashtable (call $GameConfigurationTextInput__s_getHashtable_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -202,7 +202,7 @@
       (return (i64.const 0))
     )
   )
-  (local.set $l_objectArray (call $jm_getKeysAsArray_1__hO (call $HashtableUtil__s_getInstance_0) (local.get $l_hashtable)))
+  (local.set $l_objectArray (call $jm_getKeysAsArray_1__hO__xABHashtable (call $HashtableUtil__s_getInstance_0) (local.get $l_hashtable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -211,21 +211,21 @@
   (local.set $l_gameConfigurationTextInput (i64.const 0))
   (local.set $l_textField (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N82421 (i32.const 1))
+  (local.set $jfirst_N83157 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N82421))
+      (if (i32.eqz (local.get $jfirst_N83157))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N82421 (i32.const 0))
+      (local.set $jfirst_N83157 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
         )
       )
-      (local.set $l_gameConfigurationTextInput (call $jm_get_1__hO (local.get $l_hashtable) (call $jr_aget (local.get $l_objectArray) (local.get $l_index))))
+      (local.set $l_gameConfigurationTextInput (call $jm_get_1__hO__xAny (local.get $l_hashtable) (call $jr_aget (local.get $l_objectArray) (local.get $l_index))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -237,7 +237,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_appendItem_2__hOO (call $GameOptionsForm__uget_meUtil (local.get $this)) (local.get $this) (local.get $l_textField)))
+      (drop (call $jm_appendItem_2__hOO__x0_TextField (call $GameOptionsForm__uget_meUtil (local.get $this)) (local.get $this) (local.get $l_textField)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -262,7 +262,7 @@
   (local $l_gameConfiguration i64)
   (local $l_gauge i64)
   (local $l_index i64)
-  (local $jfirst_N83059 i32)
+  (local $jfirst_N83795 i32)
   (local.set $l_METHOD_NAME (call $jr_str (jlit "addConfiguration")))
   (local.set $l_NAME (call $jr_str (jlit "Name: ")))
   (local.set $l_list (call $jm_getOptionsBasicArrayList_0 (call $GameConfigurationSingleton__s_getInstance_0)))
@@ -292,15 +292,15 @@
   (local.set $l_gameConfiguration (i64.const 0))
   (local.set $l_gauge (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N83059 (i32.const 1))
+  (local.set $jfirst_N83795 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N83059))
+      (if (i32.eqz (local.get $jfirst_N83795))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N83059 (i32.const 0))
+      (local.set $jfirst_N83795 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -318,7 +318,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $GameOptionsForm__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (local.get $l_NAME)) (call $jm_toString_0 (local.get $l_gameConfiguration)))) (local.get $this) (local.get $l_METHOD_NAME)))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameOptionsForm__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (local.get $l_stringMaker) (local.get $l_NAME)) (call $jm_toString_0 (local.get $l_gameConfiguration)))) (local.get $this) (local.get $l_METHOD_NAME)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -330,19 +330,19 @@
           (br $b0)
         )
       )
-      (drop (call $jm_setDefaultCommand_1__hO (local.get $l_gauge) (local.get $l_GAUGE_CHANGE)))
+      (drop (call $jm_setDefaultCommand_1__hO__xCommand (local.get $l_gauge) (local.get $l_GAUGE_CHANGE)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_setItemCommandListener_1__hO (local.get $l_gauge) (call $GameFeatureItemCommandListener__new_1 (local.get $this))))
+      (drop (call $jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener (local.get $l_gauge) (call $GameFeatureItemCommandListener__new_1 (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_appendItem_2__hOO (call $GameOptionsForm__uget_meUtil (local.get $this)) (local.get $this) (local.get $l_gauge)))
+      (drop (call $jm_appendItem_2__hOO__x0_GameConfigurationGauge (call $GameOptionsForm__uget_meUtil (local.get $this)) (local.get $this) (local.get $l_gauge)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -357,7 +357,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameOptionsForm__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $GameOptionsForm__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local $l_gameCommandsFactory i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
@@ -385,7 +385,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCommandListener_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_setCommandListener_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -394,19 +394,19 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameOptionsForm__m_save_1__pO (param $this i64) (param $p_abeClientInformation i64) (result i64)
+(func $GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface (param $this i64) (param $p_abeClientInformation i64) (result i64)
   (local $l_abeClientInformation i64)
   (local $l_size i64)
   (local $l_item i64)
   (local $l_index i64)
-  (local $jfirst_N83800 i32)
+  (local $jfirst_N84536 i32)
   (local $l_hashtable i64)
   (local $l_SCALE i64)
   (local $l_keyValuePersistance i64)
   (local $l_list i64)
   (local $l_size2 i64)
   (local $l_integer i64)
-  (local $jfirst_N84577 i32)
+  (local $jfirst_N85313 i32)
   (local.set $l_abeClientInformation (local.get $p_abeClientInformation))
   (local.set $l_size (call $jm_size_0 (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
@@ -416,15 +416,15 @@
   )
   (local.set $l_item (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N83800 (i32.const 1))
+  (local.set $jfirst_N84536 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N83800))
+      (if (i32.eqz (local.get $jfirst_N84536))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N83800 (i32.const 0))
+      (local.set $jfirst_N84536 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b0)
@@ -438,7 +438,7 @@
       )
       (if (call $jt (call $jb (call $jisa (call $jclass (local.get $l_item)) (global.get $jcid_GameConfigurationGauge))))
         (then
-          (drop (call $jm_update_1__hO (call $GameConfigurationUtil__s_getInstance_0) (local.get $l_item)))
+          (drop (call $jm_update_1__hO__xGameConfigurationGauge (call $GameConfigurationUtil__s_getInstance_0) (local.get $l_item)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -448,7 +448,7 @@
         (else
           (if (call $jt (call $jb (call $jisa (call $jclass (local.get $l_item)) (global.get $jcid_TextField))))
             (then
-              (drop (call $GameConfigurationTextInput__s_update_1__hO (local.get $l_item)))
+              (drop (call $GameConfigurationTextInput__s_update_1__hO__xTextField (local.get $l_item)))
               (if (i64.ne (global.get $jexc) (i64.const 0))
                 (then
                   (br $b0)
@@ -500,7 +500,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_loadAll_1__hO (local.get $l_keyValuePersistance) (local.get $l_abeClientInformation)))
+  (drop (call $jm_loadAll_1__hO__xAbeClientInformationInterface (local.get $l_keyValuePersistance) (local.get $l_abeClientInformation)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -512,7 +512,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_save_2__hOO (local.get $l_keyValuePersistance) (local.get $l_abeClientInformation) (local.get $l_hashtable)))
+  (drop (call $jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable (local.get $l_keyValuePersistance) (local.get $l_abeClientInformation) (local.get $l_hashtable)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -526,15 +526,15 @@
   )
   (local.set $l_integer (i64.const 0))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N84577 (i32.const 1))
+  (local.set $jfirst_N85313 (i32.const 1))
   (block $b2
     (loop $c3
-      (if (i32.eqz (local.get $jfirst_N84577))
+      (if (i32.eqz (local.get $jfirst_N85313))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N84577 (i32.const 0))
+      (local.set $jfirst_N85313 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size2)))))
         (then
           (br $b2)
@@ -546,7 +546,7 @@
           (br $b2)
         )
       )
-      (drop (call $jm_delete_2__hOI (local.get $l_keyValuePersistance) (local.get $l_abeClientInformation) (call $jm_intValue_0 (local.get $l_integer))))
+      (drop (call $jm_delete_2__hOI__xAbeClientInformationInterface_int (local.get $l_keyValuePersistance) (local.get $l_abeClientInformation) (call $jm_intValue_0 (local.get $l_integer))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b2)

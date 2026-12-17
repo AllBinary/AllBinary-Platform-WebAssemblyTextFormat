@@ -116,13 +116,13 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "HighScoresCanvas - Request repaint to be sure: "))) (local.get $l_currentTimeMillis))) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "HighScoresCanvas - Request repaint to be sure: "))) (local.get $l_currentTimeMillis))) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_onChangeRepaint_1__hO (call $jgetf_repaintBehavior (local.get $l_highScoresCanvas)) (local.get $l_highScoresCanvas)))
+      (drop (call $jm_onChangeRepaint_1__hO__xHighScoresCanvas (call $jgetf_repaintBehavior (local.get $l_highScoresCanvas)) (local.get $l_highScoresCanvas)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -142,7 +142,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: "))) (local.get $l_currentTimeMillis))) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (local.get $l_logUtil) (call $jm_toString_0 (call $jm_appendlong_1__hL (call $jm_append_1__hS (local.get $l_stringMaker) (call $jr_str (jlit "HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: "))) (local.get $l_currentTimeMillis))) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -160,7 +160,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_RUN (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

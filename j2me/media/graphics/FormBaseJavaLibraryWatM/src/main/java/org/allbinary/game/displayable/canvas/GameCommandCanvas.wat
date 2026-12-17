@@ -166,7 +166,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_initCommands_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_initCommands_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -225,7 +225,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $GameCommandCanvas__m_updateMeasurement_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local $l_font i64)
   (local $l_rectangle i64)
@@ -239,7 +239,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_putF_3__hSOS (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $GameCommandCanvas__uget_commonStrings (local.get $this)))) (call $jgetf_FD_WIDTH (call $GameCommandCanvas__uget_canvasStrings (local.get $this)))) (call $MyFontProcessor__s_defaultCharWidth_1__hO (local.get $l_font))) (call $jgetf_FD_HEIGHT (call $GameCommandCanvas__uget_canvasStrings (local.get $this)))) (call $jm_getHeight_0 (local.get $l_font)))) (local.get $this) (call $jgetf_UPDATE_MEASUREMENT (call $GameCommandCanvas__uget_canvasStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_appendint_1__hI (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $GameCommandCanvas__uget_commonStrings (local.get $this)))) (call $jgetf_FD_WIDTH (call $GameCommandCanvas__uget_canvasStrings (local.get $this)))) (call $MyFontProcessor__s_defaultCharWidth_1__hO__xFont (local.get $l_font))) (call $jgetf_FD_HEIGHT (call $GameCommandCanvas__uget_canvasStrings (local.get $this)))) (call $jm_getHeight_0 (local.get $l_font)))) (local.get $this) (call $jgetf_UPDATE_MEASUREMENT (call $GameCommandCanvas__uget_canvasStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -257,7 +257,7 @@
           (br $b0)
         )
       )
-      (drop (call $jm_init_2__hOU (call $GameCommandCanvas__uget_menuForm (local.get $this)) (local.get $l_rectangle) (call $jgetf_VERTICAL_CENTER_FORM (call $FormTypeFactory__s_getInstance_0))))
+      (drop (call $jm_init_2__hOU__xRectangle_0 (call $GameCommandCanvas__uget_menuForm (local.get $this)) (local.get $l_rectangle) (call $jgetf_VERTICAL_CENTER_FORM (call $FormTypeFactory__s_getInstance_0))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -275,7 +275,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GameCommandCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $GameCommandCanvas__uget_canvasStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $GameCommandCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $GameCommandCanvas__uget_canvasStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -297,10 +297,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameCommandCanvas__m_onEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local.set $l_eventObject (local.get $p_eventObject))
-  (drop (call $ForcedLogUtil__s_log_2__hSO (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
+  (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jgetf_PERFORMANCE_MESSAGE (call $EventStrings__s_getInstance_0)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -309,10 +309,10 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameCommandCanvas__m_onDisplayChangeEvent_1__pO (param $this i64) (param $p_displayChangeEvent i64) (result i64)
+(func $GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (param $this i64) (param $p_displayChangeEvent i64) (result i64)
   (local $l_displayChangeEvent i64)
   (local.set $l_displayChangeEvent (local.get $p_displayChangeEvent))
-  (drop (call $jm_putF_3__hSOS (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $GameCommandCanvas__uget_commonStrings (local.get $this)))) (call $jm_toString_0 (call $DisplayInfoSingleton__s_getInstance_0)))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $GameCommandCanvas__uget_canvasStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_append_1__hS (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_START (call $GameCommandCanvas__uget_commonStrings (local.get $this)))) (call $jm_toString_0 (call $DisplayInfoSingleton__s_getInstance_0)))) (local.get $this) (call $jgetf_ON_DISPLAY_CHANGE_EVENT (call $GameCommandCanvas__uget_canvasStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -322,7 +322,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameCommandCanvas__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $GameCommandCanvas__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
   (drop (call $jm_removeAllCommands_0 (local.get $this)))
@@ -337,7 +337,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCommandListener_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_setCommandListener_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -357,7 +357,7 @@
   (drop (call $GameCommandCanvas__uset_menuForm (local.get $this) (local.get $l_form)))
   (if (call $jt (call $jb (i64.ne (local.get $l_form) (call $ScrollSelectionFormNoneFactory__s_getInstance_0))))
     (then
-      (drop (call $jm_setMenuInputProcessor_1__hO (local.get $this) (call $ImmediateCommandFormInputProcessor__new_4 (call $BasicArrayListD__new_0) (i64.const -1) (local.get $this) (local.get $l_form))))
+      (drop (call $jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor (local.get $this) (call $ImmediateCommandFormInputProcessor__new_4 (call $BasicArrayListD__new_0) (i64.const -1) (local.get $this) (local.get $l_form))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -395,7 +395,7 @@
       (return (i64.const 0))
     )
   )
-  (return (call $CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOUIZOO (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)) (local.get $l_items) (local.get $l_rectangle) (call $jgetf_VERTICAL_CENTER_FORM (call $FormTypeFactory__s_getInstance_0)) (i64.const 15) (i64.const 0) (call $GameCommandCanvas__uget_backgroundBasicColor (local.get $this)) (call $GameCommandCanvas__uget_foregroundBasicColor (local.get $this))))
+  (return (call $CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOUIZOO__xString_ABCustomItemA_Rectangle_0_int_boolean_0_0 (call $jgetf_EMPTY_STRING (call $StringUtil__s_getInstance_0)) (local.get $l_items) (local.get $l_rectangle) (call $jgetf_VERTICAL_CENTER_FORM (call $FormTypeFactory__s_getInstance_0)) (i64.const 15) (i64.const 0) (call $GameCommandCanvas__uget_backgroundBasicColor (local.get $this)) (call $GameCommandCanvas__uget_foregroundBasicColor (local.get $this))))
   (return (i64.const 0))
   (i64.const 0)
 )
@@ -430,7 +430,7 @@
   (i64.const 0)
 )
 (func $GameCommandCanvas__m_open_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameCommandCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "open"))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameCommandCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jr_str (jlit "open"))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -458,7 +458,7 @@
   (i64.const 0)
 )
 (func $GameCommandCanvas__m_close_0 (param $this i64) (result i64)
-  (drop (call $jm_putF_3__hSOS (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameCommandCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE (call $GameCommandCanvas__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jgetf_START (call $GameCommandCanvas__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CLOSE (call $GameCommandCanvas__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -541,7 +541,7 @@
   (local $l_deviceId i64)
   (local.set $l_keyCode (local.get $p_keyCode))
   (local.set $l_deviceId (local.get $p_deviceId))
-  (drop (call $jm_putF_3__hSOU (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_KEY_PRESSED (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOU__xString_0_0 (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_SPACE (call $CommonSeps__s_getInstance_0))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_KEY_PRESSED (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -600,7 +600,7 @@
   (local.set $l_repeated (local.get $p_repeated))
   (block $b0
     (loop $c1
-      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI (call $GameCommandCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
+      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI__x0_int (call $GameCommandCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -608,19 +608,19 @@
       )
       (if (call $jt (call $jb (i64.ne (local.get $l_gameKey) (call $jgetf_NONE (call $GameCommandCanvas__uget_gameKeyFactory (local.get $this))))))
         (then
-          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO (call $GameCommandCanvas__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey)))
+          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO__x0_GameKey (call $GameCommandCanvas__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $GameCommandCanvas__uget_downGameKeyEventHandler (local.get $this)) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $GameCommandCanvas__uget_downGameKeyEventHandler (local.get $this)) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $jm_getInstanceForDevice_1__hI (call $GameCommandCanvas__uget_downGameKeyEventHandler (local.get $this)) (local.get $l_deviceId)) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $jm_getInstanceForDevice_1__hI (call $GameCommandCanvas__uget_downGameKeyEventHandler (local.get $this)) (local.get $l_deviceId)) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -628,7 +628,7 @@
           )
         )
         (else
-          (drop (call $jm_putF_3__hSOS (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NO_KEY (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NO_KEY (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -642,7 +642,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $GameCommandCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_ADD_KEY_EVENT (call $GameCommandCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -670,7 +670,7 @@
   (local.set $l_repeated (local.get $p_repeated))
   (block $b0
     (loop $c1
-      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI (call $GameCommandCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
+      (local.set $l_gameKey (call $jm_getInstanceForCanvas_2__hOI__x0_int (call $GameCommandCanvas__uget_inputToGameKeyMapping (local.get $this)) (local.get $this) (local.get $l_keyCode)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -678,19 +678,19 @@
       )
       (if (call $jt (call $jb (i64.ne (local.get $l_gameKey) (call $jgetf_NONE (call $GameCommandCanvas__uget_gameKeyFactory (local.get $this))))))
         (then
-          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO (call $GameCommandCanvas__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey)))
+          (local.set $l_gameKeyEvent (call $jm_getInstanceForInput_2__hOO__x0_GameKey (call $GameCommandCanvas__uget_gameKeyEventFactory (local.get $this)) (local.get $this) (local.get $l_gameKey)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $GameCommandCanvas__uget_upGameKeyEventHandler (local.get $this)) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $GameCommandCanvas__uget_upGameKeyEventHandler (local.get $this)) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
             )
           )
-          (drop (call $jm_fireEvent_1__hO (call $jm_getInstanceForDevice_1__hI (call $GameCommandCanvas__uget_upGameKeyEventHandler (local.get $this)) (local.get $l_deviceId)) (local.get $l_gameKeyEvent)))
+          (drop (call $jm_fireEvent_1__hO__xGameKeyEvent (call $jm_getInstanceForDevice_1__hI (call $GameCommandCanvas__uget_upGameKeyEventHandler (local.get $this)) (local.get $l_deviceId)) (local.get $l_gameKeyEvent)))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -698,7 +698,7 @@
           )
         )
         (else
-          (drop (call $jm_putF_3__hSOS (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NO_KEY (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_REMOVE_KEY_EVENT (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))))
+          (drop (call $jm_putF_3__hSOS__xString_0_String (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jm_toString_0 (call $jm_appendint_1__hI (call $jm_append_1__hS (call $StringMaker__new_0) (call $jgetf_NO_KEY (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))) (local.get $l_keyCode))) (local.get $this) (call $jgetf_REMOVE_KEY_EVENT (call $GameCommandCanvas__uget_gameInputStrings (local.get $this)))))
           (if (i64.ne (global.get $jexc) (i64.const 0))
             (then
               (br $b0)
@@ -712,7 +712,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_REMOVE_KEY_EVENT (call $GameCommandCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $GameCommandCanvas__uget_logUtil (local.get $this)) (call $jr_str (jlit "Key Event Error")) (local.get $this) (call $jgetf_REMOVE_KEY_EVENT (call $GameCommandCanvas__uget_gameInputStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -728,16 +728,16 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameCommandCanvas__m_paint_1__pO (param $this i64) (param $p_graphics i64) (result i64)
+(func $GameCommandCanvas__m_paint_1__pO__xGraphics (param $this i64) (param $p_graphics i64) (result i64)
   (local $l_graphics i64)
   (local.set $l_graphics (local.get $p_graphics))
-  (drop (call $jm_process_1__hO (call $GameCommandCanvas__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_process_1__hO__xGraphics (call $GameCommandCanvas__uget_myFontProcessor (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_paint_1__hO (call $GameCommandCanvas__uget_menuPaintable (local.get $this)) (local.get $l_graphics)))
+  (drop (call $jm_paint_1__hO__xGraphics (call $GameCommandCanvas__uget_menuPaintable (local.get $this)) (local.get $l_graphics)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -752,7 +752,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $GameCommandCanvas__m_setMenuInputProcessor_1__pO (param $this i64) (param $p_menuInputProcessor i64) (result i64)
+(func $GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (param $this i64) (param $p_menuInputProcessor i64) (result i64)
   (local $l_menuInputProcessor i64)
   (local.set $l_menuInputProcessor (local.get $p_menuInputProcessor))
   (drop (call $GameCommandCanvas__uset_menuInputProcessor (local.get $this) (local.get $l_menuInputProcessor)))

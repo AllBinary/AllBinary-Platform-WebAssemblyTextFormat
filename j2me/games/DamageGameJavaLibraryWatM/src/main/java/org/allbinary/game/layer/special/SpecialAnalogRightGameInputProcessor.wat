@@ -57,7 +57,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_gameKeyEvent i64) (param $p_xAnalogValue i64) (result i64)
+(func $SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (param $this i64) (param $p_allbinaryLayerManager i64) (param $p_gameKeyEvent i64) (param $p_xAnalogValue i64) (result i64)
   (local $l_allbinaryLayerManager i64)
   (local $l_gameKeyEvent i64)
   (local $l_xAnalogValue i64)

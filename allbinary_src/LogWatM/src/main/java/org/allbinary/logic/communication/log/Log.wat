@@ -119,7 +119,7 @@
       )
     )
   )
-  (return (call $jm_get_4__hSSSO (call $Log__uget_logFormatUtil (local.get $this)) (local.get $l_className) (call $Log__uget_functionName (local.get $this)) (call $Log__uget_specialMessage (local.get $this)) (call $Log__uget_exception (local.get $this))))
+  (return (call $jm_get_4__hSSSO__xString_String_String_0 (call $Log__uget_logFormatUtil (local.get $this)) (local.get $l_className) (call $Log__uget_functionName (local.get $this)) (call $Log__uget_specialMessage (local.get $this)) (call $Log__uget_exception (local.get $this))))
   (return (i64.const 0))
   (i64.const 0)
 )

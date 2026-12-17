@@ -73,7 +73,7 @@
   (local $l_e i64)
   (block $b0
     (loop $c1
-      (drop (call $jm_putF_3__hSOS (call $BasicTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_START (call $BasicTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $BasicTouchButtonsBuilder__uget_commonStrings (local.get $this)))))
+      (drop (call $jm_putF_3__hSOS__xString_0_String (call $BasicTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_START (call $BasicTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $BasicTouchButtonsBuilder__uget_commonStrings (local.get $this)))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -103,49 +103,49 @@
           (br $b0)
         )
       )
-      (local.set $l_UP (call $TouchButton__s_createButton_6__hUUUUII (call $jgetf_UP (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonUpResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jgetf_SECOND_FROM_BOTTOM_LEFT (local.get $l_basicTouchButtonCellPositionFactory)) (call $jm_getColumnsRemainderHalf_0 (local.get $l_touchButtonLocationHelper)) (call $jm_getRowsRemainderHalf_0 (local.get $l_touchButtonLocationHelper))))
+      (local.set $l_UP (call $TouchButton__s_createButton_6__hUUUUII__x0_0_0_0_int_int (call $jgetf_UP (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonUpResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jgetf_SECOND_FROM_BOTTOM_LEFT (local.get $l_basicTouchButtonCellPositionFactory)) (call $jm_getColumnsRemainderHalf_0 (local.get $l_touchButtonLocationHelper)) (call $jm_getRowsRemainderHalf_0 (local.get $l_touchButtonLocationHelper))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_DOWN (call $TouchButton__s_createButton_6__hUUUUII (call $jgetf_DOWN (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonDownResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jgetf_BOTTOM_LEFT (local.get $l_basicTouchButtonCellPositionFactory)) (call $jm_getColumnsRemainderHalf_0 (local.get $l_touchButtonLocationHelper)) (call $jm_getRowsRemainderHalf_0 (local.get $l_touchButtonLocationHelper))))
+      (local.set $l_DOWN (call $TouchButton__s_createButton_6__hUUUUII__x0_0_0_0_int_int (call $jgetf_DOWN (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonDownResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jgetf_BOTTOM_LEFT (local.get $l_basicTouchButtonCellPositionFactory)) (call $jm_getColumnsRemainderHalf_0 (local.get $l_touchButtonLocationHelper)) (call $jm_getRowsRemainderHalf_0 (local.get $l_touchButtonLocationHelper))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_LEFT (call $TouchButton__s_createButton_6__hUUUUII (call $jgetf_SPECIAL_BUTTON_FOUR (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonTurnLeftResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jgetf_BOTTOM_SECOND_FROM_RIGHT (local.get $l_basicTouchButtonCellPositionFactory)) (call $jm_getColumnsRemainderHalf_0 (local.get $l_touchButtonLocationHelper)) (call $jm_getRowsRemainderHalf_0 (local.get $l_touchButtonLocationHelper))))
+      (local.set $l_LEFT (call $TouchButton__s_createButton_6__hUUUUII__x0_0_0_0_int_int (call $jgetf_SPECIAL_BUTTON_FOUR (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonTurnLeftResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jgetf_BOTTOM_SECOND_FROM_RIGHT (local.get $l_basicTouchButtonCellPositionFactory)) (call $jm_getColumnsRemainderHalf_0 (local.get $l_touchButtonLocationHelper)) (call $jm_getRowsRemainderHalf_0 (local.get $l_touchButtonLocationHelper))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (local.set $l_RIGHT (call $TouchButton__s_createButton_6__hUUUUII (call $jgetf_SPECIAL_BUTTON_THREE (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonTurnRightResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jgetf_BOTTOM_RIGHT (local.get $l_basicTouchButtonCellPositionFactory)) (call $jm_getColumnsRemainderHalf_0 (local.get $l_touchButtonLocationHelper)) (call $jm_getRowsRemainderHalf_0 (local.get $l_touchButtonLocationHelper))))
+      (local.set $l_RIGHT (call $TouchButton__s_createButton_6__hUUUUII__x0_0_0_0_int_int (call $jgetf_SPECIAL_BUTTON_THREE (call $BasicTouchInputFactory__s_getInstance_0)) (call $TouchButtonTurnRightResource__s_getInstance_0) (call $jgetf_NORMAL_BUTTON (local.get $l_commonButtons)) (call $jgetf_BOTTOM_RIGHT (local.get $l_basicTouchButtonCellPositionFactory)) (call $jm_getColumnsRemainderHalf_0 (local.get $l_touchButtonLocationHelper)) (call $jm_getRowsRemainderHalf_0 (local.get $l_touchButtonLocationHelper))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_UP)))
+      (drop (call $jm_add_1__hO__xTouchButton (local.get $l_list) (local.get $l_UP)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_LEFT)))
+      (drop (call $jm_add_1__hO__xTouchButton (local.get $l_list) (local.get $l_LEFT)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_RIGHT)))
+      (drop (call $jm_add_1__hO__xTouchButton (local.get $l_list) (local.get $l_RIGHT)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
         )
       )
-      (drop (call $jm_add_1__hO (local.get $l_list) (local.get $l_DOWN)))
+      (drop (call $jm_add_1__hO__xTouchButton (local.get $l_list) (local.get $l_DOWN)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -158,7 +158,7 @@
     (then
       (local.set $l_e (global.get $jexc))
       (global.set $jexc (i64.const 0))
-      (drop (call $jm_put_4__hSOSU (call $BasicTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $BasicTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_GET_LIST (call $BasicTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (call $BasicTouchButtonsBuilder__uget_logUtil (local.get $this)) (call $jgetf_EXCEPTION (call $BasicTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_GET_LIST (call $BasicTouchButtonsBuilder__uget_commonStrings (local.get $this))) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

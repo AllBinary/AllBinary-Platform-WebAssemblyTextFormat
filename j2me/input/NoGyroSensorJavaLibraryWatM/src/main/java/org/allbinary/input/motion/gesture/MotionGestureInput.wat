@@ -50,7 +50,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_add_2__hIO (local.get $l_inputFactory) (call $jm_getId_0 (local.get $this)) (local.get $this)))
+  (drop (call $jm_add_2__hIO__xint_0 (local.get $l_inputFactory) (call $jm_getId_0 (local.get $this)) (local.get $this)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))

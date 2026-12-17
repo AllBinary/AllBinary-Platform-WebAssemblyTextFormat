@@ -218,7 +218,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $ForcedLogUtil__s_log_2__hSO (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this)))
+      (drop (call $ForcedLogUtil__s_log_2__hSO__xString_0 (call $jm_toString_0 (local.get $l_stringBuffer)) (local.get $this)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -307,7 +307,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $Health__m_addListener_1__pO (param $this i64) (param $p_healthGraphic i64) (result i64)
+(func $Health__m_addListener_1__pO__xHealthListenerInterface (param $this i64) (param $p_healthGraphic i64) (result i64)
   (local $l_healthGraphic i64)
   (local.set $l_healthGraphic (local.get $p_healthGraphic))
   (drop (call $Health__uset_healthListenerInterface (local.get $this) (local.get $l_healthGraphic)))

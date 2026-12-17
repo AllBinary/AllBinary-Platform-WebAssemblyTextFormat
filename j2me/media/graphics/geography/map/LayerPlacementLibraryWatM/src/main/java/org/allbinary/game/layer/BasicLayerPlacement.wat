@@ -80,7 +80,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $BasicLayerPlacement__m_setLayerType_1__pO (param $this i64) (param $p_layerType i64) (result i64)
+(func $BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType (param $this i64) (param $p_layerType i64) (result i64)
   (local $l_layerType i64)
   (local.set $l_layerType (local.get $p_layerType))
   (drop (call $BasicLayerPlacement__uset_layerType (local.get $this) (local.get $l_layerType)))

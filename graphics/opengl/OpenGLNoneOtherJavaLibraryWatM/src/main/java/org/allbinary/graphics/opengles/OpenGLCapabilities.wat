@@ -152,7 +152,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $OpenGLCapabilities__m_initCapabilities_1__pO (param $this i64) (param $p_gl i64) (result i64)
+(func $OpenGLCapabilities__m_initCapabilities_1__pO__xAny (param $this i64) (param $p_gl i64) (result i64)
   (local $l_gl i64)
   (local.set $l_gl (local.get $p_gl))
   (return (i64.const 0))

@@ -67,7 +67,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $NullEventListener__m_onEvent_1__pO (param $this i64) (param $p_eventObject i64) (result i64)
+(func $NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject (param $this i64) (param $p_eventObject i64) (result i64)
   (local $l_eventObject i64)
   (local.set $l_eventObject (local.get $p_eventObject))
   (return (i64.const 0))

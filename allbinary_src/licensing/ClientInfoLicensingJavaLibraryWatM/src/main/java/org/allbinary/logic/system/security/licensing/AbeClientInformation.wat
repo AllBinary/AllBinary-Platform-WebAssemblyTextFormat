@@ -126,7 +126,7 @@
           (br $b0)
         )
       )
-      (drop (call $PreLogUtil__s_put_3__hSOS (call $jm_toString_0 (call $jm_append_1__hU (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Special Name: "))) (call $jm_getSpecialName_0 (local.get $this)))) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
+      (drop (call $PreLogUtil__s_put_3__hSOS__xString_0_String (call $jm_toString_0 (call $jm_append_1__hU (call $jm_append_1__hS (call $StringMaker__new_0) (call $jr_str (jlit "Special Name: "))) (call $jm_getSpecialName_0 (local.get $this)))) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (br $b0)
@@ -150,7 +150,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_put_4__hSOSU (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (local.get $l_e)))
+      (drop (call $jm_put_4__hSOSU__xString_0_String_0 (local.get $l_logUtil) (call $jgetf_EXCEPTION (local.get $l_commonStrings)) (local.get $this) (call $jgetf_CONSTRUCTOR (local.get $l_commonStrings)) (local.get $l_e)))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))

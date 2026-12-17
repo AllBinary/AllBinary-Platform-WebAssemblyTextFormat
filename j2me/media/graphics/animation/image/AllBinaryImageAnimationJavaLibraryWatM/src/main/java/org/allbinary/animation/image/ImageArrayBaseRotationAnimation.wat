@@ -65,7 +65,7 @@
   )
   (drop (call $ImageArrayBaseRotationAnimation__initFields (local.get $this)))
   (drop (call $ImageArrayBaseRotationAnimation__uset_originalImageArray (local.get $this) (local.get $l_originalImageArray)))
-  (drop (call $jm_setImageArray_1__hU (local.get $this) (call $jm_getImageArray_1__hA (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (local.get $l_originalImageArray))))
+  (drop (call $jm_setImageArray_1__hU (local.get $this) (call $jm_getImageArray_1__hA__xImageA (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (local.get $l_originalImageArray))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -122,7 +122,7 @@
           (return (i64.const 0))
         )
       )
-      (drop (call $jm_setAlpha_4__hOOIU (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this)) (local.get $l_index)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this)) (local.get $l_index)) (local.get $l_index) (call $ImageArrayBaseRotationAnimation__uget_alphaP (local.get $this))))
+      (drop (call $jm_setAlpha_4__hOOIU__x0_0_int_0 (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this)) (local.get $l_index)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this)) (local.get $l_index)) (local.get $l_index) (call $ImageArrayBaseRotationAnimation__uget_alphaP (local.get $this))))
       (if (i64.ne (global.get $jexc) (i64.const 0))
         (then
           (return (i64.const 0))
@@ -147,7 +147,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setAlpha_4__hOOIU (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this)) (local.get $l_index)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this)) (local.get $l_index)) (local.get $l_index) (call $ImageArrayBaseRotationAnimation__uget_alphaP (local.get $this))))
+  (drop (call $jm_setAlpha_4__hOOIU__x0_0_int_0 (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this)) (local.get $l_index)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this)) (local.get $l_index)) (local.get $l_index) (call $ImageArrayBaseRotationAnimation__uget_alphaP (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -176,7 +176,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setAlpha_4__hOOIU (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this)) (local.get $l_index)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this)) (local.get $l_index)) (local.get $l_index) (call $ImageArrayBaseRotationAnimation__uget_alphaP (local.get $this))))
+  (drop (call $jm_setAlpha_4__hOOIU__x0_0_int_0 (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this)) (local.get $l_index)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this)) (local.get $l_index)) (local.get $l_index) (call $ImageArrayBaseRotationAnimation__uget_alphaP (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -207,7 +207,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setAlpha_4__hOOIU (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this)) (local.get $l_index)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this)) (local.get $l_index)) (local.get $l_index) (call $ImageArrayBaseRotationAnimation__uget_alphaP (local.get $this))))
+  (drop (call $jm_setAlpha_4__hOOIU__x0_0_int_0 (call $ImageArrayBaseRotationAnimation__uget_imageModifierUtil (local.get $this)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this)) (local.get $l_index)) (call $jr_aget (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this)) (local.get $l_index)) (local.get $l_index) (call $ImageArrayBaseRotationAnimation__uget_alphaP (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -222,7 +222,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageArrayBaseRotationAnimation__m_setSequence_1__pA (param $this i64) (param $p_sequence i64) (result i64)
+(func $ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA (param $this i64) (param $p_sequence i64) (result i64)
   (local $l_sequence i64)
   (local.set $l_sequence (local.get $p_sequence))
   (return (i64.const 0))
@@ -233,7 +233,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageArrayBaseRotationAnimation__m_setImageArray_1__pA (param $this i64) (param $p_imageArray i64) (result i64)
+(func $ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA (param $this i64) (param $p_imageArray i64) (result i64)
   (local $l_imageArray i64)
   (local.set $l_imageArray (local.get $p_imageArray))
   (drop (call $ImageArrayBaseRotationAnimation__uset_imageArray (local.get $this) (local.get $l_imageArray)))
@@ -247,14 +247,14 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $ImageArrayBaseRotationAnimation__m_paintXY_3__pOII (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
+(func $ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (param $this i64) (param $p_graphics i64) (param $p_x i64) (param $p_y i64) (result i64)
   (local $l_graphics i64)
   (local $l_x i64)
   (local $l_y i64)
   (local.set $l_graphics (local.get $p_graphics))
   (local.set $l_x (local.get $p_x))
   (local.set $l_y (local.get $p_y))
-  (drop (call $jm_drawImage_4__hOIII (local.get $l_graphics) (call $ImageArrayBaseRotationAnimation__uget_currentImage (local.get $this)) (local.get $l_x) (local.get $l_y) (call $ImageArrayBaseRotationAnimation__uget_anchor (local.get $this))))
+  (drop (call $jm_drawImage_4__hOIII__x0_int_int_int (local.get $l_graphics) (call $ImageArrayBaseRotationAnimation__uget_currentImage (local.get $this)) (local.get $l_x) (local.get $l_y) (call $ImageArrayBaseRotationAnimation__uget_anchor (local.get $this))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -267,9 +267,9 @@
   (local $l_disposalUtil i64)
   (local $l_size2 i64)
   (local $l_index i64)
-  (local $jfirst_N75155 i32)
+  (local $jfirst_N75182 i32)
   (local $l_size i64)
-  (local $jfirst_N75324 i32)
+  (local $jfirst_N75351 i32)
   (local.set $l_disposalUtil (call $DisposalUtil__s_getInstance_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -278,15 +278,15 @@
   )
   (local.set $l_size2 (call $jr_alen (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this))))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N75155 (i32.const 1))
+  (local.set $jfirst_N75182 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N75155))
+      (if (i32.eqz (local.get $jfirst_N75182))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75155 (i32.const 0))
+      (local.set $jfirst_N75182 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size2)))))
         (then
           (br $b0)
@@ -306,15 +306,15 @@
   )
   (local.set $l_size (call $jr_alen (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this))))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N75324 (i32.const 1))
+  (local.set $jfirst_N75351 (i32.const 1))
   (block $b2
     (loop $c3
-      (if (i32.eqz (local.get $jfirst_N75324))
+      (if (i32.eqz (local.get $jfirst_N75351))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75324 (i32.const 0))
+      (local.set $jfirst_N75351 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b2)
@@ -345,9 +345,9 @@
   (local $l_disposalUtil i64)
   (local $l_size2 i64)
   (local $l_index i64)
-  (local $jfirst_N75613 i32)
+  (local $jfirst_N75640 i32)
   (local $l_size i64)
-  (local $jfirst_N75782 i32)
+  (local $jfirst_N75809 i32)
   (local.set $l_disposalUtil (call $DisposalUtil__s_getInstance_0))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
@@ -356,15 +356,15 @@
   )
   (local.set $l_size2 (call $jr_alen (call $ImageArrayBaseRotationAnimation__uget_imageArray (local.get $this))))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N75613 (i32.const 1))
+  (local.set $jfirst_N75640 (i32.const 1))
   (block $b0
     (loop $c1
-      (if (i32.eqz (local.get $jfirst_N75613))
+      (if (i32.eqz (local.get $jfirst_N75640))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75613 (i32.const 0))
+      (local.set $jfirst_N75640 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size2)))))
         (then
           (br $b0)
@@ -384,15 +384,15 @@
   )
   (local.set $l_size (call $jr_alen (call $ImageArrayBaseRotationAnimation__uget_originalImageArray (local.get $this))))
   (local.set $l_index (i64.const 0))
-  (local.set $jfirst_N75782 (i32.const 1))
+  (local.set $jfirst_N75809 (i32.const 1))
   (block $b2
     (loop $c3
-      (if (i32.eqz (local.get $jfirst_N75782))
+      (if (i32.eqz (local.get $jfirst_N75809))
         (then
           (local.set $l_index (call $ji (i64.add (local.get $l_index) (i64.const 1))))
         )
       )
-      (local.set $jfirst_N75782 (i32.const 0))
+      (local.set $jfirst_N75809 (i32.const 0))
       (if (i32.eqz (call $jt (call $jb (i64.lt_s (local.get $l_index) (local.get $l_size)))))
         (then
           (br $b2)

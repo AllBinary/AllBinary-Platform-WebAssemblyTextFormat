@@ -78,7 +78,7 @@
   (return (i64.const 0))
   (i64.const 0)
 )
-(func $LockedUtil__m_isLockedFeature_1__pO (param $this i64) (param $p_lockableFeatrue i64) (result i64)
+(func $LockedUtil__m_isLockedFeature_1__pO__xLockableFeature (param $this i64) (param $p_lockableFeatrue i64) (result i64)
   (local $l_lockableFeatrue i64)
   (local.set $l_lockableFeatrue (local.get $p_lockableFeatrue))
   (return (i64.const 1))

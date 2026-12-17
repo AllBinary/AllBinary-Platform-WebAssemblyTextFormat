@@ -94,7 +94,7 @@
     )
   )
   (drop (call $SaveGameForm__initFields (local.get $this)))
-  (drop (call $jm_putF_3__hSOS (call $SaveGameForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $SaveGameForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $SaveGameForm__uget_commonStrings (local.get $this)))))
+  (drop (call $jm_putF_3__hSOS__xString_0_String (call $SaveGameForm__uget_logUtil (local.get $this)) (call $jgetf_START (call $SaveGameForm__uget_commonStrings (local.get $this))) (local.get $this) (call $jgetf_CONSTRUCTOR (call $SaveGameForm__uget_commonStrings (local.get $this)))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -106,13 +106,13 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_appendItem_2__hOO (call $SaveGameForm__uget_meUtil (local.get $this)) (local.get $this) (call $TextField__new_4 (call $jr_str (jlit "Name: ")) (local.get $l_timeString) (i64.const 30) (call $TextField__sget_ANY))))
+  (drop (call $jm_appendItem_2__hOO__x0_TextField (call $SaveGameForm__uget_meUtil (local.get $this)) (local.get $this) (call $TextField__new_4 (call $jr_str (jlit "Name: ")) (local.get $l_timeString) (i64.const 30) (call $TextField__sget_ANY))))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_initCommands_1__hO (local.get $this) (local.get $l_commandListener)))
+  (drop (call $jm_initCommands_1__hO__xCommandListener (local.get $this) (local.get $l_commandListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
@@ -134,7 +134,7 @@
   (return (local.get $this))
   (i64.const 0)
 )
-(func $SaveGameForm__m_initCommands_1__pO (param $this i64) (param $p_cmdListener i64) (result i64)
+(func $SaveGameForm__m_initCommands_1__pO__xCommandListener (param $this i64) (param $p_cmdListener i64) (result i64)
   (local $l_cmdListener i64)
   (local $l_gameCommandsFactory i64)
   (local.set $l_cmdListener (local.get $p_cmdListener))
@@ -162,7 +162,7 @@
       (return (i64.const 0))
     )
   )
-  (drop (call $jm_setCommandListener_1__hO (local.get $this) (local.get $l_cmdListener)))
+  (drop (call $jm_setCommandListener_1__hO__xCommandListener (local.get $this) (local.get $l_cmdListener)))
   (if (i64.ne (global.get $jexc) (i64.const 0))
     (then
       (return (i64.const 0))
