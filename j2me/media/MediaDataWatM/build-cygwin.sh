@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+# Own converter and runtime (2026-12): the WAT files now come from the WAT converter's own XSL (converter/wat), and the
+# runtime class files in workwat J2SEForWatLibraryWatM are WAT source (the Goose route that first made them is retired:
+# planned_language_build/wat/retired_goose_route).
 # Checks the WebAssembly text (WAT) files the WAT converter generated with wasm-tools, then runs every static initializer.
 # WebAssembly names are global to a module and GC types would need the same recursive type groups in every module, so
 # the hand written runtime, the WAT sources of the dependencies (META-INF/wat/src of their jars) and this project are
@@ -9,6 +12,10 @@
 # Tier 3 (FreeBASIC, GNU Awk, Cyber and Scopes precedent): the module (generated with -clinits) exports jr_runClinits, which
 # node runs (run_clinits.mjs, the host imports): the static initializer of every class, a Java exception one leaves is
 # reported and reset; a WebAssembly trap, a crash, a timeout or a missing "Wat static initializers run" line fails the module.
+# WAT integration s1 (2026-12, Nelua/Component Pascal precedent): the generator prints the to-run count (must equal the
+# X__clinit functions the tree defines) and a random key per generation; the run (stdin closed, WAT_RUN_TIMEOUT, default
+# 300 s) must exit 0 and its last two non-empty lines (CR stripped) must be exactly the key line and
+# "Wat static initializers run: N (K left an exception)" with K = the report lines; anything else fails the module.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -104,10 +111,20 @@ short_tree="$(mktemp -d /tmp/watXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java -Xmx2g "$generator" . jmodule.wat -clinits)" || { echo "$generated"; exit 1; }
+# WAT integration s1: the static initializers of the tree (each distinct X__clinit function a .wat file defines), counted
+# before the generator writes jmodule.wat; jr_runClinits must run exactly that many
+clinits_defined="$(grep -h -o -E '^\(func \$[A-Za-z0-9_$]+__clinit[ )]' -r --include='*.wat' . | sort -u | wc -l)"
+#(CR stripped: the generator's println ends lines with CR LF on Windows; pipefail keeps the generator's exit status)
+generated="$(java -Xmx2g "$generator" . jmodule.wat -clinits | tr -d '\r')" || { echo "$generated"; echo "Wat generator failed"; echo "Wat build failed: $artifact" >&2; exit 1; }
 echo "$generated" | head -300
+echo "$generated" | grep -E '^Wat static initializers (to run|key): ' | tail -2
 # The classes the check has, so a dependency adder adds only classes no file defines
-grep -h -o -E '^;; j(class|interface) [A-Za-z0-9_$]+' -r --include='*.wat' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E '^;; j(class|interface) [A-Za-z0-9_$]+' -r --include='*.wat' --exclude='jmodule.wat' . | grep -o -E '[A-Za-z0-9_$]+$' | sort -u > "$object_dir/defined.txt"
+# The to-run count and this generation's random key (WatProgramGenerator -clinits): exactly one line each
+to_run_lines="$(echo "$generated" | grep -E '^Wat static initializers to run: [0-9]+$')"
+key_lines="$(echo "$generated" | grep -E '^Wat static initializers key: [0-9a-f]+$')"
+to_run="$(echo "$to_run_lines" | grep -o -E '[0-9]+$')"
+key="$(echo "$key_lines" | grep -o -E '[0-9a-f]+$')"
 
 errors=0
 output="$("$compiler" parse jmodule.wat -o jmodule.wasm 2>&1)"
@@ -128,15 +145,34 @@ errors=$((errors + stubbed))
 # Tier 3: run every static initializer of the valid module (node, under 4 GB, capped at 300 s). The output goes to a file
 # first (all of it is shown: the reset lines and the count line)
 if [ "$errors" = "0" ]; then
-    timeout 300 "$node" --max-old-space-size=3000 "$runner" "$(cygpath -m "$short_tree/jmodule.wasm")" > run_clinits.out 2>&1
-    run_status=$?
-    cat run_clinits.out
-    if [ "$run_status" != "0" ]; then
-        echo "Wat static initializer run failed: exit $run_status"
+    # WAT integration s1 (Nelua/Component Pascal precedent): one key and one to-run line, the to-run count equal to the
+    # initializers the tree defines; run with stdin closed under WAT_RUN_TIMEOUT (default 300 s); exit 0 required; CR
+    # stripped, the last two non-empty lines must be exactly this generation's key line and
+    # "Wat static initializers run: N (K left an exception)" with N = to-run and K = the number of report lines
+    if [ "$(echo "$to_run_lines" | grep -c .)" != "1" ] || [ "$(echo "$key_lines" | grep -c .)" != "1" ]; then
+        echo "Wat static initializer run failed: the generator did not print one to-run line and one key line"
         errors=$((errors + 1))
-    elif ! grep -q -E '^Wat static initializers run: [0-9]+ \([0-9]+ left an exception\)' run_clinits.out; then
-        echo "Wat static initializer run failed: no count line"
+    elif [ "$to_run" != "$clinits_defined" ]; then
+        echo "Wat static initializer run failed: $to_run to run but the tree defines $clinits_defined static initializers"
         errors=$((errors + 1))
+    else
+        echo "Wat static initializers to run: $to_run"
+        timeout -k 10 "${WAT_RUN_TIMEOUT:-300}" "$node" --max-old-space-size=3000 "$runner" "$(cygpath -m "$short_tree/jmodule.wasm")" > run_clinits.raw 2>&1 < /dev/null
+        run_status=$?
+        tr -d '\r' < run_clinits.raw > run_clinits.out
+        cat run_clinits.out
+        reports="$(grep -c -E '^Wat static initializer [A-Za-z0-9_$]+ left exception .*\(reset\)$' run_clinits.out)"
+        last_two="$(grep -v -E '^[[:space:]]*$' run_clinits.out | tail -2)"
+        expected_two="$(printf 'Wat static initializers key: %s\nWat static initializers run: %s (%s left an exception)' "$key" "$to_run" "$reports")"
+        if [ "$run_status" != "0" ]; then
+            echo "Wat static initializer run failed: exit $run_status"
+            errors=$((errors + 1))
+        elif [ "$last_two" != "$expected_two" ]; then
+            echo "Wat static initializer run failed: the last two lines are not this build's key line and \"Wat static initializers run: $to_run ($reports left an exception)\""
+            errors=$((errors + 1))
+        else
+            echo "Wat run checked: $artifact $to_run ($reports left an exception), key line ok"
+        fi
     fi
 fi
 if [ "$errors" = "0" ]; then
