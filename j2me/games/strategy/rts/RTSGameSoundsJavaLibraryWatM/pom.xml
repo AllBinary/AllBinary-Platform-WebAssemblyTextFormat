@@ -215,6 +215,15 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- WAT integration s6 unresolved filter fix 12-17 (Mach Tier 2 filterfix / Component Pascal integration s5 precedent): LogJ2SE is BasePreloaderFile's own optional provider: its AbPathData has getExtension/getExtensionIndex/getNameFromPath that AbFilePath/PathUtil call (strict WAT check; hidden before by the __ unresolved filter) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryWat</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
